@@ -90,6 +90,10 @@
   #player { position:fixed; right:16px; bottom:16px; z-index:10; width:min(560px, calc(100vw - 32px)); background:#1d3a2c; border:3px solid var(--gold); border-radius:12px; overflow:hidden; box-shadow:0 10px 30px #0006; }
   #player .ph { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:5px 10px; color:var(--gold2); font-size:13px; font-family:Georgia, serif; }
   #player .ph span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  #player .psync { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:6px 10px; padding:0 10px 6px; color:#e9dcc0; font-size:12px; }
+  #player .psync button { font:inherit; font-size:12px; border-radius:6px; border:1px solid var(--gold); background:#2a5340; color:#f7ecd5; padding:2px 8px; cursor:pointer; }
+  #player .psync button:hover { background:var(--gold); color:#1d3a2c; }
+  #player .psync b { color:var(--gold2); display:inline-block; min-width:44px; text-align:center; }
   #pclose { background:none; border:none; color:#f7ecd5; font-size:16px; cursor:pointer; }
   #pv { display:block; width:100%; max-height:60vh; background:#000; }
 </style>
@@ -123,6 +127,10 @@
 
 <div id="player" hidden>
   <div class="ph"><span id="ptitle"></span><button id="pclose" title="Close">✕</button></div>
+  <div class="psync">
+    <button id="pfix" title="Drag the video to where this line is actually spoken, then press this">📍 Video is off? Find the line, then click here</button>
+    <span>Offset <button id="pminus" title="1 second earlier">−</button> <b id="poff">0s</b> <button id="pplus" title="1 second later">+</button></span>
+  </div>
   <video id="pv" controls playsinline></video>
 </div>
 <input type="file" id="vfile" accept="video/*,.mkv" hidden>
@@ -369,14 +377,28 @@ async function videoFor(key) {
   }
   return pickVideo(key);
 }
+// Độ lệch giữa mốc giờ phụ đề và file video trên máy (giây), lưu riêng cho từng tập
+const getOffset = key => +(localStorage.getItem('offset:' + key) || 0);
+function setOffset(key, val) {
+  val = Math.round(val * 10) / 10;
+  localStorage.setItem('offset:' + key, val);
+  showOffset(key);
+}
+function showOffset(key) { const o = getOffset(key); $('poff').textContent = (o > 0 ? '+' : '') + o + 's'; }
+let lastPlay = null;   // {key, sec} câu vừa bấm
+
 async function playAt(key, sec) {
   const url = await videoFor(key);
   if (!url) return;
   const v = $('pv'), e = eps.get(key);
   if (v.dataset.ep !== key) { v.src = url; v.dataset.ep = key; }
-  $('ptitle').textContent = `${e ? epLabel(e) : key} · ${mmss(sec)}`;
+  lastPlay = { key, sec };
+  const line = e && e.rows.find(r => r.sec === sec);
+  $('ptitle').textContent = `${mmss(sec)} · ${line ? line.en : (e ? epLabel(e) : key)}`;
+  $('ptitle').title = e ? epLabel(e) : key;
+  showOffset(key);
   $('player').hidden = false;
-  const go = () => { v.currentTime = Math.max(0, sec - 1); v.play().catch(() => {}); };
+  const go = () => { v.currentTime = Math.max(0, sec + getOffset(key) - 1); v.play().catch(() => {}); };
   v.readyState >= 1 ? go() : v.addEventListener('loadedmetadata', go, { once: true });
   v.onerror = () => { $('ptitle').textContent = '⚠️ This browser cannot play this video file. Try an .mp4 file, or open the page in Chrome/Edge.'; };
 }
@@ -387,6 +409,18 @@ $('results').addEventListener('click', async ev => {
   const key = b.dataset.ep;
   if (await pickVideo(key)) { search(); if ($('pv').dataset.ep === key) { $('pv').dataset.ep = ''; $('player').hidden = true; $('pv').pause(); } }
 });
+$('pfix').addEventListener('click', () => {
+  if (!lastPlay) return;
+  // Người dùng đã kéo video tới đúng chỗ câu thoại -> tính độ lệch (trừ 1 giây đệm như khi phát)
+  setOffset(lastPlay.key, $('pv').currentTime - lastPlay.sec);
+  $('pfix').textContent = '✓ Synced! All lines in this episode now use this offset';
+  setTimeout(() => { $('pfix').textContent = '📍 Video is off? Find the line, then click here'; }, 3000);
+});
+['pminus', 'pplus'].forEach(id => $(id).addEventListener('click', () => {
+  if (!lastPlay) return;
+  setOffset(lastPlay.key, getOffset(lastPlay.key) + (id === 'pplus' ? 1 : -1));
+  playAt(lastPlay.key, lastPlay.sec);
+}));
 $('pclose').addEventListener('click', () => { $('pv').pause(); $('player').hidden = true; });
 
 loadAll();
