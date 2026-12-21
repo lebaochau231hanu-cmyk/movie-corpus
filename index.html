@@ -5,43 +5,90 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Movie Corpus – Tra từ trong phụ đề</title>
 <style>
-  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e4e4e0; --accent:#2f6fde; --mark:#ffe27a; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#151517; --card:#1f1f22; --ink:#ececec; --muted:#9a9aa0; --line:#2e2e33; --accent:#7aa7ff; --mark:#6b5a00; }
+  :root {
+    --ink:#4a3f55; --muted:#8a7f96; --card:#ffffffd9; --line:#ecdff0;
+    --pink:#f9c6d3; --mint:#c4ecd9; --lav:#d9ccf5; --peach:#ffe0c2; --sky:#c7e3f7;
+    --red:#e8828f; --green:#7cc4a0; --mark:#ffe9a8;
   }
-  * { box-sizing: border-box; }
-  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
-  header { position:sticky; top:0; background:var(--bg); padding:20px 16px 12px; border-bottom:1px solid var(--line); z-index:1; }
-  .wrap { max-width:860px; margin:0 auto; }
-  h1 { font-size:20px; margin:0 0 10px; }
-  #q { width:100%; font-size:18px; padding:12px 14px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--ink); }
-  #q:focus { outline:2px solid var(--accent); border-color:transparent; }
-  .opts { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-top:8px; font-size:14px; color:var(--muted); }
-  .opts label { cursor:pointer; }
-  main { padding:12px 16px 60px; }
-  #status { color:var(--muted); font-size:14px; margin:6px 0 12px; }
-  .ep { margin:22px 0 6px; font-weight:600; font-size:15px; }
-  .ep small { color:var(--muted); font-weight:400; }
-  .hit { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin:6px 0; display:grid; grid-template-columns:70px 1fr; gap:4px 12px; }
-  .t { font-variant-numeric:tabular-nums; color:var(--accent); font-weight:600; }
-  .t small { display:block; color:var(--muted); font-weight:400; font-size:12px; }
-  .en { font-weight:500; }
-  .vi { color:var(--muted); white-space:pre-line; grid-column:2; }
-  mark { background:var(--mark); color:inherit; border-radius:3px; padding:0 1px; }
-  .drop { margin-top:30px; padding:16px; border:2px dashed var(--line); border-radius:10px; color:var(--muted); font-size:14px; text-align:center; }
-  .drop.over { border-color:var(--accent); color:var(--accent); }
-  a { color:var(--accent); }
-  details { margin-top:8px; font-size:14px; color:var(--muted); }
-  details ul { margin:6px 0; padding-left:20px; }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; min-height:100vh; color:var(--ink);
+    font:16px/1.55 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(160deg, #fde4ec 0%, #f3e8fb 35%, #e3f4ee 70%, #e6f1fb 100%) fixed;
+  }
+  /* Tuyết rơi */
+  .snow { position:fixed; inset:0; pointer-events:none; overflow:hidden; z-index:0; }
+  .snow span { position:absolute; top:-10%; color:#c9b8ee; text-shadow:0 0 4px #fff; animation:fall linear infinite; opacity:.9; }
+  @keyframes fall { to { transform:translateY(115vh) rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .snow { display:none; } }
+
+  header { position:sticky; top:0; z-index:2; padding:0 16px 14px;
+    background:linear-gradient(180deg, #fde4ecf2, #f3e8fbe6); backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line); box-shadow:0 4px 18px #d9ccf555; }
+  .lights { display:flex; justify-content:space-around; height:24px; margin:0 -16px 4px; border-top:2px solid #b5a7c6; }
+  .lights i { width:10px; height:14px; border-radius:50% 50% 50% 50% / 60% 60% 40% 40%; margin-top:4px; animation:blink 2.4s ease-in-out infinite; box-shadow:0 0 8px currentColor; }
+  .lights i:nth-child(5n+1){ background:var(--red); color:var(--red); }
+  .lights i:nth-child(5n+2){ background:var(--green); color:var(--green); animation-delay:.4s; }
+  .lights i:nth-child(5n+3){ background:#f5c96b; color:#f5c96b; animation-delay:.8s; }
+  .lights i:nth-child(5n+4){ background:#8fb8f0; color:#8fb8f0; animation-delay:1.2s; }
+  .lights i:nth-child(5n){ background:#c79cf0; color:#c79cf0; animation-delay:1.6s; }
+  @keyframes blink { 50% { opacity:.35; } }
+  .wrap { max-width:900px; margin:0 auto; position:relative; z-index:1; }
+  h1 { font-size:24px; margin:2px 0 10px; letter-spacing:.3px; }
+  h1 .sub { font-size:14px; font-weight:400; color:var(--muted); margin-left:6px; }
+  #q { width:100%; font-size:18px; padding:13px 16px; border:2px solid var(--pink); border-radius:16px; color:var(--ink); background:#fff; }
+  #q:focus { outline:none; border-color:#c79cf0; box-shadow:0 0 0 4px #d9ccf566; }
+  .opts { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin-top:10px; font-size:14px; }
+  .opts label { cursor:pointer; color:var(--muted); }
+  select { font:inherit; font-size:14px; padding:6px 10px; border-radius:12px; border:1.5px solid var(--lav); background:#fff; color:var(--ink); max-width:280px; }
+  main { padding:14px 16px 80px; }
+  #status { color:var(--muted); font-size:14px; margin:4px 0 12px; }
+
+  .show { margin:26px 0 8px; padding:8px 14px; border-radius:14px; font-weight:700; font-size:17px;
+    background:linear-gradient(90deg, var(--pink), var(--lav)); }
+  details.ep { margin:10px 0 14px; }
+  details.ep > summary { cursor:pointer; list-style:none; padding:8px 12px; border-radius:12px; font-weight:600;
+    background:linear-gradient(90deg, var(--mint), var(--sky)); }
+  details.ep > summary::-webkit-details-marker { display:none; }
+  details.ep > summary::before { content:"🎁 "; }
+  details.ep[open] > summary::before { content:"🎄 "; }
+  details.ep > summary small { font-weight:400; color:var(--muted); }
+  .epsum { font-size:14px; color:var(--muted); margin:6px 4px 0; font-style:italic; }
+
+  .block { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:10px 14px 12px; margin:10px 0;
+    box-shadow:0 2px 10px #d9ccf533; }
+  .row { display:grid; grid-template-columns:64px 1fr; gap:0 12px; padding:5px 8px; border-radius:10px; }
+  .row + .row { border-top:1px dashed var(--line); }
+  .row.hit { background:linear-gradient(90deg, #fff3d6, #fde4ec); border-top-color:transparent; }
+  .t { font-variant-numeric:tabular-nums; color:#b07ab8; font-weight:700; font-size:14px; }
+  .t small { display:block; color:var(--muted); font-weight:400; font-size:11px; }
+  .row:not(.hit) .en, .row:not(.hit) .vi { opacity:.72; }
+  .en { font-weight:600; }
+  .vi { color:var(--muted); white-space:pre-line; grid-column:2; font-size:15px; }
+  mark { background:var(--mark); color:inherit; border-radius:4px; padding:0 2px; box-shadow:0 0 0 1px #f5c96b; }
+  .ctx { margin-top:10px; padding:8px 12px; border-radius:12px; background:#f1fbf6; border-left:4px solid var(--green); font-size:14px; }
+  .ctx b { color:#4f9a77; }
+
+  .drop { margin-top:34px; padding:16px; border:2px dashed var(--lav); border-radius:16px; color:var(--muted); font-size:14px; text-align:center; background:#ffffff80; }
+  .drop.over { border-color:var(--red); color:var(--red); }
+  a { color:#a05fb5; }
+  details.list { margin-top:10px; font-size:14px; color:var(--muted); }
+  details.list ul { margin:6px 0; padding-left:20px; }
+  .empty { text-align:center; padding:40px 10px; color:var(--muted); font-size:15px; }
+  .empty div { font-size:44px; }
 </style>
 </head>
 <body>
+<div class="snow" id="snow"></div>
 <header><div class="wrap">
-  <h1>🎬 Movie Corpus</h1>
-  <input id="q" type="search" placeholder="Gõ từ hoặc cụm từ tiếng Anh (hoặc tiếng Việt)…" autofocus autocomplete="off">
+  <div class="lights" id="lights"></div>
+  <h1>🎄 Movie Corpus <span class="sub">tra từ trong phụ đề phim ❄️</span></h1>
+  <input id="q" type="search" placeholder="🔎 Gõ từ hoặc cụm từ tiếng Anh…" autofocus autocomplete="off">
   <div class="opts">
+    <select id="fShow"><option value="">🎬 Tất cả phim</option></select>
+    <select id="fEp"><option value="">📺 Tất cả tập</option></select>
     <label><input type="checkbox" id="whole"> Chỉ khớp nguyên từ</label>
-    <label><input type="checkbox" id="vi"> Tìm cả trong bản dịch tiếng Việt</label>
+    <label><input type="checkbox" id="vi"> Tìm cả tiếng Việt</label>
   </div>
 </div></header>
 
@@ -50,10 +97,10 @@
   <div id="results"></div>
 
   <div class="drop" id="drop">
-    Kéo thả file .xlsx vào đây để tìm thử ngay (chỉ trên máy này, tải lại trang là mất).<br>
+    ⛄ Kéo thả file .xlsx vào đây để tìm thử ngay (chỉ trên máy này, tải lại trang là mất).<br>
     Muốn lưu luôn cho lần sau: <a id="uploadLink" target="_blank" rel="noopener">tải file lên thư mục subs trên GitHub</a>.
   </div>
-  <details><summary id="epCount">Danh sách tập</summary><ul id="epList"></ul></details>
+  <details class="list"><summary id="epCount">Danh sách tập</summary><ul id="epList"></ul></details>
 </div></main>
 
 <script src="xlsx.full.min.js"></script>
@@ -61,93 +108,107 @@
 // ---- Cấu hình: tự đoán repo từ địa chỉ GitHub Pages (tên.github.io/repo) ----
 const OWNER = location.hostname.endsWith('.github.io') ? location.hostname.split('.')[0] : 'lebaochau231hanu-cmyk';
 const REPO  = location.hostname.endsWith('.github.io') ? (location.pathname.split('/')[1] || 'movie-corpus') : 'movie-corpus';
-const BRANCH = 'main';
-const SUBS_DIR = 'subs';
-
-document.getElementById('uploadLink').href = `https://github.com/${OWNER}/${REPO}/upload/${BRANCH}/${SUBS_DIR}`;
+const BRANCH = 'main', SUBS_DIR = 'subs';
+const BEFORE = 2, AFTER = 3;   // số câu thoại hiện trước/sau câu khớp (tổng 6 câu)
 
 const $ = id => document.getElementById(id);
-let lines = [];      // {ep, sec, time, en, vi, enL, viL}
-const episodes = []; // tên tập
+$('uploadLink').href = `https://github.com/${OWNER}/${REPO}/upload/${BRANCH}/${SUBS_DIR}`;
 
-function epName(file) {
-  return file.replace(/\.xlsx$/i, '').replace(/^Language Reactor\s*-\s*/i, '').trim();
+// ---- Trang trí: đèn và tuyết ----
+$('lights').innerHTML = '<i></i>'.repeat(18);
+$('snow').innerHTML = Array.from({ length: 28 }, () => {
+  const s = 8 + Math.random() * 14;
+  return `<span style="left:${Math.random() * 100}%;font-size:${s}px;animation-duration:${8 + Math.random() * 10}s;animation-delay:-${Math.random() * 15}s">${Math.random() < .25 ? '✦' : '❄'}</span>`;
+}).join('');
+
+// ---- Dữ liệu ----
+const eps = new Map();   // tên tập -> {key, show, epNo, title, rows:[...]}
+let NOTES = {};
+
+function epKey(file) { return file.replace(/\.xlsx$/i, '').replace(/^Language Reactor\s*-\s*/i, '').trim(); }
+function epInfo(key) {
+  const n = NOTES[key] || {};
+  // Đoán từ tên file: "<Tên phim> [S1] T5 <tên tập>", "... E5 ..." hoặc "... Tập 5 ..."
+  const m = key.match(/^(.*?)\s+(?:S(\d+)\s*)?(?:Tập\s*|T|E|Ep\s*)(\d+)\b\s*[-:–]?\s*(.*)$/i);
+  return {
+    show: n.show || (m ? m[1] : key),
+    epNo: n.episode ?? (m ? +m[3] : null),
+    season: n.season ?? (m && m[2] ? +m[2] : null),
+    title: n.title || (m ? m[4] : '') || key,
+    summary: n.summary || '',
+    scenes: (n.scenes || []).map(s => ({ from: toSec(s.from), to: toSec(s.to), note: s.note }))
+  };
 }
 function toSec(t) {
   if (typeof t === 'number') return t;
   t = String(t || '').trim();
   if (/^\d+(:\d+){1,2}$/.test(t)) return t.split(':').reduce((a, b) => a * 60 + +b, 0); // 22:30 hoặc 1:02:03
-  const m = String(t || '').match(/(?:(\d+)h)?\s*(?:(\d+)m)?\s*(?:(\d+(?:\.\d+)?)s)?/);
-  if (!m) return 0;
-  return (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0);
+  const m = t.match(/(?:(\d+)h)?\s*(?:(\d+)m)?\s*(?:(\d+(?:\.\d+)?)s)?/);
+  return m ? (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0) : 0;
 }
 function mmss(s) {
   s = Math.floor(s);
   const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
   return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(x).padStart(2, '0');
 }
-function parseWorkbook(buf, file) {
+function parseWorkbook(buf) {
   const wb = XLSX.read(buf, { type: 'array' });
   const ws = wb.Sheets['Subtitles'] || wb.Sheets[wb.SheetNames[0]];
   const rows = XLSX.utils.sheet_to_json(ws, { header: 1, defval: '' });
   const head = rows[0].map(h => String(h).toLowerCase());
-  let ti = head.findIndex(h => h.includes('time'));
-  let si = head.findIndex(h => h === 'subtitle' || h.includes('subtitle'));
-  let vi = head.findIndex(h => h.includes('translation'));
+  let ti = head.findIndex(h => h.includes('time')), si = head.findIndex(h => h.includes('subtitle')), vi = head.findIndex(h => h.includes('translation'));
   if (ti < 0) ti = 0; if (si < 0) si = 1; if (vi < 0) vi = 2;
-  const ep = epName(file);
-  return rows.slice(1).filter(r => r[si]).map(r => ({
-    ep, time: String(r[ti]), sec: toSec(r[ti]),
-    en: String(r[si]), vi: String(r[vi] || '')
-  }));
+  return rows.slice(1).filter(r => r[si]).map(r => ({ time: String(r[ti]), sec: toSec(r[ti]), en: String(r[si]), vi: String(r[vi] || '') }));
 }
-function addEpisode(rows, name) {
-  const ep = epName(name);
-  lines = lines.filter(l => l.ep !== ep);
-  if (!episodes.includes(ep)) episodes.push(ep);
-  rows.forEach(r => { r.enL = r.en.toLowerCase(); r.viL = r.vi.toLowerCase(); });
-  lines.push(...rows);
-  episodes.sort((a, b) => a.localeCompare(b, 'vi', { numeric: true }));
-  $('epCount').textContent = `Danh sách tập (${episodes.length})`;
-  $('epList').innerHTML = episodes.map(e => `<li>${esc(e)}</li>`).join('');
+function addEpisode(rows, file) {
+  const key = epKey(file);
+  rows.sort((a, b) => a.sec - b.sec);
+  eps.set(key, { key, ...epInfo(key), rows });
+}
+function sortedEps() {
+  return [...eps.values()].sort((a, b) =>
+    a.show.localeCompare(b.show, 'vi') || (a.season ?? 0) - (b.season ?? 0) || (a.epNo ?? 0) - (b.epNo ?? 0) || a.key.localeCompare(b.key, 'vi', { numeric: true }));
+}
+function epLabel(e) { return (e.epNo != null ? `${e.season != null ? 'Phần ' + e.season + ' · ' : ''}Tập ${e.epNo}: ` : '') + e.title; }
+
+function refreshFilters() {
+  const list = sortedEps();
+  const shows = [...new Set(list.map(e => e.show))];
+  const curS = $('fShow').value, curE = $('fEp').value;
+  $('fShow').innerHTML = '<option value="">🎬 Tất cả phim</option>' + shows.map(s => `<option>${esc(s)}</option>`).join('');
+  $('fShow').value = shows.includes(curS) ? curS : '';
+  const inShow = list.filter(e => !$('fShow').value || e.show === $('fShow').value);
+  $('fEp').innerHTML = '<option value="">📺 Tất cả tập</option>' + inShow.map(e => `<option value="${esc(e.key)}">${esc(epLabel(e))}</option>`).join('');
+  $('fEp').value = inShow.some(e => e.key === curE) ? curE : '';
+  $('epCount').textContent = `Danh sách tập (${list.length})`;
+  $('epList').innerHTML = list.map(e => `<li>${esc(e.show)} – ${esc(epLabel(e))}</li>`).join('');
 }
 
 // ---- Bộ nhớ đệm trong trình duyệt để lần sau mở nhanh ----
 const idb = new Promise(res => {
-  const r = indexedDB.open('movie-corpus', 1);
-  r.onupgradeneeded = () => r.result.createObjectStore('files');
-  r.onsuccess = () => res(r.result);
-  r.onerror = () => res(null);
+  const r = indexedDB.open('movie-corpus', 2);
+  r.onupgradeneeded = () => { if (r.result.objectStoreNames.contains('files')) r.result.deleteObjectStore('files'); r.result.createObjectStore('files'); };
+  r.onsuccess = () => res(r.result); r.onerror = () => res(null);
 });
-async function cacheGet(key) {
-  const db = await idb; if (!db) return null;
-  return new Promise(res => { const q = db.transaction('files').objectStore('files').get(key); q.onsuccess = () => res(q.result || null); q.onerror = () => res(null); });
-}
-async function cachePut(key, val) {
-  const db = await idb; if (!db) return;
-  db.transaction('files', 'readwrite').objectStore('files').put(val, key);
-}
+async function cacheGet(k) { const db = await idb; if (!db) return null; return new Promise(res => { const q = db.transaction('files').objectStore('files').get(k); q.onsuccess = () => res(q.result || null); q.onerror = () => res(null); }); }
+async function cachePut(k, v) { const db = await idb; if (db) db.transaction('files', 'readwrite').objectStore('files').put(v, k); }
 
-async function loadFromRepo() {
+async function loadAll() {
+  try { const r = await fetch('notes.json', { cache: 'no-cache' }); if (r.ok) NOTES = await r.json(); } catch (e) { console.warn('Không đọc được notes.json', e); }
   let list;
   try {
     const r = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${SUBS_DIR}?ref=${BRANCH}`);
-    if (!r.ok) throw new Error(r.status);
+    if (!r.ok) throw new Error('mã lỗi ' + r.status);
     list = (await r.json()).filter(f => /\.xlsx$/i.test(f.name));
   } catch (e) {
     $('status').textContent = 'Không đọc được thư mục subs trên GitHub (' + e.message + '). Bạn vẫn có thể kéo thả file .xlsx ở dưới.';
     return;
   }
   let done = 0;
-  $('status').textContent = `Đang tải ${list.length} tập…`;
   await Promise.all(list.map(async f => {
     try {
       let rows = await cacheGet(f.sha);
-      if (!rows) {
-        const buf = await (await fetch(f.download_url)).arrayBuffer();
-        rows = parseWorkbook(buf, f.name);
-        cachePut(f.sha, rows);
-      }
+      if (!rows) { rows = parseWorkbook(await (await fetch(f.download_url)).arrayBuffer()); cachePut(f.sha, rows); }
       addEpisode(rows, f.name);
     } catch (e) { console.warn('Lỗi file', f.name, e); }
     $('status').textContent = `Đang tải ${++done}/${list.length} tập…`;
@@ -155,61 +216,86 @@ async function loadFromRepo() {
   ready();
 }
 function ready() {
-  $('status').textContent = `Sẵn sàng: ${episodes.length} tập, ${lines.length.toLocaleString('vi')} câu thoại. Gõ để tìm.`;
+  refreshFilters();
+  const n = [...eps.values()].reduce((a, e) => a + e.rows.length, 0);
+  $('status').textContent = `✨ Sẵn sàng: ${eps.size} tập, ${n.toLocaleString('vi')} câu thoại. Gõ để tìm.`;
   search();
 }
 
 // ---- Tìm kiếm ----
-function esc(s) { return s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
 function reEsc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
-function highlight(text, re) { return esc(text).replace(re, m => `<mark>${m}</mark>`); }
+function hl(text, re) { return esc(text).replace(re, m => `<mark>${m}</mark>`); }
+function sceneFor(e, sec) { return e.scenes.find(s => sec >= s.from && sec <= s.to); }
 
 function search() {
   const q = $('q').value.trim();
   const url = new URL(location); q ? url.searchParams.set('q', q) : url.searchParams.delete('q');
   history.replaceState(null, '', url);
-  if (!q) { $('results').innerHTML = ''; return; }
-  const body = reEsc(q).replace(/\s+/g, '\\s+');
-  const whole = $('whole').checked;
-  const re = new RegExp(whole ? `(?<![\\p{L}\\p{N}'])${body}(?![\\p{L}\\p{N}'])` : body, 'giu');
-  const test = s => { re.lastIndex = 0; return re.test(s); };
-  const useVi = $('vi').checked;
-  const hits = lines.filter(l => test(l.en) || (useVi && test(l.vi)));
-  hits.sort((a, b) => a.ep.localeCompare(b.ep, 'vi', { numeric: true }) || a.sec - b.sec);
+  if (!q) { $('results').innerHTML = eps.size ? '<div class="empty"><div>🎅</div>Gõ một từ để bắt đầu nhé!</div>' : ''; return; }
 
-  const MAX = 500;
-  let html = '', cur = null;
-  const counts = {}; hits.forEach(h => counts[h.ep] = (counts[h.ep] || 0) + 1);
-  for (const h of hits.slice(0, MAX)) {
-    if (h.ep !== cur) { cur = h.ep; html += `<div class="ep">${esc(cur)} <small>· ${counts[cur]} kết quả</small></div>`; }
-    html += `<div class="hit"><div class="t">${mmss(h.sec)}<small>giây ${h.sec}</small></div>
-      <div class="en">${highlight(h.en, re)}</div>
-      <div class="vi">${useVi ? highlight(h.vi, re) : esc(h.vi)}</div></div>`;
+  const body = reEsc(q).replace(/\s+/g, '\\s+');
+  const re = new RegExp($('whole').checked ? `(?<![\\p{L}\\p{N}'])${body}(?![\\p{L}\\p{N}'])` : body, 'giu');
+  const test = s => { re.lastIndex = 0; return re.test(s); };
+  const useVi = $('vi').checked, fS = $('fShow').value, fE = $('fEp').value;
+
+  let html = '', total = 0, epHits = 0, curShow = null, shown = 0;
+  const MAX_BLOCKS = 300;
+  for (const e of sortedEps()) {
+    if (fS && e.show !== fS) continue;
+    if (fE && e.key !== fE) continue;
+    const hitIdx = [];
+    e.rows.forEach((r, i) => { if (test(r.en) || (useVi && test(r.vi))) hitIdx.push(i); });
+    if (!hitIdx.length) continue;
+    total += hitIdx.length; epHits++;
+
+    // Gộp các đoạn chồng nhau thành một khối hội thoại
+    const blocks = [];
+    for (const i of hitIdx) {
+      const a = Math.max(0, i - BEFORE), b = Math.min(e.rows.length - 1, i + AFTER);
+      const last = blocks[blocks.length - 1];
+      if (last && a <= last.b + 1) { last.b = b; last.hits.push(i); } else blocks.push({ a, b, hits: [i] });
+    }
+
+    if (e.show !== curShow) { curShow = e.show; html += `<div class="show">🎬 ${esc(curShow)}</div>`; }
+    html += `<details class="ep" open><summary>${esc(epLabel(e))} <small>· ${hitIdx.length} kết quả</small></summary>`;
+    if (e.summary) html += `<div class="epsum">📖 ${esc(e.summary)}</div>`;
+    for (const bl of blocks) {
+      if (shown++ >= MAX_BLOCKS) break;
+      html += '<div class="block">';
+      for (let i = bl.a; i <= bl.b; i++) {
+        const r = e.rows[i], isHit = bl.hits.includes(i);
+        html += `<div class="row${isHit ? ' hit' : ''}"><div class="t">${mmss(r.sec)}<small>giây ${r.sec}</small></div>
+          <div class="en">${isHit ? hl(r.en, re) : esc(r.en)}</div>
+          <div class="vi">${isHit && useVi ? hl(r.vi, re) : esc(r.vi)}</div></div>`;
+      }
+      const sc = sceneFor(e, e.rows[bl.hits[0]].sec);
+      if (sc) html += `<div class="ctx"><b>🎀 Bối cảnh:</b> ${esc(sc.note)}</div>`;
+      html += '</div>';
+    }
+    html += '</details>';
   }
-  $('status').textContent = hits.length
-    ? `${hits.length} kết quả trong ${Object.keys(counts).length} tập` + (hits.length > MAX ? ` (hiện ${MAX} đầu tiên)` : '')
-    : `Không tìm thấy "${q}" trong ${episodes.length} tập.`;
-  $('results').innerHTML = html;
+  $('status').textContent = total
+    ? `🎁 ${total} kết quả trong ${epHits} tập` + (shown > MAX_BLOCKS ? ` (hiện ${MAX_BLOCKS} đoạn đầu)` : '')
+    : '';
+  $('results').innerHTML = total ? html : `<div class="empty"><div>☃️</div>Không tìm thấy "${esc(q)}"${fS || fE ? ' trong phim/tập đã chọn' : ''}.</div>`;
 }
 let timer;
 $('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 150); });
-$('whole').addEventListener('change', search);
-$('vi').addEventListener('change', search);
+['whole', 'vi', 'fEp'].forEach(id => $(id).addEventListener('change', search));
+$('fShow').addEventListener('change', () => { $('fEp').value = ''; refreshFilters(); search(); });
 const q0 = new URLSearchParams(location.search).get('q'); if (q0) $('q').value = q0;
 
 // ---- Kéo thả file trên máy ----
 const drop = $('drop');
-['dragenter', 'dragover'].forEach(e => document.addEventListener(e, ev => { ev.preventDefault(); drop.classList.add('over'); }));
-['dragleave', 'drop'].forEach(e => document.addEventListener(e, ev => { ev.preventDefault(); drop.classList.remove('over'); }));
-document.addEventListener('drop', async ev => {
-  for (const f of ev.dataTransfer.files) {
-    if (!/\.xlsx$/i.test(f.name)) continue;
-    addEpisode(parseWorkbook(await f.arrayBuffer(), f.name), f.name);
-  }
+['dragenter', 'dragover'].forEach(ev => document.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
+['dragleave', 'drop'].forEach(ev => document.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
+document.addEventListener('drop', async e => {
+  for (const f of e.dataTransfer.files) if (/\.xlsx$/i.test(f.name)) addEpisode(parseWorkbook(await f.arrayBuffer()), f.name);
   ready();
 });
 
-loadFromRepo();
+loadAll();
 </script>
 </body>
 </html>
