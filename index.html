@@ -158,12 +158,14 @@ const eps = new Map();   // tên tập -> {key, show, epNo, title, rows:[...]}
 let NOTES = {};
 
 function epKey(file) { return file.replace(/\.xlsx$/i, '').replace(/^Language Reactor\s*-\s*/i, '').trim(); }
+// Tên phim lấy từ tên file -> tên hiển thị (khai báo trong notes.json, mục "_shows")
+function showName(raw) { const map = NOTES._shows || {}; return map[raw.trim()] || raw.trim(); }
 function epInfo(key) {
   const n = NOTES[key] || {};
   // Đoán từ tên file: "<Tên phim> [S1] T5 <tên tập>", "... E5 ..." hoặc "... Tập 5 ..."
   const m = key.match(/^(.*?)\s+(?:S(\d+)\s*)?(?:Tập\s*|T|E|Ep\s*)(\d+)\b\s*[-:–]?\s*(.*)$/i);
   return {
-    show: n.show || (m ? m[1] : key),
+    show: n.show || showName(m ? m[1] : key),
     epNo: n.episode ?? (m ? +m[3] : null),
     season: n.season ?? (m && m[2] ? +m[2] : null),
     title: n.title || (m ? m[4] : '') || key,
