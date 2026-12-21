@@ -22,11 +22,11 @@
   @keyframes fall { to { transform:translateY(115vh) rotate(360deg); } }
   @media (prefers-reduced-motion: reduce) { .snow { display:none; } }
 
-  header { position:sticky; top:0; z-index:2; padding:0 16px 14px;
+  header { position:relative; z-index:2; padding:0 16px 8px;
     background:linear-gradient(180deg, #fde4ecf2, #f3e8fbe6); backdrop-filter:blur(6px);
     border-bottom:1px solid var(--line); box-shadow:0 4px 18px #d9ccf555; }
-  .lights { display:flex; justify-content:space-around; height:24px; margin:0 -16px 4px; border-top:2px solid #b5a7c6; }
-  .lights i { width:10px; height:14px; border-radius:50% 50% 50% 50% / 60% 60% 40% 40%; margin-top:4px; animation:blink 2.4s ease-in-out infinite; box-shadow:0 0 8px currentColor; }
+  .lights { display:flex; justify-content:space-around; height:16px; margin:0 -16px 2px; border-top:2px solid #b5a7c6; }
+  .lights i { width:7px; height:10px; border-radius:50% 50% 50% 50% / 60% 60% 40% 40%; margin-top:4px; animation:blink 2.4s ease-in-out infinite; box-shadow:0 0 8px currentColor; }
   .lights i:nth-child(5n+1){ background:var(--red); color:var(--red); }
   .lights i:nth-child(5n+2){ background:var(--green); color:var(--green); animation-delay:.4s; }
   .lights i:nth-child(5n+3){ background:#f5c96b; color:#f5c96b; animation-delay:.8s; }
@@ -34,13 +34,14 @@
   .lights i:nth-child(5n){ background:#c79cf0; color:#c79cf0; animation-delay:1.6s; }
   @keyframes blink { 50% { opacity:.35; } }
   .wrap { max-width:900px; margin:0 auto; position:relative; z-index:1; }
-  h1 { font-size:24px; margin:2px 0 10px; letter-spacing:.3px; }
-  h1 .sub { font-size:14px; font-weight:400; color:var(--muted); margin-left:6px; }
-  #q { width:100%; font-size:18px; padding:13px 16px; border:2px solid var(--pink); border-radius:16px; color:var(--ink); background:#fff; }
+  .top { display:flex; align-items:center; gap:12px; }
+  h1 { font-size:18px; margin:0; white-space:nowrap; }
+  @media (max-width:600px) { .top { flex-wrap:wrap; } }
+  #q { flex:1; min-width:200px; font-size:16px; padding:8px 14px; border:2px solid var(--pink); border-radius:14px; color:var(--ink); background:#fff; }
   #q:focus { outline:none; border-color:#c79cf0; box-shadow:0 0 0 4px #d9ccf566; }
-  .opts { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin-top:10px; font-size:14px; }
+  .opts { display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; margin-top:6px; font-size:13px; }
   .opts label { cursor:pointer; color:var(--muted); }
-  select { font:inherit; font-size:14px; padding:6px 10px; border-radius:12px; border:1.5px solid var(--lav); background:#fff; color:var(--ink); max-width:280px; }
+  select { font:inherit; font-size:13px; padding:3px 8px; border-radius:10px; border:1.5px solid var(--lav); background:#fff; color:var(--ink); max-width:220px; }
   main { padding:14px 16px 80px; }
   #status { color:var(--muted); font-size:14px; margin:4px 0 12px; }
 
@@ -82,8 +83,10 @@
 <div class="snow" id="snow"></div>
 <header><div class="wrap">
   <div class="lights" id="lights"></div>
-  <h1>🎄 Movie Corpus <span class="sub">tra từ trong phụ đề phim ❄️</span></h1>
+  <div class="top">
+  <h1>🎄 Movie Corpus</h1>
   <input id="q" type="search" placeholder="🔎 Gõ từ hoặc cụm từ tiếng Anh…" autofocus autocomplete="off">
+  </div>
   <div class="opts">
     <select id="fShow"><option value="">🎬 Tất cả phim</option></select>
     <select id="fEp"><option value="">📺 Tất cả tập</option></select>
