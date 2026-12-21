@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Movie Corpus – Tra từ trong phụ đề</title>
+<style>
+  :root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e4e4e0; --accent:#2f6fde; --mark:#ffe27a; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#151517; --card:#1f1f22; --ink:#ececec; --muted:#9a9aa0; --line:#2e2e33; --accent:#7aa7ff; --mark:#6b5a00; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  header { position:sticky; top:0; background:var(--bg); padding:20px 16px 12px; border-bottom:1px solid var(--line); z-index:1; }
+  .wrap { max-width:860px; margin:0 auto; }
+  h1 { font-size:20px; margin:0 0 10px; }
+  #q { width:100%; font-size:18px; padding:12px 14px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--ink); }
+  #q:focus { outline:2px solid var(--accent); border-color:transparent; }
+  .opts { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-top:8px; font-size:14px; color:var(--muted); }
+  .opts label { cursor:pointer; }
+  main { padding:12px 16px 60px; }
+  #status { color:var(--muted); font-size:14px; margin:6px 0 12px; }
+  .ep { margin:22px 0 6px; font-weight:600; font-size:15px; }
+  .ep small { color:var(--muted); font-weight:400; }
+  .hit { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin:6px 0; display:grid; grid-template-columns:70px 1fr; gap:4px 12px; }
+  .t { font-variant-numeric:tabular-nums; color:var(--accent); font-weight:600; }
+  .t small { display:block; color:var(--muted); font-weight:400; font-size:12px; }
+  .en { font-weight:500; }
+  .vi { color:var(--muted); white-space:pre-line; grid-column:2; }
+  mark { background:var(--mark); color:inherit; border-radius:3px; padding:0 1px; }
+  .drop { margin-top:30px; padding:16px; border:2px dashed var(--line); border-radius:10px; color:var(--muted); font-size:14px; text-align:center; }
+  .drop.over { border-color:var(--accent); color:var(--accent); }
+  a { color:var(--accent); }
+  details { margin-top:8px; font-size:14px; color:var(--muted); }
+  details ul { margin:6px 0; padding-left:20px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>🎬 Movie Corpus</h1>
+  <input id="q" type="search" placeholder="Gõ từ hoặc cụm từ tiếng Anh (hoặc tiếng Việt)…" autofocus autocomplete="off">
+  <div class="opts">
+    <label><input type="checkbox" id="whole"> Chỉ khớp nguyên từ</label>
+    <label><input type="checkbox" id="vi"> Tìm cả trong bản dịch tiếng Việt</label>
+  </div>
+</div></header>
+
+<main><div class="wrap">
+  <div id="status">Đang tải phụ đề…</div>
+  <div id="results"></div>
+
+  <div class="drop" id="drop">
+    Kéo thả file .xlsx vào đây để tìm thử ngay (chỉ trên máy này, tải lại trang là mất).<br>
+    Muốn lưu luôn cho lần sau: <a id="uploadLink" target="_blank" rel="noopener">tải file lên thư mục subs trên GitHub</a>.
+  </div>
+  <details><summary id="epCount">Danh sách tập</summary><ul id="epList"></ul></details>
+</div></main>
+
+<script src="xlsx.full.min.js"></script>
+<script>
+// ---- Cấu hình: tự đoán repo từ địa chỉ GitHub Pages (tên.github.io/repo) ----
+const OWNER = location.hostname.endsWith('.github.io') ? location.hostname.split('.')[0] : 'lebaochau231hanu-cmyk';
+const REPO  = location.hostname.endsWith('.github.io') ? (location.pathname.split('/')[1] || 'movie-corpus') : 'movie-corpus';
+const BRANCH = 'main';
+const SUBS_DIR = 'subs';
+
+document.getElementById('uploadLink').href = `https://github.com/${OWNER}/${REPO}/upload/${BRANCH}/${SUBS_DIR}`;
+
+const $ = id => document.getElementById(id);
+let lines = [];      // {ep, sec, time, en, vi, enL, viL}
+const episodes = []; // tên tập
+
+function epName(file) {
+  return file.replace(/\.xlsx$/i, '').replace(/^Language Reactor\s*-\s*/i, '').trim();
+}
+function toSec(t) {
+  if (typeof t === 'number') return t;
+  t = String(t || '').trim();
+  if (/^\d+(:\d+){1,2}$/.test(t)) return t.split(':').reduce((a, b) => a * 60 + +b, 0); // 22:30 hoặc 1:02:03
+  const m = String(t || '').match(/(?:(\d+)h)?\s*(?:(\d+)m)?\s*(?:(\d+(?:\.\d+)?)s)?/);
+  if (!m) return 0;
+  return (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0);
+}
+function mmss(s) {
+  s = Math.floor(s);
+  const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
+  return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(x).padStart(2, '0');
+}
+function parseWorkbook(buf, file) {
+  const wb = XLSX.read(buf, { type: 'array' });
+  const ws = wb.Sheets['Subtitles'] || wb.Sheets[wb.SheetNames[0]];
+  const rows = XLSX.utils.sheet_to_json(ws, { header: 1, defval: '' });
+  const head = rows[0].map(h => String(h).toLowerCase());
+  let ti = head.findIndex(h => h.includes('time'));
+  let si = head.findIndex(h => h === 'subtitle' || h.includes('subtitle'));
+  let vi = head.findIndex(h => h.includes('translation'));
+  if (ti < 0) ti = 0; if (si < 0) si = 1; if (vi < 0) vi = 2;
+  const ep = epName(file);
+  return rows.slice(1).filter(r => r[si]).map(r => ({
+    ep, time: String(r[ti]), sec: toSec(r[ti]),
+    en: String(r[si]), vi: String(r[vi] || '')
+  }));
+}
+function addEpisode(rows, name) {
+  const ep = epName(name);
+  lines = lines.filter(l => l.ep !== ep);
+  if (!episodes.includes(ep)) episodes.push(ep);
+  rows.forEach(r => { r.enL = r.en.toLowerCase(); r.viL = r.vi.toLowerCase(); });
+  lines.push(...rows);
+  episodes.sort((a, b) => a.localeCompare(b, 'vi', { numeric: true }));
+  $('epCount').textContent = `Danh sách tập (${episodes.length})`;
+  $('epList').innerHTML = episodes.map(e => `<li>${esc(e)}</li>`).join('');
+}
+
+// ---- Bộ nhớ đệm trong trình duyệt để lần sau mở nhanh ----
+const idb = new Promise(res => {
+  const r = indexedDB.open('movie-corpus', 1);
+  r.onupgradeneeded = () => r.result.createObjectStore('files');
+  r.onsuccess = () => res(r.result);
+  r.onerror = () => res(null);
+});
+async function cacheGet(key) {
+  const db = await idb; if (!db) return null;
+  return new Promise(res => { const q = db.transaction('files').objectStore('files').get(key); q.onsuccess = () => res(q.result || null); q.onerror = () => res(null); });
+}
+async function cachePut(key, val) {
+  const db = await idb; if (!db) return;
+  db.transaction('files', 'readwrite').objectStore('files').put(val, key);
+}
+
+async function loadFromRepo() {
+  let list;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${SUBS_DIR}?ref=${BRANCH}`);
+    if (!r.ok) throw new Error(r.status);
+    list = (await r.json()).filter(f => /\.xlsx$/i.test(f.name));
+  } catch (e) {
+    $('status').textContent = 'Không đọc được thư mục subs trên GitHub (' + e.message + '). Bạn vẫn có thể kéo thả file .xlsx ở dưới.';
+    return;
+  }
+  let done = 0;
+  $('status').textContent = `Đang tải ${list.length} tập…`;
+  await Promise.all(list.map(async f => {
+    try {
+      let rows = await cacheGet(f.sha);
+      if (!rows) {
+        const buf = await (await fetch(f.download_url)).arrayBuffer();
+        rows = parseWorkbook(buf, f.name);
+        cachePut(f.sha, rows);
+      }
+      addEpisode(rows, f.name);
+    } catch (e) { console.warn('Lỗi file', f.name, e); }
+    $('status').textContent = `Đang tải ${++done}/${list.length} tập…`;
+  }));
+  ready();
+}
+function ready() {
+  $('status').textContent = `Sẵn sàng: ${episodes.length} tập, ${lines.length.toLocaleString('vi')} câu thoại. Gõ để tìm.`;
+  search();
+}
+
+// ---- Tìm kiếm ----
+function esc(s) { return s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+function reEsc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+function highlight(text, re) { return esc(text).replace(re, m => `<mark>${m}</mark>`); }
+
+function search() {
+  const q = $('q').value.trim();
+  const url = new URL(location); q ? url.searchParams.set('q', q) : url.searchParams.delete('q');
+  history.replaceState(null, '', url);
+  if (!q) { $('results').innerHTML = ''; return; }
+  const body = reEsc(q).replace(/\s+/g, '\\s+');
+  const whole = $('whole').checked;
+  const re = new RegExp(whole ? `(?<![\\p{L}\\p{N}'])${body}(?![\\p{L}\\p{N}'])` : body, 'giu');
+  const test = s => { re.lastIndex = 0; return re.test(s); };
+  const useVi = $('vi').checked;
+  const hits = lines.filter(l => test(l.en) || (useVi && test(l.vi)));
+  hits.sort((a, b) => a.ep.localeCompare(b.ep, 'vi', { numeric: true }) || a.sec - b.sec);
+
+  const MAX = 500;
+  let html = '', cur = null;
+  const counts = {}; hits.forEach(h => counts[h.ep] = (counts[h.ep] || 0) + 1);
+  for (const h of hits.slice(0, MAX)) {
+    if (h.ep !== cur) { cur = h.ep; html += `<div class="ep">${esc(cur)} <small>· ${counts[cur]} kết quả</small></div>`; }
+    html += `<div class="hit"><div class="t">${mmss(h.sec)}<small>giây ${h.sec}</small></div>
+      <div class="en">${highlight(h.en, re)}</div>
+      <div class="vi">${useVi ? highlight(h.vi, re) : esc(h.vi)}</div></div>`;
+  }
+  $('status').textContent = hits.length
+    ? `${hits.length} kết quả trong ${Object.keys(counts).length} tập` + (hits.length > MAX ? ` (hiện ${MAX} đầu tiên)` : '')
+    : `Không tìm thấy "${q}" trong ${episodes.length} tập.`;
+  $('results').innerHTML = html;
+}
+let timer;
+$('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 150); });
+$('whole').addEventListener('change', search);
+$('vi').addEventListener('change', search);
+const q0 = new URLSearchParams(location.search).get('q'); if (q0) $('q').value = q0;
+
+// ---- Kéo thả file trên máy ----
+const drop = $('drop');
+['dragenter', 'dragover'].forEach(e => document.addEventListener(e, ev => { ev.preventDefault(); drop.classList.add('over'); }));
+['dragleave', 'drop'].forEach(e => document.addEventListener(e, ev => { ev.preventDefault(); drop.classList.remove('over'); }));
+document.addEventListener('drop', async ev => {
+  for (const f of ev.dataTransfer.files) {
+    if (!/\.xlsx$/i.test(f.name)) continue;
+    addEpisode(parseWorkbook(await f.arrayBuffer(), f.name), f.name);
+  }
+  ready();
+});
+
+loadFromRepo();
+</script>
+</body>
+</html>
