@@ -82,6 +82,16 @@
   details.list ul { margin:6px 0; padding-left:20px; }
   .empty { text-align:center; padding:40px 10px; color:var(--muted); font-size:15px; }
   .empty div { font-size:44px; }
+  .play { font:inherit; font-weight:700; font-size:14px; color:var(--red); background:none; border:1px solid transparent; border-radius:6px; padding:0 4px; margin-left:-4px; cursor:pointer; white-space:nowrap; }
+  .play:hover { background:var(--red); color:#fbefd6; }
+  .vidbar { margin:6px 4px 0; font-size:13px; color:var(--muted); display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; }
+  .vbtn { font:inherit; font-size:13px; padding:3px 10px; border-radius:8px; border:1.5px solid var(--gold); background:var(--card); color:var(--green); font-weight:600; cursor:pointer; }
+  .vbtn:hover { background:var(--gold2); }
+  #player { position:fixed; right:16px; bottom:16px; z-index:10; width:min(560px, calc(100vw - 32px)); background:#1d3a2c; border:3px solid var(--gold); border-radius:12px; overflow:hidden; box-shadow:0 10px 30px #0006; }
+  #player .ph { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:5px 10px; color:var(--gold2); font-size:13px; font-family:Georgia, serif; }
+  #player .ph span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  #pclose { background:none; border:none; color:#f7ecd5; font-size:16px; cursor:pointer; }
+  #pv { display:block; width:100%; max-height:60vh; background:#000; }
 </style>
 </head>
 <body>
@@ -110,6 +120,12 @@
   </div>
   <details class="list"><summary id="epCount">Episode list</summary><ul id="epList"></ul></details>
 </div></main>
+
+<div id="player" hidden>
+  <div class="ph"><span id="ptitle"></span><button id="pclose" title="Close">✕</button></div>
+  <video id="pv" controls playsinline></video>
+</div>
+<input type="file" id="vfile" accept="video/*,.mkv" hidden>
 
 <script src="xlsx.full.min.js"></script>
 <script>
@@ -194,12 +210,17 @@ function refreshFilters() {
 
 // ---- Bộ nhớ đệm trong trình duyệt để lần sau mở nhanh ----
 const idb = new Promise(res => {
-  const r = indexedDB.open('movie-corpus', 2);
-  r.onupgradeneeded = () => { if (r.result.objectStoreNames.contains('files')) r.result.deleteObjectStore('files'); r.result.createObjectStore('files'); };
+  const r = indexedDB.open('movie-corpus', 3);
+  r.onupgradeneeded = ev => {
+    const db = r.result;
+    if (ev.oldVersion < 2 && db.objectStoreNames.contains('files')) db.deleteObjectStore('files');
+    if (!db.objectStoreNames.contains('files')) db.createObjectStore('files');
+    if (!db.objectStoreNames.contains('videos')) db.createObjectStore('videos');
+  };
   r.onsuccess = () => res(r.result); r.onerror = () => res(null);
 });
-async function cacheGet(k) { const db = await idb; if (!db) return null; return new Promise(res => { const q = db.transaction('files').objectStore('files').get(k); q.onsuccess = () => res(q.result || null); q.onerror = () => res(null); }); }
-async function cachePut(k, v) { const db = await idb; if (db) db.transaction('files', 'readwrite').objectStore('files').put(v, k); }
+async function cacheGet(k, store = 'files') { const db = await idb; if (!db) return null; return new Promise(res => { try { const q = db.transaction(store).objectStore(store).get(k); q.onsuccess = () => res(q.result || null); q.onerror = () => res(null); } catch (e) { res(null); } }); }
+async function cachePut(k, v, store = 'files') { const db = await idb; if (db) try { db.transaction(store, 'readwrite').objectStore(store).put(v, k); } catch (e) { console.warn(e); } }
 
 async function loadAll() {
   try { const r = await fetch('notes.json', { cache: 'no-cache' }); if (r.ok) NOTES = await r.json(); } catch (e) { console.warn('Không đọc được notes.json', e); }
@@ -268,12 +289,15 @@ function search() {
     if (e.show !== curShow) { curShow = e.show; html += `<div class="show">🎬 ${esc(curShow)}</div>`; }
     html += `<details class="ep" open><summary>${esc(epLabel(e))} <small>· ${hitIdx.length} result${hitIdx.length > 1 ? 's' : ''}</small></summary>`;
     if (e.summary) html += `<div class="epsum">📖 ${esc(e.summary)}</div>`;
+    const vname = localStorage.getItem('video:' + e.key);
+    html += `<div class="vidbar"><button class="vbtn" data-ep="${esc(e.key)}">🎞️ ${vname ? 'Change video' : 'Link video from this computer'}</button>`
+      + (vname ? ` <span class="vname">✓ ${esc(vname)}</span>` : ` <span class="vname">Link the episode's video file, then click any ▶ time to watch that moment.</span>`) + `</div>`;
     for (const bl of blocks) {
       if (shown++ >= MAX_BLOCKS) break;
       html += '<div class="block">';
       for (let i = bl.a; i <= bl.b; i++) {
         const r = e.rows[i], isHit = bl.hits.includes(i);
-        html += `<div class="row${isHit ? ' hit' : ''}"><div class="t">${mmss(r.sec)}<small>${r.sec}s</small></div>
+        html += `<div class="row${isHit ? ' hit' : ''}"><div class="t"><button class="play" data-ep="${esc(e.key)}" data-sec="${r.sec}" title="Play from here">▶ ${mmss(r.sec)}</button><small>${r.sec}s</small></div>
           <div class="en">${isHit ? hl(r.en, re) : esc(r.en)}</div>
           <div class="vi">${isHit && useVi ? hl(r.vi, re) : esc(r.vi)}</div></div>`;
       }
@@ -302,6 +326,68 @@ document.addEventListener('drop', async e => {
   for (const f of e.dataTransfer.files) if (/\.xlsx$/i.test(f.name)) addEpisode(parseWorkbook(await f.arrayBuffer()), f.name);
   ready();
 });
+
+// ---- Video trên máy: gắn file cho từng tập, bấm ▶ để phát đúng giây ----
+const videoUrls = new Map();   // tập -> object URL (chỉ trong phiên này)
+const canKeep = 'showOpenFilePicker' in window;   // Chrome/Edge: nhớ file cho lần sau
+const VIDEO_TYPES = [{ description: 'Video', accept: { 'video/*': ['.mp4', '.m4v', '.webm', '.mkv', '.mov', '.ogv'] } }];
+
+function useFile(key, file) {
+  if (videoUrls.has(key)) URL.revokeObjectURL(videoUrls.get(key));
+  const url = URL.createObjectURL(file);
+  videoUrls.set(key, url);
+  localStorage.setItem('video:' + key, file.name);
+  return url;
+}
+function pickWithInput() {
+  return new Promise(res => {
+    const inp = $('vfile'); inp.value = '';
+    inp.onchange = () => res(inp.files[0] || null);
+    inp.click();
+  });
+}
+async function pickVideo(key) {
+  try {
+    if (canKeep) {
+      const [h] = await showOpenFilePicker({ types: VIDEO_TYPES, excludeAcceptAllOption: false });
+      await cachePut(key, h, 'videos');
+      return useFile(key, await h.getFile());
+    }
+    const f = await pickWithInput();
+    return f ? useFile(key, f) : null;
+  } catch (e) { return null; }   // người dùng bấm Huỷ
+}
+async function videoFor(key) {
+  if (videoUrls.has(key)) return videoUrls.get(key);
+  const h = canKeep ? await cacheGet(key, 'videos') : null;
+  if (h) {
+    try {
+      let p = await h.queryPermission({ mode: 'read' });
+      if (p !== 'granted') p = await h.requestPermission({ mode: 'read' });
+      if (p === 'granted') return useFile(key, await h.getFile());
+    } catch (e) { console.warn('Không mở lại được video đã nhớ', e); }
+  }
+  return pickVideo(key);
+}
+async function playAt(key, sec) {
+  const url = await videoFor(key);
+  if (!url) return;
+  const v = $('pv'), e = eps.get(key);
+  if (v.dataset.ep !== key) { v.src = url; v.dataset.ep = key; }
+  $('ptitle').textContent = `${e ? epLabel(e) : key} · ${mmss(sec)}`;
+  $('player').hidden = false;
+  const go = () => { v.currentTime = Math.max(0, sec - 1); v.play().catch(() => {}); };
+  v.readyState >= 1 ? go() : v.addEventListener('loadedmetadata', go, { once: true });
+  v.onerror = () => { $('ptitle').textContent = '⚠️ This browser cannot play this video file. Try an .mp4 file, or open the page in Chrome/Edge.'; };
+}
+$('results').addEventListener('click', async ev => {
+  const b = ev.target.closest('.play, .vbtn');
+  if (!b) return;
+  if (b.classList.contains('play')) return playAt(b.dataset.ep, +b.dataset.sec);
+  const key = b.dataset.ep;
+  if (await pickVideo(key)) { search(); if ($('pv').dataset.ep === key) { $('pv').dataset.ep = ''; $('player').hidden = true; $('pv').pause(); } }
+});
+$('pclose').addEventListener('click', () => { $('pv').pause(); $('player').hidden = true; });
 
 loadAll();
 </script>
