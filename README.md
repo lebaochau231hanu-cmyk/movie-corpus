@@ -9,5 +9,5 @@ Trang web tra từ trong phụ đề Language Reactor (.xlsx). Gõ một từ ho
 
 Mỗi file cần sheet `Subtitles` với các cột `Time`, `Subtitle`, `Human Translation`.
 
-## Ghi chú bối cảnh (notes.json)
+## Context notes (notes.json)
 File `notes.json` chứa tên phim, số tập, tóm tắt tập và ghi chú từng cảnh (từ phút nào tới phút nào). Khi tìm từ, ghi chú của cảnh tương ứng hiện ngay dưới đoạn hội thoại. Tên mục phải trùng tên file (bỏ phần "Language Reactor - " và ".xlsx"). Tập nào chưa có ghi chú thì trang tự đoán tên phim và số tập từ tên file, ví dụ "Những người bạn T5 ..." thành phim "Những người bạn", tập 5.
