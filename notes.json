@@ -6,27 +6,250 @@
     "title": "The One with the East German Laundry Detergent",
     "summary": "Ross teaches Rachel to do laundry for the first time, Chandler tries to break up with Janice, and Joey talks Monica into posing as his girlfriend on a double date with his ex, Angela.",
     "scenes": [
-      { "from": "0:00", "to": "0:59", "note": "Central Perk coffee house. The gang playfully argues about whether men or women have it better. Monica shows off taking her bra off through her sleeve; Joey and Chandler joke back. Very casual, cheeky banter about the sexes." },
-      { "from": "1:00", "to": "1:45", "note": "Opening theme song, \"I'll Be There for You\"." },
-      { "from": "1:46", "to": "2:48", "note": "Central Perk. Everyone teases Chandler because he still hasn't broken up with Janice (the girlfriend with the famously grating laugh). He dreads the awkward moment of the breakup. Phoebe suggests they break up at the same time: Chandler with Janice, Phoebe with Tony." },
-      { "from": "2:49", "to": "3:35", "note": "Rachel (a waitress at the café) is upset because her father offered her a Mercedes if she moves back home. He called her \"young lady\" and said she'd never make it on her own. This worry runs through the episode: Rachel wants to prove she can be independent." },
-      { "from": "3:36", "to": "4:21", "note": "Joey spots Angela, the ex-girlfriend he dumped. Trying to play it cool, he counts \"one-Mississippi, two-Mississippi…\" so he won't look too eager before going over to say hi." },
-      { "from": "4:22", "to": "5:19", "note": "Ross awkwardly invites himself along when Rachel says she's doing laundry at Launderama. To have an excuse, he makes up a story about rats in his building's laundry room. Ross has a crush on Rachel, so doing laundry together is his chance." },
-      { "from": "5:20", "to": "6:05", "note": "Angela says she's now dating Bob, who is \"smart, sophisticated, and has a real job\", and mocks Joey's struggling acting career. Joey suggests a double dinner date and claims his girlfriend is Monica." },
-      { "from": "6:06", "to": "7:02", "note": "Joey begs Monica to pretend to be his girlfriend, luring her with Bob, whom he says is Angela's brother. Joey admits breaking up with Angela was a huge mistake and he wants her back. Includes a joke about \"Ugly Naked Guy\", the neighbor across the street who is often naked." },
-      { "from": "7:03", "to": "8:13", "note": "Chandler and Joey's apartment. They tell Ross that doing laundry alone with Rachel is basically a date. They advise him not to bring dirty underwear and to switch his \"Snuggles\" fabric softener (the one with a teddy bear) because it looks childish." },
-      { "from": "8:15", "to": "8:40", "note": "On the way to dinner, Monica realizes Joey has never actually met Bob. Then Bob shows up and he's very attractive, which shuts Monica up." },
-      { "from": "8:41", "to": "10:34", "note": "Central Perk. Chandler meets Janice to break up, but she describes her awful day and gives him Bullwinkle socks (Bullwinkle is a cartoon moose, partner of Rocky the flying squirrel). He can't go through with it and just hugs her. Phoebe, meanwhile, breaks up with Tony quickly." },
-      { "from": "10:35", "to": "11:54", "note": "The laundromat. A rude woman takes Rachel's washing machine, citing the \"rule\" NO SUDS, NO SAVE: putting your basket on a machine doesn't reserve it unless you've added detergent (suds = soap bubbles). Ross steps in to argue but gets steamrolled." },
-      { "from": "11:55", "to": "13:37", "note": "Ross teaches Rachel to sort laundry: one machine for whites, one for colors, one for delicates. Rachel admits she has never done her own laundry (\"laundry virgin\"). Ross shows off his German detergent Überweiss, which gives the episode its title." },
-      { "from": "13:38", "to": "15:16", "note": "The double date. Monica is drawn to Bob, while Joey hints to Bob that Monica is \"too much\" for him. Angela raves about Bob, and Monica, who is supposed to be his sister, squirms." },
-      { "from": "15:17", "to": "16:06", "note": "Chandler psyches himself up: breaking up is like pulling off a Band-Aid, just do it fast. He tells Janice, \"I don't think we should go out anymore.\"" },
-      { "from": "16:07", "to": "17:32", "note": "The laundromat. Rachel says that if she can do her own laundry, she can do anything. But a red sock turns all her whites pink. Ross sings a \"laundry song\" to distract her. Rachel is crushed and thinks her father was right." },
-      { "from": "17:33", "to": "18:57", "note": "The restaurant. Angela and Bob get very affectionate. Monica is horrified, thinking they are siblings (\"cocktails in Appalachia\" is a joke about incest in remote mountain areas). Joey confesses Bob is Angela's boyfriend, not her brother, and asks Monica to team up to break them up." },
-      { "from": "18:58", "to": "19:19", "note": "The plan begins: Monica flirts with Bob, and Joey flirts with Angela." },
-      { "from": "19:20", "to": "20:37", "note": "Chandler tries again to break up with Janice and accidentally hits her in the eye (\"the worst breakup in the history of the world\"). He panics; Phoebe tells him to go to his \"happy place\" and then handles it for him. They agree to always break up together." },
-      { "from": "20:38", "to": "21:46", "note": "The laundromat. The rude woman tries to take Rachel's cart, and this time Rachel stands up for herself (\"If you want this cart you're going to have to take me with it\"). Rachel feels like a new woman and thanks Ross. Ross almost kisses her but chickens out with \"More clothes in the dryer?\"" },
-      { "from": "21:47", "to": "22:30", "note": "Ending. Monica and Joey report that they broke up the couple (\"ripped that couple apart\"). Chandler is finally free of Janice and shouts \"I'm free!\"" }
+      {
+        "from": "0:00",
+        "to": "0:59",
+        "note": "Central Perk coffee house. The gang playfully argues about whether men or women have it better. Monica shows off taking her bra off through her sleeve; Joey and Chandler joke back. Very casual, cheeky banter about the sexes."
+      },
+      {
+        "from": "1:00",
+        "to": "1:45",
+        "note": "Opening theme song, \"I'll Be There for You\"."
+      },
+      {
+        "from": "1:46",
+        "to": "2:48",
+        "note": "Central Perk. Everyone teases Chandler because he still hasn't broken up with Janice (the girlfriend with the famously grating laugh). He dreads the awkward moment of the breakup. Phoebe suggests they break up at the same time: Chandler with Janice, Phoebe with Tony."
+      },
+      {
+        "from": "2:49",
+        "to": "3:35",
+        "note": "Rachel (a waitress at the café) is upset because her father offered her a Mercedes if she moves back home. He called her \"young lady\" and said she'd never make it on her own. This worry runs through the episode: Rachel wants to prove she can be independent."
+      },
+      {
+        "from": "3:36",
+        "to": "4:21",
+        "note": "Joey spots Angela, the ex-girlfriend he dumped. Trying to play it cool, he counts \"one-Mississippi, two-Mississippi…\" so he won't look too eager before going over to say hi."
+      },
+      {
+        "from": "4:22",
+        "to": "5:19",
+        "note": "Ross awkwardly invites himself along when Rachel says she's doing laundry at Launderama. To have an excuse, he makes up a story about rats in his building's laundry room. Ross has a crush on Rachel, so doing laundry together is his chance."
+      },
+      {
+        "from": "5:20",
+        "to": "6:05",
+        "note": "Angela says she's now dating Bob, who is \"smart, sophisticated, and has a real job\", and mocks Joey's struggling acting career. Joey suggests a double dinner date and claims his girlfriend is Monica."
+      },
+      {
+        "from": "6:06",
+        "to": "7:02",
+        "note": "Joey begs Monica to pretend to be his girlfriend, luring her with Bob, whom he says is Angela's brother. Joey admits breaking up with Angela was a huge mistake and he wants her back. Includes a joke about \"Ugly Naked Guy\", the neighbor across the street who is often naked."
+      },
+      {
+        "from": "7:03",
+        "to": "8:13",
+        "note": "Chandler and Joey's apartment. They tell Ross that doing laundry alone with Rachel is basically a date. They advise him not to bring dirty underwear and to switch his \"Snuggles\" fabric softener (the one with a teddy bear) because it looks childish."
+      },
+      {
+        "from": "8:15",
+        "to": "8:40",
+        "note": "On the way to dinner, Monica realizes Joey has never actually met Bob. Then Bob shows up and he's very attractive, which shuts Monica up."
+      },
+      {
+        "from": "8:41",
+        "to": "10:34",
+        "note": "Central Perk. Chandler meets Janice to break up, but she describes her awful day and gives him Bullwinkle socks (Bullwinkle is a cartoon moose, partner of Rocky the flying squirrel). He can't go through with it and just hugs her. Phoebe, meanwhile, breaks up with Tony quickly."
+      },
+      {
+        "from": "10:35",
+        "to": "11:54",
+        "note": "The laundromat. A rude woman takes Rachel's washing machine, citing the \"rule\" NO SUDS, NO SAVE: putting your basket on a machine doesn't reserve it unless you've added detergent (suds = soap bubbles). Ross steps in to argue but gets steamrolled."
+      },
+      {
+        "from": "11:55",
+        "to": "13:37",
+        "note": "Ross teaches Rachel to sort laundry: one machine for whites, one for colors, one for delicates. Rachel admits she has never done her own laundry (\"laundry virgin\"). Ross shows off his German detergent Überweiss, which gives the episode its title."
+      },
+      {
+        "from": "13:38",
+        "to": "15:16",
+        "note": "The double date. Monica is drawn to Bob, while Joey hints to Bob that Monica is \"too much\" for him. Angela raves about Bob, and Monica, who is supposed to be his sister, squirms."
+      },
+      {
+        "from": "15:17",
+        "to": "16:06",
+        "note": "Chandler psyches himself up: breaking up is like pulling off a Band-Aid, just do it fast. He tells Janice, \"I don't think we should go out anymore.\""
+      },
+      {
+        "from": "16:07",
+        "to": "17:32",
+        "note": "The laundromat. Rachel says that if she can do her own laundry, she can do anything. But a red sock turns all her whites pink. Ross sings a \"laundry song\" to distract her. Rachel is crushed and thinks her father was right."
+      },
+      {
+        "from": "17:33",
+        "to": "18:57",
+        "note": "The restaurant. Angela and Bob get very affectionate. Monica is horrified, thinking they are siblings (\"cocktails in Appalachia\" is a joke about incest in remote mountain areas). Joey confesses Bob is Angela's boyfriend, not her brother, and asks Monica to team up to break them up."
+      },
+      {
+        "from": "18:58",
+        "to": "19:19",
+        "note": "The plan begins: Monica flirts with Bob, and Joey flirts with Angela."
+      },
+      {
+        "from": "19:20",
+        "to": "20:37",
+        "note": "Chandler tries again to break up with Janice and accidentally hits her in the eye (\"the worst breakup in the history of the world\"). He panics; Phoebe tells him to go to his \"happy place\" and then handles it for him. They agree to always break up together."
+      },
+      {
+        "from": "20:38",
+        "to": "21:46",
+        "note": "The laundromat. The rude woman tries to take Rachel's cart, and this time Rachel stands up for herself (\"If you want this cart you're going to have to take me with it\"). Rachel feels like a new woman and thanks Ross. Ross almost kisses her but chickens out with \"More clothes in the dryer?\""
+      },
+      {
+        "from": "21:47",
+        "to": "22:30",
+        "note": "Ending. Monica and Joey report that they broke up the couple (\"ripped that couple apart\"). Chandler is finally free of Janice and shouts \"I'm free!\""
+      }
+    ]
+  },
+  "Những người bạn T1 Monica có bạn cùng phòng mới (Tập thử nghiệm)": {
+    "show": "Friends",
+    "season": 1,
+    "episode": 1,
+    "title": "The One Where Monica Gets a Roommate (The Pilot)",
+    "summary": "The very first episode. Rachel runs out on her own wedding and finds Monica, her old high-school friend, in New York. Ross is heartbroken because his wife Carol left him for a woman, Monica goes on a 'not a date' with Paul the Wine Guy, and Rachel starts living on her own for the first time.",
+    "scenes": [
+      {
+        "from": "0:00",
+        "to": "0:46",
+        "note": "Opening theme song, \"I'll Be There for You\"."
+      },
+      {
+        "from": "0:47",
+        "to": "1:15",
+        "note": "Central Perk coffee house. The friends tease Monica about her dinner with a guy from work, guessing what must be wrong with him (\"a hump and a hairpiece?\"). Monica insists it's \"not a date\", which everyone finds funny."
+      },
+      {
+        "from": "1:16",
+        "to": "1:51",
+        "note": "Chandler describes a weird dream: naked in his high-school cafeteria, with a phone where his private parts should be. Typical Chandler self-deprecating humor; the others react with jokes."
+      },
+      {
+        "from": "1:52",
+        "to": "3:30",
+        "note": "Ross arrives devastated: his wife Carol has moved her things out, because she realized she is a lesbian. He describes his pain with a dramatic image (intestine tied around his neck). Phoebe tries to 'cleanse his aura', Joey suggests strip clubs, and Ross says he just wants to be married again. Key words: \"to hell with her\", \"fixating on\"."
+      },
+      {
+        "from": "3:31",
+        "to": "4:05",
+        "note": "Rachel bursts into the café in a wet wedding dress. Monica, her friend from Lincoln High, introduces her to everyone. Ross, who had a crush on Rachel in high school, is visibly flustered (the umbrella moment)."
+      },
+      {
+        "from": "4:06",
+        "to": "5:12",
+        "note": "Rachel explains why she ran away from her wedding: she found a gravy boat more exciting than her fiancé Barry, then noticed Barry looked like Mr. Potato Head. She came to Monica because she was the only person she knew in the city who wasn't invited to the wedding (an awkward moment)."
+      },
+      {
+        "from": "5:13",
+        "to": "6:50",
+        "note": "Monica's apartment. The friends watch a Spanish soap opera and invent dialogue for it. Rachel argues with her father on the phone, using the metaphor \"I don't want to be a shoe, I want to be a purse or a hat\" to say she wants to choose her own life. She threatens not to need his money, then panics (\"I said maybe!\")."
+      },
+      {
+        "from": "6:51",
+        "to": "7:35",
+        "note": "Rachel hyperventilates; Monica calms her and Phoebe sings \"My Favorite Things\" (from The Sound of Music). Joey immediately flirts with Rachel (\"you can always come to Joey\"), and Monica scolds him because it's her wedding day."
+      },
+      {
+        "from": "7:36",
+        "to": "8:39",
+        "note": "Paul the Wine Guy arrives to pick Monica up. The gang mockingly greets him all together (\"Paul the Wine Guy!\"). Monica offers to stay with Rachel and Ross, but they tell her to go."
+      },
+      {
+        "from": "8:40",
+        "to": "9:31",
+        "note": "Ross tries to cheer Rachel up and accidentally reminds her she is missing her honeymoon in Aruba. He invites her to help assemble his new furniture; Phoebe jokes \"I wish I could, but I don't want to\"."
+      },
+      {
+        "from": "9:32",
+        "to": "10:49",
+        "note": "Ross's new apartment. Joey and Chandler struggle with flat-pack furniture (\"brackety thing\", \"little worm guys\"). Ross remembers Carol's beer and realizes how little he got in the divorce. Joey says breaking her watch is one way to cope; meanwhile Monica's date intercuts."
+      },
+      {
+        "from": "10:50",
+        "to": "11:12",
+        "note": "Rachel calls Barry's answering machine to apologize, saying it's not about him but about her own feelings."
+      },
+      {
+        "from": "11:13",
+        "to": "12:07",
+        "note": "Ross worries there is only one woman for everyone. Joey explains with an ice cream metaphor: there are many flavors (Rocky Road, Cookie Dough…), so \"grab a spoon\" means start dating again. Ross: \"I don't know if I'm hungry or horny.\""
+      },
+      {
+        "from": "12:08",
+        "to": "13:17",
+        "note": "Monica's dinner with Paul. Paul confesses that since his wife left him he hasn't been able to perform sexually for two years. Monica sympathizes and agrees there will be a fifth date. (This later turns out to be a pick-up line.)"
+      },
+      {
+        "from": "13:18",
+        "to": "14:12",
+        "note": "Back at Ross's place, watching TV (Joanie and Chachi from 'Happy Days'). Ross is still unsure about dating again: who would he even ask out?"
+      },
+      {
+        "from": "14:13",
+        "to": "15:27",
+        "note": "The next morning. Rachel proudly makes coffee for the first time in her life. Paul leaves Monica's apartment after spending the night, and the friends make fun of the 'not a real date' (\"What the hell do you do on a real date?\")."
+      },
+      {
+        "from": "15:28",
+        "to": "16:03",
+        "note": "Rachel asks if everyone has jobs. Joey says he's an actor and shows off his role in a children's production of 'Pinocchio'. Chandler mentions his boring office job inputting numbers."
+      },
+      {
+        "from": "16:04",
+        "to": "16:55",
+        "note": "Monica can't stop smiling about Paul (\"it's like that, with feelings\"). Rachel gets ready to look for 'one of those job things'."
+      },
+      {
+        "from": "16:56",
+        "to": "17:28",
+        "note": "Monica's workplace. A coworker, Frannie, reveals she also slept with Paul, who used the same 'two years without sex' story. Monica realizes it was a pick-up line."
+      },
+      {
+        "from": "17:29",
+        "to": "18:09",
+        "note": "Monica is upset that she fell for Paul's line (\"Is it me?!\"). Phoebe rubs her feet while the others tease gently."
+      },
+      {
+        "from": "18:10",
+        "to": "19:29",
+        "note": "Rachel failed 12 job interviews but is happy because she bought boots on sale with her father's credit card. Monica tells her she can't live off her parents forever. Phoebe shares a shocking life story in a calm tone, a classic Phoebe joke."
+      },
+      {
+        "from": "19:30",
+        "to": "19:54",
+        "note": "The friends encourage Rachel to cut up her father's credit cards: \"Welcome to the real world. It sucks. You're going to love it.\""
+      },
+      {
+        "from": "19:55",
+        "to": "20:28",
+        "note": "Late night. Joey finds Paul's watch under the cushions. Monica, still angry at Paul, gets a little revenge on it (a callback to Ross breaking Carol's watch). Everyone says good night."
+      },
+      {
+        "from": "20:29",
+        "to": "21:48",
+        "note": "Ross and Rachel share the last Oreo. Ross admits he had a big crush on her in high school; she knew. He shyly asks if he can ask her out sometime, and she says \"maybe\"."
+      },
+      {
+        "from": "21:49",
+        "to": "22:07",
+        "note": "Ross leaves feeling hopeful and says \"I just grabbed a spoon\", meaning he's ready to date again (callback to Joey's ice cream metaphor)."
+      },
+      {
+        "from": "22:08",
+        "to": "22:33",
+        "note": "Tag scene at Central Perk. Phoebe has a habit of singing along to whatever people say, and Rachel, now a waitress, serves coffee she didn't make herself."
+      }
     ]
   }
 }
