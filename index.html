@@ -94,6 +94,23 @@
   #player .psync button { font:inherit; font-size:12px; border-radius:6px; border:1px solid var(--gold); background:#2a5340; color:#f7ecd5; padding:2px 8px; cursor:pointer; }
   #player .psync button:hover { background:var(--gold); color:#1d3a2c; }
   #player .psync b { color:var(--gold2); display:inline-block; min-width:44px; text-align:center; }
+  .savedBtn { font:inherit; font-size:13px; padding:3px 10px; border-radius:8px; border:1.5px solid var(--gold); background:var(--gold2); color:#3b2a20; font-weight:700; cursor:pointer; margin-left:auto; }
+  .savedBtn:hover { background:#f1d28a; }
+  .star { font-size:16px; line-height:1; background:none; border:none; cursor:pointer; color:#c9b48f; padding:2px 0 0; }
+  .star.on { color:var(--gold); text-shadow:0 0 1px #8a5a00; }
+  .star:hover { transform:scale(1.2); }
+  #forms { font-size:13px; color:var(--muted); margin:-6px 0 10px; }
+  #forms b { color:var(--green); font-weight:600; }
+  #savedPanel { background:var(--card); border:2px solid var(--gold); border-radius:12px; padding:10px 14px; margin:6px 0 16px; box-shadow:0 6px 14px #3b2a2014; }
+  .sp-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px; }
+  .sp-head b { font-family:Georgia, serif; font-size:17px; color:var(--red); }
+  .sp-actions button { font:inherit; font-size:13px; padding:4px 10px; border-radius:8px; border:1.5px solid var(--green); background:var(--green2); color:#f7ecd5; cursor:pointer; font-weight:600; }
+  .sp-actions button.ghost { background:none; color:var(--muted); border-color:var(--line); }
+  .sp-item { display:grid; grid-template-columns:1fr auto; gap:2px 10px; padding:6px 0; border-top:1px dashed var(--line); font-size:14px; }
+  .sp-item .meta { color:var(--red); font-size:12px; font-weight:600; }
+  .sp-item .vi { grid-column:1; }
+  .sp-item .rm { grid-row:1 / span 3; grid-column:2; align-self:center; background:none; border:none; color:var(--muted); cursor:pointer; font-size:15px; }
+  .sp-empty { color:var(--muted); font-size:14px; padding:6px 0; }
   #pclose { background:none; border:none; color:#f7ecd5; font-size:16px; cursor:pointer; }
   #pv { display:block; width:100%; max-height:60vh; background:#000; }
 </style>
@@ -109,13 +126,28 @@
   <div class="opts">
     <select id="fShow"><option value="">🎬 All shows</option></select>
     <select id="fEp"><option value="">📺 All episodes</option></select>
-    <label><input type="checkbox" id="whole"> Whole word only</label>
-    <label><input type="checkbox" id="vi"> Also search Vietnamese</label>
+    <label title="Typing go also finds goes, going, went, gone (but not good)"><input type="checkbox" id="family" checked> Word forms</label>
+    <label><input type="checkbox" id="whole"> Whole word</label>
+    <label><input type="checkbox" id="vi"> Search Vietnamese too</label>
+    <button id="savedBtn" class="savedBtn">⭐ Saved (0)</button>
   </div>
 </div></header>
 
 <main><div class="wrap">
+  <section id="savedPanel" hidden>
+    <div class="sp-head">
+      <b>⭐ Saved lines</b>
+      <span class="sp-actions">
+        <button id="expWord">⬇ Word handout</button>
+        <button id="expExcel">⬇ Excel list</button>
+        <button id="clearSaved" class="ghost">Clear all</button>
+        <button id="closeSaved" class="ghost" title="Close">✕</button>
+      </span>
+    </div>
+    <div id="savedList"></div>
+  </section>
   <div id="status">Loading subtitles…</div>
+  <div id="forms"></div>
   <div id="results"></div>
 
   <div class="drop" id="drop">
@@ -136,6 +168,7 @@
 <input type="file" id="vfile" accept="video/*,.mkv" hidden>
 
 <script src="xlsx.full.min.js"></script>
+<script src="wordforms.js"></script>
 <script>
 // ---- Cấu hình: tự đoán repo từ địa chỉ GitHub Pages (tên.github.io/repo) ----
 const OWNER = location.hostname.endsWith('.github.io') ? location.hostname.split('.')[0] : 'lebaochau231hanu-cmyk';
@@ -273,10 +306,22 @@ function search() {
   history.replaceState(null, '', url);
   if (!q) { $('results').innerHTML = eps.size ? '<div class="empty"><div>🎅</div>Type a word to get started!</div>' : ''; return; }
 
-  const body = reEsc(q).replace(/\s+/g, '\\s+');
-  const re = new RegExp($('whole').checked ? `(?<![\\p{L}\\p{N}'])${body}(?![\\p{L}\\p{N}'])` : body, 'giu');
-  const test = s => { re.lastIndex = 0; return re.test(s); };
+  const words = q.split(/\s+/);
+  const plain = words.map(reEsc).join('\\s+');
+  const L = "(?<![\\p{L}\\p{N}'])", Rb = "(?![\\p{L}\\p{N}'])";
+  const useFamily = $('family').checked && /^[a-z' -]+$/i.test(q);
+  let reEn;
+  if (useFamily) {
+    // mỗi từ được mở rộng thành cả họ từ; cho phép 's, 're, 'll... phía sau
+    const body = words.map(w => '(?:' + wordFamily(w).map(reEsc).join('|') + ')').join('\\s+');
+    reEn = new RegExp(`${L}(${body})(?:'(?:s|re|ll|d|ve|m))?${Rb}`, 'giu');
+  } else reEn = new RegExp($('whole').checked ? `${L}${plain}${Rb}` : plain, 'giu');
+  const reVi = new RegExp($('whole').checked ? `${L}${plain}${Rb}` : plain, 'giu');
+  const re = reEn;
+  const testEn = s => { reEn.lastIndex = 0; return reEn.test(s); };
+  const testVi = s => { reVi.lastIndex = 0; return reVi.test(s); };
   const useVi = $('vi').checked, fS = $('fShow').value, fE = $('fEp').value;
+  const found = new Map();   // dạng từ đã gặp -> số lần
 
   let html = '', total = 0, epHits = 0, curShow = null, shown = 0;
   const MAX_BLOCKS = 300;
@@ -284,7 +329,11 @@ function search() {
     if (fS && e.show !== fS) continue;
     if (fE && e.key !== fE) continue;
     const hitIdx = [];
-    e.rows.forEach((r, i) => { if (test(r.en) || (useVi && test(r.vi))) hitIdx.push(i); });
+    e.rows.forEach((r, i) => {
+      const inEn = testEn(r.en);
+      if (inEn || (useVi && testVi(r.vi))) hitIdx.push(i);
+      if (inEn && useFamily) for (const m of (reEn.lastIndex = 0, r.en.matchAll(reEn))) { const f = m[1].toLowerCase().replace(/\s+/g, ' '); found.set(f, (found.get(f) || 0) + 1); }
+    });
     if (!hitIdx.length) continue;
     total += hitIdx.length; epHits++;
 
@@ -307,9 +356,10 @@ function search() {
       html += '<div class="block">';
       for (let i = bl.a; i <= bl.b; i++) {
         const r = e.rows[i], isHit = bl.hits.includes(i);
-        html += `<div class="row${isHit ? ' hit' : ''}"><div class="t"><button class="play" data-ep="${esc(e.key)}" data-sec="${r.sec}" title="Play from here">▶ ${mmss(r.sec)}</button><small>${r.sec}s</small></div>
+        const sid = savedId(e.key, i);
+        html += `<div class="row${isHit ? ' hit' : ''}"><div class="t"><button class="play" data-ep="${esc(e.key)}" data-sec="${r.sec}" title="Play from here">▶ ${mmss(r.sec)}</button><small>${r.sec}s <button class="star${SAVED.has(sid) ? ' on' : ''}" data-ep="${esc(e.key)}" data-i="${i}" title="Save this line for a handout">${SAVED.has(sid) ? '★' : '☆'}</button></small></div>
           <div class="en">${isHit ? hl(r.en, re) : esc(r.en)}</div>
-          <div class="vi">${isHit && useVi ? hl(r.vi, re) : esc(r.vi)}</div></div>`;
+          <div class="vi">${isHit && useVi ? hl(r.vi, reVi) : esc(r.vi)}</div></div>`;
       }
       const sc = sceneFor(e, e.rows[bl.hits[0]].sec);
       if (sc) html += `<div class="ctx"><b>🎀 Context:</b> ${esc(sc.note)}</div>`;
@@ -321,10 +371,15 @@ function search() {
     ? `🎁 ${total} result${total > 1 ? 's' : ''} in ${epHits} episode${epHits > 1 ? 's' : ''}` + (shown > MAX_BLOCKS ? ` (showing first ${MAX_BLOCKS} passages)` : '')
     : '';
   $('results').innerHTML = total ? html : `<div class="empty"><div>☃️</div>No results for "${esc(q)}"${fS || fE ? ' in the selected show/episode' : ''}.</div>`;
+  $('forms').innerHTML = useFamily && found.size
+    ? 'Forms found: ' + [...found].sort((a, b) => b[1] - a[1]).map(([f, n]) => `<b>${esc(f)}</b> (${n})`).join(', ')
+    : '';
+  lastQuery = q;
 }
 let timer;
 $('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 150); });
-['whole', 'vi', 'fEp'].forEach(id => $(id).addEventListener('change', search));
+['whole', 'vi', 'fEp', 'family'].forEach(id => $(id).addEventListener('change', () => { localStorage.setItem('opt:' + id, $(id).checked); search(); }));
+['whole', 'vi', 'family'].forEach(id => { const v = localStorage.getItem('opt:' + id); if (v !== null) $(id).checked = v === 'true'; });
 $('fShow').addEventListener('change', () => { $('fEp').value = ''; refreshFilters(); search(); });
 const q0 = new URLSearchParams(location.search).get('q'); if (q0) $('q').value = q0;
 
@@ -336,6 +391,96 @@ document.addEventListener('drop', async e => {
   for (const f of e.dataTransfer.files) if (/\.xlsx$/i.test(f.name)) addEpisode(parseWorkbook(await f.arrayBuffer()), f.name);
   ready();
 });
+
+// ---- Câu đã lưu (⭐) và xuất ra Word / Excel ----
+let lastQuery = '';
+const SAVED = new Map(JSON.parse(localStorage.getItem('saved') || '[]').map(x => [x.id, x]));
+function savedId(key, i) { const r = eps.get(key).rows[i]; return key + '|' + r.sec + '|' + r.en; }
+function persistSaved() { localStorage.setItem('saved', JSON.stringify([...SAVED.values()])); renderSaved(); }
+function toggleSave(key, i) {
+  const e = eps.get(key), r = e.rows[i], id = savedId(key, i);
+  if (SAVED.has(id)) SAVED.delete(id);
+  else {
+    const sc = sceneFor(e, r.sec);
+    SAVED.set(id, {
+      id, key, show: e.show, episode: epLabel(e), sec: r.sec, en: r.en, vi: r.vi, word: lastQuery,
+      context: sc ? sc.note : '', savedAt: Date.now(),
+      lines: e.rows.slice(Math.max(0, i - BEFORE), i + AFTER + 1).map(x => ({ sec: x.sec, en: x.en, vi: x.vi, main: x === r }))
+    });
+  }
+  persistSaved();
+}
+function savedSorted() {
+  return [...SAVED.values()].sort((a, b) => a.show.localeCompare(b.show, 'vi') || a.episode.localeCompare(b.episode, 'en', { numeric: true }) || a.sec - b.sec);
+}
+function renderSaved() {
+  $('savedBtn').textContent = `⭐ Saved (${SAVED.size})`;
+  $('savedList').innerHTML = SAVED.size
+    ? savedSorted().map(x => `<div class="sp-item"><div class="meta">${esc(x.show)} · ${esc(x.episode)} · ${mmss(x.sec)}</div>
+        <div class="en">${esc(x.en)}</div><div class="vi">${esc(x.vi)}</div>
+        <button class="rm" data-id="${esc(x.id)}" title="Remove">✕</button></div>`).join('')
+    : '<div class="sp-empty">No saved lines yet. Click ☆ next to any line in the results to save it here.</div>';
+}
+function download(name, blob) {
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+function wordRegex(word) {
+  if (!word) return null;
+  const words = word.trim().split(/\s+/);
+  if (!/^[a-z' -]+$/i.test(word)) return new RegExp(words.map(reEsc).join('\\s+'), 'giu');
+  const body = words.map(w => '(?:' + wordFamily(w).map(reEsc).join('|') + ')').join('\\s+');
+  return new RegExp(`(?<![\\p{L}\\p{N}'])${body}(?:'(?:s|re|ll|d|ve|m))?(?![\\p{L}\\p{N}'])`, 'giu');
+}
+function exportWord() {
+  if (!SAVED.size) return alertNone();
+  const today = new Date().toLocaleDateString('en-GB');
+  let body = `<h1>Movie Corpus – Saved lines</h1><p class="sub">${SAVED.size} line${SAVED.size > 1 ? 's' : ''} · ${today}</p>`;
+  savedSorted().forEach((x, n) => {
+    const re = wordRegex(x.word);
+    const mark = t => re ? esc(t).replace(re, m => `<span class="hl">${m}</span>`) : esc(t);
+    body += `<h2>${n + 1}. ${esc(x.show)} – ${esc(x.episode)} – ${mmss(x.sec)}</h2>`;
+    if (x.word) body += `<p class="kw">Key word: <b>${esc(x.word)}</b></p>`;
+    body += '<table>';
+    for (const l of x.lines) body += `<tr class="${l.main ? 'main' : ''}"><td class="tm">${mmss(l.sec)}</td><td><div class="en">${l.main ? mark(l.en) : esc(l.en)}</div><div class="vi">${esc(l.vi).replace(/\n/g, '<br>')}</div></td></tr>`;
+    body += '</table>';
+    if (x.context) body += `<p class="ctx"><b>Context:</b> ${esc(x.context)}</p>`;
+  });
+  const html = `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>Movie Corpus – Saved lines</title>
+<style>body{font-family:Calibri,Arial,sans-serif;font-size:11pt;color:#222}h1{font-family:Georgia,serif;color:#9e2b25;font-size:20pt;margin:0}
+.sub{color:#777;margin:2pt 0 12pt}h2{font-family:Georgia,serif;color:#2f5d46;font-size:13pt;margin:16pt 0 4pt;border-bottom:1pt solid #c8963e}
+.kw{margin:0 0 4pt;color:#555}table{border-collapse:collapse;width:100%}td{vertical-align:top;padding:3pt 6pt;border-bottom:0.5pt dotted #ccc}
+.tm{color:#9e2b25;width:42pt;font-weight:bold}.en{font-weight:bold}.vi{color:#666;font-style:italic}tr.main td{background:#fbe9c6}
+.hl{background:#f3d27a;color:#9e2b25}.ctx{background:#e9f0e3;border-left:3pt solid #2f5d46;padding:4pt 8pt;margin:6pt 0 0}</style></head><body>${body}</body></html>`;
+  download(`movie-corpus-saved-${new Date().toISOString().slice(0, 10)}.doc`, new Blob(['\ufeff', html], { type: 'application/msword' }));
+}
+function exportExcel() {
+  if (!SAVED.size) return alertNone();
+  const rows = savedSorted().map((x, n) => ({
+    '#': n + 1, Show: x.show, Episode: x.episode, Time: mmss(x.sec), Seconds: x.sec, 'Key word': x.word,
+    English: x.en, Vietnamese: x.vi,
+    'Dialogue (with lines before/after)': x.lines.map(l => (l.main ? '► ' : '   ') + l.en).join('\n'),
+    Context: x.context
+  }));
+  const ws = XLSX.utils.json_to_sheet(rows);
+  ws['!cols'] = [4, 12, 40, 7, 8, 12, 45, 45, 60, 70].map(w => ({ wch: w }));
+  const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, 'Saved lines');
+  XLSX.writeFile(wb, `movie-corpus-saved-${new Date().toISOString().slice(0, 10)}.xlsx`);
+}
+function alertNone() { $('savedPanel').hidden = false; renderSaved(); }
+$('savedBtn').addEventListener('click', () => { $('savedPanel').hidden = !$('savedPanel').hidden; renderSaved(); });
+$('closeSaved').addEventListener('click', () => { $('savedPanel').hidden = true; });
+$('expWord').addEventListener('click', exportWord);
+$('expExcel').addEventListener('click', exportExcel);
+$('clearSaved').addEventListener('click', () => { if (SAVED.size && confirm('Remove all saved lines?')) { SAVED.clear(); persistSaved(); search(); } });
+$('savedList').addEventListener('click', ev => { const b = ev.target.closest('.rm'); if (b) { SAVED.delete(b.dataset.id); persistSaved(); search(); } });
+$('results').addEventListener('click', ev => {
+  const b = ev.target.closest('.star'); if (!b) return;
+  toggleSave(b.dataset.ep, +b.dataset.i);
+  const on = SAVED.has(savedId(b.dataset.ep, +b.dataset.i));
+  b.classList.toggle('on', on); b.textContent = on ? '★' : '☆';
+});
+renderSaved();
 
 // ---- Video trên máy: gắn file cho từng tập, bấm ▶ để phát đúng giây ----
 const videoUrls = new Map();   // tập -> object URL (chỉ trong phiên này)
