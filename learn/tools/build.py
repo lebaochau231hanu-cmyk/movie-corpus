@@ -89,6 +89,10 @@ def parse(path):
     meta["id"] = path.stem
     meta["from"], meta["to"] = secs(meta["from"]), secs(meta["to"])
     meta["sessions"] = sessions
+    # @days 3 2 = Day 1 has the first 3 groups, Day 2 the next 2
+    meta["days"] = [int(n) for n in meta.get("days", "").split()]
+    if sum(meta["days"]) != len(sessions):
+        errors.append(f"{path.name}: @days must add up to {len(sessions)} groups")
     return meta
 
 

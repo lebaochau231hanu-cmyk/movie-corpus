@@ -8,13 +8,13 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
-let LESSONS = [], SEEN = {};
+let LESSONS = [], SEEN = {}, SHOWS = {};
 const PHRASES = new Map();   // id -> { p, lesson, si } theo đúng thứ tự dạy
 
 // ---------- Tiến độ ----------
 const STORE = 'learn-progress';
 const STEPS = [1, 3, 7, 16, 35];   // số ngày tới lần ôn kế tiếp
-let state = { srs: {}, done: {}, drafts: {} };
+let state = { srs: {}, done: {}, drafts: {}, time: {} };
 try { state = { ...state, ...JSON.parse(localStorage.getItem(STORE) || '{}') }; } catch (e) { console.warn('Không đọc được tiến độ', e); }
 function save() {
   try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) { console.warn('Không lưu được tiến độ', e); }
@@ -26,6 +26,12 @@ function dayKey(plus = 0) {
 }
 const due = () => Object.keys(state.srs).filter(id => PHRASES.has(id) && state.srs[id].due <= dayKey());
 function meet(id) { if (!state.srs[id]) { state.srs[id] = { b: 0, due: dayKey(STEPS[0]) }; save(); } }
+/** Ghi lại lần trả lời đầu tiên; cụm từng sai được ưu tiên khi ôn. */
+function answered(q, ok) {
+  if (!q.id) return;
+  meet(q.id);
+  const r = state.srs[q.id]; r.miss = Math.max(0, (r.miss || 0) + (ok ? -1 : 2)); save();
+}
 function reviewed(id, ok) {
   const r = state.srs[id]; if (!r) return;
   r.b = ok ? Math.min(r.b + 1, STEPS.length - 1) : 0;
@@ -139,9 +145,53 @@ function metAgain(lesson, si) {
 function metBefore(id, lesson) {
   return SEEN[id].find(h => h.show === lesson.show && (h.season < lesson.season || (h.season === lesson.season && h.episode < lesson.episode)));
 }
-const taughtAt = (e, lesson) => (e.lesson === lesson ? '' : `${epName(e.lesson)}, phần ${e.lesson.part}, `) + `buổi ${e.si + 1}`;
+const taughtAt = (e, lesson) => (e.lesson === lesson ? '' : `${epName(e.lesson)}, Part ${e.lesson.part}, `) + groupName(e.lesson, e.si);
+
+// ---------- Day và nhóm cụm ----------
+/** Day thứ d (từ 1) gồm các nhóm [đầu, cuối). */
+function dayRange(l, d) { const a = l.days.slice(0, d - 1).reduce((x, y) => x + y, 0); return [a, a + l.days[d - 1]]; }
+const dayOf = (l, si) => l.days.findIndex((_, i) => si < dayRange(l, i + 1)[1]) + 1;
+const groups = (l, d) => { const [a, b] = dayRange(l, d); return l.sessions.slice(a, b).map((s, i) => ({ s, si: a + i, n: i + 1 })); };
+const dayPhrases = (l, d) => groups(l, d).flatMap(g => g.s.phrases);
+const groupName = (l, si) => { const d = dayOf(l, si); return `Day ${d}, nhóm ${si - dayRange(l, d)[0] + 1}`; };
+
+// ---------- Timer: thời gian học của từng Day ----------
+const IDLE = 180;   // không chạm vào trang 3 phút thì tự dừng
+let clock = null, paused = false, lastTouch = Date.now();
+const clockText = t => { const h = Math.floor(t / 3600); return (h ? h + ':' : '') + (h ? String(Math.floor(t % 3600 / 60)).padStart(2, '0') : Math.floor(t / 60)) + ':' + String(t % 60).padStart(2, '0'); };
+const spent = key => state.time[key] || 0;
+const partTime = l => l.days.reduce((a, _, i) => a + spent(`${l.id}/d${i + 1}`), 0);
+const idle = () => Date.now() - lastTouch > IDLE * 1000;
+function setClock(l, d) {
+  clock = l && d ? `${l.id}/d${d}` : null;
+  $('timer').hidden = !clock; if (clock) { $('tday').textContent = `Part ${l.part} · Day ${d}`; showClock(); }
+}
+function showClock() {
+  $('ttime').textContent = clockText(spent(clock));
+  $('tbtn').textContent = paused ? 'Học tiếp' : 'Tạm dừng';
+  $('tnote').textContent = paused ? 'Đang tạm dừng' : idle() ? 'Tự dừng vì bạn chưa thao tác' : '';
+}
+setInterval(() => {
+  if (!clock) return;
+  if (!paused && !document.hidden && !idle()) {
+    state.time[clock] = spent(clock) + 1;
+    if (state.time[clock] % 5 === 0) save();
+  }
+  showClock();
+}, 1000);
+['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(e => addEventListener(e, () => { lastTouch = Date.now(); }, { passive: true }));
+addEventListener('pagehide', () => { if (clock) save(); });
+$('tbtn').onclick = () => { paused = !paused; save(); showClock(); };
 
 // ---------- Trang ----------
+const showUrl = name => `#/${SHOWS[name].slug}`;
+const epUrl = l => `${showUrl(l.show)}/s${l.season}e${l.episode}`;
+const dayUrl = (l, d) => `#/${l.id}/d${d}`;
+const toHome = () => ['Tất cả phim', '#/'];
+const toShow = name => [name, showUrl(name)];
+const toEp = l => [`Ep. ${l.episode}`, epUrl(l)];
+const toPart = l => [`Part ${l.part}`, lessonUrl(l)];
+const toDay = (l, d) => [`Day ${d}`, dayUrl(l, d)];
 const lessonUrl = l => `#/${l.id}`;
 const sessionUrl = (l, si) => `#/${l.id}/${si + 1}`;
 const EX = [
@@ -157,18 +207,17 @@ const doneKey = (l, si, ex) => `${l.id}/${si + 1}/${ex}`;
 const doneCount = (l, si) => EX.filter(([k]) => state.done[doneKey(l, si, k)]).length;
 const crumbs = (...links) => `<p class="small muted">${links.map(([t, h]) => `<a href="${h}">${esc(t)}</a>`).join(' › ')}</p>`;
 
+const soonBox = (big, small = '', st = '') => `<li class="box soon"><div><b>${esc(big)}</b><small>${esc(small)}</small>${st ? `<span>${esc(st)}</span>` : ''}</div></li>`;
+const box = (href, big, small, st = '', cls = '') => `<li class="box ${cls}"><a href="${href}"><b>${esc(big)}</b><small>${esc(small)}</small>${st ? `<span>${esc(st)}</span>` : ''}</a></li>`;
+const groupsDone = (l, list) => { const d = list.reduce((a, g) => a + doneCount(l, g.si), 0); return d ? `Đã làm ${Math.round(d / (list.length * EX.length) * 100)}%` : ''; };
+
 function home() {
   const n = due().length, known = Object.keys(state.srs).length;
-  app.innerHTML = `<h1>Mỗi phim hai phần, mỗi buổi mười cụm từ</h1>
-    ${known ? `<div class="card"><h3>${n ? `Hôm nay có ${n} cụm cần ôn` : 'Hôm nay không có cụm nào cần ôn'}</h3>
-      <p class="muted">Bạn đang học ${known} cụm.</p>${n ? '<a class="btn" href="#/review">Ôn ngay</a>' : ''}</div>`
-    : '<p>Chọn một phần phim để bắt đầu. Học thẻ từ trước, rồi làm bài tập từ dễ đến khó.</p>'}
-    ${[...new Set(LESSONS.map(l => l.show))].map(show => `<h2>${esc(show)}</h2><ul class="list">${LESSONS.filter(l => l.show === show).map(l => {
-      const total = l.sessions.length * EX.length, d = l.sessions.reduce((a, _, i) => a + doneCount(l, i), 0);
-      return `<li><a class="item" href="${lessonUrl(l)}"><b>Mùa ${l.season}, tập ${l.episode} · Phần ${l.part}</b>
-        <small>${esc(l.title)} · phút ${mmss(l.from)}–${mmss(l.to)} · ${l.sessions.reduce((a, s) => a + s.phrases.length, 0)} cụm</small>
-        <span class="st">${d ? Math.round(d / total * 100) + '%' : ''}</span></a></li>`;
-    }).join('')}</ul>`).join('')}
+  app.innerHTML = `<h1>Hôm nay bạn học phim nào?</h1>
+    <ul class="boxes films">${Object.keys(SHOWS).map(name => box(showUrl(name), name, `${new Set(LESSONS.filter(l => l.show === name).map(l => l.season + '-' + l.episode)).size} tập đang học được`, '', 'door')).join('')}
+      ${soonBox('Coming soon').repeat(3)}</ul>
+    ${known ? `<h2>Ôn tập</h2><div class="card"><h3>${n ? `Hôm nay có ${n} cụm cần ôn` : 'Hôm nay không có cụm nào cần ôn'}</h3>
+      <p class="muted">Bạn đang học ${known} cụm.</p>${n ? '<a class="btn" href="#/review">Ôn ngay</a>' : ''}</div>` : ''}
     <h2>Tiến độ của bạn</h2>
     <p class="muted">Tiến độ chỉ lưu trên trình duyệt này. Muốn học tiếp ở máy khác thì tải tệp tiến độ xuống rồi mở ở máy đó.</p>
     <div class="bar"><button class="ghost" id="expP">Tải tiến độ xuống</button><button class="ghost" id="impP">Mở tệp tiến độ</button></div><p id="impMsg" role="status"></p>`;
@@ -179,24 +228,68 @@ function home() {
       try {
         const s = JSON.parse(await f.files[0].text());
         if (!s || typeof s.srs !== 'object' || typeof s.done !== 'object') throw new Error('sai định dạng');
-        state = { srs: s.srs, done: s.done, drafts: s.drafts || {} }; save(); home(); $('impMsg').textContent = 'Đã mở tiến độ.';
+        state = { srs: s.srs, done: s.done, drafts: s.drafts || {}, time: s.time || {} }; save(); home(); $('impMsg').textContent = 'Đã mở tiến độ.';
       } catch (e) { $('impMsg').textContent = 'Tệp này không phải tệp tiến độ. Bạn chọn tệp có tên tien-do-….json nhé.'; }
     };
     f.click();
   };
 }
 
+function showPage(name) {
+  const sh = SHOWS[name], eps = new Map();
+  LESSONS.filter(l => l.show === name).forEach(l => eps.set(`${l.season}-${l.episode}`, l));
+  const list = [...new Set([...eps.keys(), ...sh.soon.map(x => x.join('-'))])].map(k => k.split('-').map(Number)).sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  app.innerHTML = `${crumbs(toHome())}<h1>${esc(name)}</h1><p>${esc(sh.intro)}</p>
+    ${[...new Set(list.map(x => x[0]))].map(sn => `<h2>Season ${sn}</h2><ul class="boxes">${list.filter(x => x[0] === sn).map(([, e]) => {
+      const l = eps.get(`${sn}-${e}`), info = sh.episodes[`${sn}-${e}`];
+      return l ? box(epUrl(l), `Ep. ${e}`, info ? info.vi : l.title) : soonBox(`Ep. ${e}`, 'Coming soon');
+    }).join('')}</ul>`).join('')}`;
+}
+
+function episodePage(name, sn, ep) {
+  const parts = LESSONS.filter(l => l.show === name && l.season === sn && l.episode === ep), l = parts[0];
+  if (!l) return showPage(name);
+  const info = SHOWS[name].episodes[`${sn}-${ep}`] || { vi: l.title, about: [], people: [], parts: {} };
+  app.innerHTML = `${crumbs(toHome(), toShow(name))}<h1>Ep. ${ep}: ${esc(info.vi)}</h1><p class="muted" lang="en">${esc(l.title)}</p>
+    <h2>Bối cảnh tập phim</h2>${info.about.map(t => `<p>${esc(t)}</p>`).join('')}
+    <details class="phrase"><summary>Các nhân vật</summary><div class="body"><dl class="people">${info.people.map(([n, t]) => `<div><dt>${esc(n)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl></div></details>
+    <h2>Chọn phần để học</h2><ul class="boxes two">${[1, 2].map(n => {
+      const x = parts.find(y => y.part === n), t = info.parts[n] || '';
+      return x ? box(lessonUrl(x), `Part ${n}`, t, `Phút ${mmss(x.from)}–${mmss(x.to)}`) : soonBox(`Part ${n}`, t, 'Coming soon');
+    }).join('')}</ul>`;
+}
+
 function lessonPage(l) {
-  app.innerHTML = `${crumbs(['Tất cả phim', '#/'])}
-    <h1>${esc(l.show)}, mùa ${l.season} tập ${l.episode} · Phần ${l.part}</h1>
-    <p class="muted">${esc(l.title)} · phút ${mmss(l.from)}–${mmss(l.to)}</p>
-    <ol class="list">${l.sessions.map((s, i) => `<li><a class="item" href="${sessionUrl(l, i)}"><b>Buổi ${i + 1}. ${esc(s.title)}</b>
-      <small>${s.phrases.slice(0, 4).map(p => esc(p.en)).join(', ')}…</small><span class="st">${doneCount(l, i)}/${EX.length} bài</span></a></li>`).join('')}</ol>
-    <div class="bar"><a class="btn" href="${lessonUrl(l)}/test">Bài tổng kết 20 câu</a>
+  app.innerHTML = `${crumbs(toHome(), toShow(l.show), toEp(l))}
+    <h1>Ep. ${l.episode} · Part ${l.part}</h1>
+    <p class="muted">Phút ${mmss(l.from)}–${mmss(l.to)} trong phim. Bạn đã học phần này <b>${clockText(partTime(l))}</b>.</p>
+    <ul class="boxes two">${l.days.map((_, i) => {
+      const d = i + 1, list = groups(l, d), t = spent(`${l.id}/d${d}`);
+      return box(dayUrl(l, d), `Day ${d}`, `${d > 1 ? `Ôn lại Day ${d - 1}, rồi học ` : ''}${dayPhrases(l, d).length} cụm mới`, [groupsDone(l, list), t ? `⏱ ${clockText(t)}` : ''].filter(Boolean).join(' · '));
+    }).join('')}</ul>
+    <div class="bar"><a class="btn" href="${lessonUrl(l)}/test">Kiểm tra cả Part ${l.part}</a>
       <button class="ghost" id="word">Tải bài tập (Word)</button><button class="ghost" id="excel">Tải danh sách từ (Excel)</button></div>
     <p id="dlMsg" role="status"></p>`;
   $('word').onclick = () => wordFile(l);
   $('excel').onclick = () => excelFile(l).catch(() => { $('dlMsg').textContent = 'Chưa tạo được tệp Excel. Bạn kiểm tra mạng rồi thử lại nhé.'; });
+}
+
+function dayPage(l, d) {
+  const old = d > 1 && state.done[`${l.id}/d${d}/review`];
+  app.innerHTML = `${crumbs(toHome(), toShow(l.show), toEp(l), toPart(l))}<h1>Day ${d}</h1>
+    ${d > 1 ? `<section class="again"><h3>Ôn Day ${d - 1} trước nhé</h3><p>15 câu, ưu tiên các cụm bạn từng trả lời sai.${old ? ` Lần trước bạn đúng <b>${old}</b>.` : ''}</p>
+      <div class="bar"><a class="btn" href="${dayUrl(l, d)}/review">Ôn tập Day ${d - 1}</a></div></section><h2>Học Day ${d}</h2>` : ''}
+    <p>${dayPhrases(l, d).length} cụm mới, chia thành ${groups(l, d).length} nhóm nhỏ. Xong nhóm nào thì nghỉ một chút rồi học tiếp.</p>
+    <ol class="list">${groups(l, d).map(g => `<li><a class="item" href="${sessionUrl(l, g.si)}"><b>${esc(g.s.title)}</b>
+      <small>${g.s.phrases.slice(0, 4).map(p => esc(p.en)).join(', ')}…</small><span class="st">${doneCount(l, g.si)}/${EX.length} bài</span></a></li>`).join('')}</ol>
+    <div class="bar"><a class="btn" href="${dayUrl(l, d)}/test">Kiểm tra Day ${d}</a>${l.days[d] ? `<a class="btn ghost" href="${dayUrl(l, d + 1)}">Sang Day ${d + 1}</a>` : ''}</div>`;
+}
+/** 15 câu ôn Day trước: cụm từng sai nhiều đứng trước, còn lại chọn ngẫu nhiên. */
+function dayReview(l, d) {
+  const miss = p => (state.srs[p.id] || {}).miss || 0;
+  const qs = shuffle(dayPhrases(l, d - 1)).sort((a, b) => miss(b) - miss(a)).slice(0, 15);
+  run(`Ôn tập Day ${d - 1}`, toDay(l, d), shuffle(qs).map((p, i) => i % 3 ? freshCloze(p.id) : guessQ(p, dayPhrases(l, d - 1))),
+    { onFirst: answered, onDone: (a, n) => { state.done[`${l.id}/d${d}/review`] = `${a}/${n}`; save(); } });
 }
 
 function phraseCard(p, l) {
@@ -211,9 +304,9 @@ function phraseCard(p, l) {
 }
 
 function sessionPage(l, si) {
-  const s = l.sessions[si], again = metAgain(l, si);
-  app.innerHTML = `${crumbs(['Tất cả phim', '#/'], [`Tập ${l.episode}, phần ${l.part}`, lessonUrl(l)])}
-    <h1>Buổi ${si + 1}. ${esc(s.title)}</h1><p class="muted">Đoạn phim ${mmss(s.from)}–${mmss(s.to)} · ${s.phrases.length} cụm mới</p>
+  const s = l.sessions[si], again = metAgain(l, si), d = dayOf(l, si), last = dayRange(l, d)[1] - 1;
+  app.innerHTML = `${crumbs(toHome(), toShow(l.show), toEp(l), toPart(l), toDay(l, d))}
+    <h1>${esc(s.title)}</h1><p class="muted">Đoạn phim ${mmss(s.from)}–${mmss(s.to)} · ${s.phrases.length} cụm mới</p>
     <div class="bar"><a class="btn" href="#bai-tap" id="toEx">Tới phần bài tập</a></div>
     ${again.length ? `<section class="again"><h3>Gặp lại</h3><p>Các cụm bạn đã học lại xuất hiện trong đoạn phim này.</p>${again.map(a => `<details class="phrase"><summary lang="en">${esc(a.p.en)}</summary><div class="body">
       <p class="vi">${esc(a.p.vi)}</p><p class="small muted">Học ở ${esc(taughtAt(a, l))}. Lần này ở phút ${mmss(a.hit.t)}:</p>
@@ -223,7 +316,7 @@ function sessionPage(l, si) {
     <p class="muted">Thử đoán nghĩa trước, rồi bấm vào cụm để xem.</p><div id="words">${s.phrases.map(p => phraseCard(p, l)).join('')}</div>
     <h2 id="bai-tap">Bài tập</h2><ol class="list">${EX.map(([k, name, sub], i) => `<li><a class="item" href="${sessionUrl(l, si)}/${k}"><b>${i + 1}. ${name}</b><small>${sub}</small>
       <span class="st">${state.done[doneKey(l, si, k)] || ''}</span></a></li>`).join('')}</ol>
-    ${si + 1 < l.sessions.length ? `<div class="bar"><a class="btn ghost" href="${sessionUrl(l, si + 1)}">Sang buổi ${si + 2}</a></div>` : ''}`;
+    <div class="bar">${si < last ? `<a class="btn ghost" href="${sessionUrl(l, si + 1)}">Sang nhóm tiếp theo</a>` : `<a class="btn ghost" href="${dayUrl(l, d)}">Về Day ${d}</a>`}</div>`;
   $('openAll').onclick = () => {
     const all = [...$('words').children], open = all.some(d => !d.open);
     all.forEach(d => { d.open = open; }); $('openAll').textContent = open ? 'Thu gọn tất cả' : 'Mở tất cả';
@@ -354,8 +447,8 @@ function pretty(s) { if (/[.?!]$/.test(s)) return s; return s[0].toUpperCase() +
 function openTask(l, si, ex) {
   const s = l.sessions[si], items = ex === 'talk' ? s.talk : [s.write], name = EX.find(e => e[0] === ex)[1], key = doneKey(l, si, ex);
   const drafts = state.drafts[key] || [];
-  app.innerHTML = `${crumbs(['Tất cả phim', '#/'], [`Buổi ${si + 1}`, sessionUrl(l, si)])}<h1>${name}</h1>
-    <p>${ex === 'talk' ? 'Nói to câu trả lời trước, rồi viết lại. Xong mới mở câu mẫu để so.' : 'Dùng ít nhất 3 cụm của buổi này. Bấm vào cụm để xem nghĩa.'}</p>
+  app.innerHTML = `${crumbs(toDay(l, dayOf(l, si)), [s.title, sessionUrl(l, si)])}<h1>${name}</h1>
+    <p>${ex === 'talk' ? 'Nói to câu trả lời trước, rồi viết lại. Xong mới mở câu mẫu để so.' : 'Dùng ít nhất 3 cụm của nhóm này. Bấm vào cụm để xem nghĩa.'}</p>
     ${ex === 'write' ? `<p>${s.phrases.map(p => `<button class="say" title="${esc(p.vi)}" data-m="${esc(p.vi)}" lang="en">${esc(p.en)}</button>`).join(' ')}</p><p id="mean" class="muted" role="status"></p>` : ''}
     ${items.map(([q, a], i) => `<div class="card"><p><b>${esc(q)}</b></p><textarea rows="${ex === 'talk' ? 3 : 7}" data-i="${i}" lang="en" aria-label="${esc(q)}">${esc(drafts[i] || '')}</textarea>
       <details><summary>Xem câu mẫu</summary><p class="en" lang="en">${esc(a)} ${sayBtn(a)}</p></details></div>`).join('')}
@@ -365,7 +458,7 @@ function openTask(l, si, ex) {
   app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { $('mean').textContent = `${b.textContent}: ${b.dataset.m}`; });
   $('fin').onclick = () => { if (!tas.some(t => t.value.trim())) { $('msg').textContent = 'Bạn viết ít nhất một câu trước nhé.'; tas[0].focus(); return; } state.done[key] = '✓'; save(); location.hash = sessionUrl(l, si); };
   $('copy').onclick = async () => {
-    const text = `Sửa giúp mình bài tiếng Anh này: chỉ ra lỗi, giải thích bằng tiếng Việt và gợi ý câu tự nhiên hơn.\nCụm từ của buổi học: ${s.phrases.map(p => p.en).join('; ')}\n\n` + items.map(([q], i) => `${q}\n${tas[i].value}`).join('\n\n');
+    const text = `Sửa giúp mình bài tiếng Anh này: chỉ ra lỗi, giải thích bằng tiếng Việt và gợi ý câu tự nhiên hơn.\nCụm từ của bài học: ${s.phrases.map(p => p.en).join('; ')}\n\n` + items.map(([q], i) => `${q}\n${tas[i].value}`).join('\n\n');
     try { await navigator.clipboard.writeText(text); $('msg').textContent = 'Đã sao chép. Bạn dán vào tin nhắn cho giáo viên hoặc Claude nhé.'; }
     catch (e) { $('msg').textContent = 'Trình duyệt không cho sao chép. Bạn bôi đen bài viết rồi chép tay nhé.'; }
   };
@@ -380,10 +473,10 @@ function reviewPage() {
   }
   run('Ôn hôm nay', ['Tất cả phim', '#/'], shuffle(ids).slice(0, 30).map(freshCloze), { onFirst: (q, ok) => reviewed(q.id, ok) });
 }
-function testPage(l) {
-  const all = l.sessions.flatMap(s => s.phrases);
-  const qs = shuffle(all).slice(0, 20).map((p, i) => i % 4 === 0 ? guessQ(p, all) : i % 4 === 3 ? { kind: 'reverse', id: p.id, vi: p.r[0], ans: p.r[1], en: p.en } : freshCloze(p.id));
-  run('Bài tổng kết', [`Tập ${l.episode}, phần ${l.part}`, lessonUrl(l)], qs, { onFirst: q => meet(q.id) });
+function testPage(l, d) {
+  const all = d ? dayPhrases(l, d) : l.sessions.flatMap(s => s.phrases);
+  const qs = shuffle(all).slice(0, d ? 15 : 20).map((p, i) => i % 4 === 0 ? guessQ(p, all) : i % 4 === 3 ? { kind: 'reverse', id: p.id, vi: p.r[0], ans: p.r[1], en: p.en } : freshCloze(p.id));
+  run(d ? `Kiểm tra Day ${d}` : `Kiểm tra cả Part ${l.part}`, d ? toDay(l, d) : toPart(l), qs, { onFirst: answered });
 }
 
 // ---------- Tải về ----------
@@ -391,10 +484,10 @@ function download(blob, name) {
   const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: name });
   a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
 }
-const fileName = l => `${l.show} S${l.season}E${l.episode} phan ${l.part}`;
+const fileName = l => `${l.show} S${l.season}E${l.episode} Part ${l.part}`;
 const gap = s => parts(s).map((x, i) => i % 2 ? '__________' : esc(x)).join('');
 function wordFile(l) {
-  const body = l.sessions.map((s, i) => `<h2>Buổi ${i + 1}. ${esc(s.title)}</h2>
+  const body = l.sessions.map((s, i) => `<h2>${groupName(l, i)}. ${esc(s.title)}</h2>
     <table border="1" cellspacing="0" cellpadding="5"><tr><th>Cụm từ</th><th>Nghĩa</th><th>Trong phim</th><th>Ví dụ khác</th></tr>
     ${s.phrases.map(p => `<tr><td><b>${esc(p.en)}</b></td><td>${esc(p.vi)}</td><td>${esc(plain(p.line[0]))} (${mmss(p.t)})</td><td>${esc(plain(p.x[0][1]))}<br><i>${esc(p.x[0][2])}</i></td></tr>`).join('')}</table>
     <h3>A. Điền cụm từ</h3><ol>${s.phrases.map(p => `<li>${gap(p.g[0])}<br><i>${esc(p.g[1])}</i></li>`).join('')}</ol>
@@ -402,20 +495,20 @@ function wordFile(l) {
     <h3>C. Dịch sang tiếng Anh</h3><ol>${s.phrases.map(p => `<li>${esc(p.r[0])}</li>`).join('')}</ol>
     <h3>D. Phản xạ hội thoại</h3><ol>${s.talk.map(t => `<li>${esc(t[0])}</li>`).join('')}</ol>
     <h3>E. Viết</h3><p>${esc(s.write[0])}</p>`).join('');
-  const keys = l.sessions.map((s, i) => `<h3>Buổi ${i + 1}</h3><p><b>A.</b> ${s.phrases.map((p, k) => `${k + 1}. ${answers(p.g[0]).map(a => esc(a[0])).join(' ... ')}`).join('; ')}</p>
+  const keys = l.sessions.map((s, i) => `<h3>${groupName(l, i)}</h3><p><b>A.</b> ${s.phrases.map((p, k) => `${k + 1}. ${answers(p.g[0]).map(a => esc(a[0])).join(' ... ')}`).join('; ')}</p>
     <p><b>B.</b> ${s.choose.map((c, k) => `${k + 1}. ${esc(c.a)}`).join('; ')}</p><p><b>C.</b> ${s.phrases.map((p, k) => `${k + 1}. ${esc(pretty(p.r[1][0]))}`).join(' ')}</p>
     <p><b>D.</b> ${s.talk.map((t, k) => `${k + 1}. ${esc(t[1])}`).join(' ')}</p><p><b>E.</b> ${esc(s.write[1])}</p>`).join('');
   download(new Blob(['\ufeff', `<html><head><meta charset="utf-8"><style>body{font-family:Calibri,sans-serif;font-size:11pt}table{border-collapse:collapse}</style></head><body>
-    <h1>${esc(l.show)}, mùa ${l.season} tập ${l.episode}, phần ${l.part}</h1>${body}<br style="page-break-before:always"><h2>Đáp án</h2>${keys}</body></html>`], { type: 'application/msword' }), fileName(l) + '.doc');
+    <h1>${esc(l.show)}, Season ${l.season}, Ep. ${l.episode}, Part ${l.part}</h1>${body}<br style="page-break-before:always"><h2>Đáp án</h2>${keys}</body></html>`], { type: 'application/msword' }), fileName(l) + '.doc');
 }
 let xlsxLib;
 async function excelFile(l) {
   xlsxLib ||= new Promise((ok, no) => { document.head.append(Object.assign(document.createElement('script'), { src: '../xlsx.full.min.js', onload: ok, onerror: () => { xlsxLib = null; no(new Error('xlsx')); } })); });
   await xlsxLib;
-  const rows = l.sessions.flatMap((s, i) => s.phrases.map(p => ({ 'Buổi': i + 1, 'Cụm từ': p.en, 'Nghĩa': p.vi, 'Mức': p.lv, 'Phút': mmss(p.t), 'Câu trong phim': plain(p.line[0]), 'Dịch': p.line[1], 'Cách dùng': p.use, 'Dễ nhầm': p.tip,
+  const rows = l.sessions.flatMap((s, i) => s.phrases.map(p => ({ 'Day': dayOf(l, i), 'Nhóm': i - dayRange(l, dayOf(l, i))[0] + 1, 'Cụm từ': p.en, 'Nghĩa': p.vi, 'Mức': p.lv, 'Phút': mmss(p.t), 'Câu trong phim': plain(p.line[0]), 'Dịch': p.line[1], 'Cách dùng': p.use, 'Dễ nhầm': p.tip,
     ...Object.fromEntries(p.x.map((x, k) => [`Ví dụ ${k + 1}`, plain(x[1])])) })));
   const ws = XLSX.utils.json_to_sheet(rows), wb = XLSX.utils.book_new();
-  ws['!cols'] = [6, 28, 34, 6, 7, 44, 44, 50, 50, 44, 44, 44, 44].map(wch => ({ wch }));
+  ws['!cols'] = [6, 7, 28, 34, 6, 7, 44, 44, 50, 50, 44, 44, 44, 44].map(wch => ({ wch }));
   XLSX.utils.book_append_sheet(wb, ws, 'Từ vựng'); XLSX.writeFile(wb, fileName(l) + '.xlsx');
 }
 
@@ -423,22 +516,34 @@ async function excelFile(l) {
 function route() {
   if (canSpeak) speechSynthesis.cancel(); window.scrollTo(0, 0);
   const [id, sn, ex] = location.hash.replace(/^#\/?/, '').split('/');
+  const name = Object.keys(SHOWS).find(k => SHOWS[k].slug === id), l = LESSONS.find(x => x.id === id);
+  const day = l && /^d[1-9]$/.test(sn) && l.days[sn[1] - 1] ? +sn[1] : 0, si = +sn - 1;
+  setClock(l, day || (l && l.sessions[si] ? dayOf(l, si) : 0));
   if (id === 'review') return reviewPage();
-  const l = LESSONS.find(x => x.id === id); if (!l) return home();
-  if (sn === 'test') return testPage(l);
-  const si = +sn - 1; if (!l.sessions[si]) return lessonPage(l);
+  if (name) { const m = /^s(\d+)e(\d+)$/.exec(sn || ''); return m ? episodePage(name, +m[1], +m[2]) : showPage(name); }
+  if (!l) return home();
+  if (day) return ex === 'review' && day > 1 ? dayReview(l, day) : ex === 'test' ? testPage(l, day) : dayPage(l, day);
+  if (sn === 'test') return testPage(l); if (!l.sessions[si]) return lessonPage(l);
   if (ex === 'talk' || ex === 'write') return openTask(l, si, ex);
   const qs = ex && questions(l, si, ex);
   if (!qs || !qs.length) return sessionPage(l, si);
-  const name = ex === 'again' ? 'Gặp lại' : EX.find(e => e[0] === ex)[1];
-  run(name, [`Buổi ${si + 1}`, sessionUrl(l, si)], qs, {
-    onFirst: q => q.id && meet(q.id),
+  const title = ex === 'again' ? 'Gặp lại' : EX.find(e => e[0] === ex)[1];
+  run(title, [l.sessions[si].title, sessionUrl(l, si)], qs, {
+    onFirst: answered,
     onDone: (r, n) => { if (ex !== 'again') { state.done[doneKey(l, si, ex)] = `${r}/${n}`; save(); } },
   });
 }
+/** Trình duyệt có thể giữ index.html cũ vài phút sau khi đăng bản mới; nếu vậy thì tự tải lại một lần. */
+async function freshPage() {
+  const mine = document.querySelector('script[src^="app.js"]').getAttribute('src');
+  const r = await fetch('index.html', { cache: 'no-cache' }), live = r.ok && (/app\.js\?v=\d+/.exec(await r.text()) || [])[0];
+  if (!live || live === mine || sessionStorage.getItem('reloaded') === live) return;
+  sessionStorage.setItem('reloaded', live); location.reload();
+}
 (async () => {
+  freshPage().catch(e => console.warn('Không kiểm tra được bản mới', e));
   try {
-    [LESSONS, SEEN] = await Promise.all(['data/lessons.json', 'data/seen.json'].map(async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }));
+    [LESSONS, SEEN, SHOWS] = await Promise.all(['data/lessons.json', 'data/seen.json', 'shows.json'].map(async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }));
   } catch (e) { console.error(e); app.innerHTML = '<h1>Chưa tải được bài học</h1><p>Bạn kiểm tra mạng rồi tải lại trang nhé.</p>'; return; }
   LESSONS.forEach(l => l.sessions.forEach((s, si) => s.phrases.forEach(p => PHRASES.set(p.id, { p, lesson: l, si }))));
   await findVideos().catch(e => console.warn('Không đọc được video đã gắn', e));
