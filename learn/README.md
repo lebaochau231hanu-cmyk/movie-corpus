@@ -2,12 +2,14 @@
 
 Trang học cụm từ theo phim: `https://lebaochau231hanu-cmyk.github.io/movie-corpus/learn/`. Dùng chung transcript trong `../subs`.
 
-- `lessons/*.txt`: nội dung soạn tay, mỗi file là một nửa tập phim.
+- `lessons/*.txt`: nội dung soạn tay, mỗi file là một Part của tập phim.
 - `tools/build.py`: kiểm tra nội dung, tìm các câu có cụm đã dạy trong mọi transcript (mục "Gặp lại") và tạo `data/*.json`.
 - `shows.json`: hộp phim, bối cảnh tiếng Việt của từng tập, nội dung từng Part và danh sách tập "Coming soon".
 - `index.html`, `app.js`, `style.css`, `sound.js` (tiếng khi bấm): trang web. Đường đi: phim → Ep → Part → Day → nhóm cụm. Khi sửa file js hoặc css, tăng số `?v=` ở cả ba chỗ trong `index.html`. Tiến độ chỉ lưu trong trình duyệt của người học.
 
 Sau khi thêm transcript hoặc sửa bài: `pip install openpyxl`, rồi chạy `python3 learn/tools/build.py` ở thư mục gốc và commit cả `data/`.
+
+Mỗi tập khoảng 100 cụm (ưu tiên cụm, chỉ lấy từ đơn khi thật quan trọng). Hai Part không cần bằng nhau: Part nhiều cụm thì nhiều Day hơn, mỗi Day khoảng 15 đến 30 cụm. Mọi câu thoại được dạy đều cần tiếng phim trong `film/`.
 
 ## Giọng đọc
 
@@ -29,7 +31,7 @@ Các phần cách nhau bằng ` | `. Cụm cần học đặt trong `{ }`; nhi�
 | Dòng | Nội dung |
 | --- | --- |
 | `@show`, `@season`, `@episode`, `@title`, `@file`, `@part`, `@from`, `@to`, `@days` | Thông tin phần phim; `@file` là tên file transcript, bỏ "Language Reactor - " và ".xlsx"; `@days 3 2` là Day 1 có 3 nhóm, Day 2 có 2 nhóm |
-| `== tên nhóm \| từ \| tới` | Bắt đầu một nhóm khoảng 10 cụm |
+| `== tên nhóm \| từ \| tới` | Bắt đầu một nhóm khoảng 7 đến 10 cụm |
 | `# id \| cụm \| nghĩa \| mức \| phút` | Bắt đầu một cụm (`id` không trùng ở mọi bài) |
 | `L câu trong phim \| dịch`, `S cảnh`, `U cách dùng`, `T dễ nhầm` | Thẻ từ |
 | `X bối cảnh \| câu \| dịch` | Đúng 4 dòng cho mỗi cụm |
