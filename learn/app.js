@@ -8,7 +8,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
-let LESSONS = [], SEEN = {}, SHOWS = {};
+let LESSONS = [], SEEN = {}, SHOWS = {}, VOICES = {};
 const PHRASES = new Map();   // id -> { p, lesson, si } theo đúng thứ tự dạy
 
 // ---------- Dây đèn và tuyết ----------
@@ -82,14 +82,24 @@ function pickVoice() {
   voice = v.find(x => /en[-_]US/i.test(x.lang) && /natural|google|samantha|aria|jenny/i.test(x.name)) || v.find(x => /en[-_]US/i.test(x.lang)) || v[0] || null;
 }
 if (canSpeak) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+/** Câu có bản thu (data/voices.json) thì phát bản thu; chưa có thì nhờ giọng của trình duyệt. */
+const clip = new Audio(); let clipWant = '';
+function hush() { clipWant = ''; clip.pause(); if (canSpeak) speechSynthesis.cancel(); }
 function speak(text, rate = 0.9) {
+  hush();
+  if (!VOICES[text]) return speakBrowser(text, rate);
+  clipWant = text; clip.src = `audio/${VOICES[text]}.mp3`;
+  clip.defaultPlaybackRate = clip.playbackRate = rate < 0.9 ? 0.7 : 1;
+  clip.play().catch(e => { if (e.name !== 'AbortError' && e.name !== 'NotAllowedError' && clipWant === text) speakBrowser(text, rate); });
+}
+function speakBrowser(text, rate) {
   if (!canSpeak) return;
-  speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'en-US'; u.rate = rate; if (voice) u.voice = voice;
   speechSynthesis.speak(u);
 }
-const sayBtn = (text, label = '🔊', rate = '') => canSpeak ? `<button class="say" data-say="${esc(text)}" data-rate="${rate}" aria-label="Nghe: ${esc(text)}">${label}</button>` : '';
+const canHear = text => canSpeak || !!VOICES[text];
+const sayBtn = (text, label = '🔊', rate = '') => canHear(text) ? `<button class="say" data-say="${esc(text)}" data-rate="${rate}" aria-label="Nghe: ${esc(text)}">${label}</button>` : '';
 
 // ---------- Video đã gắn ở trang tra phụ đề (chỉ có trên máy đã gắn) ----------
 const videos = new Map();
@@ -404,9 +414,9 @@ function pick(q, box, finish) {
 function cloze(q, box, finish) {
   const want = answers(q.en), text = plain(q.en); let n = 0, tried = false;
   const e = PHRASES.get(q.id);
-  box.innerHTML = `${q.listen && canSpeak ? `<div class="bar">${sayBtn(text, '🔊 Nghe')}${sayBtn(text, '🐢 Nghe chậm', 0.6)}${q.film}</div>` : ''}
+  box.innerHTML = `${q.listen && canHear(text) ? `<div class="bar">${sayBtn(text, '🔊 Nghe')}${sayBtn(text, '🐢 Nghe chậm', 0.6)}${q.film}</div>` : ''}
     <form><p class="q" lang="en">${parts(q.en).map((x, i) => i % 2 ? `<input autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Chỗ trống ${++n}" style="width:${Math.max(5, want[n - 1][0].length + 3)}ch">` : esc(x)).join('')}</p>
-    <p id="vi" ${q.listen && canSpeak ? 'hidden' : ''}>${esc(q.vi)}</p><p id="tip" class="muted" role="status"></p>
+    <p id="vi" ${q.listen && canHear(text) ? 'hidden' : ''}>${esc(q.vi)}</p><p id="tip" class="muted" role="status"></p>
     <div class="bar"><button>Kiểm tra</button><button type="button" class="ghost" id="hint">Gợi ý</button></div></form>`;
   const inputs = [...box.querySelectorAll('input')], tip = $('tip');
   inputs[0].focus({ preventScroll: true });
@@ -524,7 +534,7 @@ async function excelFile(l) {
 
 // ---------- Điều hướng ----------
 function route() {
-  if (canSpeak) speechSynthesis.cancel(); window.scrollTo(0, 0);
+  hush(); window.scrollTo(0, 0);
   const [id, sn, ex] = location.hash.replace(/^#\/?/, '').split('/');
   const name = Object.keys(SHOWS).find(k => SHOWS[k].slug === id), l = LESSONS.find(x => x.id === id);
   const day = l && /^d[1-9]$/.test(sn) && l.days[sn[1] - 1] ? +sn[1] : 0, si = +sn - 1;
@@ -553,7 +563,7 @@ async function freshPage() {
 (async () => {
   freshPage().catch(e => console.warn('Không kiểm tra được bản mới', e));
   try {
-    [LESSONS, SEEN, SHOWS] = await Promise.all(['data/lessons.json', 'data/seen.json', 'shows.json'].map(async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }));
+    [LESSONS, SEEN, SHOWS, VOICES] = await Promise.all(['data/lessons.json', 'data/seen.json', 'shows.json', 'data/voices.json'].map(async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }));
   } catch (e) { console.error(e); app.innerHTML = '<h1>Chưa tải được bài học</h1><p>Bạn kiểm tra mạng rồi tải lại trang nhé.</p>'; return; }
   LESSONS.forEach(l => l.sessions.forEach((s, si) => s.phrases.forEach(p => PHRASES.set(p.id, { p, lesson: l, si }))));
   await findVideos().catch(e => console.warn('Không đọc được video đã gắn', e));

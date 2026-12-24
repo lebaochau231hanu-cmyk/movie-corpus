@@ -176,7 +176,7 @@ summary { cursor:pointer; }
 #pclose { background:none; border:0; padding:4px 8px; color:#fff; }
 #pv { display:block; width:100%; max-height:50vh; background:#000; }
 @media (max-width:520px) {
-  h1 { font-size:26px; } .brand { font-size:18px; } nav { gap:12px; } nav a { font-size:14px; } .top { gap:2px 8px; }
+  h1 { font-size:26px; } .brand { font-size:16.5px; } nav { gap:9px; } nav a { font-size:13px; } .top { gap:2px 8px; } #sndBtn { width:28px; height:28px; font-size:13px; }
   .card { padding:16px; } .bar button { flex:1 1 auto; } .lights i:nth-child(n+13) { display:none; }
   .list a.item { padding-left:70px; padding-right:14px; } .list a.item::before { left:13px; } .list a.item::after { left:30px; }
   .boxes { grid-template-columns:1fr 1fr; gap:12px; } .boxes.two { grid-template-columns:1fr; } .films { grid-template-columns:repeat(3,1fr); }

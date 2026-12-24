@@ -179,7 +179,7 @@ P \bfe(el|els|lt) like (i|you|he|she|we|they|someone|somebody|it|my|the)\b
 
 # move-out | move out | dọn ra, chuyển đi khỏi chỗ ở | A2 | 2:10
 L Carol {moved} her stuff {out} today. | Hôm nay Carol dọn đồ của cô ấy đi rồi.
-S Ross giải thích vì sao mình buồn: vợ đã dọn đi.
+S Monica giải thích cho cả nhóm vì sao Ross buồn: vợ anh đã dọn đi.
 U move out (of + nơi ở); move + đồ + out. Ngược lại là move in (dọn vào).
 T "I'm moving out" nghĩa là dọn đồ đi khỏi chỗ ở. Còn khi chỉ rời quán hoặc rời văn phòng về nhà, hãy nói "I'm leaving".
 X Gia đình | I {moved out} when I was 18. | Mình dọn ra ở riêng hồi 18 tuổi.
@@ -654,7 +654,7 @@ P \blet me ask you\b
 
 # such-a | such a/an... | thật là một..., đúng là một... | A2 | 10:22
 L I'm {such an} idiot. | Anh đúng là đồ ngốc.
-S Ross tự trách vì không nhận ra chuyện của Carol.
+S Ở bữa tối, Paul tự trách vì ngày trước không nhận ra vợ mình có người khác.
 U such a/an + (tính từ) + danh từ. So sánh: so + tính từ: She's so nice / She's such a nice person.
 T Có danh từ phía sau thì dùng "such a": "She's such a nice person". Chỉ có tính từ thì dùng "so": "She's so nice". Đừng nói "She's so nice person".
 X Khen ngợi | You're {such a} good friend. | Bạn đúng là một người bạn tốt.
@@ -680,7 +680,7 @@ P \b(get|gets|getting|got) through\b
 
 # times-a-week | ... times a week | ... lần một tuần | A1 | 10:29
 L She started going to the dentist four and five {times a week}. | Cô ấy bắt đầu đi nha sĩ bốn, năm lần một tuần.
-S Ross kể dấu hiệu đáng ngờ: chẳng ai đi nha sĩ nhiều đến thế.
+S Paul kể với Monica dấu hiệu đáng ngờ của vợ cũ: chẳng ai đi nha sĩ nhiều đến thế.
 U số + times a + day/week/month/year. Một lần là once, hai lần là twice.
 T Một lần một tuần là "once a week", hai lần là "twice a week". Từ ba lần trở lên mới nói "three times a week". Đừng nói "one time in a week".
 X Thể thao | I go to the gym three {times a week}. | Mình đi tập gym ba lần một tuần.
