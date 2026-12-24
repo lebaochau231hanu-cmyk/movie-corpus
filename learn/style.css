@@ -61,6 +61,36 @@ ol.list a.item::before { content:counter(n); }
 .item small { grid-column:1; color:var(--muted); font-size:14px; }
 .item .st { grid-column:2; grid-row:1 / span 2; color:var(--violet2); font-weight:700; font-size:15px; white-space:nowrap; }
 
+.boxes { list-style:none; padding:0; margin:14px 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:14px; }
+.boxes.two { grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); }
+.box { --c:var(--coral); --t:#4a0d08; display:grid; }
+.box:nth-child(5n+2) { --c:var(--yellow); --t:var(--ink); }
+.box:nth-child(5n+3) { --c:#4db5f5; --t:#04263c; }
+.box:nth-child(5n+4) { --c:#3fcf9f; --t:#04331f; }
+.box:nth-child(5n) { --c:#ff86b6; --t:#4d0726; }
+.box > * { display:flex; flex-direction:column; justify-content:flex-end; gap:4px; min-height:140px; padding:18px 20px; border-radius:22px; background:var(--c); color:var(--t); text-decoration:none; transition:transform .15s; }
+.box > a:hover { transform:translateY(-3px); }
+.box b { font:700 27px/1.2 var(--serif); }
+.box small { font-size:15px; line-height:1.4; }
+.box span { margin-top:6px; font-size:14px; font-weight:700; }
+.box.soon > div { background:color-mix(in srgb,var(--c) 28%,#fff); }
+.box.soon b { font-size:22px; }
+/* Cánh cửa tím với khung vàng trong căn hộ của Monica */
+.box.door > a { position:relative; background:var(--violet); color:#fff; padding-right:92px; }
+.box.door > a::after { content:""; position:absolute; right:22px; top:24px; width:44px; height:56px; border:8px solid var(--yellow); border-radius:9px; }
+.films { grid-template-columns:repeat(3,1fr); }
+.films .door { grid-column:1 / -1; }
+.films .door > a { min-height:190px; }
+.films .door b { font-size:42px; }
+
+#timer { position:sticky; top:0; z-index:5; background:var(--yellow); }
+#timer .wrap { display:flex; align-items:center; gap:4px 12px; padding-top:7px; padding-bottom:7px; font-size:15px; font-weight:600; }
+#ttime { font-size:21px; font-variant-numeric:tabular-nums; }
+#tnote { font-weight:500; font-size:13px; line-height:1.2; }
+#tbtn { margin-left:auto; padding:5px 13px; font-size:14px; background:#fff; color:var(--ink); border-color:#fff; white-space:nowrap; }
+.people > div { padding:7px 0; border-top:1px solid var(--line); }
+.people > div:first-child { border:0; }
+
 .again { background:#fff6d6; border:2px solid var(--yellow); border-radius:18px; padding:16px 20px; margin:16px 0; }
 .tag { display:inline-block; font-size:13px; font-weight:700; padding:1px 9px; border-radius:20px; background:#dff1fd; color:#0a5c91; vertical-align:2px; }
 
@@ -113,5 +143,5 @@ summary { cursor:pointer; }
 .ph { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:4px 10px; color:#fff; font-size:14px; }
 #pclose { background:none; border:0; padding:4px 8px; }
 #pv { display:block; width:100%; max-height:50vh; background:#000; }
-@media (max-width:520px) { h1 { font-size:26px; } .brand { font-size:18px; } nav { gap:12px; } nav a { font-size:14px; } .top { gap:2px 8px; } .card { padding:16px; } .bar button { flex:1 1 auto; } .list a.item { padding-left:68px; padding-right:14px; } .list a.item::before { left:14px; } }
+@media (max-width:520px) { .boxes { grid-template-columns:1fr 1fr; gap:10px; } .boxes.two { grid-template-columns:1fr; } .films { grid-template-columns:repeat(3,1fr); } .box > * { min-height:112px; padding:14px; } .films .soon b { font-size:16px; } .films .door > a { min-height:160px; } h1 { font-size:26px; } .brand { font-size:18px; } nav { gap:12px; } nav a { font-size:14px; } .top { gap:2px 8px; } .card { padding:16px; } .bar button { flex:1 1 auto; } .list a.item { padding-left:68px; padding-right:14px; } .list a.item::before { left:14px; } }
 @media (prefers-reduced-motion:reduce) { * { transition:none !important; } }

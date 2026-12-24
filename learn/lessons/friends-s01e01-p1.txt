@@ -6,6 +6,7 @@
 @part 1
 @from 0:47
 @to 11:12
+@days 3 2
 
 == Chuyện hẹn hò và giấc mơ lạ | 0:47 | 1:51
 
