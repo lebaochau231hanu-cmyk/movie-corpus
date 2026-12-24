@@ -171,12 +171,14 @@ const partTime = l => l.days.reduce((a, _, i) => a + spent(`${l.id}/d${i + 1}`),
 const idle = () => Date.now() - lastTouch > IDLE * 1000;
 function setClock(l, d) {
   clock = l && d ? `${l.id}/d${d}` : null;
-  $('timer').hidden = !clock; document.body.classList.toggle('studying', !!clock); if (clock) { $('tday').textContent = `Part ${l.part} · Day ${d}`; showClock(); }
+  $('timer').hidden = !clock; document.body.classList.toggle('studying', !!clock); if (clock) showClock();
 }
 function showClock() {
   $('ttime').textContent = clockText(spent(clock));
-  $('tbtn').textContent = paused ? 'Học tiếp' : 'Tạm dừng';
-  $('tnote').textContent = paused ? 'Đang tạm dừng' : idle() ? 'Tự dừng vì bạn chưa thao tác' : '';
+  const label = paused ? 'Tính giờ tiếp' : 'Tạm dừng tính giờ';
+  $('tbtn').textContent = paused ? '▶' : '❚❚'; $('tbtn').title = label; $('tbtn').setAttribute('aria-label', label);
+  $('timer').classList.toggle('off', paused || idle());
+  $('timer').title = paused ? 'Đang tạm dừng' : idle() ? 'Tự dừng vì bạn chưa thao tác' : 'Thời gian bạn đã học Day này';
 }
 setInterval(() => {
   if (!clock) return;
