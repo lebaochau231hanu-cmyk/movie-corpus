@@ -477,7 +477,7 @@ function pick(q, box, finish) {
 }
 
 function cloze(q, box, finish) {
-  const want = answers(q.en), text = plain(q.en); let n = 0, tried = false;
+  const want = answers(q.en), text = plain(q.en); let n = 0;
   const e = PHRASES.get(q.id);
   box.innerHTML = `${q.listen && canHear(text) ? `<div class="bar">${sayBtn(text, '🔊 Nghe')}${sayBtn(text, '🐢 Nghe chậm', 0.6)}${q.film}</div>` : ''}
     <form><p class="q" lang="en">${parts(q.en).map((x, i) => i % 2 ? `<input autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Chỗ trống ${++n}" style="width:${Math.max(5, want[n - 1][0].length + 3)}ch">` : esc(x)).join('')}</p>
@@ -491,18 +491,15 @@ function cloze(q, box, finish) {
     tip.textContent = 'Chữ cái đầu: ' + want.map(a => a[0].split(' ').map(w => w[0] + '_'.repeat(Math.max(0, w.length - 1))).join(' ')).join('  /  ');
     inputs[0].focus();
   };
+  // câu có nhiều chỗ trống: Enter sang chỗ trống kế tiếp, hết chỗ trống mới kiểm tra
+  inputs.forEach((i, k) => { i.onkeydown = ev => { const rest = inputs.slice(k + 1).find(x => !x.value.trim()); if (ev.key === 'Enter' && i.value.trim() && rest) { ev.preventDefault(); rest.focus(); } }; });
   box.querySelector('form').onsubmit = ev => {
     ev.preventDefault();
-    const blank = inputs.find(i => !i.value.trim());
-    if (blank) { blank.focus(); tip.textContent = 'Bạn điền hết các chỗ trống nhé. Chưa nhớ ra thì bấm Gợi ý.'; return; }
-    const good = inputs.map((i, k) => same(i.value, want[k]));
-    if (!good.every(Boolean) && !tried && inputs.every((i, k) => good[k] || close(i.value, want[k]))) {
-      tried = true; tip.textContent = 'Gần đúng rồi! Xem lại chính tả hoặc cách chia động từ, rồi thử thêm lần nữa.'; inputs[good.indexOf(false)].focus(); return;
-    }
+    const good = inputs.map((i, k) => same(i.value, want[k])), ok = good.every(Boolean);
+    const empty = inputs.every(i => !i.value.trim()), near = !ok && inputs.every((i, k) => good[k] || close(i.value, want[k]));
     inputs.forEach(i => { i.readOnly = true; });
     box.querySelector('form > .bar').remove(); $('vi').hidden = false; tip.remove();
-    const ok = good.every(Boolean);
-    finish(ok, `<p><b>${ok ? 'Đúng rồi!' : 'Chưa đúng. Câu đầy đủ là:'}</b></p><p class="en" lang="en">${marked(q.en)} ${sayBtn(text)}</p>
+    finish(ok, `<p><b>${ok ? 'Đúng rồi!' : near ? 'Gần đúng rồi, bạn xem lại chính tả hoặc cách chia động từ. Câu đầy đủ là:' : empty ? 'Câu đầy đủ là:' : 'Chưa đúng. Câu đầy đủ là:'}</b></p><p class="en" lang="en">${marked(q.en)} ${sayBtn(text)}</p>
       ${ok ? '' : `<p><b lang="en">${esc(e.p.en)}</b>: ${esc(e.p.vi)}</p><p>${esc(e.p.use)}</p>`}`);
   };
 }
@@ -515,10 +512,11 @@ function reverse(q, box, finish) {
   ta.focus({ preventScroll: true });
   ta.onkeydown = ev => { if (ev.key === 'Enter' && !ev.shiftKey && !ev.isComposing) { ev.preventDefault(); form.requestSubmit(); } };
   form.onsubmit = ev => {
-    ev.preventDefault(); if (!ta.value.trim()) { ta.focus(); return; }
+    ev.preventDefault();
     ta.readOnly = true; form.querySelector('.bar').remove();
     const model = pretty(q.ans[0]);
     if (same(ta.value, q.ans)) return finish(true, `<p><b>Đúng rồi!</b></p><p class="en" lang="en">${esc(model)} ${sayBtn(model)}</p>`);
+    if (!ta.value.trim()) return finish(false, `<p><b>Câu mẫu là:</b></p><p class="en" lang="en">${esc(model)} ${sayBtn(model)}</p>`);
     box.insertAdjacentHTML('beforeend', `<div class="fb mid" id="self" role="status"><p><b>Khác câu mẫu.</b> Câu mẫu là:</p><p class="en" lang="en">${esc(model)} ${sayBtn(model)}</p>
       <p>Một câu có thể có nhiều cách nói. Bạn so lại xem câu của mình có đúng không?</p><div class="bar"><button id="mine">Câu của mình cũng đúng</button><button class="ghost" id="redoIt">Mình sai, hỏi lại sau</button></div></div>`);
     const end = ok => { $('self').querySelector('.bar').remove(); finish(ok, ok ? '<p>Đã tính là đúng.</p>' : '<p>Câu này sẽ quay lại ở cuối bài.</p>', 'mid'); };
