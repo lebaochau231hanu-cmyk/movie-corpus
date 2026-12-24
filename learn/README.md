@@ -17,6 +17,11 @@ Sau khi thêm transcript hoặc sửa bài: `pip install openpyxl`, rồi chạy
 - Gói miễn phí cho khoảng 10 lượt gọi mỗi ngày với mỗi model. Câu chưa có bản thu thì trang dùng giọng của trình duyệt.
 - Sửa câu tiếng Anh trong bài thì phải chạy lại `voice.py`, vì bản thu tìm theo đúng nguyên văn câu.
 
+## Tiếng phim
+
+- `film/*.mp3` và `data/film.json` (câu -> tên tệp): các đoạn ngắn của những câu thoại có trong bài. Không đưa tiếng nguyên tập vào đây.
+- Muốn gỡ tiếng phim thì xóa `film/` và `data/film.json`. Trang tự dùng lại giọng đọc ở `audio/`.
+
 ## Định dạng bài
 
 Các phần cách nhau bằng ` | `. Cụm cần học đặt trong `{ }`; nhiều đáp án thì viết `{đáp án chính|đáp án khác}`.

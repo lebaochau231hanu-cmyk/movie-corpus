@@ -8,7 +8,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 const mmss = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
-let LESSONS = [], SEEN = {}, SHOWS = {}, VOICES = {};
+let LESSONS = [], SEEN = {}, SHOWS = {}, VOICES = {}, FILM = {};
 const PHRASES = new Map();   // id -> { p, lesson, si } theo đúng thứ tự dạy
 
 // ---------- Dây đèn và tuyết ----------
@@ -93,6 +93,13 @@ function speak(text, rate = 0.9) {
   clip.defaultPlaybackRate = clip.playbackRate = rate < 0.9 ? 0.7 : 1;
   clip.play().catch(e => { if (e.name !== 'AbortError' && e.name !== 'NotAllowedError' && clipWant === text) speakBrowser(text, rate); });
 }
+/** Phát tiếng phim (film/, data/film.json); không phát được thì đọc bằng giọng rõ. */
+function actor(text) {
+  hush();
+  if (!FILM[text]) return speak(text);
+  clipWant = text; clip.src = `film/${FILM[text]}.mp3`; clip.defaultPlaybackRate = clip.playbackRate = 1;
+  clip.play().catch(e => { if (e.name !== 'AbortError' && e.name !== 'NotAllowedError' && clipWant === text) speak(text); });
+}
 function speakBrowser(text, rate) {
   if (!canSpeak) return;
   const u = new SpeechSynthesisUtterance(text);
@@ -100,7 +107,10 @@ function speakBrowser(text, rate) {
   speechSynthesis.speak(u);
 }
 const canHear = text => canSpeak || !!VOICES[text];
-const sayBtn = (text, label = '🔊', rate = '') => canHear(text) ? `<button class="say" data-say="${esc(text)}" data-rate="${rate}" aria-label="Nghe: ${esc(text)}">${label}</button>` : '';
+const say1 = (text, label, attrs) => `<button class="say" data-say="${esc(text)}" ${attrs} aria-label="${esc(label.replace(/^\S+ ?/, '') || 'Nghe')}: ${esc(text)}">${label}</button>`;
+const actorBtn = text => FILM[text] ? say1(text, '🎬 Tiếng phim', 'data-actor="1"') + ' ' : '';
+/** Câu thoại có tiếng phim thì có hai nút: tiếng diễn viên và giọng đọc rõ. */
+const sayBtn = (text, label = FILM[text] ? '🔊 Giọng rõ' : '🔊', rate = '') => actorBtn(text) + (canHear(text) ? say1(text, label, `data-rate="${rate}"`) : '');
 
 // ---------- Video đã gắn ở trang tra phụ đề (chỉ có trên máy đã gắn) ----------
 const videos = new Map();
@@ -143,6 +153,7 @@ $('pclose').onclick = () => { $('pv').pause(); $('player').hidden = true; };
 document.addEventListener('click', ev => {
   const b = ev.target.closest('[data-say],[data-film]'); if (!b) return;
   if (b.dataset.film) playFilm(b.dataset.film, +b.dataset.sec);
+  else if (b.dataset.actor) actor(b.dataset.say);
   else speak(b.dataset.say, +b.dataset.rate || 0.9);
 });
 
@@ -479,13 +490,13 @@ function pick(q, box, finish) {
 function cloze(q, box, finish) {
   const want = answers(q.en), text = plain(q.en); let n = 0;
   const e = PHRASES.get(q.id);
-  box.innerHTML = `${q.listen && canHear(text) ? `<div class="bar">${sayBtn(text, '🔊 Nghe')}${sayBtn(text, '🐢 Nghe chậm', 0.6)}${q.film}</div>` : ''}
+  box.innerHTML = `${q.listen && canHear(text) ? `<div class="bar">${actorBtn(text)}${say1(text, FILM[text] ? '🔊 Giọng rõ' : '🔊 Nghe', '')}${say1(text, '🐢 Nghe chậm', 'data-rate="0.6"')}${q.film}</div>` : ''}
     <form><p class="q" lang="en">${parts(q.en).map((x, i) => i % 2 ? `<input autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Chỗ trống ${++n}" style="width:${Math.max(5, want[n - 1][0].length + 3)}ch">` : esc(x)).join('')}</p>
     <p id="vi" ${q.listen && canHear(text) ? 'hidden' : ''}>${esc(q.vi)}</p><p id="tip" class="muted" role="status"></p>
     <div class="bar"><button>Kiểm tra</button><button type="button" class="ghost" id="hint">Gợi ý</button></div></form>`;
   const inputs = [...box.querySelectorAll('input')], tip = $('tip');
   inputs[0].focus({ preventScroll: true });
-  if (q.listen) speak(text);
+  if (q.listen) actor(text);
   $('hint').onclick = () => {
     if ($('vi').hidden) { $('vi').hidden = false; inputs[0].focus(); return; }
     tip.textContent = 'Chữ cái đầu: ' + want.map(a => a[0].split(' ').map(w => w[0] + '_'.repeat(Math.max(0, w.length - 1))).join(' ')).join('  /  ');
@@ -641,6 +652,7 @@ async function freshPage() {
   try {
     [LESSONS, SEEN, SHOWS, VOICES] = await Promise.all(['data/lessons.json', 'data/seen.json', 'shows.json', 'data/voices.json'].map(async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }));
   } catch (e) { console.error(e); app.innerHTML = '<h1>Chưa tải được bài học</h1><p>Bạn kiểm tra mạng rồi tải lại trang nhé.</p>'; return; }
+  FILM = await fetch('data/film.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}));   // không có tệp này thì chỉ dùng giọng rõ
   LESSONS.forEach(l => l.sessions.forEach((s, si) => s.phrases.forEach(p => PHRASES.set(p.id, { p, lesson: l, si }))));
   await findVideos().catch(e => console.warn('Không đọc được video đã gắn', e));
   showDue(); window.addEventListener('hashchange', route); route();
