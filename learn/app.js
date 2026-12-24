@@ -107,10 +107,11 @@ function speakBrowser(text, rate) {
   speechSynthesis.speak(u);
 }
 const canHear = text => canSpeak || !!VOICES[text];
-const say1 = (text, label, attrs) => `<button class="say" data-say="${esc(text)}" ${attrs} aria-label="${esc(label.replace(/^\S+ ?/, '') || 'Nghe')}: ${esc(text)}">${label}</button>`;
-const actorBtn = text => FILM[text] ? say1(text, '🎬 Tiếng phim', 'data-actor="1"') + ' ' : '';
+/** Nút nghe: chỉ hiện `label`; `name` là tên đọc cho người dùng trình đọc màn hình và hiện khi rê chuột. */
+const say1 = (text, label, name, attrs = '') => `<button class="say" data-say="${esc(text)}" ${attrs} title="${name}" aria-label="${name}: ${esc(text)}">${label}</button>`;
+const actorBtn = text => FILM[text] ? say1(text, '🎬', 'Tiếng phim', 'data-actor="1"') + ' ' : '';
 /** Câu thoại có tiếng phim thì có hai nút: tiếng diễn viên và giọng đọc rõ. */
-const sayBtn = (text, label = FILM[text] ? '🔊 Giọng rõ' : '🔊', rate = '') => actorBtn(text) + (canHear(text) ? say1(text, label, `data-rate="${rate}"`) : '');
+const sayBtn = text => actorBtn(text) + (canHear(text) ? say1(text, '🔊', FILM[text] ? 'Giọng rõ' : 'Nghe') : '');
 
 // ---------- Video đã gắn ở trang tra phụ đề (chỉ có trên máy đã gắn) ----------
 const videos = new Map();
@@ -490,7 +491,7 @@ function pick(q, box, finish) {
 function cloze(q, box, finish) {
   const want = answers(q.en), text = plain(q.en); let n = 0;
   const e = PHRASES.get(q.id);
-  box.innerHTML = `${q.listen && canHear(text) ? `<div class="bar">${actorBtn(text)}${say1(text, FILM[text] ? '🔊 Giọng rõ' : '🔊 Nghe', '')}${say1(text, '🐢 Nghe chậm', 'data-rate="0.6"')}${q.film}</div>` : ''}
+  box.innerHTML = `${q.listen && canHear(text) ? `<div class="bar">${actorBtn(text)}${say1(text, '🔊', FILM[text] ? 'Giọng rõ' : 'Nghe')}${say1(text, '🐢 Nghe chậm', 'Nghe chậm', 'data-rate="0.6"')}${q.film}</div>` : ''}
     <form><p class="q" lang="en">${parts(q.en).map((x, i) => i % 2 ? `<input autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Chỗ trống ${++n}" style="width:${Math.max(5, want[n - 1][0].length + 3)}ch">` : esc(x)).join('')}</p>
     <p id="vi" ${q.listen && canHear(text) ? 'hidden' : ''}>${esc(q.vi)}</p><p id="tip" class="muted" role="status"></p>
     <div class="bar"><button>Kiểm tra</button><button type="button" class="ghost" id="hint">Gợi ý</button></div></form>`;
