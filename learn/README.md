@@ -5,7 +5,7 @@ Trang học cụm từ theo phim: `https://lebaochau231hanu-cmyk.github.io/movie
 - `lessons/*.txt`: nội dung soạn tay, mỗi file là một nửa tập phim.
 - `tools/build.py`: kiểm tra nội dung, tìm các câu có cụm đã dạy trong mọi transcript (mục "Gặp lại") và tạo `data/*.json`.
 - `shows.json`: hộp phim, bối cảnh tiếng Việt của từng tập, nội dung từng Part và danh sách tập "Coming soon".
-- `index.html`, `app.js`, `style.css`: trang web. Đường đi: phim → Ep → Part → Day → nhóm cụm. Khi sửa `app.js` hoặc `style.css`, tăng số `?v=` ở cả hai chỗ trong `index.html`. Tiến độ chỉ lưu trong trình duyệt của người học.
+- `index.html`, `app.js`, `style.css`, `sound.js` (tiếng khi bấm): trang web. Đường đi: phim → Ep → Part → Day → nhóm cụm. Khi sửa file js hoặc css, tăng số `?v=` ở cả ba chỗ trong `index.html`. Tiến độ chỉ lưu trong trình duyệt của người học.
 
 Sau khi thêm transcript hoặc sửa bài: `pip install openpyxl`, rồi chạy `python3 learn/tools/build.py` ở thư mục gốc và commit cả `data/`.
 
