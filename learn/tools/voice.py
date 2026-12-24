@@ -20,9 +20,10 @@ MODEL = os.environ.get('TTS_MODEL', 'gemini-2.5-flash-preview-tts')
 PER_CALL = 36   # nhiều câu hơn thì máy hay đọc sót, lặp hoặc hỏng giữa chừng
 RAW = Path(os.environ.get('TTS_RAW', '/tmp/tts-raw'))
 BASE = 'General American accent, natural everyday conversation, clear enough for a beginner learner. Mood: '
-CAST = {'Monica': 'Sulafat', 'Phoebe': 'Sulafat', 'Rachel': 'Leda', 'Chandler': 'Zubenelgenubi', 'Ross': 'Achird', 'Joey': 'Achird', 'Paul': 'Achird'}
+CAST = {'Monica': 'Sulafat', 'Phoebe': 'Sulafat', 'Rachel': 'Leda', 'Chandler': 'Zubenelgenubi', 'Ross': 'Achird', 'Joey': 'Achird', 'Paul': 'Achird',
+        'Carol': 'Leda', 'Marsha': 'Leda', 'Susan': 'Sulafat', 'Judy': 'Sulafat', 'Barry': 'Zubenelgenubi', 'Jack': 'Zubenelgenubi'}   # mỗi lượt chỉ dùng được hai giọng
 NUMBERS = {'3': 'three', '18': 'eighteen', '20': 'twenty', '30': 'thirty', '60': 'sixty'}   # số viết bằng chữ số trong bài; thêm vào đây khi có số mới
-WOMEN = {'Monica', 'Phoebe', 'Rachel'}
+WOMEN = {'Monica', 'Phoebe', 'Rachel', 'Carol', 'Marsha', 'Susan', 'Judy'}
 PAIRS = [('Aoede', 'Achird'), ('Kore', 'Puck'), ('Autonoe', 'Iapetus'), ('Laomedeia', 'Sadachbia'), ('Despina', 'Umbriel')]   # nữ, nam
 
 plain = lambda s: re.sub(r'\{([^{}]+)\}', lambda m: m[1].split('|')[0], s)

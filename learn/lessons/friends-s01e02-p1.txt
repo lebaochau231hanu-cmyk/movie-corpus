@@ -1,0 +1,827 @@
+@show Friends
+@season 1
+@episode 2
+@title The One with the Sonogram at the End
+@file Những người bạn T2 Khám siêu âm
+@part 1
+@from 0:01
+@to 11:18
+@days 2 2 3
+
+== Chuyện ở quán cà phê | 0:01 | 1:06
+
+# as-as | as + tính từ + as | ... bằng, ... như | A2 | 0:02
+L For us, kissing is {as important as} any part of it. | Với phụ nữ tụi tớ, nụ hôn quan trọng không kém bất cứ phần nào.
+S Ở quán cà phê, Monica giải thích cho các bạn nam biết phụ nữ nghĩ gì về nụ hôn.
+U as + tính từ + as + người/vật để so sánh. Tính từ giữ nguyên, không thêm "-er".
+T Câu "She is as tall as me" nghĩa là hai người cao bằng nhau. Còn "She isn't as tall as me" nghĩa là cô ấy thấp hơn mình, chứ không phải "không cao". Khi muốn nói ai đó cao hơn, hãy nói "She is taller than me".
+X Gia đình | My brother is {as tall as} my dad now. | Em trai mình giờ cao bằng ba rồi.
+X Học hành | Speaking is {as important as} grammar. | Nói cũng quan trọng như ngữ pháp.
+X Thời tiết | Today isn't {as hot as} yesterday. | Hôm nay không nóng bằng hôm qua.
+X Mua sắm | This bag is {as good as} the expensive one. | Cái túi này tốt không kém cái đắt tiền.
+G Your cooking is {as good as} my mom's! | Bạn nấu ăn ngon không kém mẹ mình!
+R Hôm nay không lạnh bằng hôm qua. | Today isn't as cold as yesterday / It isn't as cold as yesterday today / Today it isn't as cold as yesterday / It's not as cold today as yesterday / Today is not as cold as it was yesterday / Today's not as cold as yesterday
+P \bas (?!much|soon|long|well|far)\w+ as\b
+
+# need-to-know | everything you need to know | mọi thứ bạn cần biết | A2 | 0:13
+L {Everything you need to know} is in that first kiss. | Mọi thứ cậu cần biết đều nằm trong nụ hôn đầu tiên đó.
+S Rachel đồng ý với Monica rằng nụ hôn đầu nói lên rất nhiều điều.
+U Hay dùng khi hướng dẫn hoặc giới thiệu. Đổi được: everything you need to do, everything you need to bring.
+T "Everything" đi với động từ số ít, nên hãy nói "Everything you need to know is here", đừng nói "are here". Nếu chỉ có một điều cần biết, hãy nói "The only thing you need to know is...".
+X Công việc | {Everything you need to know} is in this email. | Mọi thứ bạn cần biết đều có trong email này.
+X Du lịch | This app tells you {everything you need to know} about the city. | Ứng dụng này cho bạn biết mọi thứ cần biết về thành phố.
+X Học hành | Here's {everything you need to know} for the test. | Đây là tất cả những gì em cần biết để làm bài thi.
+X Bạn bè | He forgot your birthday? That's {everything you need to know}. | Anh ta quên sinh nhật bạn á? Vậy là đủ hiểu rồi đó.
+G Read this page. {Everything you need to know} is here. | Đọc trang này đi. Mọi thứ bạn cần biết đều ở đây.
+R Mọi thứ bạn cần biết đều ở đây. | Everything you need to know is here / Everything you need to know is right here / Everything that you need to know is here
+P \beverything (that )?you need to\b
+
+# pretty-much | pretty much | gần như, đại khái là | B1 | 0:18
+L Kissing is {pretty much} like an opening act, you know? | Hôn thì đại khái giống như tiết mục mở màn thôi, hiểu không?
+S Chandler nói đàn ông xem nụ hôn chỉ là phần mở màn của buổi diễn.
+U Đứng trước tính từ, động từ hoặc danh từ. Trả lời ngắn: "Are you done?" "Pretty much." (Gần xong rồi.)
+T "Pretty" ở đây không có nghĩa là "xinh". "Pretty much" nghĩa là "gần như", còn "pretty good" nghĩa là "khá tốt". Cả hai là lời nói thân mật, nên trong bài viết trang trọng hãy dùng "almost" hoặc "mostly".
+X Công việc | I'm {pretty much} done. Give me five minutes. | Mình gần xong rồi. Cho mình năm phút nha.
+X Ăn uống | He eats {pretty much} everything. | Anh ấy gần như món gì cũng ăn.
+X Đời sống | I stay home {pretty much} every weekend. | Gần như cuối tuần nào mình cũng ở nhà.
+X Mua sắm | These two phones are {pretty much} the same. | Hai cái điện thoại này gần như giống hệt nhau.
+G The movie was {pretty much} over when we got there. | Lúc tụi mình tới thì phim gần như hết rồi.
+R Hai cái này gần như giống nhau. | These two are pretty much the same / They're pretty much the same / These are pretty much the same / The two are pretty much the same
+P \bpretty much\b
+
+# its-not-that | It's not that... It's just that... | không phải là..., chỉ là... | B1 | 0:28
+L {It's not that} we don't like the comedian. | Không phải là tụi tớ không thích anh diễn viên hài.
+S Ross tiếp lời Chandler, vẫn ví nụ hôn với màn tấu hài trước buổi nhạc.
+U Dùng để giải thích cho người ta khỏi hiểu lầm: It's not that + câu. It's just that + lý do thật.
+T Khi từ chối, nếu chỉ nói "I don't want to go" thì nghe khá lạnh. Hãy nói "It's not that I don't want to go. It's just that I'm tired" để người nghe hiểu lý do và không buồn.
+X Từ chối lời mời | {It's not that} I don't want to come. It's just that I have to work. | Không phải mình không muốn tới. Chỉ là mình phải đi làm.
+X Ăn uống | {It's not that} I don't like it. I'm just full. | Không phải mình không thích món này đâu. Mình no thôi.
+X Tình cảm | {It's not that} I'm angry. I just need some time. | Không phải em giận. Em chỉ cần chút thời gian thôi.
+X Mua sắm | {It's not that} it's expensive. I just don't need it. | Không phải vì nó mắc. Chỉ là mình không cần.
+G {It's not that|It is not that|It isn't that} I don't like you. It's just that I'm busy these days. | Không phải mình không thích bạn. Chỉ là dạo này mình bận.
+R Không phải là mình không thích nó. | It's not that I don't like it / It isn't that I don't like it
+P \bit('s not| is not| isn't) that (i|you|we|they|he|she|it)
+
+# no-matter | no matter how / what / where | dù ... thế nào đi nữa | B1 | 0:41
+L {No matter how} great the show was, you girls are always looking for the comedian again. | Dù buổi diễn có hay cỡ nào thì các cậu vẫn cứ đi tìm lại anh diễn viên hài.
+S Chandler than phiền rằng phụ nữ lúc nào cũng muốn được hôn thêm.
+U no matter how + tính từ + câu; no matter what / where / who + câu. Trong tập này, Ross còn nói "No matter what I do, I'm still going to be a father".
+T Sau "no matter how" phải là tính từ rồi mới tới chủ ngữ: "no matter how tired I am", đừng nói "no matter how I am tired". Khi chỉ muốn nói "dù gì đi nữa", hãy nói gọn "no matter what".
+X Gia đình | I love you {no matter what}. | Dù thế nào đi nữa thì mẹ vẫn thương con.
+X Học hành | I study for ten minutes every day, {no matter how} tired I am. | Dù mệt cỡ nào, ngày nào mình cũng học mười phút.
+X Bạn bè | Call me if you need me, {no matter what} time it is. | Cần thì cứ gọi mình, bất kể mấy giờ.
+X Du lịch | {No matter where} you go, take water with you. | Dù đi đâu cũng nhớ mang theo nước.
+G {No matter how} busy she is, she always calls her mom. | Dù bận cỡ nào, cô ấy cũng luôn gọi cho mẹ.
+R Dù thế nào đi nữa, mình vẫn ở đây. | No matter what, I'm here / No matter what, I'm still here / I'm here no matter what / No matter what, I'll be here / I'll be here no matter what
+P \bno matter (how|what|where|who|when)\b
+
+# stay-awake | stay awake | thức, cố không ngủ gật | A2 | 0:49
+L Basically, just trying to {stay awake}. | Nói chung là chỉ cố cho khỏi ngủ gật thôi.
+S Chandler kể cảnh đàn ông lái xe về sau buổi diễn, mệt lả mà vẫn phải lái.
+U stay + tính từ là "giữ nguyên trạng thái": stay awake, stay calm, stay healthy, stay warm.
+T "Awake" là tính từ, nghĩa là "đang thức", nên phải nói "I'm awake" hoặc "stay awake", đừng nói "I awake". Khi nói về lúc mở mắt dậy buổi sáng, hãy dùng "wake up": "I wake up at six".
+X Học hành | I drink tea to {stay awake} in class. | Mình uống trà để không ngủ gật trong lớp.
+X Đi lại | Open the window. It helps you {stay awake}. | Mở cửa sổ ra đi. Nó giúp bạn tỉnh táo.
+X Giải trí | The movie was so boring. I couldn't {stay awake}. | Phim chán quá. Mình không thức nổi luôn.
+X Gia đình | The kids tried to {stay awake} until midnight. | Tụi nhỏ cố thức tới nửa đêm.
+G I need coffee to {stay awake} this afternoon. | Chiều nay mình cần cà phê để khỏi ngủ gật.
+R Mình không thức nổi. | I can't stay awake / I couldn't stay awake / I just can't stay awake
+P \bstay(s|ed|ing)? awake\b
+
+# word-of-advice | (a) word of advice | có một lời khuyên này | B1 | 0:54
+L Yeah, well, {word of advice}: bring back the comedian. | Ừ, vậy cho cậu một lời khuyên: mang anh diễn viên hài trở lại đi.
+S Rachel đáp trả Chandler, khuyên các anh nên hôn bạn gái nhiều hơn.
+U Nói trước một lời khuyên ngắn. Nói đầy đủ là "A word of advice".
+T "Advice" không đếm được, nên đừng nói "an advice" hay "advices". Hãy nói "a word of advice", "a piece of advice" hoặc "some advice". Câu này hơi giống người có kinh nghiệm dạy người mới, nên với cấp trên hãy nói "Can I make a suggestion?".
+X Du lịch | {A word of advice}: don't change money at the airport. | Khuyên bạn một câu: đừng đổi tiền ở sân bay.
+X Công việc | {A word of advice}: the boss hates being late. | Khuyên bạn nè: sếp ghét đi trễ lắm.
+X Ăn uống | {Word of advice}: don't touch the red sauce. It's super hot. | Khuyên thật: đừng đụng vào sốt đỏ. Cay cực kỳ.
+X Mua sắm | {A word of advice}: always check the price first. | Khuyên bạn: luôn xem giá trước nha.
+G {A word of advice|Word of advice}: take an umbrella. It rains a lot here. | Khuyên bạn một câu: mang dù theo. Ở đây mưa nhiều lắm.
+R Khuyên bạn một câu: đừng đi trễ. | A word of advice: don't be late / Word of advice: don't be late / A piece of advice: don't be late
+P \bword of advice\b
+
+# otherwise | otherwise | nếu không thì, kẻo | B1 | 0:57
+L {Otherwise}, next time you're going to find yourself sitting at home, listening to that album alone. | Nếu không, lần sau cậu sẽ thấy mình ngồi nhà, nghe cái album đó một mình.
+S Rachel nói luôn hậu quả nếu Chandler không nghe lời khuyên của cô.
+U Đứng đầu câu thứ hai: lời khuyên. Otherwise, + chuyện xấu sẽ xảy ra.
+T "Otherwise" nghĩa là "nếu không làm vậy thì". Bạn cần nói lời khuyên trước, rồi mới nói "otherwise". Khi nói chuyện thân mật, bạn cũng có thể dùng "or": "Hurry up or we'll be late".
+X Đi lại | Let's leave now. {Otherwise}, we'll miss the bus. | Mình đi ngay thôi. Kẻo lỡ xe buýt.
+X Học hành | Write it down. {Otherwise}, you'll forget. | Ghi lại đi. Không là quên đó.
+X Sức khỏe | Eat something now. {Otherwise}, you'll be hungry later. | Ăn chút gì đi. Không lát nữa lại đói.
+X Công việc | Please tell me today. {Otherwise}, I can't help you. | Báo mình trong hôm nay nha. Không thì mình không giúp được.
+G Take a jacket. {Otherwise}, you'll be cold. | Mang áo khoác theo đi. Không là lạnh đó.
+R Nhanh lên, không thì tụi mình sẽ trễ. | Hurry up, otherwise we'll be late / Hurry up. Otherwise, we're going to be late / Hurry up or we'll be late / Hurry, otherwise we'll be late
+P \botherwise\b
+
+C Let's buy the tickets today. ___, they'll be sold out. | Otherwise* ; Pretty much ; No matter what | Nói chuyện xấu sẽ xảy ra nếu không mua hôm nay.
+C "Is your homework done?" "___. I just have one more question." | Pretty much* ; Otherwise ; It's not that | Còn đúng một câu nữa, tức là gần xong.
+C ___ I don't like parties. I'm just tired tonight. | It's not that* ; Word of advice ; No matter how | Bạn giải thích để người ta khỏi hiểu lầm.
+C ___ hard I try, I can't remember his name. | No matter how* ; As important as ; Everything you need to know | Cố cỡ nào cũng không nhớ được.
+D Bạn thân rủ đi xem phim nhưng bạn đang mệt. Từ chối sao cho bạn không buồn? | It's not that I don't want to go. It's just that I'm really tired. How about this weekend?
+D Một người bạn nước ngoài sắp tới Việt Nam lần đầu. Khuyên họ một điều. | A word of advice: be careful when you cross the street. Otherwise, you might get hurt.
+D Đồng nghiệp mới hỏi về công việc. Bạn đưa họ một tập tài liệu. | Everything you need to know is in here. If you have any questions, just ask me.
+W Viết 3 đến 4 câu khuyên một người bạn muốn học tiếng Anh. | A word of advice: practice every day, no matter how busy you are. Listening is as important as reading. Watch short videos in English. Otherwise, you'll forget the new words.
+
+== Ross gặp lại vợ cũ | 2:03 | 3:47
+
+# have-issues | have issues | có vấn đề, có chuyện không ổn (về tâm lý) | B1 | 2:09
+L Well, {she has issues}. | À, cô ấy có chút vấn đề.
+S Ở bảo tàng, cô đồng nghiệp Marsha thấy tượng người tiền sử trông hơi giận dữ, Ross giải thích.
+U have issues nói chung là "có vấn đề". Muốn nói rõ hơn: have issues with + người/vật.
+T Câu "She has issues" nói về một người thì nghe hơi chê, kiểu "Cô ấy có vấn đề về tâm lý", nên đừng nói thẳng với người đó. Khi nói về máy móc hoặc công việc thì bình thường: "I'm having issues with my phone".
+X Công nghệ | I'm {having issues} with my phone. | Điện thoại mình đang bị trục trặc.
+X Bạn bè | Don't worry about him. {He has issues}. | Kệ anh ta đi. Anh ta có vấn đề đó.
+X Công việc | We {had issues} with the printer all morning. | Cả sáng nay tụi mình bị trục trặc với cái máy in.
+X Gia đình | Every family {has issues}. | Nhà nào mà chẳng có chuyện.
+G Can you help me? I'm {having issues} with my computer. | Giúp mình với. Máy tính mình đang bị trục trặc.
+R Mình đang gặp trục trặc với điện thoại. | I'm having issues with my phone / I have issues with my phone / I'm having some issues with my phone / My phone is having issues / I'm having problems with my phone
+P \b(have|has|had|having) (some )?issues\b
+
+# kind-of | kind of | hơi, khá là | A2 | 2:27
+L Gee, that glacier's getting {kind of} close. | Trời, sông băng kia hơi tới gần rồi kìa.
+S Ross diễn thử nỗi lo của người tiền sử cho Marsha nghe.
+U Đứng trước tính từ hoặc động từ. Nói nhanh thành "kinda".
+T "Kind of" có hai nghĩa. Trước tính từ, nó nghĩa là "hơi": "I'm kind of tired". Còn trong câu "What kind of music do you like?" thì nó nghĩa là "loại". Khi viết email trang trọng, hãy dùng "a little" thay cho "kind of".
+X Sức khỏe | I'm {kind of} tired today. | Hôm nay mình hơi mệt.
+X Học hành | This exercise is {kind of} hard. | Bài này hơi khó.
+X Tình cảm | I {kind of} like him. | Mình hơi thích anh ấy.
+X Ăn uống | The soup is {kind of} salty, but it's good. | Canh hơi mặn, nhưng ngon.
+G It's {kind of|kinda} cold in here. Can you close the window? | Trong này hơi lạnh. Bạn đóng cửa sổ giúp mình nha?
+R Mình hơi đói. | I'm kind of hungry / I'm kinda hungry / I'm a little hungry
+P (?<!some )(?<!any )(?<!date )(?<!warm )(?<!chocolaty )\bkind of \w
+
+# speaking-of | speaking of... | nhắc tới ... mới nhớ, nói tới ... thì | B1 | 2:31
+L {Speaking of} issues, isn't that your ex-wife? | Nhắc tới vấn đề mới nhớ, kia chẳng phải là vợ cũ của anh sao?
+S Marsha nhìn thấy Carol đứng ngoài tủ kính trưng bày.
+U Speaking of + điều vừa được nhắc tới, rồi chuyển sang chuyện liên quan.
+T Chỉ dùng "Speaking of..." khi điều đó vừa được nhắc tới trong câu chuyện. Nếu muốn đổi sang chuyện hoàn toàn khác, hãy nói "By the way".
+X Ăn uống | {Speaking of} food, are you hungry? | Nhắc tới đồ ăn, bạn đói chưa?
+X Bạn bè | {Speaking of} Anna, how is she? | Nhắc tới Anna mới nhớ, cô ấy sao rồi?
+X Du lịch | {Speaking of} trips, I'm going to Da Lat next week. | Nói tới du lịch, tuần sau mình đi Đà Lạt đó.
+X Công việc | {Speaking of} meetings, what time is ours? | Nhắc tới họp mới nhớ, mấy giờ tụi mình họp?
+G {Speaking of} movies, did you see the new one on Netflix? | Nhắc tới phim, bạn xem phim mới trên Netflix chưa?
+R Nhắc tới đồ ăn, mình đói rồi. | Speaking of food, I'm hungry / Speaking of food, I'm getting hungry
+P \bspeaking of\b
+
+# catch-up | catch up with... | gặp lại sau, đuổi kịp; hàn huyên | B1 | 2:37
+L How about I'll {catch up with} you in the Ice Age? | Hay là lát nữa tôi gặp cô ở khu Kỷ Băng hà nha?
+S Ross muốn Marsha đi chỗ khác để anh nói chuyện riêng với Carol.
+U I'll catch up with you later: lát mình gặp/nói chuyện sau. We need to catch up: lâu rồi, phải hàn huyên thôi.
+T "Catch up" có hai nghĩa hay gặp. Câu "I'll catch up with you" nghĩa là "mình đuổi theo sau, gặp bạn sau". Còn "Let's catch up over coffee" nghĩa là "đi cà phê kể chuyện cho nhau nghe". Khi hẹn bạn lâu ngày không gặp, hãy dùng câu thứ hai.
+X Đi lại | You go first. I'll {catch up with} you. | Bạn đi trước đi. Mình theo sau.
+X Bạn bè | It's great to {catch up with} old friends. | Được hàn huyên với bạn cũ thật vui.
+X Công việc | Can I {catch up with} you after the meeting? | Họp xong mình nói chuyện với bạn chút được không?
+X Học hành | I was sick, so I have to {catch up with} the class. | Mình bị bệnh nên giờ phải học bù cho kịp lớp.
+G Go ahead. I'll {catch up with} you later. | Cứ đi trước đi. Lát mình gặp bạn sau.
+R Lát nữa mình gặp bạn sau nha. | I'll catch up with you later / I'll catch you later / Catch up with you later
+P \b(catch(es|ing)?|caught) up with\b
+
+# you-look-great | You look great. | Trông bạn tuyệt lắm. | A1 | 3:05
+L {You look great}. I hate that. | Trông em tuyệt lắm. Anh ghét vậy đó.
+S Ross ngượng ngùng khen vợ cũ, trong lòng vẫn còn buồn.
+U You look + tính từ: You look tired, You look happy. Đáp lại: "Thanks! You look good too."
+T "You look great" nói về hôm nay, đừng thêm "like" vì "like" chỉ đi trước danh từ: "You look like a movie star". Câu "You look tired" dễ làm người ta buồn, nên khi lo cho ai đó, hãy hỏi "Are you okay?".
+X Bạn bè | {You look great}! Did you cut your hair? | Nhìn bạn tuyệt quá! Bạn mới cắt tóc hả?
+X Đám cưới | {You look beautiful} in that dress. | Em mặc chiếc váy đó đẹp lắm.
+X Gặp lại | {You look great}. You haven't changed at all. | Trông bạn tuyệt lắm. Bạn chẳng thay đổi gì.
+X Gia đình | {You look happy} today. What happened? | Hôm nay trông con vui ghê. Có chuyện gì vậy?
+G Wow, {you look great|you look so great|you look really great}! Is that a new shirt? | Ồ, trông bạn tuyệt quá! Áo mới hả?
+R Hôm nay trông bạn tuyệt lắm. | You look great today / You look so great today / You look really great today / You look amazing today
+P \byou (really )?look (so |really |very )?(great|good|happy|beautiful|tired|nice)\b
+
+# whats-new | What's new? | Có gì mới không? Dạo này sao rồi? | A1 | 3:23
+L So, {what's new}? | Vậy, dạo này có gì mới không em?
+S Ross cố tìm chuyện để nói với Carol cho đỡ ngượng.
+U Hỏi thăm người quen. Trả lời: "Not much" (Không có gì nhiều) hoặc kể một tin mới.
+T "What's new?" hỏi về tin tức mới trong đời sống, nên đừng trả lời "I'm fine". Hãy trả lời "Not much. You?" hoặc "I got a new job!". Với người lạ hoặc khách hàng, hãy hỏi "How are you?".
+X Bạn bè | Hey, long time no see! {What's new}? | Ê, lâu quá không gặp! Có gì mới không?
+X Công việc | Good morning! {What's new} today? | Chào buổi sáng! Hôm nay có gì mới không?
+X Gọi điện | Hi, Mom. {What's new} at home? | Con chào mẹ. Ở nhà có gì mới không?
+X Hỏi thăm | {What's new} with you? How's the baby? | Bạn dạo này sao rồi? Em bé thế nào?
+G Hi, Ben! {What's new|What is new}? Are you still at the same company? | Chào Ben! Có gì mới không? Bạn vẫn làm công ty cũ hả?
+R Dạo này bạn có gì mới không? | What's new with you / What's new / So what's new with you
+P \bwhat's new\b
+
+# never-know | You never know. | Biết đâu được. Ai mà biết. | A2 | 3:29
+L Well, {you never know}. | Thì biết đâu được.
+S Ross lỡ hỏi một câu vô duyên, đành nói chữa ngượng.
+U Dùng khi chuyện gì cũng có thể xảy ra, thường để khích lệ: Try it. You never know!
+T "You never know" nghĩa là "ai mà biết trước được", không phải trách người nghe không biết gì. Khi bạn thật sự không biết câu trả lời, hãy nói "I don't know" hoặc "I have no idea".
+X Công việc | Send your CV. {You never know}! | Cứ gửi CV đi. Biết đâu được!
+X Thời tiết | Take an umbrella. {You never know}. | Mang dù theo đi. Biết đâu được.
+X Tình cảm | Talk to her. {You never know}, maybe she likes you too. | Bắt chuyện với cô ấy đi. Biết đâu cô ấy cũng thích bạn.
+X Mua sắm | Keep the receipt. {You never know}. | Giữ hóa đơn lại đi. Biết đâu cần.
+G Buy one ticket. {You never know}, you might win! | Mua một vé đi. Biết đâu trúng!
+R Cứ thử đi. Biết đâu được. | Try it. You never know / Just try it. You never know / Just try. You never know / Give it a try. You never know
+P \byou never know\b
+
+# pregnant | be pregnant | có thai, mang bầu | A2 | 3:39
+L {I'm pregnant}. | Em có thai rồi.
+S Carol báo tin làm Ross đứng hình ngay tại bảo tàng.
+U be pregnant; get pregnant (có thai); three months pregnant (có thai ba tháng); pregnant with + em bé.
+T "Pregnant" là tính từ, nên phải nói "She is pregnant", đừng nói "She has pregnant". Đừng hỏi người lạ "Are you pregnant?" vì rất dễ mất lòng. Nếu ai đó báo tin vui, hãy nói "Congratulations! When is the baby due?".
+X Báo tin vui | Guess what? {I'm pregnant}! | Đoán xem? Mình có bầu rồi!
+X Xe buýt | Please sit here. {You're pregnant}. | Chị ngồi đây đi. Chị đang mang bầu mà.
+X Gia đình | My sister {is five months pregnant}. | Chị mình có bầu năm tháng rồi.
+X Công việc | She stopped drinking coffee because {she's pregnant}. | Cô ấy ngưng uống cà phê vì đang mang bầu.
+G My wife {is pregnant}. We're so happy! | Vợ mình có thai rồi. Tụi mình vui lắm!
+R Chị mình đang có thai. | My sister is pregnant / My older sister is pregnant
+P \bpregnant\b
+
+C "Should I ask for a discount?" "Sure, ___." | you never know* ; what's new ; she has issues | Cứ hỏi thử, biết đâu được giảm.
+C ___ birthdays, when is yours? | Speaking of* ; Kind of ; You look great | Vừa nhắc tới sinh nhật nên hỏi tiếp luôn.
+C I need to buy some water. You go in, and I'll ___ you. | catch up with* ; look great ; have issues with | Bạn vô trước, mình theo sau.
+C I'm ___ busy right now. Can I call you back? | kind of* ; speaking of ; you never know | Hơi bận nên xin gọi lại sau.
+D Bạn gặp lại bạn cũ sau hai năm. Chào hỏi và khen một câu. | Hi! Long time no see. You look great! What's new?
+D Đồng nghiệp nhắc tới món phở. Bạn đang đói và muốn rủ đi ăn. | Speaking of pho, I'm kind of hungry. Do you want to get lunch?
+D Bạn thân ngại nộp đơn vào một công ty lớn. Bạn khích lệ thế nào? | Just apply! You never know. Maybe they need someone like you.
+W Viết tin nhắn cho một người bạn lâu ngày không gặp. | Hi Linh! What's new? I saw your photos and you look great. I'm kind of busy this week, but I'm free on Sunday. Let's get coffee. I want to catch up with you!
+
+== Monica dọn nhà đón bố mẹ | 3:48 | 5:03
+
+# in-a-hurry | in a hurry | đang vội, vội vàng | A2 | 3:49
+L It looks like she didn't leave {in such a hurry} after all. | Có vẻ rốt cuộc cô ấy cũng không ra đi vội vàng đến vậy.
+S Đây là lời thoại trên tivi, trong bộ phim mà cả nhóm đang xem ở nhà Monica.
+U be in a hurry (đang vội); do something in a hurry (làm gì vội vàng); in such a hurry (vội đến thế).
+T "Hurry" trong "I'm in a hurry" là danh từ, nên phải có "in a". Đừng nói "I'm hurry". Khi muốn giục người khác, hãy nói "Hurry up!", nhưng câu này hơi gắt, nên với người lớn hãy nói "We need to go soon".
+X Đi lại | Sorry, I can't talk. I'm {in a hurry}. | Xin lỗi, mình không nói chuyện được. Mình đang vội.
+X Ăn uống | Take your time. We're not {in a hurry}. | Cứ từ từ. Tụi mình không vội.
+X Buổi sáng | I left {in a hurry} and forgot my keys. | Mình ra khỏi nhà vội quá nên quên chìa khóa.
+X Bạn bè | Why are you {in such a hurry}? | Sao bạn vội dữ vậy?
+G Can we talk later? I'm {in a hurry}. | Lát nói chuyện sau được không? Mình đang vội.
+R Mình đang vội. | I'm in a hurry / I'm in a rush
+P \bin (a|such a|a big) hurry\b
+
+# already-seen | I've already seen... | mình đã xem ... rồi | A2 | 4:01
+L Oh, then {I've already seen} this one. | Ồ, vậy thì tớ xem tập này rồi.
+S Chandler đoán đây là tập phim có chuyện hiểu lầm. Phoebe nói vậy thì cô xem rồi.
+U I've already + động từ dạng 3 (seen, eaten, done, told). Dùng khi việc đã xong trước lúc nói.
+T Sau "I've already" là động từ dạng 3, nên nói "I've already seen it", đừng nói "I've already saw it". Người Mỹ cũng hay nói "I already saw it", và câu đó hoàn toàn đúng.
+X Giải trí | {I've already seen} that movie twice. | Phim đó mình xem hai lần rồi.
+X Ăn uống | No, thanks. {I've already eaten}. | Thôi, cảm ơn. Mình ăn rồi.
+X Công việc | {I've already sent} the email. | Mình gửi email rồi.
+X Gia đình | {I've already told} you three times! | Mẹ nói con ba lần rồi đó!
+G Let's watch something else. {I've already seen|I have already seen|I already saw} this one. | Xem cái khác đi. Cái này mình xem rồi.
+R Mình xem phim này rồi. | I've already seen this movie / I already saw this movie / I've seen this movie already / I've already watched this movie / I've already seen this film / I've seen this movie
+P \bi've already (seen|eaten|sent|told|done|had)\b
+
+# through-with | Are you through with that? | Bạn dùng xong cái đó chưa? | B1 | 4:04
+L {Are you through with that?} | Cậu dùng xong cái đó chưa?
+S Joey còn đang ăn dở mà Monica đã muốn dọn đĩa đi.
+U be through with + đồ vật: dùng xong. Câu giống vậy và dễ hơn: Are you done with that?
+T "Through with" đi với đồ vật nghĩa là "dùng xong". Nhưng "I'm through with him" lại nghĩa là "tôi chấm dứt với anh ta rồi", nghe rất nặng. Khi chỉ muốn hỏi ai đó dùng xong chưa, nói "Are you done with that?" là an toàn nhất.
+X Nhà hàng | {Are you through with that} plate? | Anh dùng xong cái đĩa này chưa ạ?
+X Văn phòng | {Are you through with the} printer? | Bạn dùng máy in xong chưa?
+X Gia đình | {Are you through with the} bathroom? I need to shower. | Em dùng phòng tắm xong chưa? Anh cần tắm.
+X Học hành | {Are you through with that} book? Can I borrow it? | Bạn đọc xong cuốn đó chưa? Mình mượn được không?
+G {Are you through with that|Are you done with that|Are you finished with that}? I can take it to the kitchen. | Bạn dùng xong cái đó chưa? Để mình đem vô bếp.
+R Bạn dùng xong cái đó chưa? | Are you through with that / Are you done with that / Are you finished with that / Are you through with it / Are you done with it
+P \b(are you|i'm) through with\b
+
+# slow-down | slow (someone) down | làm chậm lại; chậm lại | B1 | 4:07
+L Yeah, sorry. The swallowing {slowed me down}. | Ừ, xin lỗi nha. Tại phải nuốt nên tớ mới chậm.
+S Joey mỉa mai vì Monica không cho anh kịp nuốt miếng ăn.
+U Slow down! (Chậm lại!) hoặc slow + người + down (làm ai chậm lại).
+T Khi người ta nói tiếng Anh quá nhanh, câu "Slow down!" nghe như ra lệnh. Hãy nói lịch sự: "Could you slow down a little, please?" hoặc "Could you speak more slowly?".
+X Đi lại | {Slow down}! There's a school here. | Chậm lại! Ở đây có trường học.
+X Học tiếng Anh | Could you {slow down} a little, please? | Bạn nói chậm lại một chút được không?
+X Công việc | This old computer {slows me down}. | Cái máy tính cũ này làm mình bị chậm.
+X Sức khỏe | You work too much. You need to {slow down}. | Bạn làm việc nhiều quá. Phải chậm lại thôi.
+G Please {slow down}. I don't understand. | Làm ơn nói chậm lại. Mình không hiểu.
+R Bạn nói chậm lại một chút được không? | Could you slow down a little / Can you slow down a little / Can you slow down a bit / Could you slow down a bit / Could you slow down a little, please / Can you slow down, please / Could you speak a little slower
+P \bslow(s|ed|ing)?( (me|you|us|him|her|them|it))? down\b
+
+# whose | Whose ... is this? | Cái ... này của ai? | A1 | 4:10
+L {Whose little ball of paper is this?} | Cục giấy nhỏ này của ai đây?
+S Monica dọn nhà kỹ đến mức nhặt từng cục giấy lên hỏi.
+U Whose + danh từ + is this? Trả lời: It's mine. / It's Chandler's.
+T "Whose" (của ai) và "who's" (ai là) đọc giống hệt nhau nhưng nghĩa khác nhau. Hỏi đồ của ai thì viết "Whose bag is this?". Hỏi người thì viết "Who's this?". Trả lời thì nói "It's mine", đừng nói "It's my".
+X Ở nhà | {Whose shoes are these?} | Giày này của ai vậy?
+X Lớp học | {Whose phone is this?} It's ringing. | Điện thoại của ai đây? Nó đang reo kìa.
+X Quán ăn | {Whose coffee is this?} | Ly cà phê này của ai?
+X Văn phòng | {Whose turn is it} to buy lunch? | Tới lượt ai mua đồ ăn trưa?
+G {Whose bag is this|Whose bag's this}? Someone forgot it. | Túi của ai đây? Có người bỏ quên.
+R Điện thoại này của ai? | Whose phone is this / Whose is this phone / Whose phone is that / Whose cell phone is this
+P \bwhose\b(?=.*\b(is|are)\b)
+
+# scaring-me | You're scaring me. | Bạn làm mình sợ đó. | A2 | 4:38
+L Monica? {You're scaring me}. | Monica? Cậu làm tớ sợ đó.
+S Phoebe thấy Monica cứ chạy quanh dọn dẹp như bị ma đuổi.
+U scare + người = làm ai sợ. Chuyện đã qua: You scared me! (Làm mình hết hồn!)
+T Khi bị giật mình vì ai đó xuất hiện bất ngờ, hãy nói "You scared me!". Còn khi chính bạn đang sợ, hãy nói "I'm scared", đừng nói "I'm scaring" vì câu đó nghĩa là bạn đang dọa người khác.
+X Đi lại | Please slow down. {You're scaring me}. | Chạy chậm lại đi. Bạn làm mình sợ đó.
+X Gia đình | Stop shouting. {You're scaring} the baby. | Đừng la nữa. Anh làm em bé sợ kìa.
+X Bạn bè | Say something. {You're scaring me}. | Nói gì đi chứ. Bạn làm mình lo quá.
+X Giật mình | Oh! {You scared me}! I didn't see you there. | Ối! Làm mình hết hồn! Mình không thấy bạn ở đó.
+G Why are you so quiet? {You're scaring me|You are scaring me}. | Sao bạn im re vậy? Bạn làm mình sợ đó.
+R Bạn làm mình sợ đó. | You're scaring me / You scare me / You scared me
+P \b(you're scaring|you scared)\b
+
+# in-a-good-way | in a good way | theo kiểu tích cực, theo nghĩa tốt | B1 | 4:48
+L And not {in a good way}. | Mà không phải theo kiểu hay ho đâu.
+S Phoebe nói Monica đang rối tung và xoay mòng mòng.
+U You're different, in a good way. Ngược lại: in a bad way, not in a good way.
+T Khi khen bằng một từ dễ hiểu lầm như "different", "crazy" hay "strange", bạn nên thêm "in a good way" để người nghe biết là bạn đang khen: "You're crazy, in a good way!".
+X Bạn bè | You're crazy, {in a good way}! | Bạn khùng ghê, mà khùng dễ thương!
+X Khen ngợi | You look different, {in a good way}. | Trông bạn khác lắm, khác theo kiểu đẹp hơn.
+X Phim ảnh | This movie made me cry, {in a good way}. | Phim này làm mình khóc, mà khóc vì hay.
+X Công việc | The new boss surprised us, and not {in a good way}. | Sếp mới làm tụi mình bất ngờ, mà không phải bất ngờ vui.
+G Your house is so different now, {in a good way}! | Nhà bạn giờ khác ghê, khác theo kiểu đẹp hơn đó!
+R Bạn khác quá, theo nghĩa tốt đó. | You're so different, in a good way / You're different, in a good way / You're very different, in a good way / You've changed, in a good way / You look different, in a good way
+P \bin a (good|bad) way\b
+
+# calm-down | calm down | bình tĩnh lại | A2 | 4:49
+L Yeah, {calm down}. | Ừ, bình tĩnh đi.
+S Joey cũng khuyên Monica bớt lo.
+U Calm down: bình tĩnh nào. calm + người + down: làm ai bình tĩnh lại.
+T Nói "Calm down!" với người đang giận thường làm họ giận thêm. Khi muốn an ủi, hãy nói "Take a deep breath" hoặc "It's going to be okay". Câu "Calm down" chỉ nên dùng với bạn thân hoặc trẻ con.
+X Bạn bè | {Calm down} and tell me what happened. | Bình tĩnh rồi kể mình nghe có chuyện gì.
+X Gia đình | {Calm down}, sweetie. It's just a small spider. | Bình tĩnh nào con. Chỉ là con nhện nhỏ thôi.
+X Bản thân | I need five minutes to {calm down}. | Mình cần năm phút để bình tĩnh lại.
+X Âm nhạc | Music helps me {calm down}. | Nhạc giúp mình bình tĩnh lại.
+G {Calm down}. We still have a lot of time. | Bình tĩnh đi. Tụi mình còn nhiều thời gian mà.
+R Bình tĩnh đi. Không sao đâu. | Calm down. It's okay / Calm down. It's fine / Calm down. It's going to be okay / Calm down. It'll be okay / Calm down. It'll be fine
+P \bcalm(s|ed|ing)?( (me|you|him|her|them))? down\b
+
+# every-time | every time + câu | mỗi lần, mỗi khi | A2 | 4:52
+L You don't see Ross getting all chaotic and twirly {every time} they come. | Cậu có thấy Ross rối tung rối mù lên mỗi lần họ tới đâu.
+S Joey so sánh Monica với anh trai cô khi bố mẹ tới chơi.
+U every time + chủ ngữ + động từ. Không cần thêm "when".
+T Đừng nói "every time when". Chỉ cần nói "every time I see her". Viết tách thành hai chữ "every time", không viết liền như "everyday" hay "sometimes".
+X Tình cảm | I smile {every time} I see you. | Mỗi lần gặp em là anh cười.
+X Âm nhạc | I cry {every time} I hear this song. | Lần nào nghe bài này mình cũng khóc.
+X Đi lại | {Every time} I forget my umbrella, it rains. | Cứ lần nào mình quên dù là trời mưa.
+X Bạn bè | He's late {every time} we meet. | Lần nào hẹn anh ta cũng trễ.
+G {Every time|Everytime} I go there, I eat too much. | Mỗi lần tới đó là mình ăn quá trời.
+R Mỗi lần nghe bài này mình lại nhớ bạn. | Every time I hear this song, I miss you / I miss you every time I hear this song / Every time I hear this song, I think of you / I think of you every time I hear this song / Every time I listen to this song, I miss you
+P \bevery time\b
+
+# thats-because | That's because... | Đó là vì... | A2 | 4:57
+L {That's because} as far as my parents are concerned, Ross can do no wrong. | Đó là vì trong mắt bố mẹ tớ, Ross chẳng bao giờ sai.
+S Monica giải thích vì sao Ross thoải mái còn cô thì căng thẳng.
+U That's because + lý do. Dùng để giải thích điều vừa được nói.
+T "That's because" nêu lý do, còn "That's why" nêu kết quả. Ví dụ: "I'm tired. That's because I slept late." Nhưng: "I slept late. That's why I'm tired." Trước khi nói, hãy hỏi mình: câu tiếp theo là lý do hay kết quả?
+X Thời tiết | It's so hot. {That's because} it's summer. | Nóng quá. Tại đang mùa hè mà.
+X Học hành | You don't understand? {That's because} you didn't listen. | Không hiểu hả? Đó là vì em không nghe giảng.
+X Công việc | He looks tired. {That's because} he worked all night. | Trông anh ấy mệt quá. Tại làm việc cả đêm đó.
+X Ăn uống | It tastes better. {That's because} I made it myself! | Ngon hơn đúng không? Tại mình tự làm đó!
+G Your English is good. {That's because|That is because|It's because} you practice every day. | Tiếng Anh của bạn tốt ghê. Đó là vì ngày nào bạn cũng luyện.
+R Đó là vì mình mệt. | That's because I'm tired / It's because I'm tired / That's because I was tired
+P \bthat's because\b
+
+C "The kids are crying." "___ they're hungry." | That's because* ; Every time ; In a good way | Câu sau là lý do.
+C I'm sorry, I have to go. I'm ___. | in a hurry* ; in a good way ; calm down | Phải đi ngay vì đang vội.
+C You talk so fast! Please ___. | slow down* ; are you through with that ; I've already seen | Nhờ người ta nói chậm lại.
+C ___ I open the fridge, my cat runs to me. | Every time* ; Whose ; That's because | Lần nào mở tủ lạnh mèo cũng chạy tới.
+D Bạn gái (hoặc bạn trai) rủ xem một phim bạn đã xem rồi. | I've already seen this one, but it's really good. We can watch it again!
+D Người bạn chở bạn đi xe máy quá nhanh. | Please slow down. You're scaring me! We're not in a hurry.
+D Bạn thấy một chiếc áo khoác bỏ quên trên ghế ở lớp. | Whose jacket is this? Someone left it on the chair.
+W Viết về một điều luôn làm bạn bình tĩnh lại. | Every time I'm stressed, I listen to music. It helps me calm down. My friends say I'm strange, in a good way. That's because I listen to the same song again and again.
+
+== Tìm chiếc nhẫn | 5:17 | 6:43
+
+# anybody-seen | Has anybody seen my...? | Có ai thấy ... của mình không? | A2 | 5:17
+L {Has anybody seen my} engagement ring? | Có ai thấy nhẫn đính hôn của tớ không?
+S Rachel hốt hoảng vì ngày mai phải đem nhẫn trả cho Barry.
+U Has anybody seen my + đồ vật? Hỏi một người: Have you seen my...?
+T Khi đang tìm đồ, hãy hỏi "Has anybody seen my keys?". Nếu hỏi "Did anybody see my keys?" người nghe vẫn hiểu, nhưng câu đó giống như hỏi về một lúc cụ thể đã qua. Hỏi trực tiếp một người thì dùng "Have", vì "you" không đi với "has".
+X Ở nhà | {Has anybody seen my} glasses? | Có ai thấy kính của ba không?
+X Buổi sáng | {Has anybody seen my} keys? I'm late! | Có ai thấy chìa khóa của mình không? Trễ rồi!
+X Văn phòng | {Has anybody seen my} blue pen? | Có ai thấy cây bút xanh của mình không?
+X Hỏi một người | {Have you seen my} phone? | Bạn có thấy điện thoại của mình không?
+G {Has anybody seen my|Has anyone seen my} phone? It was right here. | Có ai thấy điện thoại của mình không? Nó mới ở đây mà.
+R Có ai thấy chìa khóa của mình không? | Has anybody seen my keys / Has anyone seen my keys / Has anybody seen my key / Has anyone seen my key / Did anyone see my keys / Did anybody see my keys
+P \b(has (anybody|anyone)|have you) seen my\b
+
+# give-back | give (something) back | trả lại | A2 | 5:33
+L Oh, like I wasn't dreading tomorrow enough, having to {give it back} to him. | Trời ơi, ngày mai phải đem trả nhẫn cho anh ấy đã đủ sợ rồi.
+S Rachel vừa lo mất nhẫn, vừa sợ phải gặp lại Barry.
+U give it back (to + người); give + người + back + đồ. Câu trong tập này: Thank you for giving it back.
+T Với "it" hoặc "them", phải đặt ở giữa: "Give it back", đừng nói "Give back it". Câu "Give it back!" nói trống không nghe như đang giành đồ. Khi nhờ lịch sự, hãy nói "Can I have it back, please?".
+X Bạn bè | Can I borrow your pen? I'll {give it back} tomorrow. | Mình mượn bút được không? Mai mình trả.
+X Gia đình | {Give it back} to your sister, please. | Con trả lại cho em đi nào.
+X Tiền bạc | He never {gave me back} my money. | Anh ta chẳng bao giờ trả tiền lại cho mình.
+X Thư viện | I have to {give these books back} by Friday. | Mình phải trả mấy cuốn sách này trước thứ Sáu.
+G Thanks for the umbrella. I'll {give it back} on Monday. | Cảm ơn bạn cho mượn dù. Thứ Hai mình trả nha.
+R Ngày mai mình sẽ trả lại cho bạn. | I'll give it back to you tomorrow / I'll give it back tomorrow / Tomorrow I'll give it back to you / I'm going to give it back to you tomorrow / I will return it to you tomorrow
+P \b(give|gave|giving|given)( (it|them|him|her|me|you|barry))? back\b
+
+# in-front-of | in front of | trước mặt, phía trước | A2 | 5:41
+L I'm the girl in the veil that stomped on your heart {in front of} your entire family. | Em là cô gái đội khăn voan đã giẫm nát tim anh trước mặt cả nhà anh.
+S Rachel tập trước câu sẽ nói với Barry, vừa nói vừa thấy xấu hổ.
+U in front of + người (trước mặt ai) hoặc + nơi chốn (ở phía trước).
+T "In front of" là "phía trước", còn "across from" là "đối diện". Người đứng trước bạn trong hàng là "in front of me". Còn quán cà phê bên kia đường là "across from my house".
+X Công việc | I'm nervous when I speak {in front of} people. | Mình hồi hộp mỗi khi nói trước đám đông.
+X Hẹn gặp | Let's meet {in front of} the cinema. | Gặp nhau trước rạp phim nha.
+X Gia đình | Don't fight {in front of} the kids. | Đừng cãi nhau trước mặt con.
+X Đi lại | You can't park {in front of} the gate. | Bạn không được đậu xe trước cổng.
+G I'll wait for you {in front of} the school. | Mình sẽ đợi bạn trước cổng trường.
+R Gặp nhau trước rạp phim nha. | Let's meet in front of the cinema / Let's meet in front of the movie theater / Meet me in front of the cinema / See you in front of the cinema / Meet me in front of the movie theater
+P \bin front of\b
+
+# so-much-harder | so much + so sánh hơn | ... hơn rất nhiều | A2 | 5:48
+L Now I'm going to have to return the ring without the ring, which makes it {so much harder}. | Giờ tớ phải đi trả nhẫn mà không có nhẫn, vậy thì khó hơn biết bao nhiêu.
+S Rachel vẫn chưa tìm ra nhẫn.
+U so much / much + tính từ so sánh hơn: so much better, so much easier, so much more expensive.
+T Trước so sánh hơn phải dùng "much", không dùng "very": hãy nói "so much better", đừng nói "very better". Còn trước tính từ thường thì dùng "very" hoặc "so": "very good", "so good".
+X Sức khỏe | I feel {so much better} today. | Hôm nay mình thấy khỏe hơn nhiều rồi.
+X Học hành | English is {so much easier} with movies. | Học tiếng Anh qua phim dễ hơn nhiều.
+X Mua sắm | It's {so much cheaper} online. | Mua trên mạng rẻ hơn nhiều.
+X Đi lại | The train is {so much faster} than the bus. | Đi tàu nhanh hơn xe buýt nhiều.
+G The new house is {so much bigger|much bigger|a lot bigger} than the old one. | Nhà mới rộng hơn nhà cũ nhiều.
+R Hôm nay mình thấy khỏe hơn nhiều. | I feel so much better today / I feel much better today / Today I feel so much better / I feel a lot better today / Today I feel much better
+P \bmuch (harder|better|easier|cheaper|faster|bigger|worse)\b
+
+# have-on | have (something) on | đang đeo, đang mặc | B1 | 5:56
+L When did you {have it on} last? | Lần cuối cậu còn đeo nó là khi nào?
+S Joey giúp Rachel nhớ lại xem nhẫn mất lúc nào.
+U have + đồ + on = wear. Chỉ trạng thái đang mặc/đeo trên người.
+T "Have on" nghĩa là "đang mặc sẵn trên người", còn "put on" là hành động "mặc vào": "Put on your jacket. It's cold." Đừng nói "I'm having a hat on". Hãy nói "I have a hat on" hoặc "I'm wearing a hat".
+X Hỏi thăm | You {have a nice shirt on} today. | Hôm nay bạn mặc áo đẹp ghê.
+X Gia đình | {Do you have your shoes on}? Let's go! | Con mang giày chưa? Đi thôi!
+X Tả người | She {had a red dress on} last night. | Tối qua cô ấy mặc đầm đỏ.
+X Đi xe | You can't ride if you don't {have a helmet on}. | Không đội mũ bảo hiểm thì không được chạy xe.
+G He {has a hat on}, so I can't see his face. | Anh ấy đội mũ nên mình không thấy mặt.
+R Hôm nay cô ấy mặc áo khoác đỏ. | She has a red jacket on today / She has a red coat on today / She's wearing a red jacket today / She's wearing a red coat today / Today she has a red jacket on / Today she's wearing a red jacket
+P \b(have|has|had) (it|a \w+( \w+)?|your \w+) on\b
+
+# right-before | right before / right after | ngay trước khi / ngay sau khi | A2 | 5:59
+L Probably {right before} she lost it. | Chắc là ngay trước lúc cậu ấy làm mất.
+S Phoebe trả lời một câu quá hiển nhiên, chẳng giúp được gì.
+U right before / right after + câu hoặc danh từ. "Right" làm nghĩa mạnh hơn: ngay lúc đó.
+T "Right" ở đây nghĩa là "ngay", không phải "đúng" hay "bên phải". Câu "right before dinner" nghĩa là "ngay trước bữa tối", chỉ vài phút trước. Nếu là lâu trước đó, hãy nói "long before dinner".
+X Sức khỏe | Don't eat {right before} bed. | Đừng ăn ngay trước khi đi ngủ.
+X Công việc | She called me {right before} the meeting. | Cô ấy gọi mình ngay trước cuộc họp.
+X Học hành | I check my notes {right before} class. | Mình xem lại vở ngay trước giờ học.
+X Gia đình | He came home {right after} you left. | Bạn vừa đi thì anh ấy về tới.
+G I always brush my teeth {right before|just before} I go to bed. | Mình luôn đánh răng ngay trước khi đi ngủ.
+R Cô ấy gọi mình ngay trước bữa tối. | She called me right before dinner / She called me just before dinner / She called right before dinner
+P \bright (before|after)\b
+
+# these-days | these days | dạo này, thời buổi này | A2 | 6:03
+L You don't get a lot of "doy" {these days}. | Thời buổi này ít ai còn nói "doy" lắm.
+S Phoebe dùng từ "doy" (hiển nhiên rồi), một từ cũ, nên Chandler trêu cô.
+U Đứng đầu hoặc cuối câu, đi với thì hiện tại.
+T "These days" nói về dạo gần đây và bây giờ, nên đi với thì hiện tại: "I'm busy these days". Còn "in those days" nghĩa là "hồi đó", nói về chuyện ngày xưa.
+X Hỏi thăm | How are you {these days}? | Dạo này bạn sao rồi?
+X Công việc | I'm really busy {these days}. | Dạo này mình bận lắm.
+X Tiền bạc | Everything is expensive {these days}. | Thời buổi này cái gì cũng đắt.
+X Đời sống | {These days}, everyone has a phone. | Thời nay ai cũng có điện thoại.
+G I don't sleep much {these days}. | Dạo này mình ngủ ít lắm.
+R Dạo này mình bận lắm. | I'm very busy these days / I'm really busy these days / I'm so busy these days / These days I'm very busy / These days I'm really busy
+P \bthese days\b
+
+# dont-be-mad | Don't be mad. | Đừng giận nha. | A1 | 6:19
+L Oh, {don't be mad}. | Ôi, đừng giận nha.
+S Rachel nhận ra nhẫn rớt vào đĩa lasagna mà Monica vừa làm cho bố mẹ.
+U Nói trước khi báo tin xấu. Don't be mad at me: đừng giận mình. Đổi được: Don't be sad, Don't be late, Don't be shy.
+T Ở Mỹ, "mad" thường nghĩa là "giận". Ở Anh, "mad" thường nghĩa là "điên". Nếu nói chuyện với người Anh, hãy dùng "Don't be angry" cho chắc. Đừng quên chữ "be": "Don't mad" là sai.
+X Bạn bè | {Don't be mad}, but I lost your book. | Đừng giận nha, mình làm mất sách của bạn rồi.
+X Tình cảm | {Don't be mad} at me. I'm really sorry. | Đừng giận anh mà. Anh xin lỗi.
+X Gia đình | {Don't be mad} at your brother. He's just a kid. | Con đừng giận em. Nó còn nhỏ mà.
+X An ủi | {Don't be sad}. We can try again tomorrow. | Đừng buồn. Mai mình thử lại nha.
+G {Don't be mad|Do not be mad|Don't be angry}, but I ate your cake. | Đừng giận nha, mình ăn mất cái bánh của bạn rồi.
+R Đừng giận mình nha. | Don't be mad at me / Please don't be mad at me / Don't be angry with me / Don't be mad / Don't be mad at me, okay / Don't be angry at me
+P \bdon't be (mad|sad|angry)\b
+
+# thats-not-how | That's not how you... | Đó không phải cách để... | B1 | 6:32
+L Monica, you know, {that's not how you} look for an engagement ring in a lasagna. | Monica này, tìm nhẫn đính hôn trong đĩa lasagna đâu phải làm kiểu đó.
+S Chandler đùa khi Monica đứng nhìn đĩa lasagna mà không nỡ phá.
+U That's not how you + động từ. Câu khẳng định: That's how you do it! (Làm vậy đó!)
+T Câu "That's not how you do it" chê thẳng, nghe hơi lên mặt. Khi muốn chỉ cho ai cách khác một cách nhẹ nhàng, hãy nói "Let me show you another way" hoặc "Try it like this".
+X Nấu ăn | {That's not how you} cook rice! | Nấu cơm đâu phải vậy!
+X Công nghệ | {That's not how you} turn it on. Press here. | Bật nó không phải vậy đâu. Bấm vào đây nè.
+X Gia đình | {That's not how you} talk to your mother. | Không được nói chuyện với mẹ kiểu đó.
+X Học hành | {That's not how you} spell my name. | Tên mình không viết như vậy đâu.
+G {That's not how you|That isn't how you|This is not how you|This isn't how you} use chopsticks. Look at my hand. | Cầm đũa đâu phải vậy. Nhìn tay mình nè.
+R Không phải làm như vậy đâu. | That's not how you do it / That isn't how you do it / That's not how to do it / This is not how you do it
+P \bthat's not how (you|we|it)\b
+
+C ___, but I broke your cup. | Don't be mad* ; That's not how you ; These days | Báo tin xấu thì xin trước một câu.
+C I always check my bag ___ I leave the house. | right before* ; in front of ; these days | Kiểm tra túi ngay trước lúc ra khỏi nhà.
+C ___ wallet? I can't find it anywhere. | Has anybody seen my* ; That's not how you ; Don't be mad | Đang tìm đồ nên hỏi mọi người.
+C I like this phone more. It's ___ than my old one. | so much better* ; in front of ; give back | Tốt hơn rất nhiều.
+D Bạn lỡ làm mất cây dù mượn của bạn thân. Nói sao đây? | Don't be mad, but I lost your umbrella. I'm so sorry. I'll buy you a new one.
+D Sắp ra khỏi nhà mà không thấy chìa khóa đâu. | Has anybody seen my keys? I had them right before dinner.
+D Bạn thấy bạn mình dùng máy pha cà phê sai cách. | That's not how you do it. Here, let me show you. It's so much easier this way.
+W Kể về một lần bạn làm mất đồ. | Last year, I lost my phone at a coffee shop. I had it right before I paid. I looked everywhere, even in front of the shop. Then a kind waiter gave it back to me. These days, I'm much more careful.
+
+== Tin của Ross | 6:53 | 8:12
+
+# another-two-hours | another + số + danh từ | thêm ... nữa | B1 | 7:08
+L Do that for {another two hours}, you might be where I am right about now. | Cứ ngơ ngác vậy thêm hai tiếng nữa là mọi người giống tớ lúc này.
+S Ross vừa báo Carol có thai, cả nhóm lắp bắp không nói nên lời.
+U another + số + danh từ số nhiều: another five minutes, another two days, another ten dollars.
+T Bình thường "another" đi với danh từ số ít: "another cup". Nhưng khi có con số thì đi với số nhiều: "another two hours". Bạn cũng có thể nói "two more hours", nghĩa giống hệt.
+X Công việc | I need {another ten minutes}. | Mình cần thêm mười phút nữa.
+X Du lịch | Can we stay {another two nights}? | Tụi mình ở thêm hai đêm nữa được không?
+X Đi lại | It's {another three kilometers} to the beach. | Còn ba cây số nữa mới tới biển.
+X Buổi sáng | Let me sleep for {another five minutes}. | Cho con ngủ thêm năm phút nữa thôi.
+G The cake needs {another ten minutes} in the oven. | Bánh cần nướng thêm mười phút nữa.
+R Cho mình thêm năm phút nữa. | Give me another five minutes / Give me five more minutes / Please give me another five minutes / I need another five minutes
+P \banother (two|three|five|ten|\d+) \w+
+
+# involved | be involved (in) | tham gia, có liên quan | B1 | 7:25
+L Carol says she and Susan want me to {be involved}. | Carol nói cô ấy và Susan muốn tớ cùng tham gia.
+S Ross kể Carol muốn anh có phần trong việc nuôi em bé.
+U be involved in + việc; get involved: bắt đầu tham gia, dính vào.
+T "Get involved" có thể là chuyện tốt ("tham gia giúp đỡ") hoặc chuyện không hay ("dính vào"). Khi không muốn dính vào chuyện của người khác, hãy nói lịch sự: "I don't want to get involved".
+X Trường học | Parents should {be involved in} the school. | Phụ huynh nên tham gia vào việc của trường.
+X Công việc | How many people {are involved in} this project? | Có bao nhiêu người tham gia dự án này?
+X Bạn bè | It's their problem. Don't {get involved}. | Đó là chuyện của họ. Đừng dính vào.
+X Cộng đồng | I want to {get involved} and help. | Mình muốn tham gia giúp một tay.
+G They're fighting again. I don't want to {get involved|be involved}. | Họ lại cãi nhau rồi. Mình không muốn dính vào.
+R Mình không muốn dính vào. | I don't want to get involved / I don't want to be involved / I don't wanna get involved
+P \b(be|is|are|get|being|getting) involved\b
+
+# comfortable-with | comfortable with... | thấy thoải mái với, không ngại | B1 | 7:27
+L But if I'm not {comfortable with} it, I don't have to be involved. | Nhưng nếu tớ thấy không thoải mái thì không cần tham gia.
+S Ross được tự chọn có tham gia hay không.
+U be comfortable with + việc/người; be comfortable + V-ing: I'm comfortable speaking English.
+T Câu "I'm not comfortable with that" là cách từ chối lịch sự và rất mạnh khi ai đó đề nghị điều bạn không muốn. Bạn không cần giải thích thêm. Nó nhẹ nhàng hơn nhiều so với "I don't want to!".
+X Từ chối | Sorry, I'm not {comfortable with} that. | Xin lỗi, mình không thấy thoải mái với chuyện đó.
+X Công việc | Are you {comfortable with} this plan? | Bạn thấy kế hoạch này ổn không?
+X Học hành | I'm not {comfortable with} speaking in class yet. | Mình vẫn còn ngại nói trong lớp.
+X Gia đình | The baby is {comfortable with} her grandma. | Em bé quen hơi bà rồi.
+G Is it okay to take a photo, or are you not {comfortable with} it? | Chụp hình được không, hay bạn thấy ngại?
+R Mình không thoải mái với chuyện đó. | I'm not comfortable with that / I'm not comfortable with it / I'm not comfortable with this / I don't feel comfortable with that
+P \b(un)?comfortable with\b
+
+# dont-have-to | don't have to | không cần phải | A2 | 7:27
+L If I'm not comfortable with it, I {don't have to} be involved. | Nếu tớ thấy không thoải mái thì tớ không cần tham gia.
+S Ross nói thêm rằng mọi chuyện hoàn toàn tùy anh quyết định.
+U don't have to + động từ nguyên mẫu. Ngôi he/she: doesn't have to.
+T "You don't have to go" nghĩa là "Bạn không cần đi, đi cũng được". Còn "You must not go" hoặc "You can't go" nghĩa là "Bạn không được đi". Hai câu khác nhau rất xa, nên hãy cẩn thận khi khuyên người khác.
+X Bạn bè | You {don't have to} bring anything. Just come! | Không cần mang gì đâu. Cứ tới thôi!
+X Công việc | We {don't have to} work tomorrow. | Mai tụi mình không phải đi làm.
+X Gia đình | You {don't have to} finish it if you're full. | No rồi thì không cần ăn hết đâu.
+X Lịch sự | You {didn't have to} do that. Thank you! | Bạn đâu cần làm vậy. Cảm ơn nha!
+G It's free. You {don't have to|do not have to} pay. | Miễn phí mà. Bạn không cần trả tiền.
+R Bạn không cần phải tới đâu. | You don't have to come / You don't have to go / You don't have to be there
+P \b(don't|doesn't|didn't) have to\b
+
+# basically | basically | nói chung là, tóm lại là | B1 | 7:31
+L {Basically}, it's totally up to me. | Nói chung là hoàn toàn tùy tớ.
+S Ross tóm tắt lại tình huống của mình cho cả nhóm.
+U Đứng đầu câu để tóm gọn chuyện dài thành một ý.
+T "Basically" giúp bạn nói gọn lại một chuyện dài, nhưng nếu câu nào cũng "basically" thì nghe như đang ấp úng. Chỉ nên dùng một lần, ngay trước ý chính.
+X Công việc | {Basically}, we need more time. | Tóm lại là tụi mình cần thêm thời gian.
+X Kể phim | {Basically}, it's a story about six friends. | Nói gọn lại, đó là câu chuyện về sáu người bạn.
+X Học hành | {Basically}, you add "-ed" to the verb. | Về cơ bản, em thêm "-ed" vào động từ.
+X Ăn uống | It's {basically} chicken and rice. | Nói chung món đó là cơm với gà.
+G {Basically}, he doesn't want to go. | Nói chung là anh ấy không muốn đi.
+R Tóm lại là mình cần giúp đỡ. | Basically, I need help / Basically, I need some help / Basically I need your help
+P \bbasically\b
+
+# mean-by | What do you mean by...? | Ý bạn nói ... là sao? | A2 | 7:40
+L Well, {what does she mean by} "involved"? | Mà cô ấy nói "tham gia" là ý gì?
+S Monica muốn hỏi cho rõ Ross sẽ phải làm gì.
+U What do you mean by + từ khó hiểu? Rất tiện khi học tiếng Anh.
+T Hãy hỏi "What do you mean by 'soon'?" để biết ý của người nói. Còn nếu chỉ muốn biết nghĩa trong từ điển, hãy hỏi "What does 'soon' mean?". Đừng nói "What means soon?" vì câu này sai.
+X Công việc | {What do you mean by} "soon"? Today? | Bạn nói "sớm" là sao? Hôm nay hả?
+X Học hành | Sorry, {what do you mean by} "casual"? | Xin lỗi, ý bạn nói "casual" là sao?
+X Tình cảm | {What do you mean by} "we need to talk"? | Em nói "mình cần nói chuyện" là ý gì?
+X Mua sắm | {What do you mean by} "almost new"? | Anh nói "gần như mới" là sao?
+G {What do you mean by} "a little late"? Five minutes or an hour? | Bạn nói "trễ một chút" là sao? Năm phút hay một tiếng?
+R Ý bạn nói "sớm" là sao? | What do you mean by "soon" / What do you mean by soon / What do you mean by "early"
+P \bwhat (do|does|did) (you|she|he|they) mean by\b
+
+# miss-you | I miss... | mình nhớ... | A1 | 7:33
+L She is so great. {I miss her}. | Cô ấy tuyệt lắm. Tớ nhớ cô ấy ghê.
+S Phoebe vô tư khen Carol ngay trước mặt Ross.
+U I miss + người/nơi/việc: I miss you, I miss home, I miss living there.
+T "Miss" có hai nghĩa: "nhớ nhung" và "bỏ lỡ". "I miss you" là nhớ bạn, còn "I missed the bus" là lỡ xe buýt. Khi muốn nói "nhớ ra, còn nhớ", hãy dùng "remember": "I remember him".
+X Tình cảm | {I miss you}. When are you coming back? | Anh nhớ em. Bao giờ em về?
+X Xa nhà | {I miss my mom's} cooking. | Mình nhớ đồ ăn mẹ nấu.
+X Du học | {I miss home} so much. | Mình nhớ nhà quá.
+X Kỷ niệm | {I miss those} days. | Mình nhớ những ngày đó ghê.
+G {I miss you|I'm missing you|I really miss you} so much. Call me tonight! | Mình nhớ bạn quá. Tối nay gọi mình nha!
+R Mình nhớ gia đình mình lắm. | I miss my family so much / I miss my family a lot / I really miss my family / I miss my family very much
+P \bi (really )?miss (?!the bus)\w+
+
+# ruined | be ruined | bị hỏng, tan tành | B1 | 8:10
+L This {is still ruined}, right? | Cái này vẫn coi như hỏng rồi, đúng không?
+S Joey nhìn đĩa lasagna nát bét và chỉ mong được ăn.
+U be ruined: bị hỏng, hết cứu. ruin + việc: phá hỏng (ruin the surprise, ruin my day).
+T "Ruined" nói về thứ đã hỏng hẳn, như chiếc áo dính mực hoặc bữa tiệc bị phá. Nếu máy móc bị hư và còn sửa được, hãy nói "It's broken". Nếu đồ ăn bị thiu, hãy nói "It's gone bad".
+X Quần áo | Oh no, my white shirt {is ruined}! | Ôi không, áo trắng của mình hỏng rồi!
+X Du lịch | The rain {ruined} our picnic. | Mưa làm hỏng buổi dã ngoại của tụi mình.
+X Bạn bè | Don't tell her! You'll {ruin} the surprise. | Đừng nói cho cô ấy! Hỏng hết bất ngờ bây giờ.
+X Nấu ăn | I forgot the cake, and now it {is ruined}. | Mình quên mất cái bánh, giờ hỏng luôn rồi.
+G It rained all day. Our plan {is ruined|was ruined}. | Trời mưa cả ngày. Kế hoạch của tụi mình hỏng hết rồi.
+R Đôi giày của mình hỏng rồi. | My shoes are ruined / My shoes were ruined / My shoes got ruined
+P \bruin(s|ed|ing)?\b
+
+C You ___ dress up. It's just dinner at home. | don't have to* ; miss ; mean by | Không cần ăn mặc đẹp.
+C I'm sorry, but I'm not ___ that. Can we do it another way? | comfortable with* ; involved ; ruined | Từ chối lịch sự một đề nghị.
+C It's a long story. ___, she wants a new job. | Basically* ; Another two hours ; I miss her | Tóm gọn một chuyện dài.
+C ___ "maybe"? Yes or no? | What do you mean by* ; I miss ; You don't have to | Hỏi lại cho rõ ý.
+D Bạn thân đi du học đã ba tháng. Nhắn cho bạn ấy một câu. | I miss you so much! It's not the same here without you. When are you coming home?
+D Hai người bạn cãi nhau và cả hai muốn bạn đứng về phía họ. | You're both my friends, so I don't want to get involved. Please talk to each other.
+D Khách tới nhà ăn tối và hỏi cần mang theo gì không. | You don't have to bring anything. Just come and have fun!
+W Viết về một nơi hoặc một người mà bạn nhớ. | I miss my grandmother's house. Basically, it was my second home. We didn't have to do anything there. We just cooked and talked. I want to go back and stay for another two weeks!
+
+== Bữa tối với bố mẹ | 8:17 | 9:22
+
+# have-a-thing-for | have a thing for... | thích thầm, mê | B1 | 8:36
+L The big one {had a thing for} you, didn't she? | Đứa lớn thích thầm con, đúng không?
+S Bố của Ross và Monica nhắc lại các cô con gái nhà Ludwin.
+U have a thing for + người (thích ai) hoặc + vật (mê món gì).
+T "Have a thing for" là lời nói thân mật, vui vui giữa bạn bè. Nó nhẹ hơn "love". Khi nói nghiêm túc về tình cảm, hãy dùng "I like her" hoặc "I'm in love with her".
+X Bạn bè | I think he {has a thing for} you. | Mình nghĩ anh ấy thích bạn đó.
+X Ăn uống | I {have a thing for} chocolate. | Mình mê sô cô la lắm.
+X Kỷ niệm | I {had a thing for} my English teacher. | Hồi đó mình thích thầm thầy dạy tiếng Anh.
+X Mua sắm | She {has a thing for} old books. | Cô ấy mê sách cũ.
+G Everyone knows he {has a thing for} Lisa. | Ai cũng biết anh ấy thích Lisa.
+R Mình nghĩ cô ấy thích bạn đó. | I think she has a thing for you / I think that she has a thing for you / I think she likes you
+P \b(have|has|had) a thing for\b
+
+# just-did | just + động từ quá khứ | vừa mới... | A2 | 8:45
+L {She just graduated}, and she wants to be something in cooking. | Con bé vừa tốt nghiệp, và nó muốn làm gì đó về nấu ăn.
+S Mẹ giải thích vì sao con gái bà Ludwin sẽ gọi cho Monica.
+U I just + quá khứ: I just got home. Người Anh hay nói: I've just got home.
+T "Just" có hai nghĩa. "I just ate" nghĩa là "mình vừa ăn xong". Còn "I just want some water" nghĩa là "mình chỉ muốn chút nước thôi". Khi động từ ở quá khứ thì "just" thường nghĩa là "vừa mới".
+X Ăn uống | No, thanks. {I just ate}. | Thôi, cảm ơn. Mình vừa ăn xong.
+X Đi lại | {I just got} here. Where are you? | Mình vừa tới. Bạn đang ở đâu?
+X Công việc | {She just started} last week. | Cô ấy vừa vào làm tuần trước.
+X Tin nhắn | {I just saw} your message. Sorry! | Mình vừa thấy tin nhắn của bạn. Xin lỗi nha!
+G {I just woke up|I've just woken up}. Can I call you back? | Mình vừa ngủ dậy. Lát mình gọi lại được không?
+R Mình vừa về tới nhà. | I just got home / I've just got home / I just came home / I just arrived home
+P \b(i|she|he|we|they) just (graduated|ate|got|started|saw|woke|came|left)\b
+
+# help-me-with | help me with... | giúp mình việc... | A1 | 9:02
+L Ross, could you come and {help me with} the spaghetti, please? | Anh Ross, anh vào giúp em món spaghetti được không?
+S Monica lấy cớ nấu ăn để gọi Ross vào bếp nói chuyện riêng.
+U Could you help me with + việc? Đây là cách nhờ lịch sự.
+T Hãy nói "help me with my homework", đừng nói "help me my homework". Nếu dùng động từ thì không cần "with": "help me carry this". Câu "Help me!" nói một mình nghe như đang kêu cứu.
+X Học hành | Could you {help me with} my homework? | Bạn giúp mình bài tập được không?
+X Ở nhà | Can you {help me with} the dishes? | Anh rửa chén giúp em được không?
+X Du lịch | Excuse me, could you {help me with} my bag? | Xin lỗi, anh xách giúp em cái túi được không?
+X Công việc | Thanks for {helping me with} the report. | Cảm ơn bạn đã giúp mình làm báo cáo.
+G Could you {help me with} this box? It's heavy. | Bạn giúp mình cái thùng này được không? Nặng quá.
+R Bạn giúp mình bài tập này được không? | Can you help me with this exercise / Could you help me with this exercise / Can you help me with this homework / Could you help me with this, please / Can you help me with this
+P \bhelp(ing|ed|s)? (me|you|him|her|us|them) with\b
+
+# were-having | We're having... | Bữa này mình ăn... | A2 | 9:06
+L Oh, {we're having spaghetti}. | Ồ, nhà mình ăn spaghetti à.
+S Món lasagna hỏng nên Monica đổi món. Mẹ cô chê khéo: "Món đó dễ mà".
+U have + món ăn = ăn/uống. We're having + món: bữa này ăn món đó.
+T Khi nói về bữa ăn, người bản xứ hay dùng "have" hơn "eat": "What are we having for dinner?". "We're having chicken" có thể là đang ăn, cũng có thể là lát nữa sẽ ăn, tùy lúc nói.
+X Gia đình | What are {we having} for dinner? | Tối nay nhà mình ăn gì?
+X Mời khách | {We're having noodles} tonight. Want to join us? | Tối nay tụi mình ăn mì. Ăn chung không?
+X Nhà hàng | {I'm having the fish}. What about you? | Mình ăn cá. Còn bạn?
+X Điện thoại | Can I call you later? {We're having lunch}. | Lát mình gọi lại nha? Tụi mình đang ăn trưa.
+G {We're having pizza|We are having pizza} for dinner tonight! | Tối nay nhà mình ăn pizza!
+R Tối nay nhà mình ăn gì? | What are we having for dinner tonight / What are we having for dinner / What are we having tonight / What's for dinner tonight / What's for dinner
+P \b(we're|i'm|are we|we) having (spaghetti|for dinner|noodles|the \w+|lunch|dinner|pizza)
+
+# going-to-sound | This is going to sound... | Nghe thì có vẻ ... nhưng | B1 | 9:12
+L I know {this is going to sound} unbelievably selfish on my part. | Em biết nghe thì cực kỳ ích kỷ.
+S Monica rào trước khi nhờ Ross nói chuyện em bé với bố mẹ.
+U This is going to sound + tính từ (strange, crazy, stupid), but... Nói trước một câu khó nói.
+T Câu này giúp người nghe chuẩn bị tinh thần. Hãy nói tiếp bằng "but": "This is going to sound strange, but I like rainy days". Sau "sound" là tính từ, nên đừng nói "sound strangely".
+X Bạn bè | {This is going to sound} strange, but I like Mondays. | Nghe thì kỳ, nhưng mình thích thứ Hai.
+X Tình cảm | {This is going to sound} crazy, but I think I love you. | Nghe thì điên, nhưng anh nghĩ là anh yêu em.
+X Học hành | {This is going to sound} stupid, but what does "OK" mean? | Hỏi câu này hơi ngốc, nhưng "OK" nghĩa là gì vậy?
+X Công việc | {This is going to sound} rude, but are you done? | Nghe thì hơi bất lịch sự, nhưng bạn xong chưa?
+G {This is going to sound|This is gonna sound|It's going to sound} crazy, but I saw a monkey on the bus! | Nghe thì điên, nhưng mình thấy một con khỉ trên xe buýt!
+R Nghe thì kỳ, nhưng mình thích trời mưa. | This is going to sound strange, but I like the rain / This is going to sound strange, but I like rain / This is going to sound weird, but I like the rain / This is going to sound strange, but I like rainy days / This is going to sound weird, but I like rain
+P \b(this is|it's) going to sound\b
+
+# planning-on | plan on + V-ing | định làm gì, có kế hoạch làm gì | B1 | 9:15
+L Were you {planning on} bringing up the whole baby thing? | Anh có định nhắc tới chuyện em bé không?
+S Monica mong Ross nói ra để bố mẹ bớt để ý tới cô.
+U be planning on + V-ing = be planning to + động từ.
+T Sau "planning on" là động từ thêm "-ing": "I'm planning on going". Sau "planning to" là động từ nguyên mẫu: "I'm planning to go". Đừng trộn hai kiểu thành "planning on go".
+X Du lịch | We're {planning on} going to Da Nang this summer. | Hè này tụi mình định đi Đà Nẵng.
+X Công việc | I'm {planning on} finding a new job. | Mình đang định tìm việc mới.
+X Bạn bè | Are you {planning on} coming to the party? | Bạn có định tới bữa tiệc không?
+X Mua sắm | I wasn't {planning on} buying it, but it was so cute. | Mình đâu có định mua, mà tại nó dễ thương quá.
+G Are you {planning on} staying here for long? | Bạn có định ở đây lâu không?
+R Mình định học tiếng Anh mỗi ngày. | I'm planning on studying English every day / I'm planning on learning English every day / I'm planning to study English every day / I'm planning to learn English every day / I plan on studying English every day
+P \bplan(ning)? on \w+ing\b
+
+# bring-up | bring up... | nhắc tới, đề cập tới (một chuyện) | B1 | 9:15
+L Were you planning on {bringing up} the whole baby thing? | Anh có định nhắc tới chuyện em bé không?
+S Hai anh em nói nhỏ trong bếp, sợ bố mẹ nghe thấy.
+U bring up + chuyện, hoặc bring it up. Quá khứ: brought up.
+T "Bring up" nói về chuyện thì là "nhắc tới", còn nói về con cái thì là "nuôi lớn": "She brought up three kids". Khi ngại nhắc tới chuyện khó nói, hãy mở đầu bằng "I don't want to bring this up, but...".
+X Công việc | I'll {bring it up} at the meeting. | Mình sẽ nhắc chuyện đó trong cuộc họp.
+X Bạn bè | Please don't {bring up} her ex-boyfriend. | Đừng nhắc tới bạn trai cũ của cô ấy nha.
+X Tiền bạc | He never {brings up} the money. | Anh ấy chẳng bao giờ nhắc tới chuyện tiền.
+X Gia đình | Why did you {bring that up} at dinner? | Sao anh lại nhắc chuyện đó lúc ăn tối?
+G I'm sorry to {bring this up|bring it up}, but you still have my book. | Xin lỗi phải nhắc chuyện này, nhưng bạn vẫn đang giữ sách của mình.
+R Đừng nhắc tới chuyện đó. | Don't bring it up / Don't bring that up / Please don't bring it up / Please don't bring that up / Don't bring this up
+P \b(bring|brings|bringing|brought)( (it|that|this))? up\b
+
+C Sorry I'm late to reply. I ___ your message. | just saw* ; help me with ; have a thing for | Vừa mới thấy tin nhắn.
+C Let's not ___ work tonight. It's a party! | bring up* ; plan on ; help with | Đi chơi thì đừng nhắc chuyện công việc.
+C He looks at her all day. I think he ___ her. | has a thing for* ; is having ; is going to sound | Anh ấy nhìn hoài là thích thầm rồi.
+C We're ___ getting a dog next year. | planning on* ; bringing up ; having a thing for | Đang có kế hoạch nuôi chó.
+D Bạn đang dọn nhà và có chiếc bàn quá nặng. Nhờ người bạn cùng phòng. | Could you help me with this table, please? It's too heavy for me.
+D Người yêu hỏi tối nay ăn gì. | We're having chicken and rice tonight. I just bought everything.
+D Bạn muốn kể một sở thích hơi lạ cho bạn bè nghe. | This is going to sound strange, but I have a thing for old maps. I have more than twenty!
+W Viết về kế hoạch cuối tuần này của bạn. | This weekend, I'm planning on staying home. My sister just moved here, so we're having dinner together. She's going to help me with the cooking. I won't bring up work at all!
+
+== Bố mẹ và tin sốc | 9:27 | 11:18
+
+# run-into | run into (someone) | tình cờ gặp | B1 | 9:27
+L We {ran into} her parents at the club. | Bố mẹ tình cờ gặp bố mẹ nó ở câu lạc bộ.
+S Mẹ của Monica kể chuyện gặp bố mẹ Rachel sau đám cưới hỏng.
+U run into + người. Quá khứ: ran into. Cùng nghĩa: bump into.
+T "Run into" người nghĩa là "tình cờ gặp", không phải chạy tới đâm vào họ. Nhưng "run into a problem" là "gặp rắc rối". Khi đã hẹn trước thì đừng dùng "run into", hãy nói "I met her" hoặc "I met up with her".
+X Bạn bè | I {ran into} Tom at the supermarket. | Mình tình cờ gặp Tom ở siêu thị.
+X Công việc | I {ran into} my boss at the gym! | Mình tình cờ gặp sếp ở phòng gym!
+X Tình cảm | I hope I don't {run into} my ex tonight. | Mong tối nay không đụng mặt người yêu cũ.
+X Du lịch | We {ran into} some old friends in Hanoi. | Tụi mình tình cờ gặp mấy người bạn cũ ở Hà Nội.
+G Guess who I {ran into|bumped into} yesterday? Our old teacher! | Đoán xem hôm qua mình tình cờ gặp ai? Thầy giáo cũ của tụi mình!
+R Hôm qua mình tình cờ gặp Anna. | I ran into Anna yesterday / Yesterday I ran into Anna / I bumped into Anna yesterday
+P \b(run|ran|running) into\b
+
+# spend-on | spend (money/time) on... | tiêu tiền / dành thời gian vào | A2 | 9:31
+L I'm not going to tell you what they {spent on} that wedding, but forty thousand dollars is a lot of money. | Bố sẽ không nói họ đã chi bao nhiêu cho đám cưới đó, nhưng 40.000 đô là nhiều tiền lắm.
+S Bố của Monica nói "không kể" nhưng rồi kể luôn.
+U spend + tiền/thời gian + on + thứ gì. Với động từ: spend time + V-ing. Quá khứ: spent.
+T Hãy nói "spend money on clothes", dùng "on" chứ đừng nói "for clothes". Còn với động từ thì không cần "on": "I spent an hour cooking", đừng nói "to cook".
+X Tiền bạc | I {spend too much on} coffee. | Mình tốn quá nhiều tiền cho cà phê.
+X Mua sắm | How much did you {spend on} that bag? | Bạn mua cái túi đó hết bao nhiêu?
+X Học hành | I {spend an hour on} English every day. | Mỗi ngày mình dành một tiếng học tiếng Anh.
+X Gia đình | They {spent a lot on} the new house. | Họ tốn nhiều tiền cho căn nhà mới.
+G Don't {spend all your money on|spend all of your money on} games. | Đừng tiêu hết tiền vào game.
+R Mình tiêu quá nhiều tiền vào quần áo. | I spend too much money on clothes / I spend too much on clothes / I spent too much money on clothes / I spent too much on clothes
+P \b(spend|spends|spent|spending)( [\w']+){0,4} on\b
+
+# at-least | at least | ít ra, ít nhất | A2 | 9:38
+L Well, {at least} she had the chance to leave a man at the altar. | Thôi thì ít ra con bé cũng có cơ hội bỏ một người đàn ông ở lễ cưới.
+S Mẹ nói bóng gió rằng Monica còn chưa có ai để mà cưới.
+U Đứng đầu câu: nói điểm tốt trong chuyện xấu. Trước con số: at least two hours (ít nhất hai tiếng).
+T Khi bạn mình đang buồn, đừng vội nói "At least you still have a job", vì nghe như bạn coi nhẹ nỗi buồn của họ. Hãy nói "I'm sorry, that sounds hard" trước. "At least" hợp hơn khi nói về chuyện của chính mình.
+X Thời tiết | It's cold, but {at least} it's not raining. | Lạnh thật, nhưng ít ra trời không mưa.
+X Học hành | You need {at least} two hours for this test. | Bạn cần ít nhất hai tiếng để làm bài này.
+X Đi lại | We missed the train, but {at least} we're together. | Tụi mình lỡ tàu, nhưng ít ra vẫn có nhau.
+X Sức khỏe | Drink {at least} two liters of water a day. | Uống ít nhất hai lít nước mỗi ngày.
+G The hotel was small, but {at least} it was clean. | Khách sạn nhỏ, nhưng ít ra cũng sạch.
+R Ít ra bạn đã cố gắng. | At least you tried / At least you did your best / At least you've tried
+P \bat least\b
+
+# have-the-chance | have the chance to... | có cơ hội để | B1 | 9:38
+L At least she {had the chance to} leave a man at the altar. | Ít ra con bé cũng có cơ hội bỏ một người đàn ông ở lễ cưới.
+S Câu nói của mẹ làm Monica rất tổn thương.
+U have/get the chance to + động từ nguyên mẫu; have a chance to cũng được.
+T "Chance" có hai nghĩa: "cơ hội" và "khả năng xảy ra". "I had the chance to go" là "mình có cơ hội đi". Còn "There's a chance of rain" là "có khả năng mưa". Trong tiếng Anh, "chance" hay dùng khi nói chuyện hơn "opportunity".
+X Du lịch | If you {have the chance to} visit Hue, go! | Nếu có cơ hội tới Huế thì đi liền đi!
+X Công việc | I never {had the chance to} thank you. | Mình chưa có dịp cảm ơn bạn.
+X Học hành | Everyone will {have a chance to} speak. | Ai cũng sẽ có cơ hội nói.
+X Bạn bè | Call me when you {get a chance}. | Khi nào rảnh thì gọi mình nha.
+G I didn't {have the chance to|have a chance to|get the chance to|get a chance to} say goodbye. | Mình không có cơ hội nói lời tạm biệt.
+R Mình chưa có dịp gặp anh ấy. | I didn't have the chance to meet him / I haven't had the chance to meet him / I didn't have a chance to meet him / I haven't had a chance to meet him / I never had the chance to meet him / I didn't get a chance to meet him
+P \b(have|has|had|get|got) (the|a) chance\b
+
+# supposed-to-mean | What's that supposed to mean? | Nói vậy là có ý gì? | B1 | 9:45
+L {What's that supposed to mean?} | Mẹ nói vậy là có ý gì?
+S Monica khó chịu vì câu nói bóng gió của mẹ.
+U Nói khi nghi người kia đang chê hoặc nói xéo mình.
+T Câu này nghe khá gay gắt vì cho thấy bạn đang bực. Nếu bạn chỉ chưa hiểu và muốn hỏi bình thường, hãy nói "What do you mean?" hoặc "Sorry, I don't understand".
+X Gia đình | "You're wearing that?" "{What's that supposed to mean?}" | "Con mặc cái đó á?" "Mẹ nói vậy là ý gì?"
+X Bạn bè | "You're smart, for once." "{What's that supposed to mean?}" | "Lâu lâu bạn cũng thông minh ghê." "Nói vậy là sao hả?"
+X Tình cảm | "Fine. Do what you want." "{What's that supposed to mean?}" | "Được thôi. Anh muốn làm gì thì làm." "Em nói vậy là có ý gì?"
+X Công việc | "Some people work hard here." "{What's that supposed to mean?}" | "Ở đây cũng có người chăm chỉ mà." "Nói vậy là ý gì?"
+G "You're early today. Wow." "{What's that supposed to mean|What is that supposed to mean}? I'm always early!" | "Hôm nay bạn tới sớm ghê ta." "Nói vậy là ý gì? Lúc nào mình chẳng tới sớm!"
+R Bạn nói vậy là có ý gì? | What's that supposed to mean / What is that supposed to mean / What's this supposed to mean / What do you mean by that
+P \bwhat's that supposed to mean\b
+
+# going-on-with | What's going on (with you)? | Có chuyện gì vậy? Dạo này sao rồi? | A2 | 10:35
+L So, Ross, {what's going on with you}? | Vậy anh Ross, dạo này anh có chuyện gì không?
+S Monica cố ý hỏi để ép Ross kể tin của anh cho bố mẹ.
+U What's going on? (Chuyện gì vậy?) What's going on with + người? (Người đó dạo này sao?)
+T "What's going on?" nói vui vẻ thì là lời chào giữa bạn bè, còn nói giọng lo lắng thì là hỏi chuyện gì đang xảy ra. Trong email trang trọng, hãy viết "Could you tell me what is happening?".
+X Bạn bè | You look sad. {What's going on}? | Trông bạn buồn quá. Có chuyện gì vậy?
+X Hàng xóm | {What's going on} outside? It's so loud. | Ngoài kia có chuyện gì vậy? Ồn quá.
+X Công việc | {What's going on with} the new project? | Dự án mới sao rồi?
+X Gia đình | {What's going on with} your brother? He's so quiet. | Em con dạo này sao vậy? Nó im ắng quá.
+G {What's going on|What is going on}? Why is everyone running? | Có chuyện gì vậy? Sao ai cũng chạy hết vậy?
+R Dạo này bạn sao vậy? | What's going on with you / What's going on with you these days / So what's going on with you
+P \bwhat's going on\b
+
+# wonder | wonder what / if / why... | thắc mắc, tự hỏi | B1 | 10:47
+L I realize you guys have been {wondering what} exactly happened between Carol and me. | Con biết bố mẹ vẫn thắc mắc chính xác là đã có chuyện gì giữa con và Carol.
+S Ross hít một hơi thật sâu trước khi nói sự thật với bố mẹ.
+U I wonder what/why/if + câu (không đảo ngữ). I was wondering if you could... là cách nhờ rất lịch sự.
+T Sau "I wonder" giữ thứ tự câu bình thường: "I wonder where he is", đừng nói "I wonder where is he". Khi nhờ người lạ hoặc cấp trên, "I was wondering if you could help me" lịch sự hơn "Can you help me?".
+X Bạn bè | I {wonder what} she's doing now. | Không biết giờ này cô ấy đang làm gì.
+X Nhờ vả | I was {wondering if} you could help me. | Không biết bạn có thể giúp mình được không.
+X Thời tiết | I {wonder if} it's going to rain. | Không biết trời có mưa không ta.
+X Gia đình | Mom was {wondering why} you didn't call. | Mẹ thắc mắc sao con không gọi.
+G It's late. I {wonder where} he is. | Trễ rồi. Không biết anh ấy đang ở đâu.
+R Không biết anh ấy đang ở đâu. | I wonder where he is / I wonder where he is now / I'm wondering where he is
+P \bwonder(ing|ed|s)? (what|if|why|where|how|who|about)\b
+
+C She left so fast. I didn't ___ say goodbye. | have the chance to* ; run into ; spend on | Không có cơ hội chào tạm biệt.
+C The food was bad, but ___ it was cheap. | at least* ; at last ; what's going on | Tìm điểm tốt trong chuyện không vui.
+C I ___ my old neighbor at the market this morning. | ran into* ; spent on ; wondered if | Tình cờ gặp người quen.
+C I ___ why the shop is closed today. | wonder* ; run into ; have the chance to | Tự hỏi sao hôm nay tiệm đóng cửa.
+D Bạn thấy đồng nghiệp ngồi khóc một mình. | Hey, what's going on? Are you okay? Do you want to talk?
+D Bạn muốn nhờ cô giáo xem lại bài viết, thật lịch sự. | Hi, I was wondering if you could check my writing. I spent two hours on it.
+D Chuyến đi chơi bị mưa cả ngày. Nói một câu lạc quan. | It rained all day, but at least we had good food. And we had the chance to talk!
+W Kể về một lần bạn tình cờ gặp người quen cũ. | Last week, I ran into my old friend Minh at a bookstore. I often wondered what he was doing. We didn't have the chance to talk for long, but at least I got his new number.
