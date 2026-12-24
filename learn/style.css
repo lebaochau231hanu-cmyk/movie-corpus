@@ -34,7 +34,9 @@ a { color:var(--gold2); }
 header { position:relative; z-index:2; background:var(--pine2); border-bottom:1px solid var(--gold); }
 .top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:2px 16px; padding-top:13px; padding-bottom:12px; }
 .brand { font:700 22px var(--serif); color:var(--gold2); text-decoration:none; }
-nav { display:flex; gap:16px; }
+nav { display:flex; align-items:center; gap:16px; }
+#sndBtn { width:32px; height:32px; padding:0; border:0; border-radius:50%; background:#ffffff1f; font-size:15px; line-height:1; }
+#sndBtn:hover { background:#ffffff3d; }
 nav a { color:var(--onpine); font-size:15px; font-weight:600; text-decoration:none; padding:4px 0; }
 nav a:hover { text-decoration:underline; text-decoration-color:var(--gold); text-decoration-thickness:2px; text-underline-offset:5px; }
 nav b { background:var(--gold); color:var(--ink); border-radius:20px; padding:1px 8px; margin-left:3px; }

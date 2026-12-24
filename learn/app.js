@@ -377,6 +377,7 @@ function run(title, back, list, { onFirst = () => {}, onDone = () => {} } = {}) 
       if (location.hash !== here) return;
       if (!retry) { if (ok) right++; onFirst(q, ok); }
       if (!ok) queue.push(q);
+      if (cls !== 'mid') sound.play(ok ? 'right' : 'wrong', null, 0.09);
       $('qbox').insertAdjacentHTML('beforeend', `<div class="fb ${cls}" role="status">${html}</div><div class="bar"><button id="next">Tiếp tục</button></div>`);
       const next = () => { pos++; show(); };
       $('next').onclick = next; $('next').focus({ preventScroll: true });
