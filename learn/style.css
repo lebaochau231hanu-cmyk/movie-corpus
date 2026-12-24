@@ -152,15 +152,26 @@ dd { margin:0; }
 .ctx li > div { grid-column:1; }
 .ctx li > .say { grid-column:2; grid-row:1 / span 3; align-self:center; }
 
-.meter { height:9px; background:var(--pine2); border-radius:12px; overflow:hidden; margin:14px 0; }
-.meter i { display:block; height:100%; background:var(--gold); border-radius:12px; transition:width .25s; }
+/* Hàng số câu: xanh là đúng, đỏ là sai, viền là chưa làm */
+.dots { list-style:none; display:flex; flex-wrap:wrap; gap:6px; margin:14px 0; padding:0; }
+.dots button { width:32px; height:32px; padding:0; border-radius:50%; border:2px solid var(--onpine2); background:transparent; color:var(--onpine); font-size:14px; line-height:1; }
+.dots button:hover { background:#ffffff26; }
+.dots .ok { background:#d9e9db; border-color:#d9e9db; color:#17291f; }
+.dots .no { background:var(--rose); border-color:var(--rose); color:var(--red2); }
+.dots :is(.ok,.no):hover { background:#fff; }
+.dots [aria-current] { outline:3px solid var(--gold); outline-offset:2px; }
+.steps { justify-content:space-between; }
+.steps button:disabled { opacity:.35; cursor:default; }
 .q { font-size:22px; line-height:1.7; margin:12px 0; }
 .q input { font:600 19px system-ui,sans-serif; color:var(--ink); border:0; border-bottom:3px solid var(--red); background:#f8ecd2;
-  border-radius:8px 8px 0 0; padding:3px 8px; max-width:100%; }
+  border-radius:8px 8px 0 0; padding:3px 8px; margin:0 3px; max-width:100%; }
+:is(.q input,textarea):focus-visible { outline:2px solid var(--gold); outline-offset:0; box-shadow:none; background:#fff; }
 .opts { display:grid; gap:10px; margin:14px 0; }
 .card .opts button { text-align:left; background:#fff; color:var(--ink); border-color:#dfd0b5; font-weight:500; padding:13px 18px; }
 .card .opts button:hover:enabled { background:#f8ecd2; border-color:var(--gold); }
 .opts button:disabled { cursor:default; opacity:.7; }
+.card .opts button:disabled:hover { background:#fff; }
+.words h3 { margin-top:24px; }
 .opts .right { background:#d9e9db !important; border-color:var(--leaf) !important; opacity:1 !important; font-weight:700; }
 .opts .wrong { background:#f3d5cf !important; border-color:var(--red) !important; opacity:1 !important; }
 textarea { width:100%; font:17px/1.5 system-ui,sans-serif; color:var(--ink); padding:11px 14px; border:2px solid #d3bd92; border-radius:14px; background:#fff; resize:vertical; }

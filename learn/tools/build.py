@@ -172,6 +172,11 @@ def main():
                 if not any(abs(h["t"] - p["t"]) <= 3 for h in own):
                     errors.append(f"{who}: pattern does not match the transcript near its own time")
                 seen[p["id"]] = [h for h in hits if not SKIP.search(h["en"])]
+                # "Chọn cụm hợp cảnh" câu nào hỏi cụm này thì ghi id, để câu trả lời sai vào danh sách cần ôn
+                for c in ses["choose"]:
+                    at = c["q"].index("___")
+                    if any(m.start() < at + len(c["a"]) and m.end() > at for m in rx.finditer(c["q"].replace("___", c["a"]))):
+                        c["id"] = p["id"]
     if errors:
         sys.exit("\n".join(errors))
 
