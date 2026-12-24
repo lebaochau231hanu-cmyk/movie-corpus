@@ -18,6 +18,23 @@ $('snow').innerHTML = Array.from({ length: 26 }, () => {
   return `<i style="left:${Math.random() * 100}%;width:${size}px;height:${size}px;animation-duration:${time}s;animation-delay:-${Math.random() * time}s"></i>`;
 }).join('');
 
+// ---------- Full màn ----------
+/* Safari cũ trên iPad và máy Mac dùng tên có tiền tố webkit. iPhone không cho trang web full màn nên nút được ẩn. */
+const root = document.documentElement;
+const isFull = () => !!(document.fullscreenElement || document.webkitFullscreenElement);
+function showFull() {
+  const on = isFull(), name = on ? 'Thoát full màn' : 'Full màn';
+  $('fullIcon').setAttribute('d', on ? 'M6 2v4H2M10 2v4h4M6 14v-4H2M10 14v-4h4' : 'M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4');
+  $('fullBtn').querySelector('span').textContent = name; $('fullBtn').title = name; $('fullBtn').setAttribute('aria-label', name);
+}
+$('fullBtn').hidden = !(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+$('fullBtn').onclick = async () => {
+  try { await (isFull() ? (document.exitFullscreen || document.webkitExitFullscreen).call(document) : (root.requestFullscreen || root.webkitRequestFullscreen).call(root)); }
+  catch (e) { console.warn('Không đổi được chế độ full màn', e); }
+};
+['fullscreenchange', 'webkitfullscreenchange'].forEach(ev => document.addEventListener(ev, showFull));
+showFull();
+
 // ---------- Tiến độ ----------
 const STORE = 'learn-progress';
 const STEPS = [1, 3, 7, 16, 35];   // số ngày tới lần ôn kế tiếp
