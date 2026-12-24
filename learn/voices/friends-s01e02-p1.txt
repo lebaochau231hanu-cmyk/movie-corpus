@@ -1,0 +1,89 @@
+# id | người nói trong phim: cảm xúc | cảm xúc của 4 câu ví dụ | câu "Đổi bối cảnh" | câu "Dịch ngược"
+# "f:" hoặc "m:" ở đầu buộc dùng giọng nữ hoặc nam; "a / b" là hai người trong một đoạn hỏi đáp
+as-as | Monica: explaining patiently, sure of herself | proud, amused | teacher, encouraging | relieved, light | pleased shopper | delighted compliment | relieved, light
+need-to-know | Rachel: convinced, dreamy | professional, helpful | enthusiastic | teacher, clear | dry, sympathetic | helpful | helpful, clear
+pretty-much | Chandler: joking, casual | busy, cheerful | amused | relaxed | casual, comparing | slightly disappointed | casual, comparing
+its-not-that | Ross: reasonable, explaining a joke | apologetic, kind | polite, full | f: tender, honest | easygoing | kind, reassuring | gentle, explaining
+no-matter | Chandler: complaining, comic | f: loving mother | determined | caring, serious | practical advice | admiring | loving, sincere
+stay-awake | Chandler: weary, comic | tired student | caring advice | bored, yawning | amused storytelling | tired | sleepy, giving up
+word-of-advice | Rachel: sly, confident | friendly warning | whispering, helpful | laughing warning | practical | friendly, caring | firm, friendly
+otherwise | Rachel: teasing threat | hurried | teacher, helpful | caring | polite, firm | caring | hurried
+have-issues | Ross: awkward, amused | frustrated | dismissive, amused | tired, complaining | wise, amused | polite, asking for help | frustrated
+kind-of | Ross: playing a worried caveman, silly | tired | thoughtful | shy, smiling | honest but kind | polite, chilly | casual, hungry
+speaking-of | Marsha: curious, surprised | cheerful | suddenly remembering | excited | professional | friendly, curious | playful, hungry
+catch-up | Ross: hurried, trying to get rid of her | easygoing | happy, warm | polite | a little worried | easygoing | friendly
+you-look-great | Ross: awkward, sincere, then sulky | delighted | m: admiring, warm | warm, amazed | curious, warm | impressed | warm compliment
+whats-new | Ross: awkward, trying to sound casual | delighted | cheerful colleague | cheerful, on the phone | warm, interested | friendly | friendly
+never-know | Ross: embarrassed, shrugging | encouraging | practical, light | encouraging friend | practical | playful, excited | encouraging
+pregnant | Carol: direct, a little nervous | f: thrilled | kind, polite | proud | matter-of-fact | m: overjoyed | happy, sharing news
+in-a-hurry | Rachel: television drama, suspicious | rushed, apologetic | relaxed, kind | laughing at myself | puzzled | rushed, apologetic | rushed
+already-seen | Phoebe: innocent, matter-of-fact | casual | polite | efficient | f: exasperated mother | casual | casual
+through-with | Monica: tense, overly polite | polite waiter | polite | impatient | curious, polite | helpful | polite
+slow-down | Joey: sarcastic, mouth full | firm warning | polite learner | frustrated | caring | polite, confused | polite learner
+whose | Monica: annoyed, controlling | curious | teacher, looking around | puzzled | playful | puzzled | curious
+scaring-me | Phoebe: gentle, worried | nervous passenger | worried, low voice | worried | startled, laughing | worried | worried
+in-a-good-way | Phoebe: honest, light | laughing, fond | admiring | moved, smiling | dry, disappointed | admiring | warm, thoughtful
+calm-down | Joey: easygoing | gentle | tender parent | stressed, taking a breath | relaxed | reassuring | reassuring
+every-time | Joey: pointing out the obvious | tender | emotional | amused, resigned | annoyed | laughing at myself | wistful
+thats-because | Monica: bitter, resigned | light | teacher, amused | sympathetic | proud | warm compliment | tired
+anybody-seen | Rachel: worried, searching | m: older father, searching | panicked | casual | worried | worried | searching, hurried
+give-back | Rachel: panicked, dreading it | polite | f: gentle mother | annoyed | matter-of-fact | grateful | promising
+in-front-of | Rachel: mocking herself, embarrassed | shy admission | cheerful plan | firm whisper | firm but polite | friendly | cheerful plan
+so-much-harder | Rachel: distressed, whining | relieved | encouraging | pleased | practical | happy | relieved
+have-on | Joey: calm, helpful | warm compliment | cheerful parent | telling a story | firm | casual | casual
+right-before | Phoebe: confidently unhelpful | caring advice | matter-of-fact | casual | light | casual | matter-of-fact
+these-days | Chandler: dry, amused | warm | tired | complaining lightly | amused | tired | tired
+dont-be-mad | Rachel: guilty, pleading | guilty, nervous | m: pleading, tender | f: gentle mother | comforting | guilty, laughing | pleading
+thats-not-how | Chandler: dry sarcasm, amused | horrified, laughing | helpful | f: strict parent | polite correction | laughing, helpful | helpful correction
+another-two-hours | Ross: stunned, flat, dazed | busy, polite | hopeful | matter-of-fact | sleepy, begging | baker, calm | polite, busy
+involved | Ross: dazed, explaining | teacher, sincere | professional | wise, calm | eager | tired, firm | firm, calm
+comfortable-with | Ross: thoughtful, uneasy | polite, firm | caring colleague | shy admission | tender | respectful, polite | polite, firm
+dont-have-to | Ross: thoughtful, uneasy | warm, cheerful | relieved | kind parent | grateful, touched | cheerful | kind
+basically | Ross: summing up, helpless | professional, calm | enthusiastic storytelling | teacher, clear | casual | matter-of-fact | honest, a little stressed
+mean-by | Monica: puzzled, careful | suspicious, curious | polite learner | nervous | suspicious shopper | teasing | curious
+miss-you | Phoebe: sweet, innocent, wistful | tender, longing | homesick, fond | homesick | nostalgic | tender | homesick
+ruined | Joey: hopeful, hungry | upset | disappointed | urgent whisper | groaning | disappointed | upset
+have-a-thing-for | Jack: proud father, chuckling | whispering, teasing | playful confession | amused, nostalgic | fond | gossiping, playful | whispering, teasing
+just-did | Judy: chatty, matter-of-fact mother | polite, full | m: on the phone, looking around | friendly | apologetic | sleepy | relieved, tired
+help-me-with | Monica: sweet on the surface, urgent underneath | polite | friendly, asking a favor | polite traveler | grateful | polite, straining | polite student
+were-having | Judy: polite disapproval, falsely sweet | hungry, cheerful | warm invitation | decided, ordering | polite, on the phone | excited | hungry, cheerful
+going-to-sound | Monica: apologetic, whispering | playful | m: nervous, in love | embarrassed | apologetic, impatient | excited, amazed | playful, shy
+planning-on | Monica: whispering, careful | excited | determined | curious | laughing, guilty | friendly | determined
+bring-up | Monica: whispering, hopeful | professional | serious whisper | complaining | hurt, annoyed | awkward, polite | serious whisper
+run-into | Judy: gossiping, dramatic | casual | embarrassed, laughing | nervous, laughing | delighted | delighted, gossiping | casual, pleased
+spend-on | Jack: gruff, disapproving, comic | guilty, laughing | curious | proud | impressed | caring warning | guilty
+at-least | Judy: sighing, pointed remark | cheerful, chilly | teacher, serious | tender, optimistic | caring advice | fair, relaxed | comforting
+have-the-chance | Judy: sighing, pointed remark | enthusiastic | sincere, touched | teacher, warm | friendly | regretful | wistful
+supposed-to-mean | Monica: hurt, sharp | surprised, disapproving / hurt, sharp | teasing / playful offence | cold, annoyed / upset | pointed, sarcastic / offended | impressed, teasing / playful offence | hurt, sharp
+going-on-with | Monica: falsely bright, pushing him | concerned, soft | puzzled, annoyed | professional, curious | f: concerned mother | alarmed | concerned, warm
+wonder | Ross: nervous, gathering courage | wistful | very polite | thoughtful | gentle | worried | worried
+
+D |
+1 | kind, tired, warm | friendly, caring warning | helpful colleague
+2 | delighted, warm | playful, hungry | encouraging
+3 | warm, enthusiastic | nervous passenger, polite | helpful, looking around
+4 | very guilty | puzzled, searching | friendly, helpful
+5 | affectionate, longing | calm, firm, kind | warm host
+6 | polite, straining | cheerful, cooking | playful, a little shy
+7 | concerned, gentle | respectful, polite | optimistic, cheerful
+
+W |
+1 | warm, encouraging advice
+2 | bright, friendly message
+3 | relaxed, fond storytelling
+4 | lively storytelling, worried, then relieved
+5 | nostalgic, tender storytelling
+6 | cheerful, relaxed plan
+7 | warm, pleasantly surprised storytelling
+
+A |
+Ha! It looks like she didn't leave in such a hurry after all. | Rachel: television drama, triumphant
+Then I realized | Chandler: nervous, rambling
+Anyway they want me to go down to this sonogram thing with them tomorrow. | Ross: dazed, changing the subject
+I have no idea. | Ross: lost, dazed
+No matter what I do, though | Ross: quiet, realizing something big
+Kind of puts that whole pillow thing in perspective, huh, Mon? | Ross: dry, dazed
+Carol's pregnant. | Ross: stunned, flat
+Well, they don't have to know that. | Judy: breezy, dismissive
+Look, I realize you guys have been wondering what exactly happened | Ross: nervous, gathering courage
+She's pregnant with my child | Ross: blurting it out, nervous

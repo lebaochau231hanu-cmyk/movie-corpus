@@ -106,7 +106,8 @@ def transcript(path):
 
 
 NAMES = """Ross Rachel Monica Chandler Joey Phoebe Carol Carl Barry Paul Janice Angela Bob Rach Pheebs
-Aruba Florida Frannie Joan David Pinocchio Pheebs Mon Daddy English American Mr. Mrs. Monday Tuesday Wednesday Thursday Friday Saturday Sunday I God""".split()
+Aruba Florida Frannie Joan David Pinocchio Mon Mindy Susan Julia Minnie Helen Geller Willick Marsha Martha Ludwin Ludwins
+Oberman Robbie Enterprise Daddy English American Mr. Mrs. Monday Tuesday Wednesday Thursday Friday Saturday Sunday I God""".split()
 
 
 # Lines we do not show to students as reminders (the search site still has them)

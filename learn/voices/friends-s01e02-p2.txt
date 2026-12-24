@@ -1,0 +1,83 @@
+# id | người nói trong phim: cảm xúc | cảm xúc của 4 câu ví dụ | câu "Đổi bối cảnh" | câu "Dịch ngược"
+# "f:" hoặc "m:" ở đầu buộc dùng giọng nữ hoặc nam; "a / b" là hai người trong một đoạn hỏi đáp
+that-bad | Joey: sympathetic, surprised | nervous student | surprised | laughing, teasing | surprised, tired | surprised | nervous, surprised
+know-what-doing | Ross: dry, mock admiration | confident | reassuring | panicked, laughing | reassuring | confident | confident
+take-your-time | Ross: dry, mock admiration | kind shop assistant | relaxed | gentle teacher | happy, relaxed | kind | kind, relaxed
+get-job-done | Ross: dry, concluding | satisfied | determined | energetic | admiring | practical | determined
+what-does-she-do | Rachel: curious | friendly | curious | interested, playful | m: friendly, a little nervous | curious | friendly
+clean-up | Rachel: tired, apologetic, friendly | f: kind mother | grateful | quick, reassuring | firm, friendly | hurried | helpful
+only-child | Monica: a little jealous, checking | friendly | fond | content | curious | matter-of-fact | friendly
+need-any-help | Ross: shy, a little nervous, kind | cheerful shop assistant | polite, helpful | kind | cheerful, hungry | helpful | friendly
+nervous-about | Ross: careful, gentle | nervous | sympathetic | sympathetic | amused | nervous | nervous
+any-advice | Rachel: hopeful, half joking | tired, hopeful | respectful | cheerful | casual | eager | polite, hopeful
+chances-are | Ross: solemn, really talking about himself | thoughtful | easygoing | warning, practical | whispering, resigned | thoughtful | resigned, amused
+get-complicated | Rachel: sighing, exhausted | wistful | wise, calm | chilly | warning, light | interested | sighing
+in-high-school | Rachel: nostalgic, soft | fond | proud | laughing | fond | nostalgic | fond
+fall-in-love | Rachel: wistful, soft | romantic, happy | dreamy | romantic storytelling | playful warning | fond | romantic, happy
+never-thought | Rachel: wistful, amazed at her life | ecstatic | proud, amazed | reluctant, laughing | surprised | reflective | surprised, pleased
+me-neither | Ross: soft, sincere, longing | disgusted / agreeing, laughing | exhausted / exhausted, sympathetic | dreamy / dreamy | frustrated / relieved, laughing | embarrassed / laughing | agreeing
+sorry-im-late | Ross: out of breath, apologetic | out of breath, apologetic | shy, apologetic | out of breath, friendly | m: apologetic, admiring | apologetic | apologetic, caring
+get-stuck | Ross: flustered | apologetic | frustrated | sympathetic | telling a wild story | apologetic, on the phone | annoyed, on the phone
+how-could-i-forget | Ross: icy politeness, sarcastic | laughing, nostalgic | tender | hurt | hopeful / warm, delighted | tender / fond, laughing | warm, sincere
+waiting-for | Ross: awkward, filling the silence | casual, on the phone | calling out, laughing | polite | a little impatient | impatient, on the phone | casual
+familiar-with | Ross: awkward, embarrassed | professional | apologetic | enthusiastic | teacher, helpful | polite traveler | apologetic
+come-on-in | Barry: surprised, polite | warm host | cheerful shop assistant | polite, professional | concerned, warm | cheerful, calling out | warm, concerned
+how-you-doing | Barry: awkward, polite | m: casual, playful | professional, warm | caring | teacher, kind | cheerful | caring
+be-right-there | Barry: professional, hurried | f: calling out / m: calling back | professional, hurried | tender, urgent | calling out | reassuring, urgent | hurried, friendly
+back-in-a-second | Barry: hurried, polite | polite waiter | hurried, apologetic | casual | child, matter-of-fact | hurried | casual
+how-going-to-work | Ross: awkward, unsure | worried, comic | doubtful | sad, worried | laughing, doubtful | worried, tender | worried
+make-decision | Ross: fumbling, nervous | professional, firm | calm advice | f: calm, firm | laughing, impatient | wise, calm | determined
+how-about | Ross: hopeful, thinking fast | cheerful | excited | friendly, negotiating | friendly | playful, lazy | friendly
+agree-on | Susan: cool, firm | satisfied | laughing, frustrated | professional | amused, resigned | relieved | satisfied
+been-up-to | Barry: awkward small talk | delighted | warm, on the phone | curious, friendly | casual | delighted | friendly
+not-much | Rachel: trying to sound casual, secretly proud | cheerful / relaxed | curious / lazy, happy | casual / relaxed | curious / bored | friendly / tired, laughing | relaxed, friendly
+got-a-job | Rachel: proud, trying not to show it | thrilled | happy for her | hopeful | serious | thrilled | thrilled
+you-were-right | Barry: sincere, honest | sheepish | enthusiastic | professional, honest | m: sorry, sincere | sheepish | thoughtful
+belong-to | Rachel: soft, regretful | teacher, asking the room | fond, proud | amused | polite | polite | matter-of-fact
+thank-you-for | Rachel: soft, sincere | warm host | grateful | professional, friendly | tender | delighted | grateful
+dont-think-so | Ross: offended, mocking | polite / helpful, unsure | worried / relaxed | worried / reassuring | hopeful / f: firm, amused | friendly / relaxed | relaxed, doubtful
+wait-a-minute | Ross: suddenly suspicious, offended | surprised | hurried | suspicious | astonished, delighted | confused | confused
+stop-it | Carol: exasperated, firm | exasperated parent | laughing hard | admiring / shy, laughing | tired, annoyed | upset | annoyed
+of-course-not | Ross: innocent, pretending | polite / welcoming | worried / reassuring, warm | f: suspicious / m: too quick, nervous | worried / kind, relaxed | hesitant / warm, delighted | welcoming
+get-way | Susan: annoyed, triumphant | amused, wise | resigned | gentle, firm | giving in, playful | amused | resigned
+believe-me | Ross: hurt, sincere, tired | enthusiastic | laughing warning | tired, honest | encouraging | enthusiastic | encouraging
+too-hard | Ross: overwhelmed, giving up | regretful shopper | uncomfortable | exhausted | caring | disgusted, polite | exhausted
+isnt-that | Ross: amazed, proud new father | melting, adorable | amazed | dreamy | delighted | amazed, proud | melting, adorable
+about-to | Chandler: deadpan | excited whisper | delighted, on the phone | hurried | whispering, on the phone | urgent | casual, on the phone
+what-do-you-think | Ross: hopeful, tender | shopping, undecided | professional, hopeful | curious | hopeful cook | hopeful, excited | curious
+i-hope | Rachel: sweet, a little too polite | shy, giving a gift | caring | hopeful | warm | shy, giving a gift | caring
+work-out | Rachel: sweet, leading to something | comforting | honest, a little sad | warm, encouraging | relieved, happy | comforting | comforting
+get-married | Rachel: sweet, leading to something | thrilled | fond | matter-of-fact | gossiping, excited | happy storytelling | excited
+feel-better | Rachel: guilty, then very satisfied | caring | relaxed | grateful, touched | doctor, kind | refreshed, happy | relieved
+
+D |
+1 | friendly, bright | grateful, helpful | confident, reassuring
+2 | nervous, hopeful | fond, smiling | polite, a little uneasy
+3 | out of breath, apologetic | warm host, busy | urgent, tender
+4 | thrilled, surprised | cheerful, practical | worried, comic
+5 | sheepish, laughing | polite | exasperated, then calm
+6 | tender, comforting | hopeful, excited | thrilled
+
+W |
+1 | fond, proud storytelling
+2 | reflective, laughing, then joyful
+3 | apologetic, hurried voice message
+4 | cheerful message to an old friend
+5 | grateful, sincere, a little playful
+6 | joyful, warm wedding wishes
+
+A |
+Anyway, uh, so you | Ross: awkward, starting a conversation
+So you should try not to look too terrific. | Ross: gentle, admiring
+And give Barry back his ring | Ross: offering a clever idea
+Anyway. | Ross: awkward, moving on
+You look great. | Rachel: surprised, admiring
+Kind of a thing now. | Barry: sheepish
+Anyway, um... | Rachel: awkward, serious
+Well, thank you for giving it back. | Barry: soft, sincere
+End up getting married and having kids and everything... | Rachel: falsely sweet
+It kind of looks like an old potato. | Joey: honest, amused
+Okay, I know it was a cheap shot but I feel so much better now. | Rachel: guilty, then very satisfied
+I don't think I can be involved in this particular family. | Ross: overwhelmed, sad
+I was just wondering about the mother-to-be | Judy: polite, dry doctor
+But thanks for sharing. | Judy: dry, amused doctor

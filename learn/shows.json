@@ -2,7 +2,7 @@
   "Friends": {
     "slug": "friends",
     "intro": "Sáu người bạn khoảng hơn 20 tuổi sống ở New York, ngày nào cũng gặp nhau ở quán cà phê Central Perk. Phim kể chuyện đi làm, yêu đương và tình bạn, nên lời thoại rất gần với tiếng Anh nói hằng ngày.",
-    "soon": [[1, 2], [1, 3], [1, 4], [1, 5]],
+    "soon": [[1, 3], [1, 4], [1, 5]],
     "episodes": {
       "1-1": {
         "vi": "Monica có bạn cùng phòng mới",
@@ -21,6 +21,26 @@
         "parts": {
           "1": "Rachel bỏ đám cưới chạy tới tìm Monica. Ross buồn vì vợ dọn đi. Monica đi ăn tối với Paul, còn Joey và Chandler giúp Ross lắp đồ trong căn hộ mới.",
           "2": "Joey khuyên Ross làm quen người mới. Monica biết được sự thật về Paul. Rachel bắt đầu cuộc sống tự lập."
+        }
+      },
+      "1-2": {
+        "vi": "Khám siêu âm",
+        "about": [
+          "Carol, vợ cũ của Ross, tới bảo tàng nơi anh làm việc và báo một tin bất ngờ: cô đang có thai con của anh. Giờ Carol sống với Susan, nên Ross không biết mình có chỗ nào trong gia đình mới này.",
+          "Cùng lúc đó, bố mẹ của Ross và Monica tới ăn tối, làm Monica căng thẳng vì họ lúc nào cũng khen Ross và chê cô. Còn Rachel thì làm mất chiếc nhẫn đính hôn, đúng một ngày trước khi phải đem trả lại cho chồng hụt Barry."
+        ],
+        "people": [
+          ["Ross", "anh trai của Monica, sắp làm bố, vẫn còn buồn vì vợ cũ"],
+          ["Carol", "vợ cũ của Ross, đang mang thai"],
+          ["Susan", "người đang sống với Carol, không ưa Ross"],
+          ["Monica", "mong được bố mẹ công nhận"],
+          ["Ông bà Geller", "bố mẹ của Ross và Monica, thiên vị Ross"],
+          ["Rachel", "đang đi làm phục vụ quán cà phê, phải trả nhẫn cho Barry"],
+          ["Barry", "nha sĩ, người bị Rachel bỏ lại ở đám cưới"]
+        ],
+        "parts": {
+          "1": "Carol báo cho Ross một tin lớn. Monica dọn nhà đón bố mẹ, Rachel cuống cuồng tìm nhẫn đính hôn, rồi bữa tối kết thúc bằng một cú sốc.",
+          "2": "Ross và Rachel tâm sự ở quán cà phê. Rachel đi gặp Barry, còn Ross tới buổi siêu âm và nghe nhịp tim của con lần đầu tiên."
         }
       }
     }
