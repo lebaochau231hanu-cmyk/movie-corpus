@@ -11,6 +11,11 @@ Sau khi thêm transcript hoặc sửa bài: `pip install openpyxl`, rồi chạy
 
 Mỗi tập khoảng 100 cụm (ưu tiên cụm, chỉ lấy từ đơn khi thật quan trọng). Hai Part không cần bằng nhau: Part nhiều cụm thì nhiều Day hơn, mỗi Day khoảng 15 đến 30 cụm. Mọi câu thoại được dạy đều cần tiếng phim trong `film/`.
 
+## Đăng nhập
+
+- Trang hỏi tên đăng nhập và mật khẩu, trình duyệt nhớ cho lần sau. `data/login.json` chỉ chứa mã băm. Đổi mật khẩu: `python3 learn/tools/login.py`, rồi commit tệp đó. Không ghi mật khẩu vào repo.
+- Màn hình này chỉ chặn người xem thông thường: repo công khai nên ai mở thẳng repo vẫn đọc được nội dung bài.
+
 ## Giọng đọc
 
 - `voices/<bài>.txt`: cảm xúc của từng câu, và nhân vật nói câu trong phim.

@@ -607,6 +607,49 @@ async function excelFile(l) {
   XLSX.utils.book_append_sheet(wb, ws, 'Từ vựng'); XLSX.writeFile(wb, fileName(l) + '.xlsx');
 }
 
+// ---------- Đăng nhập ----------
+/* Chỉ chặn người xem thông thường: trang tĩnh trong repo công khai nên ai mở thẳng repo vẫn xem được tệp.
+   data/login.json chỉ chứa mã băm; đổi mật khẩu bằng tools/login.py. */
+const PASS = 'learn-login';
+const hex = bytes => [...new Uint8Array(bytes)].map(b => b.toString(16).padStart(2, '0')).join('');
+async function passHash(user, password, { salt, rounds }) {
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(`${user.trim().toLowerCase()}\n${password.trim()}`), 'PBKDF2', false, ['deriveBits']);
+  return hex(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: Uint8Array.from(salt.match(/../g), h => parseInt(h, 16)), iterations: rounds }, key, 256));
+}
+/** Chờ tới khi đăng nhập đúng. Trình duyệt đã đăng nhập thì vào thẳng, trừ khi mật khẩu đã đổi. */
+async function login() {
+  const lock = await fetchJson('data/login.json');
+  let saved = null;
+  try { saved = localStorage.getItem(PASS); } catch (e) { console.warn('Không đọc được lần đăng nhập trước', e); }
+  if (saved === lock.hash) return;
+  document.body.classList.add('locked');
+  app.innerHTML = `<form class="card login" id="login">
+    <div class="wreath" aria-hidden="true">🎄</div>
+    <h1>Học qua phim</h1><p class="muted">Bạn đăng nhập để vào học nhé.</p>
+    <label for="user">Tên đăng nhập</label><input id="user" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+    <label for="pass">Mật khẩu</label><input id="pass" type="password" autocomplete="current-password" required>
+    <label class="show"><input type="checkbox" id="peek"> Hiện mật khẩu</label>
+    <p id="loginMsg" role="alert"></p><button>Vào học</button></form>`;
+  $('peek').onchange = e => { $('pass').type = e.target.checked ? 'text' : 'password'; };
+  $('user').focus();
+  await new Promise(done => {
+    $('login').onsubmit = async e => {
+      e.preventDefault();
+      const btn = $('login').querySelector('button'); btn.disabled = true; $('loginMsg').textContent = '';
+      try {
+        if (await passHash($('user').value, $('pass').value, lock) === lock.hash) {
+          try { localStorage.setItem(PASS, lock.hash); } catch (x) { console.warn('Không nhớ được lần đăng nhập này', x); }
+          return done();
+        }
+        $('loginMsg').textContent = 'Tên đăng nhập hoặc mật khẩu chưa đúng. Bạn thử lại nhé.'; $('pass').select();
+      } catch (x) { console.error(x); $('loginMsg').textContent = 'Trình duyệt này không đăng nhập được. Bạn thử mở bằng Chrome hoặc Safari bản mới nhé.'; }
+      btn.disabled = false;
+    };
+  });
+  document.body.classList.remove('locked');
+}
+$('logout').onclick = () => { try { localStorage.removeItem(PASS); } catch (e) { console.warn('Không đăng xuất được', e); } location.reload(); };
+
 // ---------- Điều hướng ----------
 /** Nút ông già Noel: về trang vừa xem; nếu mở thẳng vào trang này thì lên trang cấp trên. */
 const trail = [];
@@ -641,6 +684,7 @@ function route() {
     onDone: (r, n) => { if (ex !== 'again') { state.done[doneKey(l, si, ex)] = `${r}/${n}`; save(); } },
   });
 }
+async function fetchJson(u) { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }
 /** Trình duyệt có thể giữ index.html cũ vài phút sau khi đăng bản mới; nếu vậy thì tự tải lại một lần. */
 async function freshPage() {
   const mine = document.querySelector('script[src^="app.js"]').getAttribute('src');
@@ -651,7 +695,8 @@ async function freshPage() {
 (async () => {
   freshPage().catch(e => console.warn('Không kiểm tra được bản mới', e));
   try {
-    [LESSONS, SEEN, SHOWS, VOICES] = await Promise.all(['data/lessons.json', 'data/seen.json', 'shows.json', 'data/voices.json'].map(async u => { const r = await fetch(u, { cache: 'no-cache' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }));
+    await login();
+    [LESSONS, SEEN, SHOWS, VOICES] = await Promise.all(['data/lessons.json', 'data/seen.json', 'shows.json', 'data/voices.json'].map(fetchJson));
   } catch (e) { console.error(e); app.innerHTML = '<h1>Chưa tải được bài học</h1><p>Bạn kiểm tra mạng rồi tải lại trang nhé.</p>'; return; }
   FILM = await fetch('data/film.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}));   // không có tệp này thì chỉ dùng giọng rõ
   LESSONS.forEach(l => l.sessions.forEach((s, si) => s.phrases.forEach(p => PHRASES.set(p.id, { p, lesson: l, si }))));
