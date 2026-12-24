@@ -596,7 +596,16 @@ async function excelFile(l) {
 }
 
 // ---------- Điều hướng ----------
+/** Nút ông già Noel: về trang vừa xem; nếu mở thẳng vào trang này thì lên trang cấp trên. */
+const trail = [];
+function mark() {
+  const at = location.hash || '#/';
+  if (trail[trail.length - 2] === at) trail.pop(); else if (trail[trail.length - 1] !== at) trail.push(at);
+  $('back').hidden = at === '#/';
+}
+$('back').onclick = () => { if (trail.length > 1) return history.back(); const up = app.querySelectorAll('p.small a[href^="#/"]'); location.hash = up.length ? up[up.length - 1].getAttribute('href') : '#/'; };
 function route() {
+  mark();
   hush(); window.scrollTo(0, 0);
   const [id, sn, ex, kind] = location.hash.replace(/^#\/?/, '').split('/');
   const name = Object.keys(SHOWS).find(k => SHOWS[k].slug === id), l = LESSONS.find(x => x.id === id);
