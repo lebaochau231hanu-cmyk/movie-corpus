@@ -120,6 +120,27 @@ button:active,.btn:active { transform:translateY(1px); }
 .films .door > a::after { width:118px; height:84px; right:6px; top:18px; }
 .films .door b { font-size:46px; }
 
+/* Hướng dẫn: hộp quà mở ra là các bước học */
+.guide { margin:0 0 34px; border-radius:18px; overflow:hidden; }
+.guide > summary { position:relative; list-style:none; display:grid; gap:2px; padding:16px 124px 16px 22px; background:var(--red); color:#fff; }
+.guide > summary::-webkit-details-marker { display:none; }
+.guide > summary small { font-size:15px; font-weight:700; color:var(--gold2); }
+.guide > summary b { font:700 24px/1.25 var(--serif); }
+.guide > summary::before { content:""; position:absolute; right:58px; top:0; width:62px; height:100%;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 62 44' fill='%23dcb76f'%3E%3Cpath d='M31 17C24 4 9-1 4 5s-2 21 5 23 17-3 22-9c5 6 15 11 22 9s10-17 5-23S38 4 31 17zM27 21L14 43l9-3 8-16 8 16 9 3L35 21z'/%3E%3C/svg%3E") center/62px 44px no-repeat, linear-gradient(var(--gold),var(--gold)) center/10px 100% no-repeat; }
+.guide > summary::after { content:""; position:absolute; right:26px; top:50%; width:10px; height:10px; margin-top:-9px; border:solid var(--gold2); border-width:0 3px 3px 0; transform:rotate(45deg); }
+.guide[open] > summary::after { margin-top:-3px; transform:rotate(225deg); }
+.guide > summary:hover { background:var(--red2); }
+.guide > summary:focus-visible { outline-offset:-5px; border-radius:18px; box-shadow:none; }
+.guide .body { padding:14px 22px 20px; background:var(--card); color:var(--ink); }
+.guide a { color:var(--red2); }
+.guide ol { list-style:none; margin:14px 0 0; padding:0; }
+.guide li { display:grid; grid-template-columns:46px 1fr; gap:0 16px; align-items:start; padding:13px 0; border-top:1px solid var(--line); }
+.guide li:last-child { padding-bottom:0; }
+.guide li svg { width:46px; height:46px; fill:none; stroke:var(--red); stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round; }
+.guide li b { font:700 19px/1.3 var(--serif); color:var(--red2); }
+.guide li p { margin:2px 0 0; }
+
 #timer { position:fixed; right:16px; bottom:16px; z-index:9; display:flex; align-items:center; gap:7px; padding:5px 6px 5px 13px; border-radius:30px;
   background:var(--pine2); color:var(--gold2); border:1px solid var(--gold); font-size:15px; }
 #next { scroll-margin-bottom:76px; }
@@ -215,7 +236,7 @@ footer { position:relative; z-index:1; padding-top:6px; padding-bottom:84px; tex
 #pclose { background:none; border:0; padding:4px 8px; color:#fff; }
 #pv { display:block; width:100%; max-height:50vh; background:#000; }
 @media (max-width:520px) {
-  h1 { font-size:26px; } .brand { font-size:16.5px; } #back { width:52px; height:38px; } #back:not([hidden]) + .brand span { display:none; } .left { gap:8px; } nav { gap:9px; } nav a { font-size:13px; } .top { gap:2px 8px; } #sndBtn { width:28px; height:28px; font-size:13px; }
+  h1 { font-size:26px; } .brand { font-size:15.5px; } #back { width:52px; height:38px; } #back:not([hidden]) + .brand span { display:none; } .left { gap:8px; } nav { gap:8px; margin-left:auto; } nav a { font-size:13px; } .top { gap:2px 6px; } #sndBtn { width:28px; height:28px; font-size:13px; }
   #fullBtn { width:28px; height:28px; padding:0; justify-content:center; border-radius:50%; background:#ffffff1f; } #fullBtn svg { width:13px; height:13px; } #fullBtn span { display:none; }
   .card { padding:16px; } .bar button { flex:1 1 auto; } .lights i:nth-child(n+13) { display:none; }
   .list a.item { padding-left:70px; padding-right:14px; } .list a.item::before { left:13px; } .list a.item::after { left:30px; }
@@ -223,6 +244,7 @@ footer { position:relative; z-index:1; padding-top:6px; padding-bottom:84px; tex
   .box > * { min-height:128px; padding:14px; background-position:right 24px top; background-size:8px 100%; }
   .box > *::after { width:48px; height:34px; right:4px; }
   .box small { padding-right:30px; } .boxes.two .box small { padding-right:46px; }
+  .guide > summary { padding:14px 104px 14px 16px; } .guide > summary b { font-size:20px; } .guide > summary::before { right:42px; } .guide > summary::after { right:17px; } .guide .body { padding:12px 16px 18px; }
   .films .soon b { font-size:16px; padding-right:24px; }
   .films .door > a { min-height:180px; background-size:12px 100%; background-position:right 40px top; } .films .door > a::after { width:88px; height:62px; right:2px; }
 }

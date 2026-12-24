@@ -260,9 +260,25 @@ const soonBox = (big, small = '', st = '') => `<li class="box soon"><div><b>${es
 const box = (href, big, small, st = '', cls = '') => `<li class="box ${cls}"><a href="${href}"><b>${esc(big)}</b><small>${esc(small)}</small>${st ? `<span>${esc(st)}</span>` : ''}</a></li>`;
 const groupsDone = (l, list) => { const d = list.reduce((a, g) => a + doneCount(l, g.si), 0); return d ? `Đã làm ${Math.round(d / (list.length * EX.length) * 100)}%` : ''; };
 
+/** Các bước học: [tên, cách làm, hình vẽ]. */
+const STEPS5 = [
+  ['Xem lần 1', 'Xem một nửa tập, bật phụ đề song song Anh – Việt. Cứ xem và tận hưởng, không cần dừng.', '<rect x="9" y="15" width="40" height="27" rx="3"/><path d="M22 49h14M25 22l11 6.500-11 6.500z"/>'],
+  ['Học từ vựng trên web', 'Học từng Day hoặc học luôn cả Part. Bấm 🎬 để nghe tiếng gốc trong phim, 🔊 để nghe giọng AI. Đọc kỹ xem cụm đó dùng khi nào, cần thì ghi vào vở.', '<path d="M9 13q11-3 20 4 9-7 20-4v31q-11-3-20 4-9-7-20-4zM29 17v31"/>'],
+  ['Làm bài tập', 'Học xong nhóm nào thì làm bài tập của nhóm đó.', '<path d="M12 46l3-12 24-24 9 9-24 24zM34 15l9 9M12 46l12-3"/>'],
+  ['Xem lần 2', 'Vẫn bật phụ đề. Dừng lại vài lần để ngấm cách nhân vật dùng các cụm vừa học.', '<path d="M6 29q23-28 46 0-23 28-46 0z"/><circle cx="29" cy="29" r="7"/>'],
+  ['Xem lần 3', 'Tắt hẳn phụ đề, chỉ nghe cho ngấm.', '<path d="M10 36V30a19 19 0 0 1 38 0v6M10 34h7v13h-3a4 4 0 0 1-4-4zM48 34h-7v13h3a4 4 0 0 0 4-4z"/>'],
+];
+const GUIDE = 'learn-guide';   // 'closed' khi người học đã thu gọn mục Hướng dẫn
+function guideCard() {
+  let open = true;
+  try { open = localStorage.getItem(GUIDE) !== 'closed'; } catch (e) { console.warn('Không đọc được trạng thái Hướng dẫn', e); }
+  return `<details class="guide" id="guide" ${open ? 'open' : ''}><summary><small>Hướng dẫn</small><b>Xem 3 lần, học ở giữa</b></summary>
+    <div class="body"><p>Mỗi ngày khoảng 1 giờ. Trước khi bắt đầu, bạn cài tiện ích <a href="https://www.languagereactor.com" target="_blank" rel="noopener">Language Reactor</a> trên Chrome để xem Netflix với hai phụ đề Anh – Việt cùng lúc.</p>
+    <ol>${STEPS5.map(([name, how, art]) => `<li><svg viewBox="0 0 58 58" aria-hidden="true">${art}</svg><div><b>${name}</b><p>${how}</p></div></li>`).join('')}</ol></div></details>`;
+}
 function home() {
   const n = due().length, known = Object.keys(state.srs).length;
-  app.innerHTML = `<h1>Hôm nay bạn học phim nào?</h1>
+  app.innerHTML = `${guideCard()}<h1>Hôm nay bạn học phim nào?</h1>
     <ul class="boxes films">${Object.keys(SHOWS).map(name => box(showUrl(name), name, `${new Set(LESSONS.filter(l => l.show === name).map(l => l.season + '-' + l.episode)).size} tập đang học được`, '', 'door')).join('')}
       ${soonBox('Coming soon').repeat(3)}</ul>
     ${known ? `<h2>Ôn tập</h2><div class="card"><h3>${n ? `Hôm nay có ${n} cụm cần ôn` : 'Hôm nay không có cụm nào cần ôn'}</h3>
@@ -270,6 +286,7 @@ function home() {
     <h2>Tiến độ của bạn</h2>
     <p class="muted">Tiến độ chỉ lưu trên trình duyệt này. Muốn học tiếp ở máy khác thì tải tệp tiến độ xuống rồi mở ở máy đó.</p>
     <div class="bar"><button class="ghost" id="expP">Tải tiến độ xuống</button><button class="ghost" id="impP">Mở tệp tiến độ</button></div><p id="impMsg" role="status"></p>`;
+  $('guide').ontoggle = e => { try { localStorage.setItem(GUIDE, e.target.open ? 'open' : 'closed'); } catch (x) { console.warn('Không nhớ được trạng thái Hướng dẫn', x); } };
   $('expP').onclick = () => download(new Blob([JSON.stringify(state)], { type: 'application/json' }), `tien-do-${dayKey()}.json`);
   $('impP').onclick = () => {
     const f = Object.assign(document.createElement('input'), { type: 'file', accept: '.json' });
