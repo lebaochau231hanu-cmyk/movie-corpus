@@ -21,7 +21,7 @@ PER_CALL = 36   # nhiều câu hơn thì máy hay đọc sót, lặp hoặc hỏ
 RAW = Path(os.environ.get('TTS_RAW', '/tmp/tts-raw'))
 BASE = 'General American accent, natural everyday conversation, clear enough for a beginner learner. Mood: '
 CAST = {'Monica': 'Sulafat', 'Phoebe': 'Sulafat', 'Rachel': 'Leda', 'Chandler': 'Zubenelgenubi', 'Ross': 'Achird', 'Joey': 'Achird', 'Paul': 'Achird'}
-NUMBERS = {'3': 'three', '18': 'eighteen', '20': 'twenty'}   # số viết bằng chữ số trong bài; thêm vào đây khi có số mới
+NUMBERS = {'3': 'three', '18': 'eighteen', '20': 'twenty', '30': 'thirty', '60': 'sixty'}   # số viết bằng chữ số trong bài; thêm vào đây khi có số mới
 WOMEN = {'Monica', 'Phoebe', 'Rachel'}
 PAIRS = [('Aoede', 'Achird'), ('Kore', 'Puck'), ('Autonoe', 'Iapetus'), ('Laomedeia', 'Sadachbia'), ('Despina', 'Umbriel')]   # nữ, nam
 

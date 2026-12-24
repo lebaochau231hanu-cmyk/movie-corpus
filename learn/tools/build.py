@@ -106,11 +106,11 @@ def transcript(path):
 
 
 NAMES = """Ross Rachel Monica Chandler Joey Phoebe Carol Carl Barry Paul Janice Angela Bob Rach Pheebs
-Aruba Daddy English American Mr. Mrs. Monday Tuesday Wednesday Thursday Friday Saturday Sunday I God""".split()
+Aruba Florida Frannie Joan David Pinocchio Pheebs Mon Daddy English American Mr. Mrs. Monday Tuesday Wednesday Thursday Friday Saturday Sunday I God""".split()
 
 
 # Lines we do not show to students as reminders (the search site still has them)
-SKIP = re.compile(r"\b(naked|sex|sexually|turned on|horny|virgin\w*|orgasms?)\b", re.I)
+SKIP = re.compile(r"\b(naked|sex|sexually|turned on|horny|virgin\w*|orgasms?|spit on)\b", re.I)
 
 
 def natural(s):

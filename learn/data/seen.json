@@ -267,14 +267,6 @@
    "t": 183,
    "en": "You're feeling a lot of pain right now.",
    "vi": "Được rồi, Ross, nghe này. Lúc này cậu đang thấy rất đau."
-  },
-  {
-   "show": "Friends",
-   "season": 1,
-   "episode": 1,
-   "t": 772,
-   "en": "Being spit on is probably not what you need right now.",
-   "vi": "Em biết có lẽ lúc này anh không cần được nhổ nước vào đâu."
   }
  ],
  "this-is": [
@@ -785,6 +777,690 @@
    "t": 669,
    "en": "Hi. Machine cut me off again. Anyway...",
    "vi": "Chào, máy lại ngắt lời em. Dù sao thì..."
+  }
+ ],
+ "thats-it": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 411,
+   "en": "Okay, just breathe. That's it.",
+   "vi": "Rồi, cứ hít thở đều. Đúng thế."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 678,
+   "en": "What if you get one woman and that's it?",
+   "vi": "Ý là, nếu cậu chỉ có một người phụ nữ là hết thì sao?"
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1195,
+   "en": "That's it.",
+   "vi": "Chà, hết rồi."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 615,
+   "en": "That's it?",
+   "vi": "Thế thôi à?"
+  }
+ ],
+ "in-my-case": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 682,
+   "en": "Unfortunately, in my case there was only one woman for her.",
+   "vi": "Không may là, trong trường hợp của tôi, chỉ có một người phụ nữ dành cho cô ấy."
+  }
+ ],
+ "talking-about": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 687,
+   "en": "What are you talking about?",
+   "vi": "Cậu đang nói gì vậy? Một người phụ nữ."
+  }
+ ],
+ "like-saying": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 690,
+   "en": "That's like saying there's only one flavor of ice cream for you.",
+   "vi": "Cứ như nói chỉ có một vị kem dành cho cậu vậy."
+  }
+ ],
+ "let-me-tell-you": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 695,
+   "en": "Let me tell you something, Ross. There's lot of flavors out there.",
+   "vi": "Để tôi nói cậu nghe, Ross. Ngoài kia có vô vàn vị kem. Nào là..."
+  }
+ ],
+ "best-thing": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 708,
+   "en": "This is the best thing that ever happened to you.",
+   "vi": "Đây là điều tuyệt vời nhất từng đến với cậu đấy!"
+  }
+ ],
+ "welcome-back": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 716,
+   "en": "Welcome back to the world. Grab a spoon.",
+   "vi": "Chào mừng trở lại với thế giới. Nhập cuộc đi!"
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1016,
+   "en": "Hey, Monica. Frannie, welcome back.",
+   "vi": "- Chào Monica. - Chào Franny. Mừng cô quay lại."
+  }
+ ],
+ "stay-out-of": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 723,
+   "en": "Then stay out of my freezer.",
+   "vi": "Tránh xa tủ lạnh của tôi ra."
+  }
+ ],
+ "ever-since": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 728,
+   "en": "Ever since she walked out on me, I...",
+   "vi": "Từ khi cô ta bỏ đi, anh..."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 756,
+   "en": "Ever since she left me, um...",
+   "vi": "Từ khi cô ta bỏ anh thì..."
+  }
+ ],
+ "more-of-a": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 736,
+   "en": "No, it's more of a fifth date kind of revelation.",
+   "vi": "Không, đó kiểu như là chuyện phải đợi đến cuộc hẹn thứ năm mới được nói."
+  }
+ ],
+ "going-to-say": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 749,
+   "en": "What were you going to say?",
+   "vi": "Anh đang định nói gì nhỉ?"
+  }
+ ],
+ "how-long-since": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 814,
+   "en": "Do you know how long it's been since I grabbed a spoon?",
+   "vi": "Hai cậu biết đã bao lâu tôi chưa nhập cuộc không?"
+  }
+ ],
+ "glad": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 782,
+   "en": "I-I-I'm glad you smashed her watch.",
+   "vi": "Em mừng là anh đã đập vỡ đồng hồ cô ta."
+  }
+ ],
+ "heres-the-thing": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 823,
+   "en": "You know, here's the thing.",
+   "vi": "Đấy, vấn đề là đây."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 1160,
+   "en": "Here's the thing, Janice, we're different.",
+   "vi": "Là thế này, Janice. Ý anh là ta rất khác nhau, được chưa?"
+  }
+ ],
+ "even-if": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 825,
+   "en": "Even if I could get it together enough to ask a woman out",
+   "vi": "Kể cả khi tôi có thu được can đảm để mời một cô gái đi chơi..."
+  }
+ ],
+ "never-in-life": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 855,
+   "en": "I have never made coffee in my entire life.",
+   "vi": "Ý tôi là, cả đời tôi chưa từng pha cà phê đâu."
+  }
+ ],
+ "on-a-roll": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 861,
+   "en": "While you're on a roll,",
+   "vi": "Đang sẵn tay,"
+  }
+ ],
+ "or-something": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 454,
+   "en": "Like there's a rule or something?",
+   "vi": "Sao chứ? Chẳng lẽ có quy tắc gì đó à?"
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 862,
+   "en": "If you feel like you got to make a western omelet or something...",
+   "vi": "cậu có muốn làm trứng chiên kiểu miền Tây hay gì không?"
+  }
+ ],
+ "not-that": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 868,
+   "en": "Actually, I'm really not that hungry this morning.",
+   "vi": "Mặc dù thật ra sáng nay tôi không đói thế đâu."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 2,
+   "en": "It's not that big a deal.",
+   "vi": "Anh thôi đi được không? Chẳng có gì to tát cả. Không to tát? Quá kỳ diệu luôn, được chứ?"
+  }
+ ],
+ "great-time": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 887,
+   "en": "I had a great time last night.",
+   "vi": "Tối qua em thật sự rất vui."
+  }
+ ],
+ "put-back": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 914,
+   "en": "Shut up and put my table back.",
+   "vi": "Im đi và đẩy bàn về chỗ cũ."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1212,
+   "en": "Put it back where you found it.",
+   "vi": "Cậu cứ để lại chỗ cũ là được."
+  }
+ ],
+ "get-to-work": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 918,
+   "en": "All right, kids, I got to get to work.",
+   "vi": "Được rồi, các cậu. Tôi đi làm đây."
+  }
+ ],
+ "make-a-difference": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 923,
+   "en": "It doesn't make much of a difference.",
+   "vi": "thì cũng chẳng có gì khác mấy."
+  }
+ ],
+ "doubt-it": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 942,
+   "en": "I doubt it. Mostly regional work.",
+   "vi": "À, chắc là chưa. Phần lớn chỉ trong khu vực."
+  }
+ ],
+ "unless": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 944,
+   "en": "Unless you caught the wee ones production of Pinocchio.",
+   "vi": "Ồ, khoan đã. Trừ khi cậu tình cờ có xem vở kịch về Pinocchio của Wee Ones."
+  }
+ ],
+ "sleep-okay": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 964,
+   "en": "So how you doing today? Did you sleep okay?",
+   "vi": "Hôm nay cậu sao rồi? Ngủ ngon chứ?"
+  }
+ ],
+ "cant-stop": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 967,
+   "en": "Did you talk to Barry? I can't stop smiling.",
+   "vi": "Nói chuyện với Barry chưa? Tôi không ngừng cười được."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 1142,
+   "en": "I just couldn't stop laughing at your norman mailer story",
+   "vi": "Tôi chỉ không thể ngừng cười vì câu chuyện Norman Mailer của anh."
+  }
+ ],
+ "in-trouble": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 990,
+   "en": "Oh, wow, are you in trouble.",
+   "vi": "Ôi, chà. Cậu nguy to rồi nhỉ?"
+  }
+ ],
+ "wish-me-luck": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1003,
+   "en": "Wish me luck. What for?",
+   "vi": "- Ồ, chúc tôi may mắn đi! - Làm gì?"
+  }
+ ],
+ "what-for": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1003,
+   "en": "Wish me luck. What for?",
+   "vi": "- Ồ, chúc tôi may mắn đi! - Làm gì?"
+  }
+ ],
+ "how-was": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1019,
+   "en": "How was Florida?",
+   "vi": "Florida thế nào?"
+  }
+ ],
+ "are-you-kidding": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1039,
+   "en": "Are you kidding? I take credit for Paul.",
+   "vi": "Cô đùa sao? Paul được như hôm nay là nhờ tôi đấy."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1093,
+   "en": "Are you kidding? I'm trained for nothing.",
+   "vi": "Cậu đùa hả? Tôi có được đào tạo gì đâu."
+  }
+ ],
+ "like-that": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1051,
+   "en": "Why would anybody do something like that?!",
+   "vi": "Tại sao? Sao lại có người làm thế chứ?"
+  }
+ ],
+ "cant-believe": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1083,
+   "en": "I can't believe you didn't know it was a line.",
+   "vi": "Không thể tin là cậu không biết anh ta đang diễn."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1328,
+   "en": "I can't believe what I'm hearing.",
+   "vi": "Không thể tin điều tôi đang nghe nữa."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 1140,
+   "en": "I can't believe I did this.",
+   "vi": "Tôi xin lỗi. Không tin được tôi lại làm vậy. Tôi chỉ không thể ngừng cười vì câu chuyện Norman Mailer của anh."
+  }
+ ],
+ "guess-what": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1090,
+   "en": "Guess what? You got a job?",
+   "vi": "- Đoán xem? - Cậu tìm được việc rồi?"
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 348,
+   "en": "So guess what?",
+   "vi": "Nên đoán xem nào?"
+  }
+ ],
+ "on-sale": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1101,
+   "en": "You would be, too, if you found Joan and David boots on sale",
+   "vi": "Ừ thì, cậu cũng sẽ thế thôi nếu thấy đôi giày của Joan & David"
+  }
+ ],
+ "pay-for": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1117,
+   "en": "How did you pay for them?",
+   "vi": "Cậu trả tiền bằng cách nào?"
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1119,
+   "en": "And who pays for that?",
+   "vi": "Và ai thanh toán hóa đơn?"
+  }
+ ],
+ "live-off": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1126,
+   "en": "Come on. You can't live off your parents your whole life.",
+   "vi": "Nào, cậu đâu thể sống nhờ bố mẹ cả đời."
+  }
+ ],
+ "thats-why": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1128,
+   "en": "I know that. That's why I was getting married.",
+   "vi": "Tôi biết. Thế nên tôi mới kết hôn."
+  }
+ ],
+ "on-your-own": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1133,
+   "en": "It's hard being on your own the first time.",
+   "vi": "Đừng hối cậu ấy. Lần đầu tự lập đâu có dễ."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 208,
+   "en": "With three choruses of \"you'll never make it on your own.\"",
+   "vi": "với ba đoạn điệp khúc, \"Con sẽ không tự lo cho mình được.\""
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 1042,
+   "en": "I can't live on my own.",
+   "vi": "Tôi không thể sống tự lập được."
+  }
+ ],
+ "remember-when": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1137,
+   "en": "I remember when I first came here.",
+   "vi": "Tôi nhớ lần đầu đến thành phố này tôi mới 14 tuổi."
+  }
+ ],
+ "end-up": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1145,
+   "en": "I ended up living with this albino guy",
+   "vi": "Cuối cùng, tôi sống với một gã bạch tạng"
+  }
+ ],
+ "know-how-you-feel": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1156,
+   "en": "So I know exactly how you feel.",
+   "vi": "Nên tin tôi đi, tôi hiểu rõ cảm giác của cậu."
+  }
+ ],
+ "going-to-love-it": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1186,
+   "en": "You're going to love it.",
+   "vi": "Tệ lắm. Rồi cậu sẽ thích cho xem."
+  }
+ ],
+ "crash-couch": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1197,
+   "en": "You want to crash on the couch? No. I got to go home.",
+   "vi": "- Anh có định ngủ ở ghế không? - Không. Cũng có lúc phải về chứ."
+  }
+ ],
+ "look-what": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1204,
+   "en": "Hey, Mon, look what I found.",
+   "vi": "Này Mon, xem tôi vừa thấy gì dưới sàn này."
+  }
+ ],
+ "split": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1234,
+   "en": "Split it?",
+   "vi": ""
+  }
+ ],
+ "back-in": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 76,
+   "en": "So I'm back in high school. I'm standing in the middle of the cafeteria",
+   "vi": "Rồi. Chuyện là, tôi về trường trung học, đứng giữa căng tin"
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1240,
+   "en": "You probably didn't know this but back in high school I had a...",
+   "vi": "Này, chắc cậu chưa biết, nhưng hồi trung học tôi đã..."
+  }
+ ],
+ "crush-on": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1245,
+   "en": "Major crush on you.",
+   "vi": "mê cậu như điếu đổ đấy."
+  }
+ ],
+ "figure": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1253,
+   "en": "I always figured you just thought I was Monica's geeky older brother.",
+   "vi": "Cứ tưởng cậu chỉ xem tôi là ông anh dở hơi của Monica."
+  }
+ ],
+ "try-not-to": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1265,
+   "en": "And try not to let my intense vulnerability",
+   "vi": "Và cố để sự yếu đuối hết sức của tôi"
+  }
+ ],
+ "would-it-be-okay": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1271,
+   "en": "But would it be okay if I asked you out sometime maybe?",
+   "vi": "Nhưng cậu nghĩ có ổn không nếu thi thoảng, có lẽ tôi sẽ mời cậu đi chơi?"
+  }
+ ],
+ "whats-with": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1314,
+   "en": "What's with you?",
+   "vi": "Này, anh sao thế?"
+  }
+ ],
+ "would-you-like": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1340,
+   "en": "Would anybody like more coffee?",
+   "vi": "Ai muốn thêm cà phê không?"
   }
  ]
 }
