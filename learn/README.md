@@ -9,6 +9,14 @@ Trang học cụm từ theo phim: `https://lebaochau231hanu-cmyk.github.io/movie
 
 Sau khi thêm transcript hoặc sửa bài: `pip install openpyxl`, rồi chạy `python3 learn/tools/build.py` ở thư mục gốc và commit cả `data/`.
 
+## Giọng đọc
+
+- `voices/<bài>.txt`: cảm xúc của từng câu, và nhân vật nói câu trong phim.
+- `tools/voice.py`: nhờ Gemini TTS (Google AI Studio) đọc, cắt thành từng câu, lưu `audio/*.mp3` và `data/voices.json`. Chỉ tạo câu chưa có. Cách chạy ghi ở đầu tệp.
+- `tools/voice_check.py`: nhờ Gemini chép lại các tệp để tìm câu đọc sai.
+- Gói miễn phí cho khoảng 10 lượt gọi mỗi ngày với mỗi model. Câu chưa có bản thu thì trang dùng giọng của trình duyệt.
+- Sửa câu tiếng Anh trong bài thì phải chạy lại `voice.py`, vì bản thu tìm theo đúng nguyên văn câu.
+
 ## Định dạng bài
 
 Các phần cách nhau bằng ` | `. Cụm cần học đặt trong `{ }`; nhiều đáp án thì viết `{đáp án chính|đáp án khác}`.
