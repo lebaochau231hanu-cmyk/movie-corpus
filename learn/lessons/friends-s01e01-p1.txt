@@ -13,7 +13,7 @@
 L It's just some guy I {work with}. | Chỉ là một anh làm cùng chỗ với tớ thôi.
 S Cả nhóm trêu Monica về người cô ấy sắp đi ăn tối cùng.
 U work with + người. Muốn tả một người: someone I work with (một người làm cùng chỗ với tôi).
-T Đừng dịch từng chữ thành "work together me". Đúng là "I work with her" hoặc "We work together".
+T Câu "I work with her" nghĩa là hai người làm cùng chỗ. Đừng nói "I work together her". Muốn dùng "together" thì nói "We work together".
 X Công việc | I {work with} five people on this project. | Mình làm cùng năm người trong dự án này.
 X Bạn bè | Lan is a friend I used to {work with}. | Lan là một người bạn hồi trước mình làm chung.
 X Gia đình | My dad still {works with} his best friend. | Bố mình vẫn làm cùng chỗ với bạn thân của bố.
@@ -26,7 +26,7 @@ P \bwork(s|ed|ing)? with\b
 L Come on. You're {going out with} the guy. | Thôi nào. Cậu đi hẹn hò với anh ta còn gì.
 S Joey không tin khi Monica bảo người kia "chẳng có gì để kể".
 U go out with + người. Nói về một người thường hiểu là hẹn hò; đi với "friends" thì chỉ là đi chơi.
-T "I'm going out with my friends" là đi chơi. "I'm going out with Nam" dễ bị hiểu là đang hẹn hò với Nam.
+T Câu "I'm going out with Nam" nghe như bạn đang hẹn hò với Nam. Nếu chỉ đi chơi bình thường, hãy nói "I'm going out with some friends" hoặc "I'm hanging out with Nam".
 X Tình cảm | Is she {going out with} anyone? | Cô ấy có đang hẹn hò với ai không?
 X Bạn bè | I'm {going out with} some friends tonight. | Tối nay mình đi chơi với mấy người bạn.
 X Gia đình | My sister {went out with} him for two years. | Chị mình từng hẹn hò với anh ấy hai năm.
@@ -39,7 +39,7 @@ P \b(go|goes|going|went) out with\b
 L {There's got to be something wrong with} him. | Anh ta chắc chắn phải có vấn đề gì đó.
 S Joey đoán người Monica sắp gặp hẳn phải có điểm gì kỳ lạ.
 U There's something wrong with + người/đồ vật. Thêm "got to be" để nói "chắc chắn phải có". Hỏi: What's wrong with...?
-T Nói về người nghe khá nặng. Muốn hỏi thăm thì dùng "What's wrong?" hoặc "Are you okay?".
+T Câu "There's something wrong with him" nghe khá nặng, như chê người đó không bình thường. Chỉ nói vậy khi đùa với bạn thân. Còn khi thấy ai đó buồn hoặc mệt và muốn hỏi thăm, hãy hỏi "What's wrong?" hoặc "Are you okay?". Đừng hỏi "What's wrong with you?", vì câu đó nghe như đang mắng "Bạn bị làm sao vậy?".
 X Đồ dùng | {There's something wrong with} my phone. | Điện thoại mình bị sao ấy.
 X Nhà hàng | Excuse me, {there's something wrong with} the bill. | Xin lỗi, hóa đơn này có gì đó sai.
 X Công việc | {There's something wrong with} this file. I can't open it. | File này bị lỗi gì đó. Mình không mở được.
@@ -52,7 +52,7 @@ P \bsomething('s| is)? wrong with\b
 L I don't want her to {go through} what I {went through} with Carl. | Tớ không muốn cậu ấy phải trải qua chuyện như tớ với Carl.
 S Phoebe hỏi "anh ta có ăn phấn không?" rồi giải thích vì sao lo cho Monica.
 U go through + chuyện khó: a hard time, a divorce, a lot. Quá khứ là went through.
-T Thường dùng cho chuyện buồn hoặc vất vả. Trải nghiệm vui thì nói "I had a great time".
+T "Go through" thường dùng cho chuyện buồn hoặc vất vả, ví dụ "I went through a hard time". Còn khi kể chuyện vui, hãy nói "I had a great time", đừng nói "I went through a great time".
 X Gia đình | My family {went through} a hard time last year. | Năm ngoái nhà mình trải qua một giai đoạn khó khăn.
 X Bạn bè | You can call me. I know what you're {going through}. | Cứ gọi cho mình. Mình hiểu bạn đang trải qua điều gì.
 X Công việc | The company is {going through} a lot of changes. | Công ty đang trải qua nhiều thay đổi.
@@ -65,7 +65,7 @@ P \b(go|goes|going|went|gone) through\b
 L {Sounds like} a date to me. | Tớ nghe thì giống hẹn hò đấy.
 S Monica khăng khăng "chỉ là hai người đi ăn tối". Chandler đáp lại câu này.
 U (It) sounds like + danh từ hoặc cả câu. Khi nói thường bỏ "It".
-T Trước tính từ thì bỏ "like": sounds good, sounds fun, không phải "sounds like good".
+T Sau "sounds like" là danh từ: "Sounds like a good idea". Nếu phía sau chỉ có tính từ thì bỏ "like": nói "Sounds good", đừng nói "Sounds like good".
 X Rủ rê | {Sounds like} a plan! See you at seven. | Nghe ổn đó! Bảy giờ gặp nhé.
 X An ủi | {Sounds like} you had a bad day. | Nghe như hôm nay của bạn tệ lắm.
 X Công việc | That {sounds like} a lot of work. | Nghe có vẻ nhiều việc đấy.
@@ -78,7 +78,7 @@ P \bsounds? like\b
 L I'm standing {in the middle of} the cafeteria. | Tớ đang đứng giữa căng tin.
 S Chandler kể giấc mơ kỳ quặc về trường trung học.
 U in the middle of + nơi chốn, thời gian (the night) hoặc việc đang làm (a meeting, V-ing).
-T Có "the" và "of": in the middle of the room, không phải "in middle the room".
+T Câu "I'm in the middle of something" không phải là "tôi đang đứng giữa cái gì đó", mà là "tôi đang dở việc". Dùng câu này khi có người gọi đúng lúc bạn đang bận.
 X Công việc | Can I call you back? I'm {in the middle of} a meeting. | Mình gọi lại sau nhé? Mình đang họp dở.
 X Đêm khuya | The baby woke up {in the middle of} the night. | Em bé thức giấc giữa đêm.
 X Đi lại | The car stopped {in the middle of} the road. | Chiếc xe dừng ngay giữa đường.
@@ -91,7 +91,7 @@ P \bin the middle of\b
 L And I {realize} I am totally naked. | Và tớ nhận ra mình hoàn toàn không mặc gì.
 S Vẫn trong giấc mơ, Chandler phát hiện điều đáng xấu hổ.
 U realize (that) + câu. Quá khứ: realized. Hay nói: I didn't realize... (mình không để ý là...).
-T realize là chợt hiểu ra một điều. Nhận ra một người quen là "recognize".
+T "Realize" là chợt hiểu ra một điều: "I realized I was wrong". Còn khi nhìn ra một người quen, hãy dùng "recognize": "I didn't recognize you!" (Mình không nhận ra bạn luôn!).
 X Ra ngoài | I {realized} I left my keys at home. | Mình chợt nhận ra đã để quên chìa khóa ở nhà.
 X Xin lỗi | Sorry, I didn't {realize} you were busy. | Xin lỗi, mình không để ý là bạn đang bận.
 X Học hành | I {realized} I was in the wrong classroom. | Mình nhận ra mình vào nhầm lớp.
@@ -104,7 +104,7 @@ P \breali[sz](e|es|ed|ing)\b
 L A phone... there. {Instead of..?} | Một cái điện thoại... ở chỗ đó. Thay vì...?
 S Joey hỏi lại cho rõ và Chandler xác nhận "Đúng vậy!".
 U instead of + danh từ hoặc V-ing: instead of coffee, instead of going out.
-T Sau "of" không dùng động từ nguyên mẫu: instead of taking, không phải "instead of take".
+T Sau "instead of", động từ phải thêm -ing. Nói "Let's walk instead of taking a taxi", đừng nói "instead of take a taxi".
 X Ăn uống | Can I have rice {instead of} noodles? | Cho mình cơm thay vì mì được không?
 X Đi lại | Let's walk {instead of} taking a taxi. | Mình đi bộ thay vì bắt taxi đi.
 X Học hành | He played games {instead of} studying. | Cậu ấy chơi game thay vì học bài.
@@ -117,7 +117,7 @@ P \binstead of\b
 L {All of a sudden}, the phone starts to ring. | Bỗng nhiên điện thoại đổ chuông.
 S Giấc mơ của Chandler ngày càng lạ.
 U Đứng đầu hoặc cuối câu, dùng khi kể chuyện. Nghĩa giống suddenly nhưng nghe đời thường hơn.
-T Giữ nguyên cả cụm bốn chữ: không nói "all of sudden" hay "all the sudden".
+T Phải nói đủ cả cụm "all of a sudden", đừng bỏ chữ "a" thành "all of sudden". Nếu thấy dài, bạn dùng "suddenly", nghĩa giống nhau.
 X Thời tiết | {All of a sudden}, it started to rain. | Tự dưng trời đổ mưa.
 X Bạn bè | She stopped texting me {all of a sudden}. | Tự dưng cô ấy không nhắn cho mình nữa.
 X Đồ dùng | My laptop turned off {all of a sudden}. | Laptop mình tự dưng tắt ngúm.
@@ -130,7 +130,7 @@ P \ball of a sudden\b
 L And {it turns out} it's my mother. | Và hóa ra là mẹ tớ gọi.
 S Đoạn kết giấc mơ: người gọi là mẹ của Chandler.
 U It turns out + câu, khi kể một điều bất ngờ. Kể chuyện đã qua: It turned out...
-T Khi nói nhanh, người ta hay bỏ "it": "Turns out he was right".
+T "It turns out he was right" nghĩa là "Hóa ra anh ấy đúng", dùng khi sự thật khác với điều bạn nghĩ. Còn khi có chuyện xảy ra bất ngờ, như trời đổ mưa, hãy nói "All of a sudden, it rained".
 X Bạn bè | {It turns out} we went to the same school. | Hóa ra tụi mình học chung trường.
 X Công việc | {It turned out} the meeting was canceled. | Hóa ra cuộc họp đã bị hủy.
 X Mua sắm | {It turns out} the shop is closed on Mondays. | Hóa ra tiệm đóng cửa vào thứ Hai.
@@ -154,7 +154,7 @@ W Kể một giấc mơ lạ hoặc một chuyện bất ngờ từng xảy ra v
 L {Are you okay}, sweetie? | Anh ổn không đó, anh trai?
 S Ross bước vào quán với vẻ mặt thảm hại, Monica hỏi thăm.
 U Dùng khi thấy ai buồn, mệt hoặc vừa bị ngã. Trả lời: I'm fine / I'm okay / Not really.
-T Đây là câu hỏi thăm khi có vẻ có chuyện. Chào hỏi bình thường thì nói "How are you?".
+T Câu "Are you okay?" chỉ hỏi khi bạn thấy người ta có vẻ buồn, mệt hoặc vừa bị ngã. Còn khi gặp nhau chào hỏi bình thường, hãy nói "How are you?".
 X Bạn bè | You look tired. {Are you okay?} | Trông bạn mệt quá. Bạn ổn không?
 X Ngoài đường | Oh no, you fell! {Are you okay?} | Ôi, bạn ngã kìa! Có sao không?
 X Công việc | You've been quiet all day. {Are you okay?} | Cả ngày nay bạn im lặng quá. Bạn ổn chứ?
@@ -167,7 +167,7 @@ P \bare you (okay|ok|all right)\b
 L {I feel like} someone reached down my throat. | Anh cảm giác như có ai thọc tay xuống cổ họng.
 S Ross tả nỗi đau khi vợ bỏ đi bằng một hình ảnh rất kịch.
 U I feel like + cả câu (chủ ngữ + động từ), để nói cảm giác hoặc ý kiến nhẹ nhàng.
-T Khác với "feel like + V-ing" nghĩa là muốn làm gì: I feel like eating pizza (mình thèm ăn pizza).
+T "I feel like you're angry" nghĩa là "Mình có cảm giác là bạn đang giận". Còn "I feel like eating pizza" (động từ thêm -ing) lại nghĩa là "Mình thèm ăn pizza". Nhìn phần đứng sau "like" để biết nghĩa nào.
 X Tình cảm | {I feel like} you're not listening to me. | Em cảm giác là anh không nghe em nói.
 X Công việc | {I feel like} we need more time. | Mình thấy là tụi mình cần thêm thời gian.
 X Học hành | {I feel like} my English is getting better. | Mình thấy tiếng Anh của mình khá lên.
@@ -180,7 +180,7 @@ P \bfe(el|els|lt) like (i|you|he|she|we|they|someone|somebody|it|my|the)\b
 L Carol {moved} her stuff {out} today. | Hôm nay Carol dọn đồ của cô ấy đi rồi.
 S Ross giải thích vì sao mình buồn: vợ đã dọn đi.
 U move out (of + nơi ở); move + đồ + out. Ngược lại là move in (dọn vào).
-T Chỉ dùng cho chỗ ở hoặc đồ đạc. Rời quán hay văn phòng thì dùng "leave".
+T "I'm moving out" nghĩa là dọn đồ đi khỏi chỗ ở. Còn khi chỉ rời quán hoặc rời văn phòng về nhà, hãy nói "I'm leaving".
 X Gia đình | I {moved out} when I was 18. | Mình dọn ra ở riêng hồi 18 tuổi.
 X Thuê nhà | We have to {move out} by the end of the month. | Tụi mình phải dọn đi trước cuối tháng.
 X Bạn cùng phòng | My roommate is {moving out} next week. | Tuần sau bạn cùng phòng mình dọn đi.
@@ -193,7 +193,7 @@ P \bmov(e|es|ed|ing) (\w+ ){0,3}out\b
 L {Let me get you} some coffee. | Để em lấy cà phê cho anh.
 S Monica muốn làm Ross thấy khá hơn.
 U Let me get you + đồ. Hỏi lịch sự: Can I get you something? Dùng khi mời khách hay chăm sóc ai.
-T Không cần "for": let me get you some water, không phải "let me get for you water".
+T Câu "Let me get you some water" nghĩa là "Để mình lấy nước cho bạn". Đừng thêm "for" vào trước "you": không nói "Let me get for you some water".
 X Tiếp khách | Sit down. {Let me get you} some water. | Ngồi đi. Để mình lấy nước cho bạn.
 X Nhà hàng | {Can I get you} anything else? | Quý khách cần thêm gì nữa không ạ?
 X Công việc | {Let me get you} a chair. | Để mình lấy ghế cho bạn.
@@ -206,7 +206,7 @@ P \b(let me|can i|could i) get you\b
 L Just {leave} my aura {alone}, okay? | Cứ để yên vầng khí của tôi đi, nhé?
 S Phoebe đang "làm sạch hào quang" cho Ross và anh ấy khó chịu.
 U leave + người/đồ + alone. Người hoặc đồ luôn nằm ở giữa.
-T "Leave me alone!" nghe khá gắt. Nhẹ nhàng hơn: "I need some time alone".
+T Câu "Leave me alone!" nghe khá gắt, như "Để tôi yên!". Chỉ nói khi bạn đang bực thật. Còn khi chỉ muốn ở một mình một lát, hãy nói nhẹ hơn: "I need some time alone".
 X Anh chị em | {Leave} your sister {alone}. She's studying. | Để yên cho em học đi con.
 X Đồ đạc | Please {leave} my phone {alone}. | Làm ơn đừng đụng vào điện thoại của mình.
 X Thú cưng | {Leave} the cat {alone}. It's sleeping. | Để yên cho con mèo. Nó đang ngủ.
@@ -219,7 +219,7 @@ P \b(leave|leaves|leaving|left) (\w+ ){1,3}alone\b
 L {I'll be fine}, all right? | Tôi sẽ ổn thôi, được chứ?
 S Ross trấn an cả nhóm dù trông không ổn chút nào.
 U Dùng để người khác đỡ lo, hoặc từ chối giúp đỡ một cách nhẹ nhàng. Cũng nói: You'll be fine.
-T "I'm fine" là bây giờ mình ổn. "I'll be fine" là rồi mình sẽ ổn.
+T "I'm fine" nghĩa là bây giờ mình ổn. Còn "I'll be fine" nghĩa là lúc này có thể chưa ổn, nhưng rồi mình sẽ ổn. Khi muốn người khác đừng lo cho mình, hãy nói "I'll be fine".
 X Chia tay ở sân bay | Don't cry, Mom. {I'll be fine}. | Mẹ đừng khóc. Con sẽ ổn mà.
 X Bị thương | It's just a small cut. {I'll be fine}. | Chỉ là vết xước nhỏ. Mình không sao đâu.
 X Từ chối giúp | Go home. {I'll be fine} on my own. | Bạn về đi. Mình tự lo được.
@@ -232,7 +232,7 @@ P \b(i'll|you'll|she'll|he'll|we'll|they'll) be fine\b
 L She didn't know. {How should I know?} | Cô ấy còn không biết. Sao mà tôi biết được?
 S Mọi người hỏi sao Ross không nhận ra chuyện của vợ sớm hơn.
 U Đứng một mình thành câu. Dùng khi bị hỏi điều mình không thể biết.
-T Câu này hơi cáu. Lịch sự thì nói "I'm not sure" hoặc "I have no idea".
+T Câu "How should I know?" nghe hơi cáu, như "Sao tôi biết được?". Chỉ nói với người thân hoặc bạn thân. Còn với khách, sếp hoặc người lạ, hãy nói "Sorry, I'm not sure".
 X Gia đình | "Where's Dad's phone?" "{How should I know?}" | "Điện thoại bố đâu?" "Sao con biết được?"
 X Bạn bè | "Why is she angry?" "{How should I know?} Ask her." | "Sao cô ấy giận?" "Sao mình biết được? Hỏi cô ấy đi."
 X Học hành | "What's on the test?" "{How should I know?}" | "Đề thi có gì?" "Sao mà mình biết được?"
@@ -245,7 +245,7 @@ P \bhow should i know\b
 L Did I say that {out loud}? | Mình vừa nói câu đó ra miệng à?
 S Chandler lỡ nói ra một điều chỉ định nghĩ trong đầu.
 U say / read / laugh + out loud. Trái với đọc thầm, nghĩ thầm. LOL là viết tắt của "laugh(ing) out loud".
-T out loud là phát ra tiếng, chưa chắc là to. Nói to hơn là "speak louder / speak up".
+T "Read it out loud" nghĩa là đọc phát ra tiếng, không phải đọc thật to. Còn khi muốn ai đó nói to hơn, hãy nói "Could you speak up, please?".
 X Học hành | Read the sentence {out loud}, please. | Em đọc câu này thành tiếng nhé.
 X Giải trí | The movie was so funny that I laughed {out loud}. | Phim buồn cười đến mức mình cười thành tiếng.
 X Suy nghĩ | Sorry, I was just thinking {out loud}. | Xin lỗi, mình chỉ đang nghĩ gì nói nấy thôi.
@@ -258,7 +258,7 @@ P \bout loud\b
 L You're feeling a lot of pain {right now}. | Lúc này cậu đang thấy rất đau.
 S Joey khuyên Ross theo kiểu của mình.
 U Mạnh hơn "now". Thường đứng cuối câu, hay đi với thì hiện tại tiếp diễn.
-T right now là đúng lúc này. "Dạo này" thì nói "these days".
+T "Right now" là ngay lúc này: "I'm eating right now". Còn khi muốn nói "dạo này", hãy dùng "these days": "I'm very busy these days".
 X Điện thoại | I can't talk {right now}. | Mình không nói chuyện ngay lúc này được.
 X Công việc | What are you working on {right now}? | Bây giờ bạn đang làm gì?
 X Gấp | We need to leave {right now}! | Mình phải đi ngay bây giờ!
@@ -271,7 +271,7 @@ P \bright now\b
 L Okay, everybody, {this is} Rachel. | Rồi mọi người ơi, đây là Rachel.
 S Monica giới thiệu bạn cũ với cả nhóm.
 U This is + tên + quan hệ: This is Nam, my brother. Cũng dùng khi gọi điện: Hi, this is Lan.
-T Giới thiệu người thì nói "This is Rachel", không nói "She is Rachel" hay "Here is Rachel".
+T Khi giới thiệu một người đang đứng cạnh bạn, hãy nói "This is Rachel". Đừng nói "She is Rachel" ở lần giới thiệu đầu tiên, nghe không tự nhiên.
 X Bạn bè | {This is} my best friend, Hoa. | Đây là Hoa, bạn thân của mình.
 X Công việc | {This is} Mr. Brown, our new manager. | Đây là anh Brown, quản lý mới của tụi mình.
 X Điện thoại | Hi, {this is} Lan from the bank. | Xin chào, tôi là Lan gọi từ ngân hàng.
@@ -295,7 +295,7 @@ W Kể về lần bạn hoặc ai đó chuyển nhà. | My brother moved out las
 L It started about a {half hour} before the wedding. | Chuyện bắt đầu chừng nửa tiếng trước lễ cưới.
 S Rachel bắt đầu kể vì sao mình bỏ trốn khỏi đám cưới.
 U half an hour hoặc a half hour đều đúng. Hay đi với about, in, before, for.
-T Một tiếng rưỡi là "an hour and a half", không phải "one hour half".
+T Nửa tiếng là "half an hour", đừng nói "a half of hour". Còn một tiếng rưỡi là "an hour and a half", đừng nói "one hour half".
 X Hẹn gặp | I'll be there in {half an hour}. | Nửa tiếng nữa mình tới.
 X Công việc | The meeting starts in {half an hour}. | Nửa tiếng nữa họp.
 X Nấu ăn | Cook it for {half an hour}. | Nấu trong nửa tiếng.
@@ -308,7 +308,7 @@ P \bhalf (an )?hour\b
 L And then I {got} really {freaked out}. | Rồi tớ phát hoảng luôn.
 S Rachel chợt nhận ra mình không muốn cưới Barry.
 U freak out (tự hoảng) hoặc get freaked out (bị làm cho hoảng). freak someone out là làm ai hoảng.
-T Đây là cách nói thân mật với bạn bè. Trong email công việc thì dùng "worried" hoặc "nervous".
+T "I freaked out" là cách nói thân mật, chỉ dùng với bạn bè hoặc người nhà. Còn khi viết email hoặc nói chuyện với sếp, hãy nói "I was very worried".
 X Trước kỳ thi | Don't {freak out}. It's just a small test. | Đừng hoảng. Chỉ là bài kiểm tra nhỏ thôi.
 X Gia đình | My mom {freaked out} when she saw my tattoo. | Mẹ mình hoảng hồn khi thấy hình xăm của mình.
 X Côn trùng | I {freak out} every time I see a spider. | Cứ thấy nhện là mình phát hoảng.
@@ -321,7 +321,7 @@ P \bfreak(s|ed|ing)?( \w+)? out\b
 L ...how much Barry {looks like} Mr. Potato Head. | ...Barry trông giống Ông Đầu Khoai Tây tới mức nào.
 S Rachel kể khoảnh khắc nhìn chồng sắp cưới bằng con mắt khác.
 U look like + danh từ. Hỏi ngoại hình: What does he look like?
-T Trước tính từ thì bỏ "like": You look tired, không phải "You look like tired".
+T "You look like your mom" nghĩa là "Bạn trông giống mẹ". Nếu phía sau chỉ có tính từ thì bỏ "like": nói "You look tired", đừng nói "You look like tired".
 X Gia đình | You {look like} your mother. | Bạn trông giống mẹ.
 X Hỏi ngoại hình | What does your new boss {look like}? | Sếp mới của bạn trông thế nào?
 X Thời tiết | It {looks like} rain. | Trông như sắp mưa.
@@ -334,7 +334,7 @@ P \blook(s|ed)? like\b
 L I always knew he {looked familiar}. | Tớ lúc nào cũng thấy anh ấy trông quen quen.
 S Tiếp chuyện Barry giống nhân vật đồ chơi.
 U look familiar (nhìn quen) và sound familiar (nghe quen). Thêm "to me" nếu cần.
-T familiar là "quen mắt, quen tai". Quen biết một người là "I know him".
+T Câu "You look familiar" nghĩa là "Trông bạn quen quen", dùng khi bạn chưa nhớ ra người đó là ai. Còn khi đã quen biết rồi, hãy nói "I know him" hoặc "I know her".
 X Gặp người lạ | You {look familiar}. Have we met? | Trông bạn quen quá. Mình gặp nhau chưa nhỉ?
 X Đi lại | This street {looks familiar}. | Con đường này trông quen quen.
 X Âm nhạc | That song {sounds familiar}. | Bài hát đó nghe quen quen.
@@ -347,7 +347,7 @@ P \b(look|sound)(s|ed)? familiar\b
 L I just had to {get out of} there. | Tớ phải thoát khỏi chỗ đó ngay.
 S Rachel kể lúc quyết định bỏ chạy khỏi đám cưới.
 U get out of + nơi chốn. Trước here/there vẫn giữ "of": get out of here.
-T Lên xuống xe hơi thì "get out of the car", còn xe buýt, tàu, máy bay thì "get off".
+T Xuống xe hơi hoặc taxi thì nói "get out of the car". Còn xuống xe buýt, tàu, máy bay thì nói "get off the bus". Cẩn thận: "Get out!" đứng một mình là đuổi người ta đi, nghe rất nặng.
 X Đi lại | We {got out of} the taxi and walked. | Tụi mình xuống taxi rồi đi bộ.
 X Buổi sáng | I can't {get out of} bed on Mondays. | Thứ Hai mình không ra khỏi giường nổi.
 X Cuối tuần | Let's {get out of} the city this weekend. | Cuối tuần này mình trốn khỏi thành phố đi.
@@ -360,7 +360,7 @@ P \b(get|gets|getting|got) out of\b
 L So, {anyway}, I just didn't know where to go. | Thôi thì dù sao, tớ cũng chẳng biết đi đâu.
 S Rachel quay lại câu chuyện chính sau khi nói lan man.
 U Đầu câu: chuyển hoặc quay lại chủ đề. Cuối câu: "dù vậy, vẫn".
-T anyway viết liền và không có "s" trong văn viết chuẩn.
+T "Anyway" đứng đầu câu là để chuyển chuyện: "Anyway, I have to go" (Thôi, mình phải đi đây). Đứng cuối câu thì nghĩa là "vẫn": "It was raining, but we went anyway" (Trời mưa nhưng tụi mình vẫn đi).
 X Kết thúc cuộc gọi | {Anyway}, I have to go. Talk to you later! | Thôi mình phải đi đây. Nói chuyện sau nhé!
 X Vẫn làm | It was raining, but we went {anyway}. | Trời mưa nhưng tụi mình vẫn đi.
 X Cảm ơn | I can't come, but thanks {anyway}. | Mình không đến được, nhưng dù sao cũng cảm ơn nhé.
@@ -373,7 +373,7 @@ P \banyway\b
 L And she's really not {happy about} it. | Và bà ấy chẳng vui vẻ gì về chuyện đó.
 S Cả nhóm xem phim tiếng Tây Ban Nha và tự bịa lời thoại.
 U be happy about + việc; be happy with + kết quả/đồ vật; be happy for + người (mừng cho ai).
-T "I'm happy for you" là mừng cho bạn, không phải "I'm happy about you".
+T Vui về một việc thì nói "I'm happy about my new job". Còn khi mừng cho một người, ví dụ bạn mình có việc mới, hãy nói "I'm happy for you!", đừng nói "I'm happy about you".
 X Công việc | My boss isn't {happy about} the delay. | Sếp mình không vui vì chuyện chậm trễ.
 X Gia đình | Are your parents {happy about} your new job? | Bố mẹ bạn có vui về công việc mới của bạn không?
 X Học hành | She's {happy about} her test score. | Cô ấy vui về điểm kiểm tra.
@@ -386,7 +386,7 @@ P \bhappy about\b
 L Well, {it matters to me}! | Nhưng chuyện đó quan trọng với con!
 S Rachel cãi nhau với bố qua điện thoại vì không muốn cưới.
 U matter là động từ: it matters / it doesn't matter. Quan trọng với ai thì thêm "to + người".
-T Không nói "it's matter" hay "it isn't matter". Đúng là "it matters", "it doesn't matter".
+T "Matter" ở đây là động từ, nên nói "It matters" và "It doesn't matter". Đừng nói "It's matter" hay "It's not matter". Còn câu "What's the matter?" lại nghĩa là "Có chuyện gì vậy?".
 X Tình cảm | Your feelings {matter to me}. | Cảm xúc của em quan trọng với anh.
 X Lựa chọn | "Tea or coffee?" "{It doesn't matter}." | "Trà hay cà phê?" "Gì cũng được."
 X Công việc | Does {it matter} if I'm five minutes late? | Mình trễ năm phút có sao không?
@@ -399,7 +399,7 @@ P \bmatters\b|\bdoesn't matter\b|\bit matter\b
 L {What if} I don't want to be a shoe? | Nếu con không muốn làm chiếc giày thì sao?
 S Rachel dùng hình ảnh "chiếc giày" để nói mình muốn tự chọn cuộc đời.
 U What if + câu. Dùng khi lo lắng (lỡ mà...) hoặc khi gợi ý (hay là mình...).
-T Không cần thêm "will": What if it rains?, không phải "What if it will rain?".
+T Sau "What if" không cần "will", dù đang nói chuyện tương lai. Nói "What if it rains tomorrow?", đừng nói "What if it will rain tomorrow?".
 X Lo lắng | {What if} I fail the exam? | Lỡ mình thi rớt thì sao?
 X Gợi ý | {What if} we go on Sunday instead? | Hay là mình đi Chủ nhật?
 X Đi lại | {What if} we miss the train? | Lỡ tụi mình trễ tàu thì sao?
@@ -412,7 +412,7 @@ P \bwhat if\b
 L You can see where he'd {have trouble}. | Cũng dễ hiểu vì sao bố cậu ấy thấy rối.
 S Ross bình luận khi bố Rachel không hiểu phép ẩn dụ "chiếc mũ".
 U have trouble + V-ing (have trouble sleeping) hoặc have trouble with + danh từ.
-T Không có "a" và không dùng "to": have trouble finding, không phải "have a trouble to find".
+T Nói "I have trouble sleeping" (Mình khó ngủ), đừng nói "I have trouble to sleep". Còn câu "I'm in trouble" có nghĩa khác: "Mình gặp rắc rối rồi", như khi làm sai và sắp bị la.
 X Sức khỏe | I {have trouble} sleeping when it's hot. | Trời nóng là mình khó ngủ.
 X Học hành | Do you {have trouble} with English grammar? | Bạn có gặp khó với ngữ pháp tiếng Anh không?
 X Đi lại | We {had trouble} finding your house. | Tụi mình khó khăn lắm mới tìm được nhà bạn.
@@ -436,7 +436,7 @@ W Kể về một lần bạn đi trễ, đi lạc hoặc mất đồ. | Last we
 L Maybe I'll just {stay here with} Monica. | Có lẽ con sẽ ở lại đây với Monica.
 S Rachel nói với bố rằng mình không về nhà nữa.
 U stay with + người; stay at + nơi (a hotel); stay here / stay home.
-T stay là ở tạm. Sống lâu dài thì dùng "live": I live with my parents.
+T "I'm staying with my aunt" nghĩa là mình ở tạm nhà cô ít hôm. Còn khi sống ở đó lâu dài, hãy nói "I live with my aunt".
 X Du lịch | We're {staying with} friends in Da Nang. | Tụi mình đang ở nhờ nhà bạn ở Đà Nẵng.
 X Gia đình | My grandma is {staying with} us this month. | Tháng này bà ở với nhà mình.
 X Mời bạn | You can {stay with} me tonight. | Tối nay bạn ở lại với mình được mà.
@@ -449,7 +449,7 @@ P \bstay(s|ed|ing)?( here)? with\b
 L This is probably {for the best}. | Có lẽ thế này lại hay hơn.
 S Monica an ủi Rachel sau khi cô bỏ đám cưới.
 U Dùng khi có chuyện buồn nhưng về lâu dài là tốt. Hay đi với maybe, probably.
-T Khác với "the best" (tốt nhất). "It's for the best" là lời an ủi.
+T "It's for the best" nghĩa là chuyện này buồn nhưng vậy lại tốt hơn, dùng để an ủi. Còn khi khen thứ gì đó tuyệt nhất, hãy nói "It's the best!", không có "for".
 X Tình cảm | We broke up, but it's {for the best}. | Tụi mình chia tay rồi, nhưng vậy lại tốt hơn.
 X Công việc | I didn't get the job. Maybe it's {for the best}. | Mình không được nhận. Có khi vậy lại hay.
 X Kế hoạch | The trip was canceled. It's probably {for the best}. | Chuyến đi bị hủy. Có lẽ vậy cũng tốt.
@@ -462,7 +462,7 @@ P \bfor the best\b
 L He finally {asked} you {out}? | Cuối cùng anh ta cũng mời em đi chơi à?
 S Ross bất ngờ khi biết tối nay Monica hẹn với Paul.
 U ask + người + out. Mời đi đâu cụ thể: ask someone out to dinner.
-T Người luôn nằm giữa: ask her out, không phải "ask out her".
+T "He asked me out" nghĩa là anh ấy mời mình đi hẹn hò. Còn "He asked me" chỉ là anh ấy hỏi mình. Tên người luôn đứng giữa: nói "ask her out", đừng nói "ask out her".
 X Tình cảm | He {asked} me {out} last night! | Tối qua anh ấy mời mình đi hẹn hò!
 X Bạn bè khuyên | You like her, so {ask} her {out}! | Thích người ta thì mời đi chơi đi!
 X Ngại ngùng | I'm too shy to {ask} him {out}. | Mình ngại quá không dám mời anh ấy đi chơi.
@@ -475,7 +475,7 @@ P \bask(s|ed|ing)? (\w+ ){1,2}out\b
 L I {didn't catch} your name. Paul, was it? | Tôi chưa nghe rõ tên anh. Paul phải không?
 S Cả nhóm vừa hét "Paul the Wine Guy!" thật to, nên Chandler giả vờ hỏi lại để trêu.
 U I didn't catch + your name / that / the last part. Lịch sự hơn "What?" rất nhiều.
-T catch ở đây là "nghe kịp", không phải "bắt". Quá khứ của catch là caught.
+T Khi nghe không kịp, đừng hỏi cộc lốc "What?", nghe hơi thô. Hãy nói "Sorry, I didn't catch your name". Chữ "catch" ở đây là "nghe kịp", không phải "bắt".
 X Gặp lần đầu | Sorry, I {didn't catch} your name. | Xin lỗi, mình chưa nghe rõ tên bạn.
 X Điện thoại | I {didn't catch} that. Could you say it again? | Mình nghe không kịp. Bạn nói lại được không?
 X Cuộc họp | Sorry, I {didn't catch} the last part. | Xin lỗi, mình chưa nghe kịp phần cuối.
@@ -488,7 +488,7 @@ P \b(didn't|did not) catch\b
 L So, Rachel, {what are you up to} tonight? | Rachel này, tối nay cậu định làm gì?
 S Ross bắt chuyện với Rachel, người anh từng thích hồi trung học.
 U What are you up to + tonight / this weekend / these days? Hay dùng để mở lời rủ rê.
-T Cách nói thân mật của "What are you doing?". Trả lời: Not much / I'm just watching TV.
+T Câu "What are you up to?" là cách hỏi thân mật "Đang làm gì đó?". Bạn không cần kể dài, chỉ cần trả lời "Not much" hoặc "I'm just watching TV". Còn "It's up to you" lại nghĩa là "Tùy bạn".
 X Tin nhắn | Hey! {What are you up to?} | Ê! Đang làm gì đó?
 X Cuối tuần | {What are you up to} this weekend? | Cuối tuần này bạn định làm gì?
 X Lâu ngày gặp lại | Long time no see! {What are you up to} these days? | Lâu quá không gặp! Dạo này bạn làm gì?
@@ -501,7 +501,7 @@ P \bwhat (are|were) you up to\b
 L I was kind of {supposed to} be headed for Aruba on my honeymoon. | Đáng lẽ giờ tớ đang trên đường tới Aruba hưởng tuần trăng mật.
 S Rachel trả lời câu hỏi của Ross, khiến cả hai ngượng ngùng.
 U am/is/are supposed to + động từ: phải làm theo kế hoạch, quy định. was/were supposed to: đáng lẽ (nhưng không xảy ra).
-T Nhớ có chữ "d" ở cuối: supposed to. Khi nói nhanh nghe như "sposta".
+T "I'm supposed to work today" nghĩa là theo lịch, hôm nay mình phải làm. Còn "I was supposed to work today" nghĩa là đáng lẽ mình phải làm, nhưng rồi không làm. Khi viết nhớ có chữ d: "supposed to".
 X Công việc | I'm {supposed to} finish this today. | Mình phải làm xong cái này trong hôm nay.
 X Hẹn hò | He was {supposed to} call me last night. | Đáng lẽ tối qua anh ấy phải gọi cho mình.
 X Quy định | You're not {supposed to} park here. | Ở đây không được đậu xe.
@@ -514,7 +514,7 @@ P \bsupposed to\b
 L If you don't {feel like being} alone tonight... | Nếu tối nay cậu không muốn ở một mình...
 S Ross rủ Rachel sang nhà chơi trong lúc mọi người lắp đồ.
 U feel like + V-ing hoặc danh từ. Rất hay dùng ở câu phủ định: I don't feel like cooking.
-T Sau "like" là V-ing: feel like eating, không phải "feel like to eat".
+T Nói "I feel like eating noodles" (Mình thèm ăn mì), đừng nói "I feel like to eat noodles". Còn "I feel like you're angry" (sau "like" là cả một câu) thì nghĩa là "Mình có cảm giác là...", không phải "muốn".
 X Ăn uống | I {feel like eating} something sweet. | Mình muốn ăn gì đó ngọt ngọt.
 X Khi mệt | I don't {feel like cooking} tonight. | Tối nay mình không có hứng nấu ăn.
 X Rủ rê | Do you {feel like going} for a walk? | Bạn muốn đi dạo không?
@@ -527,7 +527,7 @@ P \bfe(el|els|lt) like \w+ing\b
 L Joey and Chandler are helping me {put together} my new furniture. | Joey và Chandler sẽ giúp tớ lắp đồ nội thất mới.
 S Ross mới dọn vào căn hộ mới sau khi ly hôn.
 U put together + đồ, hoặc put + it/them + together. Cũng dùng cho danh sách, kế hoạch, bữa ăn.
-T Với it/them thì phải để ở giữa: put it together, không phải "put together it".
+T Khi nói rõ tên đồ, cả hai cách đều đúng: "put together the desk" và "put the desk together". Nhưng khi dùng "it" thì chỉ có một cách: "put it together", đừng nói "put together it".
 X Đồ đạc | It took me two hours to {put together} this desk. | Mình mất hai tiếng để lắp cái bàn này.
 X Công việc | Can you {put together} a list of names? | Bạn lập giúp một danh sách tên được không?
 X Trẻ con | He's {putting together} a puzzle. | Bé đang ghép hình.
@@ -540,7 +540,7 @@ P \bput(s|ting)?( it| them| this| that)? together\b
 L And we're very {excited about} it. | Và bọn tớ háo hức lắm luôn.
 S Chandler nói giọng mỉa mai, thật ra chẳng ai muốn lắp đồ.
 U be excited about + danh từ/V-ing; be excited to + động từ. Người thì excited, sự việc thì exciting.
-T "I'm exciting" nghĩa là "tôi là người thú vị". Muốn nói mình háo hức thì "I'm excited".
+T Khi bạn háo hức, hãy nói "I'm excited". Đừng nói "I'm exciting", vì câu đó nghĩa là "Tôi là người thú vị". "Exciting" dùng cho sự việc: "The trip is exciting".
 X Du lịch | I'm so {excited about} our trip! | Mình háo hức về chuyến đi của tụi mình quá!
 X Công việc | She's {excited about} her new job. | Cô ấy hào hứng với công việc mới.
 X Gia đình | The kids are {excited about} Tet. | Tụi nhỏ háo hức chờ Tết.
@@ -553,7 +553,7 @@ P \bexcited about\b
 L Thanks, but I'm going to {hang out} here tonight. | Cảm ơn, nhưng tối nay chắc tớ ở đây thôi.
 S Rachel nhẹ nhàng từ chối lời rủ của Ross.
 U hang out (with + người) (at/in + nơi). Quá khứ: hung out.
-T Không nói "play with friends" khi đã lớn. Người lớn dùng "hang out with friends".
+T Người lớn rủ nhau đi chơi thì nói "hang out": "I hung out with my friends". Đừng nói "I played with my friends", vì "play with" nghe như trẻ con chơi đồ chơi.
 X Bạn bè | Do you want to {hang out} this weekend? | Cuối tuần này đi chơi không?
 X Quán xá | We usually {hang out} at a coffee shop. | Tụi mình hay ngồi ở quán cà phê.
 X Kể lại | I {hung out} with my cousins yesterday. | Hôm qua mình chơi với mấy đứa em họ.
@@ -577,7 +577,7 @@ W Viết về một kế hoạch không diễn ra như ý. | I was supposed to h
 L {It's been a long day}. | Hôm nay dài quá rồi.
 S Rachel vừa bỏ đám cưới, cãi nhau với bố, nên muốn nghỉ.
 U Nói cuối ngày, khi mệt vì nhiều việc. Cũng nói: I had a long day.
-T Không phải nói ngày có nhiều giờ hơn. Ý là "mệt, nhiều chuyện".
+T Câu "It's been a long day" không nói về số giờ trong ngày. Nó nghĩa là "Hôm nay mệt quá, nhiều chuyện quá". Dùng câu này vào cuối ngày, khi bạn muốn nghỉ hoặc muốn từ chối khéo.
 X Về nhà | {It's been a long day}. I'm going to bed. | Hôm nay mệt quá. Mình đi ngủ đây.
 X Công việc | Go home and rest. {It's been a long day}. | Về nghỉ đi. Hôm nay mệt rồi.
 X Từ chối | Can we talk tomorrow? {It's been a long day}. | Mai nói được không? Hôm nay mình mệt quá.
@@ -590,7 +590,7 @@ P \bbeen a (really |very )?long day\b
 L {I wish I could}, but I don't want to. | Giá mà được, nhưng tớ không muốn.
 S Phoebe từ chối giúp lắp đồ, thật thà đến buồn cười.
 U I wish I could + động từ: điều mình muốn mà không làm được. "I wish I could, but..." là cách từ chối lịch sự.
-T Sau wish dùng "could", không dùng "can": I wish I could fly.
+T Khi từ chối lời rủ, đừng chỉ nói "I can't", nghe hơi cụt. Hãy nói "I wish I could, but I have to work". Sau "I wish" luôn là "could", đừng nói "I wish I can".
 X Từ chối | {I wish I could} come, but I have to work. | Tiếc quá mình không đi được, mình phải làm việc.
 X Ước mơ | {I wish I could} speak English like you. | Giá mà mình nói tiếng Anh được như bạn.
 X An ủi | {I wish I could} help you. | Ước gì mình giúp được bạn.
@@ -603,7 +603,7 @@ P \bwish i could\b
 L {I have no idea}. | Tớ chịu, không biết luôn.
 S Joey và Chandler cầm một con ốc thừa và không biết nó để làm gì.
 U Đứng một mình, hoặc + từ để hỏi: I have no idea where / what / why...
-T Sau từ để hỏi thì không đảo ngữ: I have no idea where he is, không phải "where is he".
+T Câu "I have no idea" nghĩa là "Mình chẳng biết gì luôn", không phải "Mình không có ý tưởng". Còn khi bí ý tưởng, hãy nói "I don't have any ideas".
 X Hỏi đường | {I have no idea} where we are. | Mình không biết tụi mình đang ở đâu nữa.
 X Công việc | {I have no idea} how this works. | Mình chẳng biết cái này hoạt động ra sao.
 X Bạn bè | {I had no idea} it was your birthday! | Mình đâu có biết hôm nay sinh nhật bạn!
@@ -616,7 +616,7 @@ P \b(have|has|had) no idea\b
 L {Done with} the bookcase! | Xong cái giá sách rồi!
 S Joey và Chandler khoe thành quả, dù còn dư ốc.
 U be done with + danh từ. Khi nói với giọng chán: I'm done with him (mình chấm dứt với anh ta rồi).
-T Làm xong một việc thì sau "done" là V-ing: I'm done eating (ăn xong rồi).
+T "I'm done with my homework" nghĩa là làm xong bài tập rồi. Nhưng nói về người thì cẩn thận: "I'm done with him" nghĩa là "Tôi chấm dứt với anh ta", nghe rất nặng.
 X Nhà hàng | Are you {done with} your plate? | Quý khách dùng xong đĩa này chưa ạ?
 X Công việc | I'm {done with} the report. | Mình làm xong báo cáo rồi.
 X Mượn đồ | Can I use the pen when you're {done with} it? | Khi nào bạn dùng xong cây bút cho mình mượn nhé?
@@ -629,7 +629,7 @@ P \bdone with\b
 L I {should have known}. | Đáng lẽ tôi phải biết chứ.
 S Ross nhìn loại bia Carol thích và nhớ lại những dấu hiệu mình bỏ lỡ.
 U should have + động từ cột 3: tiếc một việc trong quá khứ. shouldn't have + V3: đáng lẽ không nên.
-T Khi nói nghe như "should've" hoặc "shoulda". Đừng viết thành "should of".
+T "You should call her" là lời khuyên cho bây giờ: "Bạn nên gọi cô ấy đi". Còn "You should have called her" là tiếc chuyện đã qua: "Đáng lẽ bạn phải gọi cô ấy". Khi viết, đừng ghi nhầm thành "should of".
 X Học hành | I {should have studied} more. | Đáng lẽ mình phải học nhiều hơn.
 X Đi lại | We {should have left} earlier. | Đáng lẽ tụi mình nên đi sớm hơn.
 X Bạn bè | You {should have called} me! | Đáng lẽ bạn phải gọi cho mình chứ!
@@ -642,7 +642,7 @@ P \bshould(n't)?( have|'ve) \w+
 L Ross, {let me ask you a question}. | Ross, cho tớ hỏi cậu câu này.
 S Joey chuẩn bị hỏi Ross được chia những gì sau ly hôn.
 U Mở đầu trước khi hỏi. Cách khác: Can I ask you something?
-T ask + người, không có "to": let me ask you, không phải "let me ask to you".
+T Nói "Let me ask you a question", đừng nói "Let me ask to you a question". Với người lạ hoặc sếp, câu này hơi suồng sã. Hãy hỏi lịch sự hơn: "Can I ask you a question?".
 X Bạn bè | {Let me ask you a question}. Do you like your job? | Cho mình hỏi câu này. Bạn có thích công việc của bạn không?
 X Công việc | {Let me ask you a question} about the report. | Cho mình hỏi một câu về báo cáo.
 X Riêng tư | {Let me ask you something}. Are you happy? | Cho mình hỏi cái này. Bạn có hạnh phúc không?
@@ -655,7 +655,7 @@ P \blet me ask you\b
 L I'm {such an} idiot. | Anh đúng là đồ ngốc.
 S Ross tự trách vì không nhận ra chuyện của Carol.
 U such a/an + (tính từ) + danh từ. So sánh: so + tính từ: She's so nice / She's such a nice person.
-T Danh từ số nhiều hoặc không đếm được thì bỏ "a": such nice people, such good food.
+T Có danh từ phía sau thì dùng "such a": "She's such a nice person". Chỉ có tính từ thì dùng "so": "She's so nice". Đừng nói "She's so nice person".
 X Khen ngợi | You're {such a} good friend. | Bạn đúng là một người bạn tốt.
 X Thời tiết | It's {such a} beautiful day! | Hôm nay đẹp trời quá!
 X Phàn nàn | My room is {such a} mess. | Phòng mình bừa bộn kinh khủng.
@@ -668,7 +668,7 @@ P \bsuch an?\b
 L How did you {get through} it? | Sao anh vượt qua được chuyện đó?
 S Ở bữa tối, Monica nghe Paul kể chuyện ly hôn.
 U get through + chuyện khó: this, the week, an exam. Hay dùng để động viên.
-T go through là đang trải qua; get through là đã vượt qua được.
+T "I'm going through a hard time" nghĩa là mình đang ở trong lúc khó khăn. Còn "I got through it" nghĩa là mình đã vượt qua rồi. Khi động viên ai, hãy nói "You'll get through this".
 X Động viên | We'll {get through} this together. | Tụi mình sẽ cùng nhau vượt qua chuyện này.
 X Công việc | I need coffee to {get through} the day. | Mình cần cà phê để sống sót qua ngày hôm nay.
 X Gia đình | My family helped me {get through} it. | Gia đình đã giúp mình vượt qua chuyện đó.
@@ -681,7 +681,7 @@ P \b(get|gets|getting|got) through\b
 L She started going to the dentist four and five {times a week}. | Cô ấy bắt đầu đi nha sĩ bốn, năm lần một tuần.
 S Ross kể dấu hiệu đáng ngờ: chẳng ai đi nha sĩ nhiều đến thế.
 U số + times a + day/week/month/year. Một lần là once, hai lần là twice.
-T Không nói "one time a week" trong câu thường ngày, nói "once a week". Hỏi: How often...?
+T Một lần một tuần là "once a week", hai lần là "twice a week". Từ ba lần trở lên mới nói "three times a week". Đừng nói "one time in a week".
 X Thể thao | I go to the gym three {times a week}. | Mình đi tập gym ba lần một tuần.
 X Sức khỏe | Take this medicine two {times a day}. | Uống thuốc này hai lần một ngày.
 X Gia đình | I visit my parents four {times a year}. | Mình về thăm bố mẹ bốn lần một năm.
@@ -694,7 +694,7 @@ P \btimes a (day|week|month|year)\b
 L Hi, machine {cut} me {off} again. | Chào, máy lại ngắt lời em rồi.
 S Rachel để lại lời nhắn quá dài cho Barry nên máy trả lời tự động ngắt.
 U cut + người + off. Bị ngắt: get cut off (hay dùng khi rớt cuộc gọi).
-T Người nằm ở giữa: cut me off. Trong giao thông, "cut me off" là tạt đầu xe.
+T "You cut me off" nghĩa là bạn ngắt lời mình, nghe như đang trách. Khi muốn nói tiếp một cách lịch sự, hãy nói "Sorry, can I finish?". Còn khi điện thoại bị rớt, hãy nói "We got cut off", không phải lỗi của ai cả.
 X Điện thoại | Sorry, we got {cut off}. What did you say? | Xin lỗi, nãy bị ngắt máy. Bạn nói gì nhỉ?
 X Cuộc họp | Please don't {cut} me {off}. Let me finish. | Đừng ngắt lời mình. Để mình nói hết.
 X Xin lỗi | Sorry, I didn't mean to {cut} you {off}. | Xin lỗi, mình không cố ý ngắt lời bạn.
