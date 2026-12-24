@@ -11,6 +11,13 @@ const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { cons
 let LESSONS = [], SEEN = {}, SHOWS = {};
 const PHRASES = new Map();   // id -> { p, lesson, si } theo đúng thứ tự dạy
 
+// ---------- Dây đèn và tuyết ----------
+$('lights').innerHTML = '<i></i>'.repeat(24);
+$('snow').innerHTML = Array.from({ length: 26 }, () => {
+  const size = 7 + Math.random() * 13, time = 9 + Math.random() * 10;
+  return `<i style="left:${Math.random() * 100}%;width:${size}px;height:${size}px;animation-duration:${time}s;animation-delay:-${Math.random() * time}s"></i>`;
+}).join('');
+
 // ---------- Tiến độ ----------
 const STORE = 'learn-progress';
 const STEPS = [1, 3, 7, 16, 35];   // số ngày tới lần ôn kế tiếp
@@ -164,7 +171,7 @@ const partTime = l => l.days.reduce((a, _, i) => a + spent(`${l.id}/d${i + 1}`),
 const idle = () => Date.now() - lastTouch > IDLE * 1000;
 function setClock(l, d) {
   clock = l && d ? `${l.id}/d${d}` : null;
-  $('timer').hidden = !clock; if (clock) { $('tday').textContent = `Part ${l.part} · Day ${d}`; showClock(); }
+  $('timer').hidden = !clock; document.body.classList.toggle('studying', !!clock); if (clock) { $('tday').textContent = `Part ${l.part} · Day ${d}`; showClock(); }
 }
 function showClock() {
   $('ttime').textContent = clockText(spent(clock));
