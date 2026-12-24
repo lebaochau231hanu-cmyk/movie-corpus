@@ -201,13 +201,13 @@ function lessonPage(l) {
 
 function phraseCard(p, l) {
   const before = metBefore(p.id, l);
-  return `<article class="card phrase"><div class="head"><h3 lang="en">${esc(p.en)}</h3>${sayBtn(plain(p.x[0][1]))}<span class="tag">${esc(p.lv)}</span></div>
-    <p class="vi">${esc(p.vi)}</p>
+  return `<details class="phrase"><summary lang="en">${esc(p.en)}</summary><div class="body">
+    <p class="vi">${esc(p.vi)} <span class="tag">${esc(p.lv)}</span></p>
     ${before ? `<p class="again small"><b>Từng xuất hiện ở ${esc(epName(before))}, ${mmss(before.t)}</b> (lúc đó chưa học)<br><span lang="en">${esc(before.en)}</span></p>` : ''}
     <div class="film"><p class="small muted">Trong phim, ${mmss(p.t)}. ${esc(p.scene)}</p>
       <p class="en" lang="en">${marked(p.line[0])} ${sayBtn(plain(p.line[0]))} ${filmBtn(l, p.t)}</p><p>${esc(p.line[1])}</p></div>
-    <dl><dt>Cách dùng</dt><dd>${esc(p.use)}</dd><dt>Dễ nhầm</dt><dd>${esc(p.tip)}</dd></dl>
-    <ul class="ctx">${p.x.map(([c, en, vi]) => `<li><small>${esc(c)}</small><div class="en" lang="en">${marked(en)}</div><div>${esc(vi)}</div>${sayBtn(plain(en))}</li>`).join('')}</ul></article>`;
+    <dl><dt>Cách dùng</dt><dd>${esc(p.use)}</dd><div class="warn"><dt>Dễ nhầm</dt><dd>${esc(p.tip)}</dd></div></dl>
+    <ul class="ctx">${p.x.map(([c, en, vi]) => `<li><small>${esc(c)}</small><div class="en" lang="en">${marked(en)}</div><div>${esc(vi)}</div>${sayBtn(plain(en))}</li>`).join('')}</ul></div></details>`;
 }
 
 function sessionPage(l, si) {
@@ -215,14 +215,19 @@ function sessionPage(l, si) {
   app.innerHTML = `${crumbs(['Tất cả phim', '#/'], [`Tập ${l.episode}, phần ${l.part}`, lessonUrl(l)])}
     <h1>Buổi ${si + 1}. ${esc(s.title)}</h1><p class="muted">Đoạn phim ${mmss(s.from)}–${mmss(s.to)} · ${s.phrases.length} cụm mới</p>
     <div class="bar"><a class="btn" href="#bai-tap" id="toEx">Tới phần bài tập</a></div>
-    ${again.length ? `<section class="again"><h3>Gặp lại</h3><p>Các cụm bạn đã học lại xuất hiện trong đoạn phim này.</p><ul>${again.map(a => `<li>
-      <b lang="en">${esc(a.p.en)}</b>: ${esc(a.p.vi)} <span class="small muted">(học ở ${esc(taughtAt(a, l))})</span><br>
-      <span class="small muted">${mmss(a.hit.t)}</span> <span lang="en">${esc(a.hit.en)}</span> ${sayBtn(a.hit.en)} ${filmBtn(l, a.hit.t)}</li>`).join('')}</ul>
+    ${again.length ? `<section class="again"><h3>Gặp lại</h3><p>Các cụm bạn đã học lại xuất hiện trong đoạn phim này.</p>${again.map(a => `<details class="phrase"><summary lang="en">${esc(a.p.en)}</summary><div class="body">
+      <p class="vi">${esc(a.p.vi)}</p><p class="small muted">Học ở ${esc(taughtAt(a, l))}. Lần này ở phút ${mmss(a.hit.t)}:</p>
+      <p class="en" lang="en">${esc(a.hit.en)} ${sayBtn(a.hit.en)} ${filmBtn(l, a.hit.t)}</p></div></details>`).join('')}
       <div class="bar"><a class="btn" href="${sessionUrl(l, si)}/again">Làm nhanh ${again.length} câu</a></div></section>` : ''}
-    <h2>Cụm từ mới</h2>${s.phrases.map(p => phraseCard(p, l)).join('')}
+    <div class="between"><h2>Cụm từ mới</h2><button class="say" id="openAll">Mở tất cả</button></div>
+    <p class="muted">Thử đoán nghĩa trước, rồi bấm vào cụm để xem.</p><div id="words">${s.phrases.map(p => phraseCard(p, l)).join('')}</div>
     <h2 id="bai-tap">Bài tập</h2><ol class="list">${EX.map(([k, name, sub], i) => `<li><a class="item" href="${sessionUrl(l, si)}/${k}"><b>${i + 1}. ${name}</b><small>${sub}</small>
       <span class="st">${state.done[doneKey(l, si, k)] || ''}</span></a></li>`).join('')}</ol>
     ${si + 1 < l.sessions.length ? `<div class="bar"><a class="btn ghost" href="${sessionUrl(l, si + 1)}">Sang buổi ${si + 2}</a></div>` : ''}`;
+  $('openAll').onclick = () => {
+    const all = [...$('words').children], open = all.some(d => !d.open);
+    all.forEach(d => { d.open = open; }); $('openAll').textContent = open ? 'Thu gọn tất cả' : 'Mở tất cả';
+  };
   $('toEx').onclick = ev => { ev.preventDefault(); $('bai-tap').scrollIntoView(); };
 }
 

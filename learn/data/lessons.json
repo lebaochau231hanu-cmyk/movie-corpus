@@ -49,7 +49,7 @@
       ],
       "scene": "Cả nhóm trêu Monica về người cô ấy sắp đi ăn tối cùng.",
       "use": "work with + người. Muốn tả một người: someone I work with (một người làm cùng chỗ với tôi).",
-      "tip": "Đừng dịch từng chữ thành \"work together me\". Đúng là \"I work with her\" hoặc \"We work together\".",
+      "tip": "Câu \"I work with her\" nghĩa là hai người làm cùng chỗ. Đừng nói \"I work together her\". Muốn dùng \"together\" thì nói \"We work together\".",
       "g": [
        "This is Minh. He's a designer I {work with}.",
        "Đây là Minh. Anh ấy là nhà thiết kế làm cùng mình."
@@ -98,7 +98,7 @@
       ],
       "scene": "Joey không tin khi Monica bảo người kia \"chẳng có gì để kể\".",
       "use": "go out with + người. Nói về một người thường hiểu là hẹn hò; đi với \"friends\" thì chỉ là đi chơi.",
-      "tip": "\"I'm going out with my friends\" là đi chơi. \"I'm going out with Nam\" dễ bị hiểu là đang hẹn hò với Nam.",
+      "tip": "Câu \"I'm going out with Nam\" nghe như bạn đang hẹn hò với Nam. Nếu chỉ đi chơi bình thường, hãy nói \"I'm going out with some friends\" hoặc \"I'm hanging out with Nam\".",
       "g": [
        "They {went out with|were going out with} each other in high school, but now they're just friends.",
        "Hồi cấp ba họ hẹn hò với nhau, nhưng giờ chỉ là bạn."
@@ -147,7 +147,7 @@
       ],
       "scene": "Joey đoán người Monica sắp gặp hẳn phải có điểm gì kỳ lạ.",
       "use": "There's something wrong with + người/đồ vật. Thêm \"got to be\" để nói \"chắc chắn phải có\". Hỏi: What's wrong with...?",
-      "tip": "Nói về người nghe khá nặng. Muốn hỏi thăm thì dùng \"What's wrong?\" hoặc \"Are you okay?\".",
+      "tip": "Câu \"There's something wrong with him\" nghe khá nặng, như chê người đó không bình thường. Chỉ nói vậy khi đùa với bạn thân. Còn khi thấy ai đó buồn hoặc mệt và muốn hỏi thăm, hãy hỏi \"What's wrong?\" hoặc \"Are you okay?\". Đừng hỏi \"What's wrong with you?\", vì câu đó nghe như đang mắng \"Bạn bị làm sao vậy?\".",
       "g": [
        "{There's something wrong with|There is something wrong with} the washing machine. It's making a strange noise.",
        "Máy giặt có vấn đề gì đó. Nó kêu lạ lắm."
@@ -196,7 +196,7 @@
       ],
       "scene": "Phoebe hỏi \"anh ta có ăn phấn không?\" rồi giải thích vì sao lo cho Monica.",
       "use": "go through + chuyện khó: a hard time, a divorce, a lot. Quá khứ là went through.",
-      "tip": "Thường dùng cho chuyện buồn hoặc vất vả. Trải nghiệm vui thì nói \"I had a great time\".",
+      "tip": "\"Go through\" thường dùng cho chuyện buồn hoặc vất vả, ví dụ \"I went through a hard time\". Còn khi kể chuyện vui, hãy nói \"I had a great time\", đừng nói \"I went through a great time\".",
       "g": [
        "Be nice to him. He's {going through} a breakup.",
        "Đối xử tốt với anh ấy nhé. Anh ấy đang trải qua chuyện chia tay."
@@ -245,7 +245,7 @@
       ],
       "scene": "Monica khăng khăng \"chỉ là hai người đi ăn tối\". Chandler đáp lại câu này.",
       "use": "(It) sounds like + danh từ hoặc cả câu. Khi nói thường bỏ \"It\".",
-      "tip": "Trước tính từ thì bỏ \"like\": sounds good, sounds fun, không phải \"sounds like good\".",
+      "tip": "Sau \"sounds like\" là danh từ: \"Sounds like a good idea\". Nếu phía sau chỉ có tính từ thì bỏ \"like\": nói \"Sounds good\", đừng nói \"Sounds like good\".",
       "g": [
        "A week at the beach? That {sounds like} fun!",
        "Một tuần ở biển á? Nghe vui đó!"
@@ -296,7 +296,7 @@
       ],
       "scene": "Chandler kể giấc mơ kỳ quặc về trường trung học.",
       "use": "in the middle of + nơi chốn, thời gian (the night) hoặc việc đang làm (a meeting, V-ing).",
-      "tip": "Có \"the\" và \"of\": in the middle of the room, không phải \"in middle the room\".",
+      "tip": "Câu \"I'm in the middle of something\" không phải là \"tôi đang đứng giữa cái gì đó\", mà là \"tôi đang dở việc\". Dùng câu này khi có người gọi đúng lúc bạn đang bận.",
       "g": [
        "Sorry, I can't talk now. I'm {in the middle of} something.",
        "Xin lỗi, giờ mình không nói chuyện được. Mình đang dở việc."
@@ -343,7 +343,7 @@
       ],
       "scene": "Vẫn trong giấc mơ, Chandler phát hiện điều đáng xấu hổ.",
       "use": "realize (that) + câu. Quá khứ: realized. Hay nói: I didn't realize... (mình không để ý là...).",
-      "tip": "realize là chợt hiểu ra một điều. Nhận ra một người quen là \"recognize\".",
+      "tip": "\"Realize\" là chợt hiểu ra một điều: \"I realized I was wrong\". Còn khi nhìn ra một người quen, hãy dùng \"recognize\": \"I didn't recognize you!\" (Mình không nhận ra bạn luôn!).",
       "g": [
        "Oh, is it ten already? I didn't {realize} it was so late.",
        "Ủa, mười giờ rồi hả? Mình không để ý là trễ vậy."
@@ -393,7 +393,7 @@
       ],
       "scene": "Joey hỏi lại cho rõ và Chandler xác nhận \"Đúng vậy!\".",
       "use": "instead of + danh từ hoặc V-ing: instead of coffee, instead of going out.",
-      "tip": "Sau \"of\" không dùng động từ nguyên mẫu: instead of taking, không phải \"instead of take\".",
+      "tip": "Sau \"instead of\", động từ phải thêm -ing. Nói \"Let's walk instead of taking a taxi\", đừng nói \"instead of take a taxi\".",
       "g": [
        "I'll have tea {instead of} coffee, please.",
        "Cho mình trà thay vì cà phê nhé."
@@ -442,7 +442,7 @@
       ],
       "scene": "Giấc mơ của Chandler ngày càng lạ.",
       "use": "Đứng đầu hoặc cuối câu, dùng khi kể chuyện. Nghĩa giống suddenly nhưng nghe đời thường hơn.",
-      "tip": "Giữ nguyên cả cụm bốn chữ: không nói \"all of sudden\" hay \"all the sudden\".",
+      "tip": "Phải nói đủ cả cụm \"all of a sudden\", đừng bỏ chữ \"a\" thành \"all of sudden\". Nếu thấy dài, bạn dùng \"suddenly\", nghĩa giống nhau.",
       "g": [
        "We were watching TV and {all of a sudden} the lights went out.",
        "Tụi mình đang xem TV thì bỗng nhiên cúp điện."
@@ -491,7 +491,7 @@
       ],
       "scene": "Đoạn kết giấc mơ: người gọi là mẹ của Chandler.",
       "use": "It turns out + câu, khi kể một điều bất ngờ. Kể chuyện đã qua: It turned out...",
-      "tip": "Khi nói nhanh, người ta hay bỏ \"it\": \"Turns out he was right\".",
+      "tip": "\"It turns out he was right\" nghĩa là \"Hóa ra anh ấy đúng\", dùng khi sự thật khác với điều bạn nghĩ. Còn khi có chuyện xảy ra bất ngờ, như trời đổ mưa, hãy nói \"All of a sudden, it rained\".",
       "g": [
        "I thought he was angry, but {it turned out|it turns out} he was just tired.",
        "Mình tưởng anh ấy giận, nhưng hóa ra ảnh chỉ mệt thôi."
@@ -610,7 +610,7 @@
       ],
       "scene": "Ross bước vào quán với vẻ mặt thảm hại, Monica hỏi thăm.",
       "use": "Dùng khi thấy ai buồn, mệt hoặc vừa bị ngã. Trả lời: I'm fine / I'm okay / Not really.",
-      "tip": "Đây là câu hỏi thăm khi có vẻ có chuyện. Chào hỏi bình thường thì nói \"How are you?\".",
+      "tip": "Câu \"Are you okay?\" chỉ hỏi khi bạn thấy người ta có vẻ buồn, mệt hoặc vừa bị ngã. Còn khi gặp nhau chào hỏi bình thường, hãy nói \"How are you?\".",
       "g": [
        "Hey, why are you crying? {Are you okay|Are you ok|Are you all right|Are you alright}?",
        "Này, sao bạn khóc? Bạn ổn không?"
@@ -659,7 +659,7 @@
       ],
       "scene": "Ross tả nỗi đau khi vợ bỏ đi bằng một hình ảnh rất kịch.",
       "use": "I feel like + cả câu (chủ ngữ + động từ), để nói cảm giác hoặc ý kiến nhẹ nhàng.",
-      "tip": "Khác với \"feel like + V-ing\" nghĩa là muốn làm gì: I feel like eating pizza (mình thèm ăn pizza).",
+      "tip": "\"I feel like you're angry\" nghĩa là \"Mình có cảm giác là bạn đang giận\". Còn \"I feel like eating pizza\" (động từ thêm -ing) lại nghĩa là \"Mình thèm ăn pizza\". Nhìn phần đứng sau \"like\" để biết nghĩa nào.",
       "g": [
        "{I feel like|I felt like} I know you. Have we met before?",
        "Mình có cảm giác như quen bạn. Mình gặp nhau chưa nhỉ?"
@@ -706,7 +706,7 @@
       ],
       "scene": "Ross giải thích vì sao mình buồn: vợ đã dọn đi.",
       "use": "move out (of + nơi ở); move + đồ + out. Ngược lại là move in (dọn vào).",
-      "tip": "Chỉ dùng cho chỗ ở hoặc đồ đạc. Rời quán hay văn phòng thì dùng \"leave\".",
+      "tip": "\"I'm moving out\" nghĩa là dọn đồ đi khỏi chỗ ở. Còn khi chỉ rời quán hoặc rời văn phòng về nhà, hãy nói \"I'm leaving\".",
       "g": [
        "My parents were sad when I {moved out}.",
        "Bố mẹ mình buồn khi mình dọn ra riêng."
@@ -758,7 +758,7 @@
       ],
       "scene": "Monica muốn làm Ross thấy khá hơn.",
       "use": "Let me get you + đồ. Hỏi lịch sự: Can I get you something? Dùng khi mời khách hay chăm sóc ai.",
-      "tip": "Không cần \"for\": let me get you some water, không phải \"let me get for you water\".",
+      "tip": "Câu \"Let me get you some water\" nghĩa là \"Để mình lấy nước cho bạn\". Đừng thêm \"for\" vào trước \"you\": không nói \"Let me get for you some water\".",
       "g": [
        "You look hungry. {Let me get you} a sandwich.",
        "Trông bạn đói rồi. Để mình lấy bánh mì cho."
@@ -806,7 +806,7 @@
       ],
       "scene": "Phoebe đang \"làm sạch hào quang\" cho Ross và anh ấy khó chịu.",
       "use": "leave + người/đồ + alone. Người hoặc đồ luôn nằm ở giữa.",
-      "tip": "\"Leave me alone!\" nghe khá gắt. Nhẹ nhàng hơn: \"I need some time alone\".",
+      "tip": "Câu \"Leave me alone!\" nghe khá gắt, như \"Để tôi yên!\". Chỉ nói khi bạn đang bực thật. Còn khi chỉ muốn ở một mình một lát, hãy nói nhẹ hơn: \"I need some time alone\".",
       "g": [
        "{Leave} him {alone}. He had a really bad day.",
        "Để cậu ấy yên đi. Hôm nay cậu ấy tệ lắm."
@@ -854,7 +854,7 @@
       ],
       "scene": "Ross trấn an cả nhóm dù trông không ổn chút nào.",
       "use": "Dùng để người khác đỡ lo, hoặc từ chối giúp đỡ một cách nhẹ nhàng. Cũng nói: You'll be fine.",
-      "tip": "\"I'm fine\" là bây giờ mình ổn. \"I'll be fine\" là rồi mình sẽ ổn.",
+      "tip": "\"I'm fine\" nghĩa là bây giờ mình ổn. Còn \"I'll be fine\" nghĩa là lúc này có thể chưa ổn, nhưng rồi mình sẽ ổn. Khi muốn người khác đừng lo cho mình, hãy nói \"I'll be fine\".",
       "g": [
        "Don't worry about me. {I'll be fine|I will be fine|I'll be okay|I'll be ok}.",
        "Đừng lo cho mình. Mình sẽ ổn thôi."
@@ -904,7 +904,7 @@
       ],
       "scene": "Mọi người hỏi sao Ross không nhận ra chuyện của vợ sớm hơn.",
       "use": "Đứng một mình thành câu. Dùng khi bị hỏi điều mình không thể biết.",
-      "tip": "Câu này hơi cáu. Lịch sự thì nói \"I'm not sure\" hoặc \"I have no idea\".",
+      "tip": "Câu \"How should I know?\" nghe hơi cáu, như \"Sao tôi biết được?\". Chỉ nói với người thân hoặc bạn thân. Còn với khách, sếp hoặc người lạ, hãy nói \"Sorry, I'm not sure\".",
       "g": [
        "\"Who ate my cake?\" \"{How should I know}? I just got home.\"",
        "\"Ai ăn bánh của tôi?\" \"Sao tôi biết được? Tôi vừa về mà.\""
@@ -951,7 +951,7 @@
       ],
       "scene": "Chandler lỡ nói ra một điều chỉ định nghĩ trong đầu.",
       "use": "say / read / laugh + out loud. Trái với đọc thầm, nghĩ thầm. LOL là viết tắt của \"laugh(ing) out loud\".",
-      "tip": "out loud là phát ra tiếng, chưa chắc là to. Nói to hơn là \"speak louder / speak up\".",
+      "tip": "\"Read it out loud\" nghĩa là đọc phát ra tiếng, không phải đọc thật to. Còn khi muốn ai đó nói to hơn, hãy nói \"Could you speak up, please?\".",
       "g": [
        "Practice your English {out loud} every day.",
        "Mỗi ngày hãy luyện tiếng Anh thành tiếng."
@@ -1002,7 +1002,7 @@
       ],
       "scene": "Joey khuyên Ross theo kiểu của mình.",
       "use": "Mạnh hơn \"now\". Thường đứng cuối câu, hay đi với thì hiện tại tiếp diễn.",
-      "tip": "right now là đúng lúc này. \"Dạo này\" thì nói \"these days\".",
+      "tip": "\"Right now\" là ngay lúc này: \"I'm eating right now\". Còn khi muốn nói \"dạo này\", hãy dùng \"these days\": \"I'm very busy these days\".",
       "g": [
        "She's not here {right now}. Can I take a message?",
        "Cô ấy hiện không có ở đây. Bạn nhắn gì không?"
@@ -1051,7 +1051,7 @@
       ],
       "scene": "Monica giới thiệu bạn cũ với cả nhóm.",
       "use": "This is + tên + quan hệ: This is Nam, my brother. Cũng dùng khi gọi điện: Hi, this is Lan.",
-      "tip": "Giới thiệu người thì nói \"This is Rachel\", không nói \"She is Rachel\" hay \"Here is Rachel\".",
+      "tip": "Khi giới thiệu một người đang đứng cạnh bạn, hãy nói \"This is Rachel\". Đừng nói \"She is Rachel\" ở lần giới thiệu đầu tiên, nghe không tự nhiên.",
       "g": [
        "Everyone, {this is} my sister, Mai.",
        "Mọi người ơi, đây là Mai, em gái mình."
@@ -1166,7 +1166,7 @@
       ],
       "scene": "Rachel bắt đầu kể vì sao mình bỏ trốn khỏi đám cưới.",
       "use": "half an hour hoặc a half hour đều đúng. Hay đi với about, in, before, for.",
-      "tip": "Một tiếng rưỡi là \"an hour and a half\", không phải \"one hour half\".",
+      "tip": "Nửa tiếng là \"half an hour\", đừng nói \"a half of hour\". Còn một tiếng rưỡi là \"an hour and a half\", đừng nói \"one hour half\".",
       "g": [
        "The bus is late. I've been waiting for {half an hour|a half hour|a half an hour}.",
        "Xe buýt trễ. Mình đợi nửa tiếng rồi."
@@ -1215,7 +1215,7 @@
       ],
       "scene": "Rachel chợt nhận ra mình không muốn cưới Barry.",
       "use": "freak out (tự hoảng) hoặc get freaked out (bị làm cho hoảng). freak someone out là làm ai hoảng.",
-      "tip": "Đây là cách nói thân mật với bạn bè. Trong email công việc thì dùng \"worried\" hoặc \"nervous\".",
+      "tip": "\"I freaked out\" là cách nói thân mật, chỉ dùng với bạn bè hoặc người nhà. Còn khi viết email hoặc nói chuyện với sếp, hãy nói \"I was very worried\".",
       "g": [
        "He lost his wallet at the airport and totally {freaked out}.",
        "Anh ấy mất ví ở sân bay và hoảng loạn luôn."
@@ -1263,7 +1263,7 @@
       ],
       "scene": "Rachel kể khoảnh khắc nhìn chồng sắp cưới bằng con mắt khác.",
       "use": "look like + danh từ. Hỏi ngoại hình: What does he look like?",
-      "tip": "Trước tính từ thì bỏ \"like\": You look tired, không phải \"You look like tired\".",
+      "tip": "\"You look like your mom\" nghĩa là \"Bạn trông giống mẹ\". Nếu phía sau chỉ có tính từ thì bỏ \"like\": nói \"You look tired\", đừng nói \"You look like tired\".",
       "g": [
        "Everyone says I {look like} my dad.",
        "Ai cũng bảo mình giống bố."
@@ -1310,7 +1310,7 @@
       ],
       "scene": "Tiếp chuyện Barry giống nhân vật đồ chơi.",
       "use": "look familiar (nhìn quen) và sound familiar (nghe quen). Thêm \"to me\" nếu cần.",
-      "tip": "familiar là \"quen mắt, quen tai\". Quen biết một người là \"I know him\".",
+      "tip": "Câu \"You look familiar\" nghĩa là \"Trông bạn quen quen\", dùng khi bạn chưa nhớ ra người đó là ai. Còn khi đã quen biết rồi, hãy nói \"I know him\" hoặc \"I know her\".",
       "g": [
        "Does this bag {look familiar}? I think it's yours.",
        "Cái túi này trông quen không? Mình nghĩ là của bạn."
@@ -1357,7 +1357,7 @@
       ],
       "scene": "Rachel kể lúc quyết định bỏ chạy khỏi đám cưới.",
       "use": "get out of + nơi chốn. Trước here/there vẫn giữ \"of\": get out of here.",
-      "tip": "Lên xuống xe hơi thì \"get out of the car\", còn xe buýt, tàu, máy bay thì \"get off\".",
+      "tip": "Xuống xe hơi hoặc taxi thì nói \"get out of the car\". Còn xuống xe buýt, tàu, máy bay thì nói \"get off the bus\". Cẩn thận: \"Get out!\" đứng một mình là đuổi người ta đi, nghe rất nặng.",
       "g": [
        "It's too noisy. Let's {get out of} here.",
        "Ồn quá. Mình ra khỏi đây đi."
@@ -1404,7 +1404,7 @@
       ],
       "scene": "Rachel quay lại câu chuyện chính sau khi nói lan man.",
       "use": "Đầu câu: chuyển hoặc quay lại chủ đề. Cuối câu: \"dù vậy, vẫn\".",
-      "tip": "anyway viết liền và không có \"s\" trong văn viết chuẩn.",
+      "tip": "\"Anyway\" đứng đầu câu là để chuyển chuyện: \"Anyway, I have to go\" (Thôi, mình phải đi đây). Đứng cuối câu thì nghĩa là \"vẫn\": \"It was raining, but we went anyway\" (Trời mưa nhưng tụi mình vẫn đi).",
       "g": [
        "The food was expensive, but we bought it {anyway}.",
        "Đồ ăn mắc, nhưng tụi mình vẫn mua."
@@ -1451,7 +1451,7 @@
       ],
       "scene": "Cả nhóm xem phim tiếng Tây Ban Nha và tự bịa lời thoại.",
       "use": "be happy about + việc; be happy with + kết quả/đồ vật; be happy for + người (mừng cho ai).",
-      "tip": "\"I'm happy for you\" là mừng cho bạn, không phải \"I'm happy about you\".",
+      "tip": "Vui về một việc thì nói \"I'm happy about my new job\". Còn khi mừng cho một người, ví dụ bạn mình có việc mới, hãy nói \"I'm happy for you!\", đừng nói \"I'm happy about you\".",
       "g": [
        "We're moving to a new house, and the kids are very {happy about} it.",
        "Nhà mình sắp chuyển nhà mới và tụi nhỏ rất vui về chuyện đó."
@@ -1500,7 +1500,7 @@
       ],
       "scene": "Rachel cãi nhau với bố qua điện thoại vì không muốn cưới.",
       "use": "matter là động từ: it matters / it doesn't matter. Quan trọng với ai thì thêm \"to + người\".",
-      "tip": "Không nói \"it's matter\" hay \"it isn't matter\". Đúng là \"it matters\", \"it doesn't matter\".",
+      "tip": "\"Matter\" ở đây là động từ, nên nói \"It matters\" và \"It doesn't matter\". Đừng nói \"It's matter\" hay \"It's not matter\". Còn câu \"What's the matter?\" lại nghĩa là \"Có chuyện gì vậy?\".",
       "g": [
        "You don't need to buy a gift. You came, and that's what {matters}.",
        "Không cần mua quà đâu. Bạn đến là điều quan trọng rồi."
@@ -1549,7 +1549,7 @@
       ],
       "scene": "Rachel dùng hình ảnh \"chiếc giày\" để nói mình muốn tự chọn cuộc đời.",
       "use": "What if + câu. Dùng khi lo lắng (lỡ mà...) hoặc khi gợi ý (hay là mình...).",
-      "tip": "Không cần thêm \"will\": What if it rains?, không phải \"What if it will rain?\".",
+      "tip": "Sau \"What if\" không cần \"will\", dù đang nói chuyện tương lai. Nói \"What if it rains tomorrow?\", đừng nói \"What if it will rain tomorrow?\".",
       "g": [
        "Take an umbrella. {What if} it rains?",
        "Mang dù đi. Lỡ mưa thì sao?"
@@ -1597,7 +1597,7 @@
       ],
       "scene": "Ross bình luận khi bố Rachel không hiểu phép ẩn dụ \"chiếc mũ\".",
       "use": "have trouble + V-ing (have trouble sleeping) hoặc have trouble with + danh từ.",
-      "tip": "Không có \"a\" và không dùng \"to\": have trouble finding, không phải \"have a trouble to find\".",
+      "tip": "Nói \"I have trouble sleeping\" (Mình khó ngủ), đừng nói \"I have trouble to sleep\". Còn câu \"I'm in trouble\" có nghĩa khác: \"Mình gặp rắc rối rồi\", như khi làm sai và sắp bị la.",
       "g": [
        "Speak slowly, please. I {have trouble|am having trouble} understanding you.",
        "Nói chậm thôi nhé. Mình khó hiểu bạn nói gì."
@@ -1712,7 +1712,7 @@
       ],
       "scene": "Rachel nói với bố rằng mình không về nhà nữa.",
       "use": "stay with + người; stay at + nơi (a hotel); stay here / stay home.",
-      "tip": "stay là ở tạm. Sống lâu dài thì dùng \"live\": I live with my parents.",
+      "tip": "\"I'm staying with my aunt\" nghĩa là mình ở tạm nhà cô ít hôm. Còn khi sống ở đó lâu dài, hãy nói \"I live with my aunt\".",
       "g": [
        "When I visit Hanoi, I always {stay with} my aunt.",
        "Mỗi lần ra Hà Nội mình đều ở nhà cô."
@@ -1759,7 +1759,7 @@
       ],
       "scene": "Monica an ủi Rachel sau khi cô bỏ đám cưới.",
       "use": "Dùng khi có chuyện buồn nhưng về lâu dài là tốt. Hay đi với maybe, probably.",
-      "tip": "Khác với \"the best\" (tốt nhất). \"It's for the best\" là lời an ủi.",
+      "tip": "\"It's for the best\" nghĩa là chuyện này buồn nhưng vậy lại tốt hơn, dùng để an ủi. Còn khi khen thứ gì đó tuyệt nhất, hãy nói \"It's the best!\", không có \"for\".",
       "g": [
        "I know you're sad about leaving, but it's {for the best}.",
        "Mình biết bạn buồn khi phải đi, nhưng vậy lại tốt hơn."
@@ -1811,7 +1811,7 @@
       ],
       "scene": "Ross bất ngờ khi biết tối nay Monica hẹn với Paul.",
       "use": "ask + người + out. Mời đi đâu cụ thể: ask someone out to dinner.",
-      "tip": "Người luôn nằm giữa: ask her out, không phải \"ask out her\".",
+      "tip": "\"He asked me out\" nghĩa là anh ấy mời mình đi hẹn hò. Còn \"He asked me\" chỉ là anh ấy hỏi mình. Tên người luôn đứng giữa: nói \"ask her out\", đừng nói \"ask out her\".",
       "g": [
        "Tom {asked} Anna {out}, and she said yes!",
        "Tom mời Anna đi hẹn hò và cô ấy đồng ý!"
@@ -1860,7 +1860,7 @@
       ],
       "scene": "Cả nhóm vừa hét \"Paul the Wine Guy!\" thật to, nên Chandler giả vờ hỏi lại để trêu.",
       "use": "I didn't catch + your name / that / the last part. Lịch sự hơn \"What?\" rất nhiều.",
-      "tip": "catch ở đây là \"nghe kịp\", không phải \"bắt\". Quá khứ của catch là caught.",
+      "tip": "Khi nghe không kịp, đừng hỏi cộc lốc \"What?\", nghe hơi thô. Hãy nói \"Sorry, I didn't catch your name\". Chữ \"catch\" ở đây là \"nghe kịp\", không phải \"bắt\".",
       "g": [
        "It's really loud here. Sorry, I {didn't catch|did not catch} what you said.",
        "Ở đây ồn quá. Xin lỗi, mình nghe không kịp bạn nói gì."
@@ -1908,7 +1908,7 @@
       ],
       "scene": "Ross bắt chuyện với Rachel, người anh từng thích hồi trung học.",
       "use": "What are you up to + tonight / this weekend / these days? Hay dùng để mở lời rủ rê.",
-      "tip": "Cách nói thân mật của \"What are you doing?\". Trả lời: Not much / I'm just watching TV.",
+      "tip": "Câu \"What are you up to?\" là cách hỏi thân mật \"Đang làm gì đó?\". Bạn không cần kể dài, chỉ cần trả lời \"Not much\" hoặc \"I'm just watching TV\". Còn \"It's up to you\" lại nghĩa là \"Tùy bạn\".",
       "g": [
        "{What are you up to|What're you up to} tomorrow night? Want to see a movie?",
        "Tối mai bạn làm gì? Xem phim không?"
@@ -1956,7 +1956,7 @@
       ],
       "scene": "Rachel trả lời câu hỏi của Ross, khiến cả hai ngượng ngùng.",
       "use": "am/is/are supposed to + động từ: phải làm theo kế hoạch, quy định. was/were supposed to: đáng lẽ (nhưng không xảy ra).",
-      "tip": "Nhớ có chữ \"d\" ở cuối: supposed to. Khi nói nhanh nghe như \"sposta\".",
+      "tip": "\"I'm supposed to work today\" nghĩa là theo lịch, hôm nay mình phải làm. Còn \"I was supposed to work today\" nghĩa là đáng lẽ mình phải làm, nhưng rồi không làm. Khi viết nhớ có chữ d: \"supposed to\".",
       "g": [
        "Where is she? She was {supposed to} be here at eight.",
        "Cô ấy đâu rồi? Đáng lẽ tám giờ cô ấy phải ở đây."
@@ -2006,7 +2006,7 @@
       ],
       "scene": "Ross rủ Rachel sang nhà chơi trong lúc mọi người lắp đồ.",
       "use": "feel like + V-ing hoặc danh từ. Rất hay dùng ở câu phủ định: I don't feel like cooking.",
-      "tip": "Sau \"like\" là V-ing: feel like eating, không phải \"feel like to eat\".",
+      "tip": "Nói \"I feel like eating noodles\" (Mình thèm ăn mì), đừng nói \"I feel like to eat noodles\". Còn \"I feel like you're angry\" (sau \"like\" là cả một câu) thì nghĩa là \"Mình có cảm giác là...\", không phải \"muốn\".",
       "g": [
        "It's cold outside. I don't {feel like going} out.",
        "Ngoài trời lạnh. Mình không muốn ra ngoài."
@@ -2054,7 +2054,7 @@
       ],
       "scene": "Ross mới dọn vào căn hộ mới sau khi ly hôn.",
       "use": "put together + đồ, hoặc put + it/them + together. Cũng dùng cho danh sách, kế hoạch, bữa ăn.",
-      "tip": "Với it/them thì phải để ở giữa: put it together, không phải \"put together it\".",
+      "tip": "Khi nói rõ tên đồ, cả hai cách đều đúng: \"put together the desk\" và \"put the desk together\". Nhưng khi dùng \"it\" thì chỉ có một cách: \"put it together\", đừng nói \"put together it\".",
       "g": [
        "We bought a new bed, but we can't {put} it {together}.",
        "Tụi mình mua giường mới mà không lắp được."
@@ -2105,7 +2105,7 @@
       ],
       "scene": "Chandler nói giọng mỉa mai, thật ra chẳng ai muốn lắp đồ.",
       "use": "be excited about + danh từ/V-ing; be excited to + động từ. Người thì excited, sự việc thì exciting.",
-      "tip": "\"I'm exciting\" nghĩa là \"tôi là người thú vị\". Muốn nói mình háo hức thì \"I'm excited\".",
+      "tip": "Khi bạn háo hức, hãy nói \"I'm excited\". Đừng nói \"I'm exciting\", vì câu đó nghĩa là \"Tôi là người thú vị\". \"Exciting\" dùng cho sự việc: \"The trip is exciting\".",
       "g": [
        "My son starts school tomorrow. He's really {excited about} it.",
        "Mai con trai mình bắt đầu đi học. Bé háo hức lắm."
@@ -2156,7 +2156,7 @@
       ],
       "scene": "Rachel nhẹ nhàng từ chối lời rủ của Ross.",
       "use": "hang out (with + người) (at/in + nơi). Quá khứ: hung out.",
-      "tip": "Không nói \"play with friends\" khi đã lớn. Người lớn dùng \"hang out with friends\".",
+      "tip": "Người lớn rủ nhau đi chơi thì nói \"hang out\": \"I hung out with my friends\". Đừng nói \"I played with my friends\", vì \"play with\" nghe như trẻ con chơi đồ chơi.",
       "g": [
        "After school, they {hang out|hung out} at the park.",
        "Sau giờ học, tụi nó ra công viên chơi."
@@ -2274,7 +2274,7 @@
       ],
       "scene": "Rachel vừa bỏ đám cưới, cãi nhau với bố, nên muốn nghỉ.",
       "use": "Nói cuối ngày, khi mệt vì nhiều việc. Cũng nói: I had a long day.",
-      "tip": "Không phải nói ngày có nhiều giờ hơn. Ý là \"mệt, nhiều chuyện\".",
+      "tip": "Câu \"It's been a long day\" không nói về số giờ trong ngày. Nó nghĩa là \"Hôm nay mệt quá, nhiều chuyện quá\". Dùng câu này vào cuối ngày, khi bạn muốn nghỉ hoặc muốn từ chối khéo.",
       "g": [
        "I just want to take a shower and sleep. {It's been a long day|It has been a long day|It was a long day}.",
        "Mình chỉ muốn tắm rồi ngủ. Hôm nay mệt quá."
@@ -2323,7 +2323,7 @@
       ],
       "scene": "Phoebe từ chối giúp lắp đồ, thật thà đến buồn cười.",
       "use": "I wish I could + động từ: điều mình muốn mà không làm được. \"I wish I could, but...\" là cách từ chối lịch sự.",
-      "tip": "Sau wish dùng \"could\", không dùng \"can\": I wish I could fly.",
+      "tip": "Khi từ chối lời rủ, đừng chỉ nói \"I can't\", nghe hơi cụt. Hãy nói \"I wish I could, but I have to work\". Sau \"I wish\" luôn là \"could\", đừng nói \"I wish I can\".",
       "g": [
        "{I wish I could} stay longer, but my bus leaves at nine.",
        "Ước gì mình ở lại lâu hơn được, nhưng chín giờ xe chạy rồi."
@@ -2370,7 +2370,7 @@
       ],
       "scene": "Joey và Chandler cầm một con ốc thừa và không biết nó để làm gì.",
       "use": "Đứng một mình, hoặc + từ để hỏi: I have no idea where / what / why...",
-      "tip": "Sau từ để hỏi thì không đảo ngữ: I have no idea where he is, không phải \"where is he\".",
+      "tip": "Câu \"I have no idea\" nghĩa là \"Mình chẳng biết gì luôn\", không phải \"Mình không có ý tưởng\". Còn khi bí ý tưởng, hãy nói \"I don't have any ideas\".",
       "g": [
        "{I have no idea} what to wear tonight.",
        "Mình không biết tối nay mặc gì luôn."
@@ -2417,7 +2417,7 @@
       ],
       "scene": "Joey và Chandler khoe thành quả, dù còn dư ốc.",
       "use": "be done with + danh từ. Khi nói với giọng chán: I'm done with him (mình chấm dứt với anh ta rồi).",
-      "tip": "Làm xong một việc thì sau \"done\" là V-ing: I'm done eating (ăn xong rồi).",
+      "tip": "\"I'm done with my homework\" nghĩa là làm xong bài tập rồi. Nhưng nói về người thì cẩn thận: \"I'm done with him\" nghĩa là \"Tôi chấm dứt với anh ta\", nghe rất nặng.",
       "g": [
        "You can watch TV when you're {done with} your homework.",
        "Làm xong bài tập thì con được xem TV."
@@ -2467,7 +2467,7 @@
       ],
       "scene": "Ross nhìn loại bia Carol thích và nhớ lại những dấu hiệu mình bỏ lỡ.",
       "use": "should have + động từ cột 3: tiếc một việc trong quá khứ. shouldn't have + V3: đáng lẽ không nên.",
-      "tip": "Khi nói nghe như \"should've\" hoặc \"shoulda\". Đừng viết thành \"should of\".",
+      "tip": "\"You should call her\" là lời khuyên cho bây giờ: \"Bạn nên gọi cô ấy đi\". Còn \"You should have called her\" là tiếc chuyện đã qua: \"Đáng lẽ bạn phải gọi cô ấy\". Khi viết, đừng ghi nhầm thành \"should of\".",
       "g": [
        "I'm so full. I {shouldn't have eaten|should not have eaten} that second pizza.",
        "No quá. Đáng lẽ mình không nên ăn cái pizza thứ hai."
@@ -2514,7 +2514,7 @@
       ],
       "scene": "Joey chuẩn bị hỏi Ross được chia những gì sau ly hôn.",
       "use": "Mở đầu trước khi hỏi. Cách khác: Can I ask you something?",
-      "tip": "ask + người, không có \"to\": let me ask you, không phải \"let me ask to you\".",
+      "tip": "Nói \"Let me ask you a question\", đừng nói \"Let me ask to you a question\". Với người lạ hoặc sếp, câu này hơi suồng sã. Hãy hỏi lịch sự hơn: \"Can I ask you a question?\".",
       "g": [
        "{Let me ask you a question|Let me ask you something}. How much did you pay for that?",
        "Cho mình hỏi câu này. Bạn mua cái đó bao nhiêu tiền?"
@@ -2564,7 +2564,7 @@
       ],
       "scene": "Ross tự trách vì không nhận ra chuyện của Carol.",
       "use": "such a/an + (tính từ) + danh từ. So sánh: so + tính từ: She's so nice / She's such a nice person.",
-      "tip": "Danh từ số nhiều hoặc không đếm được thì bỏ \"a\": such nice people, such good food.",
+      "tip": "Có danh từ phía sau thì dùng \"such a\": \"She's such a nice person\". Chỉ có tính từ thì dùng \"so\": \"She's so nice\". Đừng nói \"She's so nice person\".",
       "g": [
        "Thank you for helping me. You're {such a} kind person.",
        "Cảm ơn bạn đã giúp. Bạn thật là người tử tế."
@@ -2613,7 +2613,7 @@
       ],
       "scene": "Ở bữa tối, Monica nghe Paul kể chuyện ly hôn.",
       "use": "get through + chuyện khó: this, the week, an exam. Hay dùng để động viên.",
-      "tip": "go through là đang trải qua; get through là đã vượt qua được.",
+      "tip": "\"I'm going through a hard time\" nghĩa là mình đang ở trong lúc khó khăn. Còn \"I got through it\" nghĩa là mình đã vượt qua rồi. Khi động viên ai, hãy nói \"You'll get through this\".",
       "g": [
        "It was a hard year, but we {got through} it.",
        "Đó là một năm khó khăn, nhưng tụi mình đã vượt qua."
@@ -2663,7 +2663,7 @@
       ],
       "scene": "Ross kể dấu hiệu đáng ngờ: chẳng ai đi nha sĩ nhiều đến thế.",
       "use": "số + times a + day/week/month/year. Một lần là once, hai lần là twice.",
-      "tip": "Không nói \"one time a week\" trong câu thường ngày, nói \"once a week\". Hỏi: How often...?",
+      "tip": "Một lần một tuần là \"once a week\", hai lần là \"twice a week\". Từ ba lần trở lên mới nói \"three times a week\". Đừng nói \"one time in a week\".",
       "g": [
        "She calls her mom five {times a week}.",
        "Cô ấy gọi cho mẹ năm lần một tuần."
@@ -2711,7 +2711,7 @@
       ],
       "scene": "Rachel để lại lời nhắn quá dài cho Barry nên máy trả lời tự động ngắt.",
       "use": "cut + người + off. Bị ngắt: get cut off (hay dùng khi rớt cuộc gọi).",
-      "tip": "Người nằm ở giữa: cut me off. Trong giao thông, \"cut me off\" là tạt đầu xe.",
+      "tip": "\"You cut me off\" nghĩa là bạn ngắt lời mình, nghe như đang trách. Khi muốn nói tiếp một cách lịch sự, hãy nói \"Sorry, can I finish?\". Còn khi điện thoại bị rớt, hãy nói \"We got cut off\", không phải lỗi của ai cả.",
       "g": [
        "He's so rude. He always {cuts} people {off} when they're talking.",
        "Anh ta bất lịch sự ghê. Lúc nào cũng ngắt lời người khác."
