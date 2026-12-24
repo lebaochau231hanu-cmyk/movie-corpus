@@ -523,7 +523,8 @@
        "Instead of",
        "It turns out"
       ],
-      "why": "Có chuyện xảy ra bất ngờ khi mọi thứ đang yên tĩnh. \"It turns out\" dùng cho sự thật mình phát hiện ra sau."
+      "why": "Có chuyện xảy ra bất ngờ khi mọi thứ đang yên tĩnh. \"It turns out\" dùng cho sự thật mình phát hiện ra sau.",
+      "id": "all-of-a-sudden"
      },
      {
       "q": "I thought she was from Hanoi. ___ she's from Hue.",
@@ -533,7 +534,8 @@
        "All of a sudden",
        "Sounds like"
       ],
-      "why": "Bạn vừa biết một sự thật khác với điều mình nghĩ."
+      "why": "Bạn vừa biết một sự thật khác với điều mình nghĩ.",
+      "id": "turn-out"
      },
      {
       "q": "A free concert in the park? That ___ fun!",
@@ -543,7 +545,8 @@
        "turns out",
        "realizes"
       ],
-      "why": "Bạn nhận xét về điều vừa nghe người khác nói."
+      "why": "Bạn nhận xét về điều vừa nghe người khác nói.",
+      "id": "sounds-like"
      },
      {
       "q": "Give him some time. He's ___ a hard time.",
@@ -553,7 +556,8 @@
        "going out with",
        "working with"
       ],
-      "why": "\"A hard time\" là chuyện khó khăn, nên dùng go through."
+      "why": "\"A hard time\" là chuyện khó khăn, nên dùng go through.",
+      "id": "go-through"
      }
     ],
     "talk": [
@@ -1079,7 +1083,8 @@
        "let",
        "move"
       ],
-      "why": "\"Leave + ai + alone\" là để yên cho ai."
+      "why": "\"Leave + ai + alone\" là để yên cho ai.",
+      "id": "leave-alone"
      },
      {
       "q": "I'm so tired of this apartment. I'm going to ___ next month.",
@@ -1089,7 +1094,8 @@
        "go out",
        "turn out"
       ],
-      "why": "Chuyển khỏi chỗ ở là move out. \"Go out\" chỉ là đi ra ngoài chơi."
+      "why": "Chuyển khỏi chỗ ở là move out. \"Go out\" chỉ là đi ra ngoài chơi.",
+      "id": "move-out"
      },
      {
       "q": "Did you laugh ___ in the library?",
@@ -1099,7 +1105,8 @@
        "right now",
        "alone"
       ],
-      "why": "\"Laugh out loud\" là cười thành tiếng."
+      "why": "\"Laugh out loud\" là cười thành tiếng.",
+      "id": "out-loud"
      },
      {
       "q": "Don't worry about the interview. You'll ___.",
@@ -1109,7 +1116,8 @@
        "feel like",
        "be okay with"
       ],
-      "why": "Câu trấn an: You'll be fine."
+      "why": "Câu trấn an: You'll be fine.",
+      "id": "ill-be-fine"
      }
     ],
     "talk": [
@@ -1635,7 +1643,8 @@
        "looks like",
        "is happy about"
       ],
-      "why": "\"Look familiar\" là trông quen."
+      "why": "\"Look familiar\" là trông quen.",
+      "id": "look-familiar"
      },
      {
       "q": "We're late! ___ we miss the flight?",
@@ -1645,7 +1654,8 @@
        "Anyway",
        "Instead of"
       ],
-      "why": "Bạn lo một chuyện có thể xảy ra: What if...?"
+      "why": "Bạn lo một chuyện có thể xảy ra: What if...?",
+      "id": "what-if"
      },
      {
       "q": "\"Red or blue?\" \"It doesn't ___. You choose.\"",
@@ -1655,7 +1665,8 @@
        "freak out",
        "have trouble"
       ],
-      "why": "It doesn't matter là cái nào cũng được."
+      "why": "It doesn't matter là cái nào cũng được.",
+      "id": "matter-to"
      }
     ],
     "talk": [
@@ -2187,7 +2198,8 @@
        "look like",
        "sound like"
       ],
-      "why": "\"Feel like + V-ing\" là có hứng làm gì."
+      "why": "\"Feel like + V-ing\" là có hứng làm gì.",
+      "id": "feel-like-ing"
      },
      {
       "q": "He was ___ call me at nine, but he forgot.",
@@ -2197,7 +2209,8 @@
        "excited about",
        "up to"
       ],
-      "why": "Đáng lẽ phải gọi nhưng không gọi: was supposed to."
+      "why": "Đáng lẽ phải gọi nhưng không gọi: was supposed to.",
+      "id": "supposed-to"
      },
      {
       "q": "I lost that job, but maybe it's ___.",
@@ -2207,7 +2220,8 @@
        "the best",
        "better the best"
       ],
-      "why": "\"For the best\" là lời an ủi: có khi vậy lại tốt hơn."
+      "why": "\"For the best\" là lời an ủi: có khi vậy lại tốt hơn.",
+      "id": "for-the-best"
      },
      {
       "q": "It's noisy here. Sorry, I didn't ___ your name.",
@@ -2217,7 +2231,8 @@
        "put together",
        "ask out"
       ],
-      "why": "\"Catch\" ở đây là nghe kịp."
+      "why": "\"Catch\" ở đây là nghe kịp.",
+      "id": "catch-your-name"
      }
     ],
     "talk": [
@@ -2739,7 +2754,8 @@
        "so",
        "such"
       ],
-      "why": "Có danh từ đếm được \"wedding\" nên dùng such a. \"So\" chỉ đi với tính từ: so beautiful."
+      "why": "Có danh từ đếm được \"wedding\" nên dùng such a. \"So\" chỉ đi với tính từ: so beautiful.",
+      "id": "such-a"
      },
      {
       "q": "I ___ come to your party, but I'm sick.",
@@ -2749,7 +2765,8 @@
        "have no idea",
        "should have"
       ],
-      "why": "Từ chối lịch sự: I wish I could, but..."
+      "why": "Từ chối lịch sự: I wish I could, but...",
+      "id": "wish-i-could"
      },
      {
       "q": "We missed the bus. We ___ left earlier.",
@@ -2759,7 +2776,8 @@
        "are supposed to",
        "wish I could"
       ],
-      "why": "Tiếc một việc đã qua: should have + V3."
+      "why": "Tiếc một việc đã qua: should have + V3.",
+      "id": "should-have"
      },
      {
       "q": "She's strong. She'll ___ this.",
@@ -2769,7 +2787,8 @@
        "cut off",
        "be done with"
       ],
-      "why": "\"Get through\" là vượt qua chuyện khó."
+      "why": "\"Get through\" là vượt qua chuyện khó.",
+      "id": "get-through"
      }
     ],
     "talk": [

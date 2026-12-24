@@ -21,7 +21,7 @@ $('snow').innerHTML = Array.from({ length: 26 }, () => {
 // ---------- Tiến độ ----------
 const STORE = 'learn-progress';
 const STEPS = [1, 3, 7, 16, 35];   // số ngày tới lần ôn kế tiếp
-let state = { srs: {}, done: {}, drafts: {}, time: {} };
+let state = { srs: {}, done: {}, drafts: {}, time: {}, skip: {} };   // skip: cụm vừa bị bỏ qua, chờ làm lại
 try { state = { ...state, ...JSON.parse(localStorage.getItem(STORE) || '{}') }; } catch (e) { console.warn('Không đọc được tiến độ', e); }
 function save() {
   try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) { console.warn('Không lưu được tiến độ', e); }
@@ -36,9 +36,10 @@ function meet(id) { if (!state.srs[id]) { state.srs[id] = { b: 0, due: dayKey(ST
 /** Ghi lại lần trả lời đầu tiên; cụm từng sai được ưu tiên khi ôn. */
 function answered(q, ok) {
   if (!q.id) return;
-  meet(q.id);
+  meet(q.id); delete state.skip[q.id];
   const r = state.srs[q.id]; r.miss = Math.max(0, (r.miss || 0) + (ok ? -1 : 2)); save();
 }
+function skipped(id) { state.skip[id] = 1; save(); }
 function reviewed(id, ok) {
   const r = state.srs[id]; if (!r) return;
   r.b = ok ? Math.min(r.b + 1, STEPS.length - 1) : 0;
@@ -247,7 +248,7 @@ function home() {
       try {
         const s = JSON.parse(await f.files[0].text());
         if (!s || typeof s.srs !== 'object' || typeof s.done !== 'object') throw new Error('sai định dạng');
-        state = { srs: s.srs, done: s.done, drafts: s.drafts || {}, time: s.time || {} }; save(); home(); $('impMsg').textContent = 'Đã mở tiến độ.';
+        state = { srs: s.srs, done: s.done, drafts: s.drafts || {}, time: s.time || {}, skip: s.skip || {} }; save(); home(); $('impMsg').textContent = 'Đã mở tiến độ.';
       } catch (e) { $('impMsg').textContent = 'Tệp này không phải tệp tiến độ. Bạn chọn tệp có tên tien-do-….json nhé.'; }
     };
     f.click();
@@ -275,7 +276,38 @@ function episodePage(name, sn, ep) {
     <h2>Chọn phần để học</h2><ul class="boxes two">${[1, 2].map(n => {
       const x = parts.find(y => y.part === n), t = info.parts[n] || '';
       return x ? box(lessonUrl(x), `Part ${n}`, t, `Phút ${mmss(x.from)}–${mmss(x.to)}`) : soonBox(`Part ${n}`, t, 'Coming soon');
-    }).join('')}</ul>`;
+    }).join('')}</ul>
+    <h2>Cần ôn lại</h2>${againCard(l)}`;
+}
+
+// ---------- Cụm cần ôn của cả tập ----------
+const againUrl = l => `${epUrl(l)}/on-lai`;
+/** Cụm từng trả lời sai (đúng lại hai lần thì hết), và cụm chưa làm bài nào hoặc vừa bỏ qua. */
+function againLists(l) {
+  const all = [...PHRASES].filter(([, e]) => sameEp(e.lesson, l)).map(([id, e]) => ({ id, ...e }));
+  const wrong = all.filter(e => (state.srs[e.id] || {}).miss > 0).sort((a, b) => state.srs[b.id].miss - state.srs[a.id].miss);
+  return { all, wrong, undone: all.filter(e => !wrong.includes(e) && (!state.srs[e.id] || state.skip[e.id])) };
+}
+function againCard(l) {
+  const { all, wrong, undone } = againLists(l);
+  return `<div class="card"><p>${wrong.length || undone.length ? `Bạn có <b>${wrong.length}</b> cụm từng trả lời sai và <b>${undone.length}</b> cụm chưa làm, trong ${all.length} cụm của Ep. ${l.episode}.` : `Bạn đã làm đúng cả ${all.length} cụm của Ep. ${l.episode}.`}</p>
+    <div class="bar"><a class="btn" href="${againUrl(l)}">Xem danh sách</a></div></div>`;
+}
+function againPage(l) {
+  const { wrong, undone } = againLists(l);
+  const cards = list => list.map(e => phraseCard(e.p, e.lesson)).join('');
+  const byGroup = [...new Set(undone.map(e => e.lesson.sessions[e.si]))].map(s => { const g = undone.filter(e => e.lesson.sessions[e.si] === s); return `<h3>Part ${g[0].lesson.part}, ${groupName(g[0].lesson, g[0].si)}: ${esc(s.title)}</h3>${cards(g)}`; }).join('');
+  const start = (n, kind) => `<div class="bar"><a class="btn" href="${againUrl(l)}/${kind}">${n > 15 ? 'Ôn 15 cụm đầu' : `Ôn ${n} cụm này`}</a></div>`;
+  app.innerHTML = `${crumbs(toHome(), toShow(l.show), toEp(l))}<h1>Cần ôn lại ở Ep. ${l.episode}</h1>
+    <h2>Từng trả lời sai (${wrong.length})</h2>${wrong.length ? `<p>Trả lời đúng thêm một hai lần thì cụm sẽ tự rời danh sách này.</p>${start(wrong.length, 'sai')}<div class="words">${cards(wrong)}</div>` : '<p class="muted">Chưa có cụm nào.</p>'}
+    <h2>Chưa làm (${undone.length})</h2>${undone.length ? `<p>Các cụm bạn chưa làm bài tập, hoặc đã bấm bỏ qua.</p>${start(undone.length, 'chua-lam')}<div class="words">${byGroup}</div>` : '<p class="muted">Bạn đã làm hết rồi.</p>'}`;
+}
+function againRun(l, kind) {
+  const lists = againLists(l), list = (kind === 'sai' ? lists.wrong : lists.undone).slice(0, 15);
+  if (!list.length) return againPage(l);
+  // cụm chưa làm bao giờ thì đoán nghĩa trước; cụm đã gặp thì phần lớn là điền từ
+  run(kind === 'sai' ? 'Ôn cụm từng sai' : 'Làm cụm chưa làm', [`Cần ôn lại ở Ep. ${l.episode}`, againUrl(l)],
+    list.map((e, i) => state.srs[e.id] && i % 3 ? freshCloze(e.id) : guessQ(e.p, e.lesson.sessions[e.si].phrases)), { onFirst: answered });
 }
 
 function lessonPage(l) {
@@ -308,7 +340,7 @@ function dayReview(l, d) {
   const miss = p => (state.srs[p.id] || {}).miss || 0;
   const qs = shuffle(dayPhrases(l, d - 1)).sort((a, b) => miss(b) - miss(a)).slice(0, 15);
   run(`Ôn tập Day ${d - 1}`, toDay(l, d), shuffle(qs).map((p, i) => i % 3 ? freshCloze(p.id) : guessQ(p, dayPhrases(l, d - 1))),
-    { onFirst: answered, onDone: (a, n) => { state.done[`${l.id}/d${d}/review`] = `${a}/${n}`; save(); } });
+    { onFirst: answered, onDone: (a, n) => { state.done[`${l.id}/d${d}/review`] = `${a}/${n}`; save(); }, ep: l });
 }
 
 function phraseCard(p, l) {
@@ -363,37 +395,70 @@ function questions(l, si, ex) {
     case 'guess': return shuffle(s.phrases).map(p => guessQ(p, s.phrases));
     case 'listen': return shuffle(s.phrases).map(p => clozeQ(p.id, p.line[0], p.line[1], { listen: true, film: filmBtn(l, p.t) }));
     case 'cloze': return shuffle(s.phrases).map(p => clozeQ(p.id, p.g[0], p.g[1]));
-    case 'choose': return s.choose.map(c => ({ kind: 'pick', ask: 'Chọn cụm hợp nhất với chỗ trống.', en: c.q, a: c.a, opts: shuffle(c.opts), why: c.why }));
+    case 'choose': return s.choose.map(c => ({ kind: 'pick', id: c.id, ask: 'Chọn cụm hợp nhất với chỗ trống.', en: c.q, a: c.a, opts: shuffle(c.opts), why: c.why }));
     case 'reverse': return shuffle(s.phrases).map(p => ({ kind: 'reverse', id: p.id, vi: p.r[0], ans: p.r[1], en: p.en }));
     case 'again': return metAgain(l, si).map(a => freshCloze(a.id));
   }
 }
 
-/** Chạy một loạt câu; câu sai được hỏi lại ở cuối. */
-function run(title, back, list, { onFirst = () => {}, onDone = () => {} } = {}) {
-  const queue = [...list], total = list.length; let right = 0, pos = 0;
-  const here = location.hash;
+/** Chạy một loạt câu. Người học qua lại tự do giữa các câu; câu sai được hỏi lại ở cuối, câu bỏ qua được nhắc khi xong. */
+function run(title, back, list, { onFirst = () => {}, onDone = () => {}, after = null, ep = null } = {}) {
+  const items = list.map(q => ({ q })), total = list.length, here = location.hash;   // mỗi câu: { q, retry, box, ok }
+  const open = x => x.ok === undefined;
+  let pos = 0;
+  const go = n => { pos = n; hush(); window.scrollTo(0, 0); n < items.length ? show() : end(); };
+  const dots = () => `<ol class="dots">${items.map((x, i) => `<li><button class="${open(x) ? '' : x.ok ? 'ok' : 'no'}" data-n="${i}" ${i === pos ? 'aria-current="step"' : ''}
+    aria-label="Câu ${i + 1}, ${open(x) ? 'chưa làm' : x.ok ? 'đúng' : 'sai'}">${i + 1}</button></li>`).join('')}</ol>`;
+  const wireDots = () => app.querySelectorAll('.dots button').forEach(b => { b.onclick = () => go(+b.dataset.n); });
+
   function show() {
-    if (pos >= queue.length) {
-      onDone(right, total);
-      app.innerHTML = `${crumbs(back)}<h1>${right === total ? 'Đúng hết luôn!' : 'Xong rồi!'}</h1><p>Bạn trả lời đúng ngay lần đầu <b>${right}/${total}</b> câu.${right < total ? ' Các câu sai đã được hỏi lại.' : ''}</p>
-        <div class="bar"><a class="btn" href="${back[1]}">Quay lại</a><button class="ghost" id="redo">Làm lần nữa</button></div>`;
-      $('redo').onclick = route; return;
-    }
-    const q = queue[pos], retry = pos >= total;
-    app.innerHTML = `${crumbs(back)}<h1>${esc(title)}</h1><div class="meter"><i style="width:${pos / queue.length * 100}%"></i></div>
-      <p class="small muted">Câu ${pos + 1}/${queue.length}${retry ? ' · hỏi lại câu sai' : ''}</p><div class="card" id="qbox"></div>`;
-    const finish = (ok, html, cls = ok ? 'ok' : 'no') => {
-      if (location.hash !== here) return;
-      if (!retry) { if (ok) right++; onFirst(q, ok); }
-      if (!ok) queue.push(q);
-      if (cls !== 'mid') sound.play(ok ? 'right' : 'wrong', null, 0.09);
-      $('qbox').insertAdjacentHTML('beforeend', `<div class="fb ${cls}" role="status">${html}</div><div class="bar"><button id="next">Tiếp tục</button></div>`);
-      const next = () => { pos++; show(); };
-      $('next').onclick = next; $('next').focus({ preventScroll: true });
-      $('next').scrollIntoView({ block: 'nearest' });
+    const it = items[pos];
+    app.innerHTML = `${crumbs(back)}<h1>${esc(title)}</h1>${dots()}
+      <p class="small muted">Câu ${pos + 1}/${items.length}${it.retry ? ' · hỏi lại câu sai' : ''}</p><div id="slot"></div>
+      <div class="bar steps"><button class="ghost" id="prev" ${pos ? '' : 'disabled'}>‹ Câu trước</button><button id="next"></button></div>`;
+    wireDots();
+    $('prev').onclick = () => go(pos - 1);
+    const next = target => {
+      $('next').textContent = target < items.length ? 'Câu sau ›' : 'Xem kết quả ›';
+      $('next').className = open(it) ? 'ghost' : '';
+      $('next').onclick = () => { if (open(it) && !it.retry && it.q.id) skipped(it.q.id); go(target); };
     };
-    ({ pick, cloze, reverse })[q.kind](q, $('qbox'), finish);
+    next(pos + 1);
+    if (it.box) {      // quay lại câu cũ: giữ nguyên chữ đã gõ hoặc kết quả
+      $('slot').append(it.box);
+      (open(it) && it.box.querySelector('input,textarea,.opts button') || $('next')).focus({ preventScroll: true });
+      return;
+    }
+    it.box = Object.assign(document.createElement('div'), { className: 'card', id: 'qbox' });
+    $('slot').append(it.box);
+    const finish = (ok, html, cls = ok ? 'ok' : 'no') => {
+      if (location.hash !== here || items[pos] !== it) return;
+      it.ok = ok;
+      if (!it.retry) onFirst(it.q, ok);
+      if (!ok) items.push({ q: it.q, retry: true });
+      if (cls !== 'mid') sound.play(ok ? 'right' : 'wrong', null, 0.09);
+      it.box.insertAdjacentHTML('beforeend', `<div class="fb ${cls}" role="status">${html}</div>`);
+      app.querySelector('.dots').outerHTML = dots(); wireDots();
+      const later = items.findIndex((x, i) => i > pos && open(x));   // vừa làm xong thì sang câu chưa làm gần nhất
+      next(later < 0 ? items.length : later);
+      $('next').focus({ preventScroll: true }); $('next').scrollIntoView({ block: 'nearest' });
+    };
+    ({ pick, cloze, reverse })[it.q.kind](it.q, it.box, finish);
+  }
+
+  function end() {
+    const first = items.filter(x => !x.retry), left = first.filter(open).length, right = first.filter(x => x.ok).length;
+    if (!left) onDone(right, total);
+    const names = pickOut => [...new Set(first.filter(x => x.q.id && pickOut(x)).map(x => x.q.id))].map(id => `<b lang="en">${esc(PHRASES.get(id).p.en)}</b>`).join(', ');
+    const wrong = names(x => x.ok === false), undone = names(open), todo = items.findIndex(open);
+    app.innerHTML = `${crumbs(back)}<h1>${left ? `Còn ${left} câu chưa làm` : right === total ? 'Đúng hết luôn!' : 'Xong rồi!'}</h1>${dots()}
+      <p>Bạn trả lời đúng ngay lần đầu <b>${right}/${total}</b> câu.${!left && todo >= 0 ? ' Các câu sai vẫn đang chờ bạn làm lại.' : ''}</p>
+      ${wrong || undone ? `<div class="card">${wrong ? `<p>Cụm trả lời sai: ${wrong}</p>` : ''}${undone ? `<p>Cụm bỏ qua: ${undone}</p>` : ''}${ep ? `<p class="muted">Các cụm này nằm trong <a href="${againUrl(ep)}">danh sách cần ôn của Ep. ${ep.episode}</a>.</p>` : ''}</div>` : ''}
+      <div class="bar">${todo >= 0 ? `<button id="todo">${left ? 'Làm câu còn lại' : 'Làm lại câu sai'}</button>` : after ? `<a class="btn" href="${after[1]}">${esc(after[0])}</a>` : ''}
+        <a class="btn ${todo >= 0 || after ? 'ghost' : ''}" href="${back[1]}">Quay lại</a><button class="ghost" id="redo">Làm lại từ đầu</button></div>`;
+    wireDots();
+    if (todo >= 0) $('todo').onclick = () => go(todo);
+    $('redo').onclick = route;
   }
   show();
 }
@@ -491,12 +556,12 @@ function reviewPage() {
     app.innerHTML = `${crumbs(['Tất cả phim', '#/'])}<h1>Hôm nay không có cụm nào cần ôn</h1><p>${next ? `Lần ôn tới là ngày ${next.split('-').reverse().join('/')}.` : 'Khi bạn làm bài tập, các cụm sẽ tự vào đây từ ngày hôm sau.'}</p><a class="btn" href="#/">Chọn bài học</a>`;
     return;
   }
-  run('Ôn hôm nay', ['Tất cả phim', '#/'], shuffle(ids).slice(0, 30).map(freshCloze), { onFirst: (q, ok) => reviewed(q.id, ok) });
+  run('Ôn hôm nay', ['Tất cả phim', '#/'], shuffle(ids).slice(0, 30).map(freshCloze), { onFirst: (q, ok) => { answered(q, ok); reviewed(q.id, ok); } });
 }
 function testPage(l, d) {
   const all = d ? dayPhrases(l, d) : l.sessions.flatMap(s => s.phrases);
   const qs = shuffle(all).slice(0, d ? 15 : 20).map((p, i) => i % 4 === 0 ? guessQ(p, all) : i % 4 === 3 ? { kind: 'reverse', id: p.id, vi: p.r[0], ans: p.r[1], en: p.en } : freshCloze(p.id));
-  run(d ? `Kiểm tra Day ${d}` : `Kiểm tra cả Part ${l.part}`, d ? toDay(l, d) : toPart(l), qs, { onFirst: answered });
+  run(d ? `Kiểm tra Day ${d}` : `Kiểm tra cả Part ${l.part}`, d ? toDay(l, d) : toPart(l), qs, { onFirst: answered, ep: l });
 }
 
 // ---------- Tải về ----------
@@ -535,12 +600,15 @@ async function excelFile(l) {
 // ---------- Điều hướng ----------
 function route() {
   hush(); window.scrollTo(0, 0);
-  const [id, sn, ex] = location.hash.replace(/^#\/?/, '').split('/');
+  const [id, sn, ex, kind] = location.hash.replace(/^#\/?/, '').split('/');
   const name = Object.keys(SHOWS).find(k => SHOWS[k].slug === id), l = LESSONS.find(x => x.id === id);
   const day = l && /^d[1-9]$/.test(sn) && l.days[sn[1] - 1] ? +sn[1] : 0, si = +sn - 1;
   setClock(l, day || (l && l.sessions[si] ? dayOf(l, si) : 0));
   if (id === 'review') return reviewPage();
-  if (name) { const m = /^s(\d+)e(\d+)$/.exec(sn || ''); return m ? episodePage(name, +m[1], +m[2]) : showPage(name); }
+  if (name) { const m = /^s(\d+)e(\d+)$/.exec(sn || ''); if (!m) return showPage(name);
+    const own = LESSONS.find(x => x.show === name && x.season === +m[1] && x.episode === +m[2]);
+    if (own && ex === 'on-lai') return kind ? againRun(own, kind) : againPage(own);
+    return episodePage(name, +m[1], +m[2]); }
   if (!l) return home();
   if (day) return ex === 'review' && day > 1 ? dayReview(l, day) : ex === 'test' ? testPage(l, day) : dayPage(l, day);
   if (sn === 'test') return testPage(l); if (!l.sessions[si]) return lessonPage(l);
@@ -548,8 +616,9 @@ function route() {
   const qs = ex && questions(l, si, ex);
   if (!qs || !qs.length) return sessionPage(l, si);
   const title = ex === 'again' ? 'Gặp lại' : EX.find(e => e[0] === ex)[1];
+  const follow = EX[EX.findIndex(e => e[0] === ex) + 1];
   run(title, [l.sessions[si].title, sessionUrl(l, si)], qs, {
-    onFirst: answered,
+    onFirst: answered, ep: l, after: ex === 'again' ? null : [`Bài tiếp: ${follow[1]}`, `${sessionUrl(l, si)}/${follow[0]}`],
     onDone: (r, n) => { if (ex !== 'again') { state.done[doneKey(l, si, ex)] = `${r}/${n}`; save(); } },
   });
 }
