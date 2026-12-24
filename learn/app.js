@@ -317,7 +317,7 @@ function episodePage(name, sn, ep) {
   if (!l) return showPage(name);
   const info = SHOWS[name].episodes[`${sn}-${ep}`] || { vi: l.title, about: [], people: [], parts: {} };
   app.innerHTML = `${crumbs(toHome(), toShow(name))}<h1>Ep. ${ep}: ${esc(info.vi)}</h1><p class="muted" lang="en">${esc(l.title)}</p>
-    <h2>Bối cảnh tập phim</h2>${info.about.map(t => `<p>${esc(t)}</p>`).join('')}
+    <h2>Bối cảnh tập phim</h2><div class="about">${info.about.map(t => `<p>${esc(t)}</p>`).join('')}</div>
     <details class="phrase"><summary>Các nhân vật</summary><div class="body"><dl class="people">${info.people.map(([n, t]) => `<div><dt>${esc(n)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl></div></details>
     <h2>Chọn phần để học</h2><ul class="boxes two">${[1, 2].map(n => {
       const x = parts.find(y => y.part === n), t = info.parts[n] || '';
@@ -360,7 +360,7 @@ function lessonPage(l) {
   app.innerHTML = `${crumbs(toHome(), toShow(l.show), toEp(l))}
     <h1>Ep. ${l.episode} · Part ${l.part}</h1>
     <p class="muted">Phút ${mmss(l.from)}–${mmss(l.to)} trong phim. Bạn đã học phần này <b>${clockText(partTime(l))}</b>.</p>
-    <ul class="boxes${l.days.length % 3 ? ' two' : ''}">${l.days.map((_, i) => {
+    <ul class="boxes${l.days.length % 3 ? ' two' : ' three'}">${l.days.map((_, i) => {
       const d = i + 1, list = groups(l, d), t = spent(`${l.id}/d${d}`);
       return box(dayUrl(l, d), `Day ${d}`, `${d > 1 ? `Ôn lại Day ${d - 1}, rồi học ` : ''}${dayPhrases(l, d).length} cụm mới`, [groupsDone(l, list), t ? `⏱ ${clockText(t)}` : ''].filter(Boolean).join(' · '));
     }).join('')}</ul>

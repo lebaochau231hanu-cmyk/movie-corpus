@@ -17,7 +17,7 @@
 [hidden] { display:none !important; }
 body { margin:0; min-height:100vh; color:var(--onpine); background:var(--pine) linear-gradient(180deg,var(--pine) 0,var(--pine2) 100%) no-repeat;
   background-color:var(--pine2); font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-.wrap { max-width:760px; margin:0 auto; padding-left:16px; padding-right:16px; }
+.wrap { max-width:1080px; margin:0 auto; padding-left:16px; padding-right:16px; }
 main { position:relative; z-index:1; padding-top:26px; padding-bottom:40px; }
 h1,h2,h3 { font-family:var(--serif); line-height:1.25; margin:0; text-wrap:balance; }
 h1 { font-size:32px; color:var(--gold2); }
@@ -109,6 +109,9 @@ button:active,.btn:active { transform:translateY(1px); }
 .box > *::after { content:""; position:absolute; right:3px; top:12px; width:62px; height:44px; background:var(--r);
   -webkit-mask:var(--bow) center/contain no-repeat; mask:var(--bow) center/contain no-repeat;
   --bow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 62 44'%3E%3Cpath d='M31 17C24 4 9-1 4 5s-2 21 5 23 17-3 22-9c5 6 15 11 22 9s10-17 5-23S38 4 31 17zM27 21L14 43l9-3 8-16 8 16 9 3L35 21z'/%3E%3C/svg%3E"); }
+/* Tên hộp luôn nằm trên cùng để các hộp cạnh nhau thẳng hàng, dòng số liệu nằm dưới đáy */
+.box:not(.soon,.door) > * { justify-content:flex-start; }
+.box:not(.soon,.door) span { margin-top:auto; padding-top:8px; }
 .box > a:hover { transform:translateY(-4px) rotate(-.6deg); }
 .box b { font:700 27px/1.2 var(--serif); }
 .box small { font-size:15px; line-height:1.4; }
@@ -235,6 +238,22 @@ footer { position:relative; z-index:1; padding-top:6px; padding-bottom:84px; tex
 .ph { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:4px 10px; color:#fff; font-size:14px; }
 #pclose { background:none; border:0; padding:4px 8px; color:#fff; }
 #pv { display:block; width:100%; max-height:50vh; background:#000; }
+/* Màn hình rộng: chia cột để dòng chữ không quá dài */
+@media (min-width:900px) {
+  main { padding-top:34px; }
+  h1 { font-size:36px; }
+  .about { display:grid; grid-template-columns:1fr 1fr; gap:0 40px; margin-bottom:18px; }
+  .boxes.three { grid-template-columns:repeat(3,1fr); }
+  .phrase .body { padding:18px 26px 24px; }
+  .ctx,.people { display:grid; grid-template-columns:1fr 1fr; gap:0 40px; }
+  .people > div:nth-child(2) { border:0; }
+  .guide .body { padding:18px 26px 26px; }
+  .guide ol { grid-template-columns:repeat(5,1fr); gap:24px; display:grid; margin-top:20px; }
+  .guide li { display:block; padding:0; border:0; }
+  .guide li b { display:block; margin:8px 0 4px; }
+  .guide li p { font-size:16px; line-height:1.5; }
+  .card { padding:24px 28px; }
+}
 @media (max-width:520px) {
   h1 { font-size:26px; } .brand { font-size:15.5px; } #back { width:52px; height:38px; } #back:not([hidden]) + .brand span { display:none; } .left { gap:8px; } nav { gap:8px; margin-left:auto; } nav a { font-size:13px; } .top { gap:2px 6px; } #sndBtn { width:28px; height:28px; font-size:13px; }
   #fullBtn { width:28px; height:28px; padding:0; justify-content:center; border-radius:50%; background:#ffffff1f; } #fullBtn svg { width:13px; height:13px; } #fullBtn span { display:none; }
