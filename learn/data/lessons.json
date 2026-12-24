@@ -1,0 +1,2792 @@
+[
+ {
+  "show": "Friends",
+  "season": 1,
+  "episode": 1,
+  "title": "The One Where Monica Gets a Roommate",
+  "file": "Những người bạn T1 Monica có bạn cùng phòng mới (Tập thử nghiệm)",
+  "part": 1,
+  "from": 47,
+  "to": 672,
+  "id": "friends-s01e01-p1",
+  "sessions": [
+   {
+    "title": "Chuyện hẹn hò và giấc mơ lạ",
+    "from": 47,
+    "to": 111,
+    "phrases": [
+     {
+      "id": "work-with",
+      "en": "work with someone",
+      "vi": "làm cùng chỗ với ai, làm việc chung với ai",
+      "lv": "A1",
+      "t": 49,
+      "x": [
+       [
+        "Công việc",
+        "I {work with} five people on this project.",
+        "Mình làm cùng năm người trong dự án này."
+       ],
+       [
+        "Bạn bè",
+        "Lan is a friend I used to {work with}.",
+        "Lan là một người bạn hồi trước mình làm chung."
+       ],
+       [
+        "Gia đình",
+        "My dad still {works with} his best friend.",
+        "Bố mình vẫn làm cùng chỗ với bạn thân của bố."
+       ],
+       [
+        "Khen ai đó",
+        "You're really easy to {work with}.",
+        "Làm việc với bạn dễ chịu lắm."
+       ]
+      ],
+      "line": [
+       "It's just some guy I {work with}.",
+       "Chỉ là một anh làm cùng chỗ với tớ thôi."
+      ],
+      "scene": "Cả nhóm trêu Monica về người cô ấy sắp đi ăn tối cùng.",
+      "use": "work with + người. Muốn tả một người: someone I work with (một người làm cùng chỗ với tôi).",
+      "tip": "Đừng dịch từng chữ thành \"work together me\". Đúng là \"I work with her\" hoặc \"We work together\".",
+      "g": [
+       "This is Minh. He's a designer I {work with}.",
+       "Đây là Minh. Anh ấy là nhà thiết kế làm cùng mình."
+      ],
+      "r": [
+       "Mình thích những người mình làm cùng.",
+       [
+        "I like the people I work with",
+        "I love the people I work with",
+        "I like the people that I work with",
+        "I like the people who I work with"
+       ]
+      ]
+     },
+     {
+      "id": "go-out-with",
+      "en": "go out with someone",
+      "vi": "hẹn hò với ai; đi chơi với ai",
+      "lv": "A2",
+      "t": 50,
+      "x": [
+       [
+        "Tình cảm",
+        "Is she {going out with} anyone?",
+        "Cô ấy có đang hẹn hò với ai không?"
+       ],
+       [
+        "Bạn bè",
+        "I'm {going out with} some friends tonight.",
+        "Tối nay mình đi chơi với mấy người bạn."
+       ],
+       [
+        "Gia đình",
+        "My sister {went out with} him for two years.",
+        "Chị mình từng hẹn hò với anh ấy hai năm."
+       ],
+       [
+        "Từ chối khéo",
+        "Sorry, I don't {go out with} people from work.",
+        "Xin lỗi, mình không hẹn hò với người cùng chỗ làm."
+       ]
+      ],
+      "line": [
+       "Come on. You're {going out with} the guy.",
+       "Thôi nào. Cậu đi hẹn hò với anh ta còn gì."
+      ],
+      "scene": "Joey không tin khi Monica bảo người kia \"chẳng có gì để kể\".",
+      "use": "go out with + người. Nói về một người thường hiểu là hẹn hò; đi với \"friends\" thì chỉ là đi chơi.",
+      "tip": "\"I'm going out with my friends\" là đi chơi. \"I'm going out with Nam\" dễ bị hiểu là đang hẹn hò với Nam.",
+      "g": [
+       "They {went out with|were going out with} each other in high school, but now they're just friends.",
+       "Hồi cấp ba họ hẹn hò với nhau, nhưng giờ chỉ là bạn."
+      ],
+      "r": [
+       "Bạn có muốn đi chơi với tụi mình tối nay không?",
+       [
+        "Do you want to go out with us tonight",
+        "Would you like to go out with us tonight",
+        "Do you wanna go out with us tonight",
+        "Want to go out with us tonight"
+       ]
+      ]
+     },
+     {
+      "id": "something-wrong",
+      "en": "there's something wrong with...",
+      "vi": "...có vấn đề, có gì đó không ổn",
+      "lv": "A2",
+      "t": 52,
+      "x": [
+       [
+        "Đồ dùng",
+        "{There's something wrong with} my phone.",
+        "Điện thoại mình bị sao ấy."
+       ],
+       [
+        "Nhà hàng",
+        "Excuse me, {there's something wrong with} the bill.",
+        "Xin lỗi, hóa đơn này có gì đó sai."
+       ],
+       [
+        "Công việc",
+        "{There's something wrong with} this file. I can't open it.",
+        "File này bị lỗi gì đó. Mình không mở được."
+       ],
+       [
+        "Sức khỏe",
+        "{There's something wrong with} my knee. It hurts when I walk.",
+        "Đầu gối mình có vấn đề. Đi là đau."
+       ]
+      ],
+      "line": [
+       "{There's got to be something wrong with} him.",
+       "Anh ta chắc chắn phải có vấn đề gì đó."
+      ],
+      "scene": "Joey đoán người Monica sắp gặp hẳn phải có điểm gì kỳ lạ.",
+      "use": "There's something wrong with + người/đồ vật. Thêm \"got to be\" để nói \"chắc chắn phải có\". Hỏi: What's wrong with...?",
+      "tip": "Nói về người nghe khá nặng. Muốn hỏi thăm thì dùng \"What's wrong?\" hoặc \"Are you okay?\".",
+      "g": [
+       "{There's something wrong with|There is something wrong with} the washing machine. It's making a strange noise.",
+       "Máy giặt có vấn đề gì đó. Nó kêu lạ lắm."
+      ],
+      "r": [
+       "Máy tính của tôi có vấn đề gì đó.",
+       [
+        "There's something wrong with my computer",
+        "There is something wrong with my computer",
+        "Something is wrong with my computer",
+        "There's something wrong with my laptop"
+       ]
+      ]
+     },
+     {
+      "id": "go-through",
+      "en": "go through something",
+      "vi": "trải qua (chuyện khó khăn)",
+      "lv": "B1",
+      "t": 62,
+      "x": [
+       [
+        "Gia đình",
+        "My family {went through} a hard time last year.",
+        "Năm ngoái nhà mình trải qua một giai đoạn khó khăn."
+       ],
+       [
+        "Bạn bè",
+        "You can call me. I know what you're {going through}.",
+        "Cứ gọi cho mình. Mình hiểu bạn đang trải qua điều gì."
+       ],
+       [
+        "Công việc",
+        "The company is {going through} a lot of changes.",
+        "Công ty đang trải qua nhiều thay đổi."
+       ],
+       [
+        "Sức khỏe",
+        "She {went through} two operations.",
+        "Cô ấy đã trải qua hai ca mổ."
+       ]
+      ],
+      "line": [
+       "I don't want her to {go through} what I {went through} with Carl.",
+       "Tớ không muốn cậu ấy phải trải qua chuyện như tớ với Carl."
+      ],
+      "scene": "Phoebe hỏi \"anh ta có ăn phấn không?\" rồi giải thích vì sao lo cho Monica.",
+      "use": "go through + chuyện khó: a hard time, a divorce, a lot. Quá khứ là went through.",
+      "tip": "Thường dùng cho chuyện buồn hoặc vất vả. Trải nghiệm vui thì nói \"I had a great time\".",
+      "g": [
+       "Be nice to him. He's {going through} a breakup.",
+       "Đối xử tốt với anh ấy nhé. Anh ấy đang trải qua chuyện chia tay."
+      ],
+      "r": [
+       "Cô ấy đã trải qua rất nhiều chuyện năm ngoái.",
+       [
+        "She went through a lot last year",
+        "She has been through a lot",
+        "Last year she went through a lot",
+        "She went through a lot of things last year"
+       ]
+      ]
+     },
+     {
+      "id": "sounds-like",
+      "en": "sounds like...",
+      "vi": "nghe có vẻ là..., nghe như là...",
+      "lv": "A2",
+      "t": 72,
+      "x": [
+       [
+        "Rủ rê",
+        "{Sounds like} a plan! See you at seven.",
+        "Nghe ổn đó! Bảy giờ gặp nhé."
+       ],
+       [
+        "An ủi",
+        "{Sounds like} you had a bad day.",
+        "Nghe như hôm nay của bạn tệ lắm."
+       ],
+       [
+        "Công việc",
+        "That {sounds like} a lot of work.",
+        "Nghe có vẻ nhiều việc đấy."
+       ],
+       [
+        "Sức khỏe",
+        "It {sounds like} you're getting sick.",
+        "Nghe như bạn sắp ốm rồi."
+       ]
+      ],
+      "line": [
+       "{Sounds like} a date to me.",
+       "Tớ nghe thì giống hẹn hò đấy."
+      ],
+      "scene": "Monica khăng khăng \"chỉ là hai người đi ăn tối\". Chandler đáp lại câu này.",
+      "use": "(It) sounds like + danh từ hoặc cả câu. Khi nói thường bỏ \"It\".",
+      "tip": "Trước tính từ thì bỏ \"like\": sounds good, sounds fun, không phải \"sounds like good\".",
+      "g": [
+       "A week at the beach? That {sounds like} fun!",
+       "Một tuần ở biển á? Nghe vui đó!"
+      ],
+      "r": [
+       "Nghe có vẻ là một ý hay.",
+       [
+        "That sounds like a good idea",
+        "Sounds like a good idea",
+        "It sounds like a good idea",
+        "That sounds like a great idea",
+        "Sounds like a great idea",
+        "It sounds like a great idea"
+       ]
+      ]
+     },
+     {
+      "id": "in-the-middle-of",
+      "en": "in the middle of...",
+      "vi": "ở giữa...; đang dở việc gì",
+      "lv": "A2",
+      "t": 76,
+      "x": [
+       [
+        "Công việc",
+        "Can I call you back? I'm {in the middle of} a meeting.",
+        "Mình gọi lại sau nhé? Mình đang họp dở."
+       ],
+       [
+        "Đêm khuya",
+        "The baby woke up {in the middle of} the night.",
+        "Em bé thức giấc giữa đêm."
+       ],
+       [
+        "Đi lại",
+        "The car stopped {in the middle of} the road.",
+        "Chiếc xe dừng ngay giữa đường."
+       ],
+       [
+        "Ở nhà",
+        "I'm {in the middle of} cooking dinner.",
+        "Mình đang nấu dở bữa tối."
+       ]
+      ],
+      "line": [
+       "I'm standing {in the middle of} the cafeteria.",
+       "Tớ đang đứng giữa căng tin."
+      ],
+      "scene": "Chandler kể giấc mơ kỳ quặc về trường trung học.",
+      "use": "in the middle of + nơi chốn, thời gian (the night) hoặc việc đang làm (a meeting, V-ing).",
+      "tip": "Có \"the\" và \"of\": in the middle of the room, không phải \"in middle the room\".",
+      "g": [
+       "Sorry, I can't talk now. I'm {in the middle of} something.",
+       "Xin lỗi, giờ mình không nói chuyện được. Mình đang dở việc."
+      ],
+      "r": [
+       "Tôi đang họp dở.",
+       [
+        "I'm in the middle of a meeting",
+        "I am in the middle of a meeting"
+       ]
+      ]
+     },
+     {
+      "id": "realize",
+      "en": "realize",
+      "vi": "nhận ra",
+      "lv": "B1",
+      "t": 79,
+      "x": [
+       [
+        "Ra ngoài",
+        "I {realized} I left my keys at home.",
+        "Mình chợt nhận ra đã để quên chìa khóa ở nhà."
+       ],
+       [
+        "Xin lỗi",
+        "Sorry, I didn't {realize} you were busy.",
+        "Xin lỗi, mình không để ý là bạn đang bận."
+       ],
+       [
+        "Học hành",
+        "I {realized} I was in the wrong classroom.",
+        "Mình nhận ra mình vào nhầm lớp."
+       ],
+       [
+        "Tình cảm",
+        "He {realized} he still loved her.",
+        "Anh ấy nhận ra mình vẫn còn yêu cô ấy."
+       ]
+      ],
+      "line": [
+       "And I {realize} I am totally naked.",
+       "Và tớ nhận ra mình hoàn toàn không mặc gì."
+      ],
+      "scene": "Vẫn trong giấc mơ, Chandler phát hiện điều đáng xấu hổ.",
+      "use": "realize (that) + câu. Quá khứ: realized. Hay nói: I didn't realize... (mình không để ý là...).",
+      "tip": "realize là chợt hiểu ra một điều. Nhận ra một người quen là \"recognize\".",
+      "g": [
+       "Oh, is it ten already? I didn't {realize} it was so late.",
+       "Ủa, mười giờ rồi hả? Mình không để ý là trễ vậy."
+      ],
+      "r": [
+       "Tôi nhận ra tôi đã sai.",
+       [
+        "I realized I was wrong",
+        "I realized that I was wrong",
+        "I realize I was wrong",
+        "I realised I was wrong",
+        "I realised that I was wrong"
+       ]
+      ]
+     },
+     {
+      "id": "instead-of",
+      "en": "instead of",
+      "vi": "thay vì",
+      "lv": "A2",
+      "t": 92,
+      "x": [
+       [
+        "Ăn uống",
+        "Can I have rice {instead of} noodles?",
+        "Cho mình cơm thay vì mì được không?"
+       ],
+       [
+        "Đi lại",
+        "Let's walk {instead of} taking a taxi.",
+        "Mình đi bộ thay vì bắt taxi đi."
+       ],
+       [
+        "Học hành",
+        "He played games {instead of} studying.",
+        "Cậu ấy chơi game thay vì học bài."
+       ],
+       [
+        "Công việc",
+        "Can we meet on Friday {instead of} Thursday?",
+        "Mình gặp thứ Sáu thay vì thứ Năm được không?"
+       ]
+      ],
+      "line": [
+       "A phone... there. {Instead of..?}",
+       "Một cái điện thoại... ở chỗ đó. Thay vì...?"
+      ],
+      "scene": "Joey hỏi lại cho rõ và Chandler xác nhận \"Đúng vậy!\".",
+      "use": "instead of + danh từ hoặc V-ing: instead of coffee, instead of going out.",
+      "tip": "Sau \"of\" không dùng động từ nguyên mẫu: instead of taking, không phải \"instead of take\".",
+      "g": [
+       "I'll have tea {instead of} coffee, please.",
+       "Cho mình trà thay vì cà phê nhé."
+      ],
+      "r": [
+       "Hãy ở nhà thay vì ra ngoài.",
+       [
+        "Let's stay home instead of going out",
+        "Let's stay at home instead of going out",
+        "Stay home instead of going out",
+        "Stay at home instead of going out"
+       ]
+      ]
+     },
+     {
+      "id": "all-of-a-sudden",
+      "en": "all of a sudden",
+      "vi": "bỗng nhiên, tự dưng",
+      "lv": "B1",
+      "t": 96,
+      "x": [
+       [
+        "Thời tiết",
+        "{All of a sudden}, it started to rain.",
+        "Tự dưng trời đổ mưa."
+       ],
+       [
+        "Bạn bè",
+        "She stopped texting me {all of a sudden}.",
+        "Tự dưng cô ấy không nhắn cho mình nữa."
+       ],
+       [
+        "Đồ dùng",
+        "My laptop turned off {all of a sudden}.",
+        "Laptop mình tự dưng tắt ngúm."
+       ],
+       [
+        "Trẻ con",
+        "{All of a sudden}, the baby started crying.",
+        "Bỗng nhiên em bé khóc."
+       ]
+      ],
+      "line": [
+       "{All of a sudden}, the phone starts to ring.",
+       "Bỗng nhiên điện thoại đổ chuông."
+      ],
+      "scene": "Giấc mơ của Chandler ngày càng lạ.",
+      "use": "Đứng đầu hoặc cuối câu, dùng khi kể chuyện. Nghĩa giống suddenly nhưng nghe đời thường hơn.",
+      "tip": "Giữ nguyên cả cụm bốn chữ: không nói \"all of sudden\" hay \"all the sudden\".",
+      "g": [
+       "We were watching TV and {all of a sudden} the lights went out.",
+       "Tụi mình đang xem TV thì bỗng nhiên cúp điện."
+      ],
+      "r": [
+       "Bỗng nhiên anh ấy đứng dậy.",
+       [
+        "All of a sudden he stood up",
+        "He stood up all of a sudden",
+        "All of a sudden he got up",
+        "He got up all of a sudden"
+       ]
+      ]
+     },
+     {
+      "id": "turn-out",
+      "en": "it turns out (that)...",
+      "vi": "hóa ra là...",
+      "lv": "B1",
+      "t": 100,
+      "x": [
+       [
+        "Bạn bè",
+        "{It turns out} we went to the same school.",
+        "Hóa ra tụi mình học chung trường."
+       ],
+       [
+        "Công việc",
+        "{It turned out} the meeting was canceled.",
+        "Hóa ra cuộc họp đã bị hủy."
+       ],
+       [
+        "Mua sắm",
+        "{It turns out} the shop is closed on Mondays.",
+        "Hóa ra tiệm đóng cửa vào thứ Hai."
+       ],
+       [
+        "Gia đình",
+        "I looked everywhere for my glasses. {It turned out} they were on my head.",
+        "Mình tìm kính khắp nơi. Hóa ra nó ở ngay trên đầu mình."
+       ]
+      ],
+      "line": [
+       "And {it turns out} it's my mother.",
+       "Và hóa ra là mẹ tớ gọi."
+      ],
+      "scene": "Đoạn kết giấc mơ: người gọi là mẹ của Chandler.",
+      "use": "It turns out + câu, khi kể một điều bất ngờ. Kể chuyện đã qua: It turned out...",
+      "tip": "Khi nói nhanh, người ta hay bỏ \"it\": \"Turns out he was right\".",
+      "g": [
+       "I thought he was angry, but {it turned out|it turns out} he was just tired.",
+       "Mình tưởng anh ấy giận, nhưng hóa ra ảnh chỉ mệt thôi."
+      ],
+      "r": [
+       "Hóa ra anh ấy đúng.",
+       [
+        "It turns out he was right",
+        "It turned out he was right",
+        "Turns out he was right",
+        "It turns out that he was right",
+        "It turned out that he was right",
+        "It turns out he is right",
+        "Turns out he is right"
+       ]
+      ]
+     }
+    ],
+    "choose": [
+     {
+      "q": "Everything was quiet. ___, someone knocked on the door.",
+      "a": "All of a sudden",
+      "opts": [
+       "All of a sudden",
+       "Instead of",
+       "It turns out"
+      ],
+      "why": "Có chuyện xảy ra bất ngờ khi mọi thứ đang yên tĩnh. \"It turns out\" dùng cho sự thật mình phát hiện ra sau."
+     },
+     {
+      "q": "I thought she was from Hanoi. ___ she's from Hue.",
+      "a": "It turns out",
+      "opts": [
+       "It turns out",
+       "All of a sudden",
+       "Sounds like"
+      ],
+      "why": "Bạn vừa biết một sự thật khác với điều mình nghĩ."
+     },
+     {
+      "q": "A free concert in the park? That ___ fun!",
+      "a": "sounds like",
+      "opts": [
+       "sounds like",
+       "turns out",
+       "realizes"
+      ],
+      "why": "Bạn nhận xét về điều vừa nghe người khác nói."
+     },
+     {
+      "q": "Give him some time. He's ___ a hard time.",
+      "a": "going through",
+      "opts": [
+       "going through",
+       "going out with",
+       "working with"
+      ],
+      "why": "\"A hard time\" là chuyện khó khăn, nên dùng go through."
+     }
+    ],
+    "talk": [
+     [
+      "Bạn thân nói: \"I lost my job and my girlfriend left me.\" Bạn an ủi thế nào?",
+      "I'm so sorry. It sounds like you're going through a really hard time. I'm here if you want to talk."
+     ],
+     [
+      "Đồng nghiệp gọi điện trong lúc bạn đang họp. Bạn trả lời nhanh ra sao?",
+      "Hi! I'm in the middle of a meeting. Can I call you back in 20 minutes?"
+     ],
+     [
+      "Ở quán ăn, bạn thấy hóa đơn tính dư một món. Bạn nói gì với nhân viên?",
+      "Excuse me, I think there's something wrong with the bill. We had one coffee instead of two."
+     ]
+    ],
+    "write": [
+     "Kể một giấc mơ lạ hoặc một chuyện bất ngờ từng xảy ra với bạn.",
+     "I was in the middle of a big exam. All of a sudden, I realized I had no pen. I looked at the paper, and it was in French! Then I woke up. It turned out it was only 3 a.m."
+    ]
+   },
+   {
+    "title": "Hỏi thăm và giới thiệu",
+    "from": 112,
+    "to": 245,
+    "phrases": [
+     {
+      "id": "are-you-okay",
+      "en": "Are you okay?",
+      "vi": "Bạn ổn không? Bạn có sao không?",
+      "lv": "A1",
+      "t": 119,
+      "x": [
+       [
+        "Bạn bè",
+        "You look tired. {Are you okay?}",
+        "Trông bạn mệt quá. Bạn ổn không?"
+       ],
+       [
+        "Ngoài đường",
+        "Oh no, you fell! {Are you okay?}",
+        "Ôi, bạn ngã kìa! Có sao không?"
+       ],
+       [
+        "Công việc",
+        "You've been quiet all day. {Are you okay?}",
+        "Cả ngày nay bạn im lặng quá. Bạn ổn chứ?"
+       ],
+       [
+        "Tin nhắn",
+        "I heard about the accident. {Are you okay?}",
+        "Mình nghe về vụ tai nạn rồi. Bạn có sao không?"
+       ]
+      ],
+      "line": [
+       "{Are you okay}, sweetie?",
+       "Anh ổn không đó, anh trai?"
+      ],
+      "scene": "Ross bước vào quán với vẻ mặt thảm hại, Monica hỏi thăm.",
+      "use": "Dùng khi thấy ai buồn, mệt hoặc vừa bị ngã. Trả lời: I'm fine / I'm okay / Not really.",
+      "tip": "Đây là câu hỏi thăm khi có vẻ có chuyện. Chào hỏi bình thường thì nói \"How are you?\".",
+      "g": [
+       "Hey, why are you crying? {Are you okay|Are you ok|Are you all right|Are you alright}?",
+       "Này, sao bạn khóc? Bạn ổn không?"
+      ],
+      "r": [
+       "Trông bạn buồn. Bạn ổn không?",
+       [
+        "You look sad. Are you okay?",
+        "You look sad are you ok",
+        "You look sad are you all right",
+        "You look sad are you alright"
+       ]
+      ]
+     },
+     {
+      "id": "feel-like-clause",
+      "en": "I feel like (+ câu)",
+      "vi": "mình có cảm giác như là...",
+      "lv": "A2",
+      "t": 121,
+      "x": [
+       [
+        "Tình cảm",
+        "{I feel like} you're not listening to me.",
+        "Em cảm giác là anh không nghe em nói."
+       ],
+       [
+        "Công việc",
+        "{I feel like} we need more time.",
+        "Mình thấy là tụi mình cần thêm thời gian."
+       ],
+       [
+        "Học hành",
+        "{I feel like} my English is getting better.",
+        "Mình thấy tiếng Anh của mình khá lên."
+       ],
+       [
+        "Đi lại",
+        "{I feel like} we're lost.",
+        "Mình có cảm giác là tụi mình lạc rồi."
+       ]
+      ],
+      "line": [
+       "{I feel like} someone reached down my throat.",
+       "Anh cảm giác như có ai thọc tay xuống cổ họng."
+      ],
+      "scene": "Ross tả nỗi đau khi vợ bỏ đi bằng một hình ảnh rất kịch.",
+      "use": "I feel like + cả câu (chủ ngữ + động từ), để nói cảm giác hoặc ý kiến nhẹ nhàng.",
+      "tip": "Khác với \"feel like + V-ing\" nghĩa là muốn làm gì: I feel like eating pizza (mình thèm ăn pizza).",
+      "g": [
+       "{I feel like|I felt like} I know you. Have we met before?",
+       "Mình có cảm giác như quen bạn. Mình gặp nhau chưa nhỉ?"
+      ],
+      "r": [
+       "Tôi có cảm giác như anh ấy không thích tôi.",
+       [
+        "I feel like he doesn't like me",
+        "I feel like he does not like me"
+       ]
+      ]
+     },
+     {
+      "id": "move-out",
+      "en": "move out",
+      "vi": "dọn ra, chuyển đi khỏi chỗ ở",
+      "lv": "A2",
+      "t": 130,
+      "x": [
+       [
+        "Gia đình",
+        "I {moved out} when I was 18.",
+        "Mình dọn ra ở riêng hồi 18 tuổi."
+       ],
+       [
+        "Thuê nhà",
+        "We have to {move out} by the end of the month.",
+        "Tụi mình phải dọn đi trước cuối tháng."
+       ],
+       [
+        "Bạn cùng phòng",
+        "My roommate is {moving out} next week.",
+        "Tuần sau bạn cùng phòng mình dọn đi."
+       ],
+       [
+        "Tình cảm",
+        "They broke up, so he {moved out}.",
+        "Họ chia tay nên anh ấy dọn đi rồi."
+       ]
+      ],
+      "line": [
+       "Carol {moved} her stuff {out} today.",
+       "Hôm nay Carol dọn đồ của cô ấy đi rồi."
+      ],
+      "scene": "Ross giải thích vì sao mình buồn: vợ đã dọn đi.",
+      "use": "move out (of + nơi ở); move + đồ + out. Ngược lại là move in (dọn vào).",
+      "tip": "Chỉ dùng cho chỗ ở hoặc đồ đạc. Rời quán hay văn phòng thì dùng \"leave\".",
+      "g": [
+       "My parents were sad when I {moved out}.",
+       "Bố mẹ mình buồn khi mình dọn ra riêng."
+      ],
+      "r": [
+       "Tháng sau tôi sẽ dọn đi.",
+       [
+        "I'm moving out next month",
+        "I am moving out next month",
+        "I'll move out next month",
+        "I will move out next month",
+        "I'm going to move out next month",
+        "Next month I'm moving out",
+        "Next month I will move out"
+       ]
+      ]
+     },
+     {
+      "id": "let-me-get-you",
+      "en": "let me get you... / can I get you...?",
+      "vi": "để mình lấy ... cho bạn",
+      "lv": "A2",
+      "t": 134,
+      "x": [
+       [
+        "Tiếp khách",
+        "Sit down. {Let me get you} some water.",
+        "Ngồi đi. Để mình lấy nước cho bạn."
+       ],
+       [
+        "Nhà hàng",
+        "{Can I get you} anything else?",
+        "Quý khách cần thêm gì nữa không ạ?"
+       ],
+       [
+        "Công việc",
+        "{Let me get you} a chair.",
+        "Để mình lấy ghế cho bạn."
+       ],
+       [
+        "Sức khỏe",
+        "You're cold! {Let me get you} a blanket.",
+        "Bạn lạnh rồi! Để mình lấy chăn cho."
+       ]
+      ],
+      "line": [
+       "{Let me get you} some coffee.",
+       "Để em lấy cà phê cho anh."
+      ],
+      "scene": "Monica muốn làm Ross thấy khá hơn.",
+      "use": "Let me get you + đồ. Hỏi lịch sự: Can I get you something? Dùng khi mời khách hay chăm sóc ai.",
+      "tip": "Không cần \"for\": let me get you some water, không phải \"let me get for you water\".",
+      "g": [
+       "You look hungry. {Let me get you} a sandwich.",
+       "Trông bạn đói rồi. Để mình lấy bánh mì cho."
+      ],
+      "r": [
+       "Để tôi lấy cho bạn một ly nước.",
+       [
+        "Let me get you a glass of water",
+        "Let me get you some water",
+        "Let me get you a cup of water"
+       ]
+      ]
+     },
+     {
+      "id": "leave-alone",
+      "en": "leave someone/something alone",
+      "vi": "để yên cho ai, đừng đụng vào",
+      "lv": "A2",
+      "t": 145,
+      "x": [
+       [
+        "Anh chị em",
+        "{Leave} your sister {alone}. She's studying.",
+        "Để yên cho em học đi con."
+       ],
+       [
+        "Đồ đạc",
+        "Please {leave} my phone {alone}.",
+        "Làm ơn đừng đụng vào điện thoại của mình."
+       ],
+       [
+        "Thú cưng",
+        "{Leave} the cat {alone}. It's sleeping.",
+        "Để yên cho con mèo. Nó đang ngủ."
+       ],
+       [
+        "Khi mệt",
+        "I'm tired. Just {leave} me {alone} for a while.",
+        "Mình mệt. Để mình yên một lát."
+       ]
+      ],
+      "line": [
+       "Just {leave} my aura {alone}, okay?",
+       "Cứ để yên vầng khí của tôi đi, nhé?"
+      ],
+      "scene": "Phoebe đang \"làm sạch hào quang\" cho Ross và anh ấy khó chịu.",
+      "use": "leave + người/đồ + alone. Người hoặc đồ luôn nằm ở giữa.",
+      "tip": "\"Leave me alone!\" nghe khá gắt. Nhẹ nhàng hơn: \"I need some time alone\".",
+      "g": [
+       "{Leave} him {alone}. He had a really bad day.",
+       "Để cậu ấy yên đi. Hôm nay cậu ấy tệ lắm."
+      ],
+      "r": [
+       "Để tôi yên!",
+       [
+        "Leave me alone",
+        "Please leave me alone",
+        "Just leave me alone"
+       ]
+      ]
+     },
+     {
+      "id": "ill-be-fine",
+      "en": "I'll be fine",
+      "vi": "mình sẽ ổn thôi",
+      "lv": "A1",
+      "t": 149,
+      "x": [
+       [
+        "Chia tay ở sân bay",
+        "Don't cry, Mom. {I'll be fine}.",
+        "Mẹ đừng khóc. Con sẽ ổn mà."
+       ],
+       [
+        "Bị thương",
+        "It's just a small cut. {I'll be fine}.",
+        "Chỉ là vết xước nhỏ. Mình không sao đâu."
+       ],
+       [
+        "Từ chối giúp",
+        "Go home. {I'll be fine} on my own.",
+        "Bạn về đi. Mình tự lo được."
+       ],
+       [
+        "Trước kỳ thi",
+        "You studied hard. {You'll be fine}.",
+        "Bạn học chăm rồi. Sẽ ổn thôi."
+       ]
+      ],
+      "line": [
+       "{I'll be fine}, all right?",
+       "Tôi sẽ ổn thôi, được chứ?"
+      ],
+      "scene": "Ross trấn an cả nhóm dù trông không ổn chút nào.",
+      "use": "Dùng để người khác đỡ lo, hoặc từ chối giúp đỡ một cách nhẹ nhàng. Cũng nói: You'll be fine.",
+      "tip": "\"I'm fine\" là bây giờ mình ổn. \"I'll be fine\" là rồi mình sẽ ổn.",
+      "g": [
+       "Don't worry about me. {I'll be fine|I will be fine|I'll be okay|I'll be ok}.",
+       "Đừng lo cho mình. Mình sẽ ổn thôi."
+      ],
+      "r": [
+       "Đừng lo. Bạn sẽ ổn thôi.",
+       [
+        "Don't worry. You'll be fine.",
+        "Don't worry you will be fine",
+        "Don't worry you'll be okay",
+        "Don't worry you'll be ok",
+        "Don't worry you'll be all right"
+       ]
+      ]
+     },
+     {
+      "id": "how-should-i-know",
+      "en": "How should I know?",
+      "vi": "Sao mà mình biết được?",
+      "lv": "B1",
+      "t": 169,
+      "x": [
+       [
+        "Gia đình",
+        "\"Where's Dad's phone?\" \"{How should I know?}\"",
+        "\"Điện thoại bố đâu?\" \"Sao con biết được?\""
+       ],
+       [
+        "Bạn bè",
+        "\"Why is she angry?\" \"{How should I know?} Ask her.\"",
+        "\"Sao cô ấy giận?\" \"Sao mình biết được? Hỏi cô ấy đi.\""
+       ],
+       [
+        "Học hành",
+        "\"What's on the test?\" \"{How should I know?}\"",
+        "\"Đề thi có gì?\" \"Sao mà mình biết được?\""
+       ],
+       [
+        "Đi lại",
+        "\"When is the next bus?\" \"{How should I know?} I'm new here.\"",
+        "\"Mấy giờ có chuyến kế?\" \"Sao mình biết được? Mình mới tới đây mà.\""
+       ]
+      ],
+      "line": [
+       "She didn't know. {How should I know?}",
+       "Cô ấy còn không biết. Sao mà tôi biết được?"
+      ],
+      "scene": "Mọi người hỏi sao Ross không nhận ra chuyện của vợ sớm hơn.",
+      "use": "Đứng một mình thành câu. Dùng khi bị hỏi điều mình không thể biết.",
+      "tip": "Câu này hơi cáu. Lịch sự thì nói \"I'm not sure\" hoặc \"I have no idea\".",
+      "g": [
+       "\"Who ate my cake?\" \"{How should I know}? I just got home.\"",
+       "\"Ai ăn bánh của tôi?\" \"Sao tôi biết được? Tôi vừa về mà.\""
+      ],
+      "r": [
+       "Sao mà tôi biết được?",
+       [
+        "How should I know",
+        "How would I know"
+       ]
+      ]
+     },
+     {
+      "id": "out-loud",
+      "en": "out loud",
+      "vi": "thành tiếng, nói ra miệng",
+      "lv": "B1",
+      "t": 178,
+      "x": [
+       [
+        "Học hành",
+        "Read the sentence {out loud}, please.",
+        "Em đọc câu này thành tiếng nhé."
+       ],
+       [
+        "Giải trí",
+        "The movie was so funny that I laughed {out loud}.",
+        "Phim buồn cười đến mức mình cười thành tiếng."
+       ],
+       [
+        "Suy nghĩ",
+        "Sorry, I was just thinking {out loud}.",
+        "Xin lỗi, mình chỉ đang nghĩ gì nói nấy thôi."
+       ],
+       [
+        "Bí mật",
+        "Don't say his name {out loud}!",
+        "Đừng nói tên anh ấy ra!"
+       ]
+      ],
+      "line": [
+       "Did I say that {out loud}?",
+       "Mình vừa nói câu đó ra miệng à?"
+      ],
+      "scene": "Chandler lỡ nói ra một điều chỉ định nghĩ trong đầu.",
+      "use": "say / read / laugh + out loud. Trái với đọc thầm, nghĩ thầm. LOL là viết tắt của \"laugh(ing) out loud\".",
+      "tip": "out loud là phát ra tiếng, chưa chắc là to. Nói to hơn là \"speak louder / speak up\".",
+      "g": [
+       "Practice your English {out loud} every day.",
+       "Mỗi ngày hãy luyện tiếng Anh thành tiếng."
+      ],
+      "r": [
+       "Hãy đọc thành tiếng.",
+       [
+        "Read it out loud",
+        "Read out loud",
+        "Please read out loud",
+        "Please read it out loud",
+        "Read aloud",
+        "Read it aloud"
+       ]
+      ]
+     },
+     {
+      "id": "right-now",
+      "en": "right now",
+      "vi": "ngay lúc này, bây giờ",
+      "lv": "A1",
+      "t": 183,
+      "x": [
+       [
+        "Điện thoại",
+        "I can't talk {right now}.",
+        "Mình không nói chuyện ngay lúc này được."
+       ],
+       [
+        "Công việc",
+        "What are you working on {right now}?",
+        "Bây giờ bạn đang làm gì?"
+       ],
+       [
+        "Gấp",
+        "We need to leave {right now}!",
+        "Mình phải đi ngay bây giờ!"
+       ],
+       [
+        "Thèm ăn",
+        "I really want some ice cream {right now}.",
+        "Mình thèm kem ngay lúc này luôn."
+       ]
+      ],
+      "line": [
+       "You're feeling a lot of pain {right now}.",
+       "Lúc này cậu đang thấy rất đau."
+      ],
+      "scene": "Joey khuyên Ross theo kiểu của mình.",
+      "use": "Mạnh hơn \"now\". Thường đứng cuối câu, hay đi với thì hiện tại tiếp diễn.",
+      "tip": "right now là đúng lúc này. \"Dạo này\" thì nói \"these days\".",
+      "g": [
+       "She's not here {right now}. Can I take a message?",
+       "Cô ấy hiện không có ở đây. Bạn nhắn gì không?"
+      ],
+      "r": [
+       "Ngay lúc này tôi đang bận.",
+       [
+        "I'm busy right now",
+        "I am busy right now",
+        "Right now I'm busy",
+        "Right now I am busy"
+       ]
+      ]
+     },
+     {
+      "id": "this-is",
+      "en": "This is...",
+      "vi": "đây là... (giới thiệu người)",
+      "lv": "A1",
+      "t": 226,
+      "x": [
+       [
+        "Bạn bè",
+        "{This is} my best friend, Hoa.",
+        "Đây là Hoa, bạn thân của mình."
+       ],
+       [
+        "Công việc",
+        "{This is} Mr. Brown, our new manager.",
+        "Đây là anh Brown, quản lý mới của tụi mình."
+       ],
+       [
+        "Điện thoại",
+        "Hi, {this is} Lan from the bank.",
+        "Xin chào, tôi là Lan gọi từ ngân hàng."
+       ],
+       [
+        "Gia đình",
+        "Mom, {this is} Tom. We work together.",
+        "Mẹ ơi, đây là Tom. Tụi con làm cùng nhau."
+       ]
+      ],
+      "line": [
+       "Okay, everybody, {this is} Rachel.",
+       "Rồi mọi người ơi, đây là Rachel."
+      ],
+      "scene": "Monica giới thiệu bạn cũ với cả nhóm.",
+      "use": "This is + tên + quan hệ: This is Nam, my brother. Cũng dùng khi gọi điện: Hi, this is Lan.",
+      "tip": "Giới thiệu người thì nói \"This is Rachel\", không nói \"She is Rachel\" hay \"Here is Rachel\".",
+      "g": [
+       "Everyone, {this is} my sister, Mai.",
+       "Mọi người ơi, đây là Mai, em gái mình."
+      ],
+      "r": [
+       "Mẹ ơi, đây là bạn con, Nam.",
+       [
+        "Mom, this is my friend, Nam.",
+        "Mum this is my friend Nam",
+        "Mom this is Nam my friend"
+       ]
+      ]
+     }
+    ],
+    "choose": [
+     {
+      "q": "Please ___ your brother alone. He's doing his homework.",
+      "a": "leave",
+      "opts": [
+       "leave",
+       "let",
+       "move"
+      ],
+      "why": "\"Leave + ai + alone\" là để yên cho ai."
+     },
+     {
+      "q": "I'm so tired of this apartment. I'm going to ___ next month.",
+      "a": "move out",
+      "opts": [
+       "move out",
+       "go out",
+       "turn out"
+      ],
+      "why": "Chuyển khỏi chỗ ở là move out. \"Go out\" chỉ là đi ra ngoài chơi."
+     },
+     {
+      "q": "Did you laugh ___ in the library?",
+      "a": "out loud",
+      "opts": [
+       "out loud",
+       "right now",
+       "alone"
+      ],
+      "why": "\"Laugh out loud\" là cười thành tiếng."
+     },
+     {
+      "q": "Don't worry about the interview. You'll ___.",
+      "a": "be fine",
+      "opts": [
+       "be fine",
+       "feel like",
+       "be okay with"
+      ],
+      "why": "Câu trấn an: You'll be fine."
+     }
+    ],
+    "talk": [
+     [
+      "Khách đến nhà và trông rất nóng. Bạn mời họ thế nào?",
+      "Come in and sit down! Let me get you some cold water."
+     ],
+     [
+      "Bạn dẫn đồng nghiệp tên Tom về nhà ăn tối. Bạn giới thiệu với mẹ ra sao?",
+      "Mom, this is Tom. We work together. Tom, this is my mom."
+     ],
+     [
+      "Em bạn hỏi: \"Why is the Wi-Fi so slow?\" Bạn không biết và hơi bực. Bạn nói gì?",
+      "How should I know? Ask Dad. I can't fix it right now."
+     ]
+    ],
+    "write": [
+     "Kể về lần bạn hoặc ai đó chuyển nhà.",
+     "My brother moved out last year. My mom was very sad. She asked him every day, \"Are you okay?\" He always said, \"I'll be fine, Mom.\" Right now he lives near his office, and I feel like he's really happy."
+    ]
+   },
+   {
+    "title": "Kể lại một ngày tồi tệ",
+    "from": 246,
+    "to": 382,
+    "phrases": [
+     {
+      "id": "half-an-hour",
+      "en": "half an hour",
+      "vi": "nửa tiếng",
+      "lv": "A1",
+      "t": 254,
+      "x": [
+       [
+        "Hẹn gặp",
+        "I'll be there in {half an hour}.",
+        "Nửa tiếng nữa mình tới."
+       ],
+       [
+        "Công việc",
+        "The meeting starts in {half an hour}.",
+        "Nửa tiếng nữa họp."
+       ],
+       [
+        "Nấu ăn",
+        "Cook it for {half an hour}.",
+        "Nấu trong nửa tiếng."
+       ],
+       [
+        "Học hành",
+        "I practice English for {half an hour} every day.",
+        "Mỗi ngày mình luyện tiếng Anh nửa tiếng."
+       ]
+      ],
+      "line": [
+       "It started about a {half hour} before the wedding.",
+       "Chuyện bắt đầu chừng nửa tiếng trước lễ cưới."
+      ],
+      "scene": "Rachel bắt đầu kể vì sao mình bỏ trốn khỏi đám cưới.",
+      "use": "half an hour hoặc a half hour đều đúng. Hay đi với about, in, before, for.",
+      "tip": "Một tiếng rưỡi là \"an hour and a half\", không phải \"one hour half\".",
+      "g": [
+       "The bus is late. I've been waiting for {half an hour|a half hour|a half an hour}.",
+       "Xe buýt trễ. Mình đợi nửa tiếng rồi."
+      ],
+      "r": [
+       "Tôi sẽ gọi cho bạn sau nửa tiếng nữa.",
+       [
+        "I'll call you in half an hour",
+        "I will call you in half an hour",
+        "I'll call you in a half hour",
+        "I'll call you back in half an hour"
+       ]
+      ]
+     },
+     {
+      "id": "freak-out",
+      "en": "freak out / get freaked out",
+      "vi": "hoảng lên, phát hoảng",
+      "lv": "B1",
+      "t": 274,
+      "x": [
+       [
+        "Trước kỳ thi",
+        "Don't {freak out}. It's just a small test.",
+        "Đừng hoảng. Chỉ là bài kiểm tra nhỏ thôi."
+       ],
+       [
+        "Gia đình",
+        "My mom {freaked out} when she saw my tattoo.",
+        "Mẹ mình hoảng hồn khi thấy hình xăm của mình."
+       ],
+       [
+        "Côn trùng",
+        "I {freak out} every time I see a spider.",
+        "Cứ thấy nhện là mình phát hoảng."
+       ],
+       [
+        "Mất đồ",
+        "I couldn't find my passport and I {freaked out}.",
+        "Mình không tìm thấy hộ chiếu và phát hoảng luôn."
+       ]
+      ],
+      "line": [
+       "And then I {got} really {freaked out}.",
+       "Rồi tớ phát hoảng luôn."
+      ],
+      "scene": "Rachel chợt nhận ra mình không muốn cưới Barry.",
+      "use": "freak out (tự hoảng) hoặc get freaked out (bị làm cho hoảng). freak someone out là làm ai hoảng.",
+      "tip": "Đây là cách nói thân mật với bạn bè. Trong email công việc thì dùng \"worried\" hoặc \"nervous\".",
+      "g": [
+       "He lost his wallet at the airport and totally {freaked out}.",
+       "Anh ấy mất ví ở sân bay và hoảng loạn luôn."
+      ],
+      "r": [
+       "Đừng hoảng!",
+       [
+        "Don't freak out",
+        "Do not freak out",
+        "Don't get freaked out"
+       ]
+      ]
+     },
+     {
+      "id": "look-like",
+      "en": "look like",
+      "vi": "trông giống",
+      "lv": "A1",
+      "t": 276,
+      "x": [
+       [
+        "Gia đình",
+        "You {look like} your mother.",
+        "Bạn trông giống mẹ."
+       ],
+       [
+        "Hỏi ngoại hình",
+        "What does your new boss {look like}?",
+        "Sếp mới của bạn trông thế nào?"
+       ],
+       [
+        "Thời tiết",
+        "It {looks like} rain.",
+        "Trông như sắp mưa."
+       ],
+       [
+        "Nhà cửa",
+        "Your room {looks like} a hotel!",
+        "Phòng bạn trông như khách sạn ấy!"
+       ]
+      ],
+      "line": [
+       "...how much Barry {looks like} Mr. Potato Head.",
+       "...Barry trông giống Ông Đầu Khoai Tây tới mức nào."
+      ],
+      "scene": "Rachel kể khoảnh khắc nhìn chồng sắp cưới bằng con mắt khác.",
+      "use": "look like + danh từ. Hỏi ngoại hình: What does he look like?",
+      "tip": "Trước tính từ thì bỏ \"like\": You look tired, không phải \"You look like tired\".",
+      "g": [
+       "Everyone says I {look like} my dad.",
+       "Ai cũng bảo mình giống bố."
+      ],
+      "r": [
+       "Cô ấy trông giống chị của cô ấy.",
+       [
+        "She looks like her sister",
+        "She looks like her older sister"
+       ]
+      ]
+     },
+     {
+      "id": "look-familiar",
+      "en": "look familiar",
+      "vi": "trông quen quen",
+      "lv": "B1",
+      "t": 280,
+      "x": [
+       [
+        "Gặp người lạ",
+        "You {look familiar}. Have we met?",
+        "Trông bạn quen quá. Mình gặp nhau chưa nhỉ?"
+       ],
+       [
+        "Đi lại",
+        "This street {looks familiar}.",
+        "Con đường này trông quen quen."
+       ],
+       [
+        "Âm nhạc",
+        "That song {sounds familiar}.",
+        "Bài hát đó nghe quen quen."
+       ],
+       [
+        "Học hành",
+        "This word {looks familiar}, but I forgot what it means.",
+        "Từ này trông quen, mà mình quên nghĩa rồi."
+       ]
+      ],
+      "line": [
+       "I always knew he {looked familiar}.",
+       "Tớ lúc nào cũng thấy anh ấy trông quen quen."
+      ],
+      "scene": "Tiếp chuyện Barry giống nhân vật đồ chơi.",
+      "use": "look familiar (nhìn quen) và sound familiar (nghe quen). Thêm \"to me\" nếu cần.",
+      "tip": "familiar là \"quen mắt, quen tai\". Quen biết một người là \"I know him\".",
+      "g": [
+       "Does this bag {look familiar}? I think it's yours.",
+       "Cái túi này trông quen không? Mình nghĩ là của bạn."
+      ],
+      "r": [
+       "Trông anh ấy quen quen.",
+       [
+        "He looks familiar",
+        "He looks familiar to me"
+       ]
+      ]
+     },
+     {
+      "id": "get-out-of",
+      "en": "get out of...",
+      "vi": "ra khỏi, thoát khỏi (một nơi)",
+      "lv": "A2",
+      "t": 285,
+      "x": [
+       [
+        "Đi lại",
+        "We {got out of} the taxi and walked.",
+        "Tụi mình xuống taxi rồi đi bộ."
+       ],
+       [
+        "Buổi sáng",
+        "I can't {get out of} bed on Mondays.",
+        "Thứ Hai mình không ra khỏi giường nổi."
+       ],
+       [
+        "Cuối tuần",
+        "Let's {get out of} the city this weekend.",
+        "Cuối tuần này mình trốn khỏi thành phố đi."
+       ],
+       [
+        "Công việc",
+        "What time do you {get out of} work?",
+        "Mấy giờ bạn tan làm?"
+       ]
+      ],
+      "line": [
+       "I just had to {get out of} there.",
+       "Tớ phải thoát khỏi chỗ đó ngay."
+      ],
+      "scene": "Rachel kể lúc quyết định bỏ chạy khỏi đám cưới.",
+      "use": "get out of + nơi chốn. Trước here/there vẫn giữ \"of\": get out of here.",
+      "tip": "Lên xuống xe hơi thì \"get out of the car\", còn xe buýt, tàu, máy bay thì \"get off\".",
+      "g": [
+       "It's too noisy. Let's {get out of} here.",
+       "Ồn quá. Mình ra khỏi đây đi."
+      ],
+      "r": [
+       "Mình ra khỏi đây đi.",
+       [
+        "Let's get out of here",
+        "Let us get out of here"
+       ]
+      ]
+     },
+     {
+      "id": "anyway",
+      "en": "anyway",
+      "vi": "dù sao thì; mà thôi, nói tiếp nhé",
+      "lv": "A2",
+      "t": 293,
+      "x": [
+       [
+        "Kết thúc cuộc gọi",
+        "{Anyway}, I have to go. Talk to you later!",
+        "Thôi mình phải đi đây. Nói chuyện sau nhé!"
+       ],
+       [
+        "Vẫn làm",
+        "It was raining, but we went {anyway}.",
+        "Trời mưa nhưng tụi mình vẫn đi."
+       ],
+       [
+        "Cảm ơn",
+        "I can't come, but thanks {anyway}.",
+        "Mình không đến được, nhưng dù sao cũng cảm ơn nhé."
+       ],
+       [
+        "Quay lại chuyện",
+        "{Anyway}, where were we?",
+        "Thôi, nãy mình nói tới đâu rồi?"
+       ]
+      ],
+      "line": [
+       "So, {anyway}, I just didn't know where to go.",
+       "Thôi thì dù sao, tớ cũng chẳng biết đi đâu."
+      ],
+      "scene": "Rachel quay lại câu chuyện chính sau khi nói lan man.",
+      "use": "Đầu câu: chuyển hoặc quay lại chủ đề. Cuối câu: \"dù vậy, vẫn\".",
+      "tip": "anyway viết liền và không có \"s\" trong văn viết chuẩn.",
+      "g": [
+       "The food was expensive, but we bought it {anyway}.",
+       "Đồ ăn mắc, nhưng tụi mình vẫn mua."
+      ],
+      "r": [
+       "Dù sao cũng cảm ơn nhé.",
+       [
+        "Thanks anyway",
+        "Thank you anyway"
+       ]
+      ]
+     },
+     {
+      "id": "happy-about",
+      "en": "be happy about something",
+      "vi": "vui, hài lòng về điều gì",
+      "lv": "A2",
+      "t": 322,
+      "x": [
+       [
+        "Công việc",
+        "My boss isn't {happy about} the delay.",
+        "Sếp mình không vui vì chuyện chậm trễ."
+       ],
+       [
+        "Gia đình",
+        "Are your parents {happy about} your new job?",
+        "Bố mẹ bạn có vui về công việc mới của bạn không?"
+       ],
+       [
+        "Học hành",
+        "She's {happy about} her test score.",
+        "Cô ấy vui về điểm kiểm tra."
+       ],
+       [
+        "Thay đổi",
+        "I'm not {happy about} it, but I understand.",
+        "Mình không vui về chuyện này, nhưng mình hiểu."
+       ]
+      ],
+      "line": [
+       "And she's really not {happy about} it.",
+       "Và bà ấy chẳng vui vẻ gì về chuyện đó."
+      ],
+      "scene": "Cả nhóm xem phim tiếng Tây Ban Nha và tự bịa lời thoại.",
+      "use": "be happy about + việc; be happy with + kết quả/đồ vật; be happy for + người (mừng cho ai).",
+      "tip": "\"I'm happy for you\" là mừng cho bạn, không phải \"I'm happy about you\".",
+      "g": [
+       "We're moving to a new house, and the kids are very {happy about} it.",
+       "Nhà mình sắp chuyển nhà mới và tụi nhỏ rất vui về chuyện đó."
+      ],
+      "r": [
+       "Tôi không vui về chuyện đó.",
+       [
+        "I'm not happy about it",
+        "I am not happy about it",
+        "I'm not happy about that",
+        "I am not happy about that"
+       ]
+      ]
+     },
+     {
+      "id": "matter-to",
+      "en": "it matters (to me)",
+      "vi": "chuyện đó quan trọng (với tôi)",
+      "lv": "B1",
+      "t": 333,
+      "x": [
+       [
+        "Tình cảm",
+        "Your feelings {matter to me}.",
+        "Cảm xúc của em quan trọng với anh."
+       ],
+       [
+        "Lựa chọn",
+        "\"Tea or coffee?\" \"{It doesn't matter}.\"",
+        "\"Trà hay cà phê?\" \"Gì cũng được.\""
+       ],
+       [
+        "Công việc",
+        "Does {it matter} if I'm five minutes late?",
+        "Mình trễ năm phút có sao không?"
+       ],
+       [
+        "Gia đình",
+        "Family {matters} more than money.",
+        "Gia đình quan trọng hơn tiền bạc."
+       ]
+      ],
+      "line": [
+       "Well, {it matters to me}!",
+       "Nhưng chuyện đó quan trọng với con!"
+      ],
+      "scene": "Rachel cãi nhau với bố qua điện thoại vì không muốn cưới.",
+      "use": "matter là động từ: it matters / it doesn't matter. Quan trọng với ai thì thêm \"to + người\".",
+      "tip": "Không nói \"it's matter\" hay \"it isn't matter\". Đúng là \"it matters\", \"it doesn't matter\".",
+      "g": [
+       "You don't need to buy a gift. You came, and that's what {matters}.",
+       "Không cần mua quà đâu. Bạn đến là điều quan trọng rồi."
+      ],
+      "r": [
+       "Không quan trọng.",
+       [
+        "It doesn't matter",
+        "It does not matter",
+        "That doesn't matter",
+        "Doesn't matter"
+       ]
+      ]
+     },
+     {
+      "id": "what-if",
+      "en": "What if...?",
+      "vi": "Nếu ... thì sao? Lỡ ... thì sao?",
+      "lv": "A2",
+      "t": 364,
+      "x": [
+       [
+        "Lo lắng",
+        "{What if} I fail the exam?",
+        "Lỡ mình thi rớt thì sao?"
+       ],
+       [
+        "Gợi ý",
+        "{What if} we go on Sunday instead?",
+        "Hay là mình đi Chủ nhật?"
+       ],
+       [
+        "Đi lại",
+        "{What if} we miss the train?",
+        "Lỡ tụi mình trễ tàu thì sao?"
+       ],
+       [
+        "Tình cảm",
+        "{What if} she says no?",
+        "Lỡ cô ấy từ chối thì sao?"
+       ]
+      ],
+      "line": [
+       "{What if} I don't want to be a shoe?",
+       "Nếu con không muốn làm chiếc giày thì sao?"
+      ],
+      "scene": "Rachel dùng hình ảnh \"chiếc giày\" để nói mình muốn tự chọn cuộc đời.",
+      "use": "What if + câu. Dùng khi lo lắng (lỡ mà...) hoặc khi gợi ý (hay là mình...).",
+      "tip": "Không cần thêm \"will\": What if it rains?, không phải \"What if it will rain?\".",
+      "g": [
+       "Take an umbrella. {What if} it rains?",
+       "Mang dù đi. Lỡ mưa thì sao?"
+      ],
+      "r": [
+       "Lỡ anh ấy không đến thì sao?",
+       [
+        "What if he doesn't come",
+        "What if he does not come",
+        "What if he doesn't show up"
+       ]
+      ]
+     },
+     {
+      "id": "have-trouble",
+      "en": "have trouble (with / doing)",
+      "vi": "gặp khó khăn, khó làm được việc gì",
+      "lv": "B1",
+      "t": 378,
+      "x": [
+       [
+        "Sức khỏe",
+        "I {have trouble} sleeping when it's hot.",
+        "Trời nóng là mình khó ngủ."
+       ],
+       [
+        "Học hành",
+        "Do you {have trouble} with English grammar?",
+        "Bạn có gặp khó với ngữ pháp tiếng Anh không?"
+       ],
+       [
+        "Đi lại",
+        "We {had trouble} finding your house.",
+        "Tụi mình khó khăn lắm mới tìm được nhà bạn."
+       ],
+       [
+        "Công nghệ",
+        "I'm {having trouble} with my email.",
+        "Email của mình đang trục trặc."
+       ]
+      ],
+      "line": [
+       "You can see where he'd {have trouble}.",
+       "Cũng dễ hiểu vì sao bố cậu ấy thấy rối."
+      ],
+      "scene": "Ross bình luận khi bố Rachel không hiểu phép ẩn dụ \"chiếc mũ\".",
+      "use": "have trouble + V-ing (have trouble sleeping) hoặc have trouble with + danh từ.",
+      "tip": "Không có \"a\" và không dùng \"to\": have trouble finding, không phải \"have a trouble to find\".",
+      "g": [
+       "Speak slowly, please. I {have trouble|am having trouble} understanding you.",
+       "Nói chậm thôi nhé. Mình khó hiểu bạn nói gì."
+      ],
+      "r": [
+       "Tôi bị khó ngủ.",
+       [
+        "I have trouble sleeping",
+        "I'm having trouble sleeping",
+        "I am having trouble sleeping"
+       ]
+      ]
+     }
+    ],
+    "choose": [
+     {
+      "q": "You ___ tired. Go to bed!",
+      "a": "look",
+      "opts": [
+       "look",
+       "look like",
+       "look familiar"
+      ],
+      "why": "Trước tính từ \"tired\" thì dùng look, không có \"like\"."
+     },
+     {
+      "q": "I know that man... He ___, but I can't remember his name.",
+      "a": "looks familiar",
+      "opts": [
+       "looks familiar",
+       "looks like",
+       "is happy about"
+      ],
+      "why": "\"Look familiar\" là trông quen."
+     },
+     {
+      "q": "We're late! ___ we miss the flight?",
+      "a": "What if",
+      "opts": [
+       "What if",
+       "Anyway",
+       "Instead of"
+      ],
+      "why": "Bạn lo một chuyện có thể xảy ra: What if...?"
+     },
+     {
+      "q": "\"Red or blue?\" \"It doesn't ___. You choose.\"",
+      "a": "matter",
+      "opts": [
+       "matter",
+       "freak out",
+       "have trouble"
+      ],
+      "why": "It doesn't matter là cái nào cũng được."
+     }
+    ],
+    "talk": [
+     [
+      "Bạn cùng lớp nói: \"The exam is in half an hour and I can't remember anything!\" Bạn trấn an thế nào?",
+      "Don't freak out! You studied hard. You'll be fine."
+     ],
+     [
+      "Bạn đang gọi điện và muốn kết thúc cuộc gọi lịch sự. Bạn nói gì?",
+      "Anyway, I have to go. It was nice talking to you!"
+     ],
+     [
+      "Ở bữa tiệc, bạn thấy một người trông quen. Bạn bắt chuyện ra sao?",
+      "Hi! You look familiar. Have we met before? I'm Lan."
+     ]
+    ],
+    "write": [
+     "Kể về một lần bạn đi trễ, đi lạc hoặc mất đồ.",
+     "Last week I had trouble finding my friend's house. Nothing looked familiar. I walked for half an hour and I started to freak out. What if I missed the party? Anyway, I called her, and she came to get me."
+    ]
+   },
+   {
+    "title": "Ở lại hay ra ngoài?",
+    "from": 383,
+    "to": 556,
+    "phrases": [
+     {
+      "id": "stay-with",
+      "en": "stay with someone",
+      "vi": "ở lại nhà ai, ở cùng ai (một thời gian)",
+      "lv": "A2",
+      "t": 386,
+      "x": [
+       [
+        "Du lịch",
+        "We're {staying with} friends in Da Nang.",
+        "Tụi mình đang ở nhờ nhà bạn ở Đà Nẵng."
+       ],
+       [
+        "Gia đình",
+        "My grandma is {staying with} us this month.",
+        "Tháng này bà ở với nhà mình."
+       ],
+       [
+        "Mời bạn",
+        "You can {stay with} me tonight.",
+        "Tối nay bạn ở lại với mình được mà."
+       ],
+       [
+        "Bệnh viện",
+        "I'll {stay with} her until the doctor comes.",
+        "Mình sẽ ở cạnh cô ấy tới khi bác sĩ đến."
+       ]
+      ],
+      "line": [
+       "Maybe I'll just {stay here with} Monica.",
+       "Có lẽ con sẽ ở lại đây với Monica."
+      ],
+      "scene": "Rachel nói với bố rằng mình không về nhà nữa.",
+      "use": "stay with + người; stay at + nơi (a hotel); stay here / stay home.",
+      "tip": "stay là ở tạm. Sống lâu dài thì dùng \"live\": I live with my parents.",
+      "g": [
+       "When I visit Hanoi, I always {stay with} my aunt.",
+       "Mỗi lần ra Hà Nội mình đều ở nhà cô."
+      ],
+      "r": [
+       "Bạn có thể ở lại với tôi.",
+       [
+        "You can stay with me",
+        "You could stay with me"
+       ]
+      ]
+     },
+     {
+      "id": "for-the-best",
+      "en": "it's (probably) for the best",
+      "vi": "(có lẽ) vậy lại tốt hơn",
+      "lv": "B1",
+      "t": 436,
+      "x": [
+       [
+        "Tình cảm",
+        "We broke up, but it's {for the best}.",
+        "Tụi mình chia tay rồi, nhưng vậy lại tốt hơn."
+       ],
+       [
+        "Công việc",
+        "I didn't get the job. Maybe it's {for the best}.",
+        "Mình không được nhận. Có khi vậy lại hay."
+       ],
+       [
+        "Kế hoạch",
+        "The trip was canceled. It's probably {for the best}.",
+        "Chuyến đi bị hủy. Có lẽ vậy cũng tốt."
+       ],
+       [
+        "Thú cưng",
+        "It was hard to give the dog away, but it was {for the best}.",
+        "Cho con chó đi thì buồn, nhưng như vậy tốt hơn."
+       ]
+      ],
+      "line": [
+       "This is probably {for the best}.",
+       "Có lẽ thế này lại hay hơn."
+      ],
+      "scene": "Monica an ủi Rachel sau khi cô bỏ đám cưới.",
+      "use": "Dùng khi có chuyện buồn nhưng về lâu dài là tốt. Hay đi với maybe, probably.",
+      "tip": "Khác với \"the best\" (tốt nhất). \"It's for the best\" là lời an ủi.",
+      "g": [
+       "I know you're sad about leaving, but it's {for the best}.",
+       "Mình biết bạn buồn khi phải đi, nhưng vậy lại tốt hơn."
+      ],
+      "r": [
+       "Có lẽ như vậy lại tốt hơn.",
+       [
+        "Maybe it's for the best",
+        "It's probably for the best",
+        "Maybe this is for the best",
+        "This is probably for the best",
+        "Maybe it is for the best",
+        "It is probably for the best",
+        "Perhaps it's for the best"
+       ]
+      ]
+     },
+     {
+      "id": "ask-out",
+      "en": "ask someone out",
+      "vi": "mời ai đi hẹn hò",
+      "lv": "B1",
+      "t": 472,
+      "x": [
+       [
+        "Tình cảm",
+        "He {asked} me {out} last night!",
+        "Tối qua anh ấy mời mình đi hẹn hò!"
+       ],
+       [
+        "Bạn bè khuyên",
+        "You like her, so {ask} her {out}!",
+        "Thích người ta thì mời đi chơi đi!"
+       ],
+       [
+        "Ngại ngùng",
+        "I'm too shy to {ask} him {out}.",
+        "Mình ngại quá không dám mời anh ấy đi chơi."
+       ],
+       [
+        "Công việc",
+        "A customer {asked} my friend {out} yesterday.",
+        "Hôm qua có khách mời bạn mình đi hẹn hò."
+       ]
+      ],
+      "line": [
+       "He finally {asked} you {out}?",
+       "Cuối cùng anh ta cũng mời em đi chơi à?"
+      ],
+      "scene": "Ross bất ngờ khi biết tối nay Monica hẹn với Paul.",
+      "use": "ask + người + out. Mời đi đâu cụ thể: ask someone out to dinner.",
+      "tip": "Người luôn nằm giữa: ask her out, không phải \"ask out her\".",
+      "g": [
+       "Tom {asked} Anna {out}, and she said yes!",
+       "Tom mời Anna đi hẹn hò và cô ấy đồng ý!"
+      ],
+      "r": [
+       "Tôi muốn mời cô ấy đi hẹn hò.",
+       [
+        "I want to ask her out",
+        "I'd like to ask her out",
+        "I would like to ask her out",
+        "I wanna ask her out"
+       ]
+      ]
+     },
+     {
+      "id": "catch-your-name",
+      "en": "I didn't catch your name",
+      "vi": "mình chưa nghe rõ tên bạn",
+      "lv": "B1",
+      "t": 504,
+      "x": [
+       [
+        "Gặp lần đầu",
+        "Sorry, I {didn't catch} your name.",
+        "Xin lỗi, mình chưa nghe rõ tên bạn."
+       ],
+       [
+        "Điện thoại",
+        "I {didn't catch} that. Could you say it again?",
+        "Mình nghe không kịp. Bạn nói lại được không?"
+       ],
+       [
+        "Cuộc họp",
+        "Sorry, I {didn't catch} the last part.",
+        "Xin lỗi, mình chưa nghe kịp phần cuối."
+       ],
+       [
+        "Sân bay",
+        "I {didn't catch} the gate number.",
+        "Mình nghe không kịp số cổng."
+       ]
+      ],
+      "line": [
+       "I {didn't catch} your name. Paul, was it?",
+       "Tôi chưa nghe rõ tên anh. Paul phải không?"
+      ],
+      "scene": "Cả nhóm vừa hét \"Paul the Wine Guy!\" thật to, nên Chandler giả vờ hỏi lại để trêu.",
+      "use": "I didn't catch + your name / that / the last part. Lịch sự hơn \"What?\" rất nhiều.",
+      "tip": "catch ở đây là \"nghe kịp\", không phải \"bắt\". Quá khứ của catch là caught.",
+      "g": [
+       "It's really loud here. Sorry, I {didn't catch|did not catch} what you said.",
+       "Ở đây ồn quá. Xin lỗi, mình nghe không kịp bạn nói gì."
+      ],
+      "r": [
+       "Xin lỗi, tôi chưa nghe rõ tên bạn.",
+       [
+        "Sorry, I didn't catch your name.",
+        "I'm sorry I didn't catch your name",
+        "Sorry I did not catch your name"
+       ]
+      ]
+     },
+     {
+      "id": "up-to",
+      "en": "What are you up to?",
+      "vi": "Bạn đang làm gì đó? Bạn định làm gì?",
+      "lv": "A2",
+      "t": 520,
+      "x": [
+       [
+        "Tin nhắn",
+        "Hey! {What are you up to?}",
+        "Ê! Đang làm gì đó?"
+       ],
+       [
+        "Cuối tuần",
+        "{What are you up to} this weekend?",
+        "Cuối tuần này bạn định làm gì?"
+       ],
+       [
+        "Lâu ngày gặp lại",
+        "Long time no see! {What are you up to} these days?",
+        "Lâu quá không gặp! Dạo này bạn làm gì?"
+       ],
+       [
+        "Hỏi về người khác",
+        "I haven't seen Nam. What's he {up to}?",
+        "Lâu rồi mình không gặp Nam. Cậu ấy đang làm gì vậy?"
+       ]
+      ],
+      "line": [
+       "So, Rachel, {what are you up to} tonight?",
+       "Rachel này, tối nay cậu định làm gì?"
+      ],
+      "scene": "Ross bắt chuyện với Rachel, người anh từng thích hồi trung học.",
+      "use": "What are you up to + tonight / this weekend / these days? Hay dùng để mở lời rủ rê.",
+      "tip": "Cách nói thân mật của \"What are you doing?\". Trả lời: Not much / I'm just watching TV.",
+      "g": [
+       "{What are you up to|What're you up to} tomorrow night? Want to see a movie?",
+       "Tối mai bạn làm gì? Xem phim không?"
+      ],
+      "r": [
+       "Cuối tuần này bạn định làm gì?",
+       [
+        "What are you up to this weekend",
+        "What are you doing this weekend",
+        "What're you up to this weekend"
+       ]
+      ]
+     },
+     {
+      "id": "supposed-to",
+      "en": "be supposed to",
+      "vi": "đáng lẽ phải, có nhiệm vụ phải",
+      "lv": "B1",
+      "t": 522,
+      "x": [
+       [
+        "Công việc",
+        "I'm {supposed to} finish this today.",
+        "Mình phải làm xong cái này trong hôm nay."
+       ],
+       [
+        "Hẹn hò",
+        "He was {supposed to} call me last night.",
+        "Đáng lẽ tối qua anh ấy phải gọi cho mình."
+       ],
+       [
+        "Quy định",
+        "You're not {supposed to} park here.",
+        "Ở đây không được đậu xe."
+       ],
+       [
+        "Thời tiết",
+        "It's {supposed to} rain tomorrow.",
+        "Nghe nói mai trời mưa."
+       ]
+      ],
+      "line": [
+       "I was kind of {supposed to} be headed for Aruba on my honeymoon.",
+       "Đáng lẽ giờ tớ đang trên đường tới Aruba hưởng tuần trăng mật."
+      ],
+      "scene": "Rachel trả lời câu hỏi của Ross, khiến cả hai ngượng ngùng.",
+      "use": "am/is/are supposed to + động từ: phải làm theo kế hoạch, quy định. was/were supposed to: đáng lẽ (nhưng không xảy ra).",
+      "tip": "Nhớ có chữ \"d\" ở cuối: supposed to. Khi nói nhanh nghe như \"sposta\".",
+      "g": [
+       "Where is she? She was {supposed to} be here at eight.",
+       "Cô ấy đâu rồi? Đáng lẽ tám giờ cô ấy phải ở đây."
+      ],
+      "r": [
+       "Đáng lẽ tôi phải làm việc hôm nay.",
+       [
+        "I was supposed to work today",
+        "I'm supposed to work today",
+        "I am supposed to work today",
+        "I'm supposed to be working today",
+        "I was supposed to be working today"
+       ]
+      ]
+     },
+     {
+      "id": "feel-like-ing",
+      "en": "feel like doing something",
+      "vi": "muốn, có hứng làm gì",
+      "lv": "B1",
+      "t": 545,
+      "x": [
+       [
+        "Ăn uống",
+        "I {feel like eating} something sweet.",
+        "Mình muốn ăn gì đó ngọt ngọt."
+       ],
+       [
+        "Khi mệt",
+        "I don't {feel like cooking} tonight.",
+        "Tối nay mình không có hứng nấu ăn."
+       ],
+       [
+        "Rủ rê",
+        "Do you {feel like going} for a walk?",
+        "Bạn muốn đi dạo không?"
+       ],
+       [
+        "Công việc",
+        "I don't {feel like working} today.",
+        "Hôm nay mình chẳng muốn làm việc."
+       ]
+      ],
+      "line": [
+       "If you don't {feel like being} alone tonight...",
+       "Nếu tối nay cậu không muốn ở một mình..."
+      ],
+      "scene": "Ross rủ Rachel sang nhà chơi trong lúc mọi người lắp đồ.",
+      "use": "feel like + V-ing hoặc danh từ. Rất hay dùng ở câu phủ định: I don't feel like cooking.",
+      "tip": "Sau \"like\" là V-ing: feel like eating, không phải \"feel like to eat\".",
+      "g": [
+       "It's cold outside. I don't {feel like going} out.",
+       "Ngoài trời lạnh. Mình không muốn ra ngoài."
+      ],
+      "r": [
+       "Hôm nay tôi không có hứng nấu ăn.",
+       [
+        "I don't feel like cooking today",
+        "I do not feel like cooking today",
+        "Today I don't feel like cooking"
+       ]
+      ]
+     },
+     {
+      "id": "put-together",
+      "en": "put something together",
+      "vi": "lắp ráp, ghép lại",
+      "lv": "B1",
+      "t": 548,
+      "x": [
+       [
+        "Đồ đạc",
+        "It took me two hours to {put together} this desk.",
+        "Mình mất hai tiếng để lắp cái bàn này."
+       ],
+       [
+        "Công việc",
+        "Can you {put together} a list of names?",
+        "Bạn lập giúp một danh sách tên được không?"
+       ],
+       [
+        "Trẻ con",
+        "He's {putting together} a puzzle.",
+        "Bé đang ghép hình."
+       ],
+       [
+        "Nấu ăn",
+        "I can {put together} a quick dinner.",
+        "Mình làm nhanh một bữa tối được."
+       ]
+      ],
+      "line": [
+       "Joey and Chandler are helping me {put together} my new furniture.",
+       "Joey và Chandler sẽ giúp tớ lắp đồ nội thất mới."
+      ],
+      "scene": "Ross mới dọn vào căn hộ mới sau khi ly hôn.",
+      "use": "put together + đồ, hoặc put + it/them + together. Cũng dùng cho danh sách, kế hoạch, bữa ăn.",
+      "tip": "Với it/them thì phải để ở giữa: put it together, không phải \"put together it\".",
+      "g": [
+       "We bought a new bed, but we can't {put} it {together}.",
+       "Tụi mình mua giường mới mà không lắp được."
+      ],
+      "r": [
+       "Bạn giúp tôi lắp cái bàn này được không?",
+       [
+        "Can you help me put together this table",
+        "Can you help me put this table together",
+        "Could you help me put together this table",
+        "Could you help me put this table together",
+        "Can you help me put together this desk",
+        "Can you help me put this desk together"
+       ]
+      ]
+     },
+     {
+      "id": "excited-about",
+      "en": "be excited about",
+      "vi": "háo hức về điều gì",
+      "lv": "A2",
+      "t": 552,
+      "x": [
+       [
+        "Du lịch",
+        "I'm so {excited about} our trip!",
+        "Mình háo hức về chuyến đi của tụi mình quá!"
+       ],
+       [
+        "Công việc",
+        "She's {excited about} her new job.",
+        "Cô ấy hào hứng với công việc mới."
+       ],
+       [
+        "Gia đình",
+        "The kids are {excited about} Tet.",
+        "Tụi nhỏ háo hức chờ Tết."
+       ],
+       [
+        "Giải trí",
+        "Are you {excited about} the new season?",
+        "Bạn có háo hức chờ mùa phim mới không?"
+       ]
+      ],
+      "line": [
+       "And we're very {excited about} it.",
+       "Và bọn tớ háo hức lắm luôn."
+      ],
+      "scene": "Chandler nói giọng mỉa mai, thật ra chẳng ai muốn lắp đồ.",
+      "use": "be excited about + danh từ/V-ing; be excited to + động từ. Người thì excited, sự việc thì exciting.",
+      "tip": "\"I'm exciting\" nghĩa là \"tôi là người thú vị\". Muốn nói mình háo hức thì \"I'm excited\".",
+      "g": [
+       "My son starts school tomorrow. He's really {excited about} it.",
+       "Mai con trai mình bắt đầu đi học. Bé háo hức lắm."
+      ],
+      "r": [
+       "Tôi rất háo hức về buổi tiệc.",
+       [
+        "I'm very excited about the party",
+        "I'm so excited about the party",
+        "I am very excited about the party",
+        "I'm really excited about the party",
+        "I'm excited about the party",
+        "I am so excited about the party"
+       ]
+      ]
+     },
+     {
+      "id": "hang-out",
+      "en": "hang out",
+      "vi": "chơi, tụ tập, ở chơi thong thả",
+      "lv": "A2",
+      "t": 555,
+      "x": [
+       [
+        "Bạn bè",
+        "Do you want to {hang out} this weekend?",
+        "Cuối tuần này đi chơi không?"
+       ],
+       [
+        "Quán xá",
+        "We usually {hang out} at a coffee shop.",
+        "Tụi mình hay ngồi ở quán cà phê."
+       ],
+       [
+        "Kể lại",
+        "I {hung out} with my cousins yesterday.",
+        "Hôm qua mình chơi với mấy đứa em họ."
+       ],
+       [
+        "Ở nhà",
+        "I'm just {hanging out} at home.",
+        "Mình chỉ ở nhà chơi thôi."
+       ]
+      ],
+      "line": [
+       "Thanks, but I'm going to {hang out} here tonight.",
+       "Cảm ơn, nhưng tối nay chắc tớ ở đây thôi."
+      ],
+      "scene": "Rachel nhẹ nhàng từ chối lời rủ của Ross.",
+      "use": "hang out (with + người) (at/in + nơi). Quá khứ: hung out.",
+      "tip": "Không nói \"play with friends\" khi đã lớn. Người lớn dùng \"hang out with friends\".",
+      "g": [
+       "After school, they {hang out|hung out} at the park.",
+       "Sau giờ học, tụi nó ra công viên chơi."
+      ],
+      "r": [
+       "Tôi thích đi chơi với bạn bè.",
+       [
+        "I like hanging out with my friends",
+        "I like to hang out with my friends",
+        "I like hanging out with friends",
+        "I like to hang out with friends",
+        "I love hanging out with my friends",
+        "I love hanging out with friends"
+       ]
+      ]
+     }
+    ],
+    "choose": [
+     {
+      "q": "I don't ___ cooking. Let's order pizza.",
+      "a": "feel like",
+      "opts": [
+       "feel like",
+       "look like",
+       "sound like"
+      ],
+      "why": "\"Feel like + V-ing\" là có hứng làm gì."
+     },
+     {
+      "q": "He was ___ call me at nine, but he forgot.",
+      "a": "supposed to",
+      "opts": [
+       "supposed to",
+       "excited about",
+       "up to"
+      ],
+      "why": "Đáng lẽ phải gọi nhưng không gọi: was supposed to."
+     },
+     {
+      "q": "I lost that job, but maybe it's ___.",
+      "a": "for the best",
+      "opts": [
+       "for the best",
+       "the best",
+       "better the best"
+      ],
+      "why": "\"For the best\" là lời an ủi: có khi vậy lại tốt hơn."
+     },
+     {
+      "q": "It's noisy here. Sorry, I didn't ___ your name.",
+      "a": "catch",
+      "opts": [
+       "catch",
+       "put together",
+       "ask out"
+      ],
+      "why": "\"Catch\" ở đây là nghe kịp."
+     }
+    ],
+    "talk": [
+     [
+      "Bạn muốn rủ một người bạn đi chơi tối thứ Bảy. Nhắn tin mở lời thế nào?",
+      "Hey! What are you up to on Saturday night? Do you want to hang out?"
+     ],
+     [
+      "Bạn được rủ đi karaoke nhưng tối nay không có hứng. Từ chối khéo ra sao?",
+      "Thanks for asking, but I don't feel like going out tonight. Maybe next week?"
+     ],
+     [
+      "Bạn thân vừa chia tay người yêu và rất buồn. Bạn nói gì?",
+      "I'm so sorry. Maybe it's for the best. Do you want to stay with me tonight?"
+     ]
+    ],
+    "write": [
+     "Viết về một kế hoạch không diễn ra như ý.",
+     "I was supposed to hang out with my friends last Saturday. I was really excited about it. But then it rained, and nobody felt like going out. So I stayed home and put together a new bookcase. Maybe it was for the best!"
+    ]
+   },
+   {
+    "title": "Một ngày dài",
+    "from": 557,
+    "to": 672,
+    "phrases": [
+     {
+      "id": "long-day",
+      "en": "it's been a long day",
+      "vi": "hôm nay mệt quá, một ngày dài",
+      "lv": "A2",
+      "t": 558,
+      "x": [
+       [
+        "Về nhà",
+        "{It's been a long day}. I'm going to bed.",
+        "Hôm nay mệt quá. Mình đi ngủ đây."
+       ],
+       [
+        "Công việc",
+        "Go home and rest. {It's been a long day}.",
+        "Về nghỉ đi. Hôm nay mệt rồi."
+       ],
+       [
+        "Từ chối",
+        "Can we talk tomorrow? {It's been a long day}.",
+        "Mai nói được không? Hôm nay mình mệt quá."
+       ],
+       [
+        "Du lịch",
+        "We walked for eight hours. {It's been a long day}!",
+        "Tụi mình đi bộ tám tiếng. Một ngày dài thật!"
+       ]
+      ],
+      "line": [
+       "{It's been a long day}.",
+       "Hôm nay dài quá rồi."
+      ],
+      "scene": "Rachel vừa bỏ đám cưới, cãi nhau với bố, nên muốn nghỉ.",
+      "use": "Nói cuối ngày, khi mệt vì nhiều việc. Cũng nói: I had a long day.",
+      "tip": "Không phải nói ngày có nhiều giờ hơn. Ý là \"mệt, nhiều chuyện\".",
+      "g": [
+       "I just want to take a shower and sleep. {It's been a long day|It has been a long day|It was a long day}.",
+       "Mình chỉ muốn tắm rồi ngủ. Hôm nay mệt quá."
+      ],
+      "r": [
+       "Tôi mệt. Hôm nay là một ngày dài.",
+       [
+        "I'm tired. It's been a long day.",
+        "I am tired it's been a long day",
+        "I'm tired it was a long day",
+        "I'm tired it has been a long day"
+       ]
+      ]
+     },
+     {
+      "id": "wish-i-could",
+      "en": "I wish I could",
+      "vi": "giá mà mình làm được; tiếc quá mình không... được",
+      "lv": "B1",
+      "t": 561,
+      "x": [
+       [
+        "Từ chối",
+        "{I wish I could} come, but I have to work.",
+        "Tiếc quá mình không đi được, mình phải làm việc."
+       ],
+       [
+        "Ước mơ",
+        "{I wish I could} speak English like you.",
+        "Giá mà mình nói tiếng Anh được như bạn."
+       ],
+       [
+        "An ủi",
+        "{I wish I could} help you.",
+        "Ước gì mình giúp được bạn."
+       ],
+       [
+        "Xa nhà",
+        "{I wish I could} be there with you.",
+        "Ước gì mình được ở đó với bạn."
+       ]
+      ],
+      "line": [
+       "{I wish I could}, but I don't want to.",
+       "Giá mà được, nhưng tớ không muốn."
+      ],
+      "scene": "Phoebe từ chối giúp lắp đồ, thật thà đến buồn cười.",
+      "use": "I wish I could + động từ: điều mình muốn mà không làm được. \"I wish I could, but...\" là cách từ chối lịch sự.",
+      "tip": "Sau wish dùng \"could\", không dùng \"can\": I wish I could fly.",
+      "g": [
+       "{I wish I could} stay longer, but my bus leaves at nine.",
+       "Ước gì mình ở lại lâu hơn được, nhưng chín giờ xe chạy rồi."
+      ],
+      "r": [
+       "Giá mà tôi có thể giúp bạn.",
+       [
+        "I wish I could help you",
+        "I wish I could help"
+       ]
+      ]
+     },
+     {
+      "id": "have-no-idea",
+      "en": "I have no idea",
+      "vi": "mình không biết gì hết, chịu thôi",
+      "lv": "A2",
+      "t": 592,
+      "x": [
+       [
+        "Hỏi đường",
+        "{I have no idea} where we are.",
+        "Mình không biết tụi mình đang ở đâu nữa."
+       ],
+       [
+        "Công việc",
+        "{I have no idea} how this works.",
+        "Mình chẳng biết cái này hoạt động ra sao."
+       ],
+       [
+        "Bạn bè",
+        "{I had no idea} it was your birthday!",
+        "Mình đâu có biết hôm nay sinh nhật bạn!"
+       ],
+       [
+        "Học hành",
+        "\"What's the answer?\" \"{I have no idea}.\"",
+        "\"Đáp án là gì?\" \"Mình chịu.\""
+       ]
+      ],
+      "line": [
+       "{I have no idea}.",
+       "Tớ chịu, không biết luôn."
+      ],
+      "scene": "Joey và Chandler cầm một con ốc thừa và không biết nó để làm gì.",
+      "use": "Đứng một mình, hoặc + từ để hỏi: I have no idea where / what / why...",
+      "tip": "Sau từ để hỏi thì không đảo ngữ: I have no idea where he is, không phải \"where is he\".",
+      "g": [
+       "{I have no idea} what to wear tonight.",
+       "Mình không biết tối nay mặc gì luôn."
+      ],
+      "r": [
+       "Tôi không biết anh ấy ở đâu cả.",
+       [
+        "I have no idea where he is",
+        "I've no idea where he is"
+       ]
+      ]
+     },
+     {
+      "id": "done-with",
+      "en": "be done with something",
+      "vi": "làm xong, dùng xong cái gì",
+      "lv": "A2",
+      "t": 596,
+      "x": [
+       [
+        "Nhà hàng",
+        "Are you {done with} your plate?",
+        "Quý khách dùng xong đĩa này chưa ạ?"
+       ],
+       [
+        "Công việc",
+        "I'm {done with} the report.",
+        "Mình làm xong báo cáo rồi."
+       ],
+       [
+        "Mượn đồ",
+        "Can I use the pen when you're {done with} it?",
+        "Khi nào bạn dùng xong cây bút cho mình mượn nhé?"
+       ],
+       [
+        "Tình cảm",
+        "I'm {done with} him. He never listens.",
+        "Mình chấm dứt với anh ta rồi. Chẳng bao giờ chịu nghe."
+       ]
+      ],
+      "line": [
+       "{Done with} the bookcase!",
+       "Xong cái giá sách rồi!"
+      ],
+      "scene": "Joey và Chandler khoe thành quả, dù còn dư ốc.",
+      "use": "be done with + danh từ. Khi nói với giọng chán: I'm done with him (mình chấm dứt với anh ta rồi).",
+      "tip": "Làm xong một việc thì sau \"done\" là V-ing: I'm done eating (ăn xong rồi).",
+      "g": [
+       "You can watch TV when you're {done with} your homework.",
+       "Làm xong bài tập thì con được xem TV."
+      ],
+      "r": [
+       "Tôi làm xong bài tập về nhà rồi.",
+       [
+        "I'm done with my homework",
+        "I am done with my homework",
+        "I finished my homework",
+        "I've finished my homework",
+        "I have finished my homework"
+       ]
+      ]
+     },
+     {
+      "id": "should-have",
+      "en": "should have + V3",
+      "vi": "đáng lẽ nên... (mà đã không)",
+      "lv": "B1",
+      "t": 608,
+      "x": [
+       [
+        "Học hành",
+        "I {should have studied} more.",
+        "Đáng lẽ mình phải học nhiều hơn."
+       ],
+       [
+        "Đi lại",
+        "We {should have left} earlier.",
+        "Đáng lẽ tụi mình nên đi sớm hơn."
+       ],
+       [
+        "Bạn bè",
+        "You {should have called} me!",
+        "Đáng lẽ bạn phải gọi cho mình chứ!"
+       ],
+       [
+        "Nhận quà",
+        "A gift for me? You {shouldn't have}!",
+        "Quà cho mình hả? Bày vẽ quá!"
+       ]
+      ],
+      "line": [
+       "I {should have known}.",
+       "Đáng lẽ tôi phải biết chứ."
+      ],
+      "scene": "Ross nhìn loại bia Carol thích và nhớ lại những dấu hiệu mình bỏ lỡ.",
+      "use": "should have + động từ cột 3: tiếc một việc trong quá khứ. shouldn't have + V3: đáng lẽ không nên.",
+      "tip": "Khi nói nghe như \"should've\" hoặc \"shoulda\". Đừng viết thành \"should of\".",
+      "g": [
+       "I'm so full. I {shouldn't have eaten|should not have eaten} that second pizza.",
+       "No quá. Đáng lẽ mình không nên ăn cái pizza thứ hai."
+      ],
+      "r": [
+       "Đáng lẽ tôi phải gọi cho bạn.",
+       [
+        "I should have called you",
+        "I should've called you"
+       ]
+      ]
+     },
+     {
+      "id": "let-me-ask",
+      "en": "let me ask you a question",
+      "vi": "cho mình hỏi câu này",
+      "lv": "A1",
+      "t": 611,
+      "x": [
+       [
+        "Bạn bè",
+        "{Let me ask you a question}. Do you like your job?",
+        "Cho mình hỏi câu này. Bạn có thích công việc của bạn không?"
+       ],
+       [
+        "Công việc",
+        "{Let me ask you a question} about the report.",
+        "Cho mình hỏi một câu về báo cáo."
+       ],
+       [
+        "Riêng tư",
+        "{Let me ask you something}. Are you happy?",
+        "Cho mình hỏi cái này. Bạn có hạnh phúc không?"
+       ],
+       [
+        "Lớp học",
+        "{Let me ask you a question}, class.",
+        "Cô hỏi cả lớp một câu nhé."
+       ]
+      ],
+      "line": [
+       "Ross, {let me ask you a question}.",
+       "Ross, cho tớ hỏi cậu câu này."
+      ],
+      "scene": "Joey chuẩn bị hỏi Ross được chia những gì sau ly hôn.",
+      "use": "Mở đầu trước khi hỏi. Cách khác: Can I ask you something?",
+      "tip": "ask + người, không có \"to\": let me ask you, không phải \"let me ask to you\".",
+      "g": [
+       "{Let me ask you a question|Let me ask you something}. How much did you pay for that?",
+       "Cho mình hỏi câu này. Bạn mua cái đó bao nhiêu tiền?"
+      ],
+      "r": [
+       "Cho tôi hỏi bạn một câu.",
+       [
+        "Let me ask you a question",
+        "Let me ask you something",
+        "Can I ask you a question",
+        "Can I ask you something",
+        "May I ask you a question"
+       ]
+      ]
+     },
+     {
+      "id": "such-a",
+      "en": "such a/an...",
+      "vi": "thật là một..., đúng là một...",
+      "lv": "A2",
+      "t": 622,
+      "x": [
+       [
+        "Khen ngợi",
+        "You're {such a} good friend.",
+        "Bạn đúng là một người bạn tốt."
+       ],
+       [
+        "Thời tiết",
+        "It's {such a} beautiful day!",
+        "Hôm nay đẹp trời quá!"
+       ],
+       [
+        "Phàn nàn",
+        "My room is {such a} mess.",
+        "Phòng mình bừa bộn kinh khủng."
+       ],
+       [
+        "Trải nghiệm",
+        "We had {such a} great time in Da Lat.",
+        "Tụi mình có khoảng thời gian tuyệt vời ở Đà Lạt."
+       ]
+      ],
+      "line": [
+       "I'm {such an} idiot.",
+       "Anh đúng là đồ ngốc."
+      ],
+      "scene": "Ross tự trách vì không nhận ra chuyện của Carol.",
+      "use": "such a/an + (tính từ) + danh từ. So sánh: so + tính từ: She's so nice / She's such a nice person.",
+      "tip": "Danh từ số nhiều hoặc không đếm được thì bỏ \"a\": such nice people, such good food.",
+      "g": [
+       "Thank you for helping me. You're {such a} kind person.",
+       "Cảm ơn bạn đã giúp. Bạn thật là người tử tế."
+      ],
+      "r": [
+       "Cô ấy thật là một giáo viên tốt.",
+       [
+        "She's such a good teacher",
+        "She is such a good teacher",
+        "She's such a great teacher",
+        "She is such a great teacher"
+       ]
+      ]
+     },
+     {
+      "id": "get-through",
+      "en": "get through something",
+      "vi": "vượt qua (giai đoạn khó)",
+      "lv": "B1",
+      "t": 636,
+      "x": [
+       [
+        "Động viên",
+        "We'll {get through} this together.",
+        "Tụi mình sẽ cùng nhau vượt qua chuyện này."
+       ],
+       [
+        "Công việc",
+        "I need coffee to {get through} the day.",
+        "Mình cần cà phê để sống sót qua ngày hôm nay."
+       ],
+       [
+        "Gia đình",
+        "My family helped me {get through} it.",
+        "Gia đình đã giúp mình vượt qua chuyện đó."
+       ],
+       [
+        "Học hành",
+        "How did you {get through} your exams?",
+        "Bạn vượt qua kỳ thi kiểu gì vậy?"
+       ]
+      ],
+      "line": [
+       "How did you {get through} it?",
+       "Sao anh vượt qua được chuyện đó?"
+      ],
+      "scene": "Ở bữa tối, Monica nghe Paul kể chuyện ly hôn.",
+      "use": "get through + chuyện khó: this, the week, an exam. Hay dùng để động viên.",
+      "tip": "go through là đang trải qua; get through là đã vượt qua được.",
+      "g": [
+       "It was a hard year, but we {got through} it.",
+       "Đó là một năm khó khăn, nhưng tụi mình đã vượt qua."
+      ],
+      "r": [
+       "Bạn sẽ vượt qua được chuyện này.",
+       [
+        "You'll get through this",
+        "You will get through this",
+        "You'll get through it",
+        "You will get through it",
+        "You can get through this"
+       ]
+      ]
+     },
+     {
+      "id": "times-a-week",
+      "en": "... times a week",
+      "vi": "... lần một tuần",
+      "lv": "A1",
+      "t": 629,
+      "x": [
+       [
+        "Thể thao",
+        "I go to the gym three {times a week}.",
+        "Mình đi tập gym ba lần một tuần."
+       ],
+       [
+        "Sức khỏe",
+        "Take this medicine two {times a day}.",
+        "Uống thuốc này hai lần một ngày."
+       ],
+       [
+        "Gia đình",
+        "I visit my parents four {times a year}.",
+        "Mình về thăm bố mẹ bốn lần một năm."
+       ],
+       [
+        "Học hành",
+        "We have English class three {times a week}.",
+        "Tụi mình học tiếng Anh ba buổi một tuần."
+       ]
+      ],
+      "line": [
+       "She started going to the dentist four and five {times a week}.",
+       "Cô ấy bắt đầu đi nha sĩ bốn, năm lần một tuần."
+      ],
+      "scene": "Ross kể dấu hiệu đáng ngờ: chẳng ai đi nha sĩ nhiều đến thế.",
+      "use": "số + times a + day/week/month/year. Một lần là once, hai lần là twice.",
+      "tip": "Không nói \"one time a week\" trong câu thường ngày, nói \"once a week\". Hỏi: How often...?",
+      "g": [
+       "She calls her mom five {times a week}.",
+       "Cô ấy gọi cho mẹ năm lần một tuần."
+      ],
+      "r": [
+       "Tôi nấu ăn ba lần một tuần.",
+       [
+        "I cook three times a week",
+        "I cook 3 times a week",
+        "Three times a week I cook"
+       ]
+      ]
+     },
+     {
+      "id": "cut-off",
+      "en": "cut someone off",
+      "vi": "ngắt lời ai, làm ai bị ngắt giữa chừng",
+      "lv": "B1",
+      "t": 669,
+      "x": [
+       [
+        "Điện thoại",
+        "Sorry, we got {cut off}. What did you say?",
+        "Xin lỗi, nãy bị ngắt máy. Bạn nói gì nhỉ?"
+       ],
+       [
+        "Cuộc họp",
+        "Please don't {cut} me {off}. Let me finish.",
+        "Đừng ngắt lời mình. Để mình nói hết."
+       ],
+       [
+        "Xin lỗi",
+        "Sorry, I didn't mean to {cut} you {off}.",
+        "Xin lỗi, mình không cố ý ngắt lời bạn."
+       ],
+       [
+        "Giao thông",
+        "That car just {cut} us {off}!",
+        "Chiếc xe kia vừa tạt đầu xe mình!"
+       ]
+      ],
+      "line": [
+       "Hi, machine {cut} me {off} again.",
+       "Chào, máy lại ngắt lời em rồi."
+      ],
+      "scene": "Rachel để lại lời nhắn quá dài cho Barry nên máy trả lời tự động ngắt.",
+      "use": "cut + người + off. Bị ngắt: get cut off (hay dùng khi rớt cuộc gọi).",
+      "tip": "Người nằm ở giữa: cut me off. Trong giao thông, \"cut me off\" là tạt đầu xe.",
+      "g": [
+       "He's so rude. He always {cuts} people {off} when they're talking.",
+       "Anh ta bất lịch sự ghê. Lúc nào cũng ngắt lời người khác."
+      ],
+      "r": [
+       "Xin lỗi, tôi không cố ý ngắt lời bạn.",
+       [
+        "Sorry, I didn't mean to cut you off.",
+        "I'm sorry I didn't mean to cut you off",
+        "Sorry I did not mean to cut you off"
+       ]
+      ]
+     }
+    ],
+    "choose": [
+     {
+      "q": "It was ___ beautiful wedding!",
+      "a": "such a",
+      "opts": [
+       "such a",
+       "so",
+       "such"
+      ],
+      "why": "Có danh từ đếm được \"wedding\" nên dùng such a. \"So\" chỉ đi với tính từ: so beautiful."
+     },
+     {
+      "q": "I ___ come to your party, but I'm sick.",
+      "a": "wish I could",
+      "opts": [
+       "wish I could",
+       "have no idea",
+       "should have"
+      ],
+      "why": "Từ chối lịch sự: I wish I could, but..."
+     },
+     {
+      "q": "We missed the bus. We ___ left earlier.",
+      "a": "should have",
+      "opts": [
+       "should have",
+       "are supposed to",
+       "wish I could"
+      ],
+      "why": "Tiếc một việc đã qua: should have + V3."
+     },
+     {
+      "q": "She's strong. She'll ___ this.",
+      "a": "get through",
+      "opts": [
+       "get through",
+       "cut off",
+       "be done with"
+      ],
+      "why": "\"Get through\" là vượt qua chuyện khó."
+     }
+    ],
+    "talk": [
+     [
+      "Sếp nhờ bạn ở lại làm thêm, nhưng bạn đã có hẹn. Từ chối lịch sự thế nào?",
+      "I wish I could, but I have plans tonight. Can I do it tomorrow morning?"
+     ],
+     [
+      "Cuộc gọi với khách bị rớt, bạn gọi lại. Câu đầu tiên bạn nói là gì?",
+      "Hi, sorry about that. We got cut off. What were you saying?"
+     ],
+     [
+      "Bạn được mời tới nhà hàng và món ăn rất ngon. Bạn khen ra sao?",
+      "Thank you for dinner. This is such a nice restaurant! We should have come here sooner."
+     ]
+    ],
+    "write": [
+     "Viết về một ngày dài và mệt của bạn.",
+     "It's been a long day. I had three meetings, and people cut me off all the time. I have no idea how I got through it. I should have gone to bed earlier last night. But I'm done with work now, and I have such a good book to read!"
+    ]
+   }
+  ]
+ }
+]
