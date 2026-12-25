@@ -523,7 +523,7 @@ R Mình không nghĩ vậy. | I don't think so
 P \bi don't think so\b
 
 # wait-a-minute | wait a minute | khoan đã, chờ chút | A1 | 19:47
-L Well, {wait a minute}. Why is she in the title? | Ơ, khoan đã. Sao lại có họ của cô ta trong đó?
+L {Wait a minute}. Why is she in the title? | Khoan đã. Sao lại có họ của cô ta trong đó?
 S Ross vừa nghe thấy họ của Susan cũng nằm trong tên em bé.
 U Nói khi vừa nhận ra điều lạ, hoặc nhờ người khác chờ. Giống vậy: Wait a second. Hold on.
 T "Wait a minute" có hai cách dùng. Nói nhẹ nhàng thì nghĩa là "chờ chút nha". Nói với giọng ngạc nhiên thì nghĩa là "khoan, có gì đó sai sai". Với khách hàng, hãy nói lịch sự: "One moment, please".
