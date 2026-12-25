@@ -104,6 +104,7 @@ button:active,.btn:active { transform:translateY(1px); }
 .box:nth-child(5n+3) { --c:var(--sage); --t:#17291f; --r:var(--card); }
 .box:nth-child(5n+4) { --c:var(--night); --t:#fff; --r:var(--rose); }
 .box:nth-child(5n) { --c:var(--rose); --t:var(--ink); --r:var(--pine); }
+.box.special { --c:var(--night); --t:#fff; --r:var(--gold); grid-column:1/-1; }
 .box > * { position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:flex-end; gap:4px; min-height:150px; padding:18px 74px 18px 20px; border-radius:16px;
   background:linear-gradient(var(--r),var(--r)) right 29px top/10px 100% no-repeat var(--c); color:var(--t); text-decoration:none; transition:transform .15s; }
 .box > *::after { content:""; position:absolute; right:3px; top:12px; width:62px; height:44px; background:var(--r);

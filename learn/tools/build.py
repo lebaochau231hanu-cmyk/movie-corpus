@@ -86,6 +86,8 @@ def parse(path):
             errors.append(f"{where}: unknown line type {tag!r}")
     for k in ("season", "episode", "part"):
         meta[k] = int(meta[k])
+    if "special" in meta:
+        meta["special"] = meta["special"] == "yes"
     meta["id"] = path.stem
     meta["from"], meta["to"] = secs(meta["from"]), secs(meta["to"])
     meta["sessions"] = sessions

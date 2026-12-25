@@ -1,0 +1,91 @@
+# id | người nói trong phim: cảm xúc | cảm xúc của 4 câu ví dụ | câu "Đổi bối cảnh" | câu "Dịch ngược"
+# "f:" hoặc "m:" ở đầu buộc dùng giọng nữ hoặc nam; "a / b" là hai người trong một đoạn hỏi đáp
+opening-act | Chandler: dry, explaining | excited | reassuring | playful | proud | curious | reassuring
+sit-through | Chandler: dry, explaining | weary | firm, laughing | hungry, amused | fond, tired | bored, amazed | weary
+fight-traffic | Chandler: weary, explaining | tired | exhausted | smug, happy | organized, friendly | practical | tired
+get-smell-out | Marsha: indignant, comic | frustrated | laughing, humming mood | puzzled | laughing, tired | delighted | laughing, humming mood
+ex-wife | Marsha: curious, pointed | whispering, nervous | matter-of-fact | surprised | firm friend | awkward, amused | firm friend
+paranoid | Carol: making awkward small talk | laughing at self | whispering, nervous | amused | reassuring | amused | reassuring
+after-all | Chandler: sitcom voice, amused | delighted | relieved | laughing, relieved | softening | relieved, proud | relieved
+misunderstanding | Chandler: dry, joking | polite, firm | relieved | thoughtful | helpful, professional | surprised, defensive | relieved
+that-would-be | Chandler: sheepish, comic | annoyed / sheepish | friendly cashier | curious / proud | curious / warm, amused | annoyed / apologetic | sheepish
+note-to-self | Chandler: nervous, rambling | cheerful | wry, laughing | casual | helpful | laughing at self | casual
+ball-up | Chandler: nervous, rambling | storytelling | scolding parent | practical, amused | exasperated | storytelling | storytelling
+fluff-pillow | Phoebe: gentle, puzzled | friendly | delighted | instructing | cheerful hotel guest | hurried | delighted
+ammunition | Monica: tense, defensive | practical warning | sighing, amused | calm advice | serious news voice | tense, laughing | cautious
+chaotic | Phoebe: gentle, whimsical | friendly explaining | tired, fond | laughing, exhausted | stressed storytelling | apologetic, laughing | tired, fond
+as-far-as-concerned | Monica: resentful, dry | enthusiastic | forgiving, firm | pleased | reassuring | warm, generous | enthusiastic
+do-no-wrong | Monica: resentful, dry | amused, jealous | resentful | matter-of-fact | teasing | amused | amused, jealous
+engagement-ring | Rachel: worried, casual | romantic, laughing | thrilled | thrilled | curious | whispering, excited | thrilled
+dread | Rachel: panicked, near tears | gloomy | sleepy, gloomy | sympathetic | nervous, quiet | nervous | gloomy
+stomp-on | Rachel: panicked, rehearsing | brisk | sad gossip | annoyed, tired | instructing | squeamish | annoyed, tired
+easy-calm | Monica: reassuring, calm | calming | caring | alarmed, careful | nervous, laughing | kind | nervous, laughing
+in-perspective | Chandler: dry, stunned | thoughtful | humbled | gentle advice | awed | humbled | thoughtful
+fit-into | Rachel: gentle, curious | laughing, embarrassed | pleased | determined | doubtful | laughing | laughing, embarrassed
+up-to-me | Ross: trying to sound calm | easygoing | apologetic | generous | wise parent | easygoing | apologetic
+presumably | Chandler: dry, joking | quiet, thoughtful | professional | hopeful | careful shopper | thoughtful | professional
+unbelievably | Monica: guilty, whispering | delighted | shocked | grateful | shivering | exhausted | delighted
+on-my-part | Monica: guilty, whispering | sincere, professional | sad, calm | admiring | professional, apologetic | professional, apologetic | sincere, professional
+take-heat-off | Monica: hopeful, scheming | sly, whispering | professional | resentful | sports commentator | pleading, whispering | resentful
+at-the-altar | Judy: sweetly cutting | gossiping, sympathetic | storytelling | loving, playful | tender | sympathetic | gossiping, sympathetic
+an-expression | Judy: innocent, dismissive | laughing | curious | amused | pleased | kind teacher | laughing
+chubby | Jack: cheerful, oblivious | cooing, delighted | laughing, nostalgic | fond, amused | cheerful storyteller | cooing, delighted | laughing, nostalgic
+shoot-for-stars | Jack: proud, pompous | inspiring | casual | impressed | fond, inspired | inspiring | casual
+get-published | Jack: proud, pompous | proud | matter-of-fact | thrilled | gossiping | admiring | thrilled
+satisfied-with | Jack: well-meaning, oblivious | friendly salesperson | determined | professional, warm | content, wise | surprised | determined
+have-it-all | Jack: well-meaning, oblivious | admiring | gentle, practical | determined | amused, realistic | envious | gentle, practical
+thank-god | Jack: fond, oblivious | relieved, emotional | exhausted, happy | relieved, breathless | out of breath, amused | relieved | relieved, emotional
+share-with | Jack: jolly, expectant | excited | matter-of-fact | generous, friendly | encouraging teacher | warm, sincere | excited
+heres-the-deal | Ross: nervous, bracing himself | playful, negotiating | explaining quickly | firm, warm parent | pleased | playful, negotiating | playful, negotiating
+raise-a-child | Ross: rushed, nervous | proud, fond | friendly | sincere | matter-of-fact | thoughtful | proud, fond
+a-pro | Ross: dry, mock admiration | impressed, laughing | admiring | practical advice | organized | impressed | impressed
+dont-speak | Phoebe: flat, matter-of-fact | sad gossip | casual, curious / flat | sheepish | amused, puzzled | regretful | flat, sad
+driven | Phoebe: airy, matter-of-fact | admiring | professional | fond, concerned | impressed | admiring | admiring
+imaginary-friend | Chandler: dry, self-mocking | amused, fond | teasing | storyteller | delighted | nostalgic | amused, fond
+hit-the-lights | Rachel: tired, friendly | sleepy | excited | alarmed | friendly, casual | casual | excited
+get-dumped | Rachel: hopeful, tactless | tearful | outraged | firm friend | laughing at old pain | whispering, sympathetic | tearful
+steer-clear | Ross: gentle, wounded | helpful | joking advice | serious warning | whispering warning | matter-of-fact | helpful
+shell-of | Ross: solemn, really talking about himself | grave storyteller | concerned | wistful | dramatic, joking | reflective, hopeful | dramatic, joking
+got-me | Ross: soft, resigned | puzzled / shrugging | quizzing / defeated, amused | confused / defensive | startled, laughing | puzzled / shrugging | shrugging
+supportive | Carol: reassuring | grateful | content | touched | friendly | happy, relieved | grateful
+for-instance | Susan: cool, challenging | friendly | thoughtful | encouraging | professional | enthusiastic guide | friendly
+as-in | Carol: dry, calm | clear, on the phone | patient, on the phone | amused | amazed | kind teacher | clear, on the phone
+roll-with-punches | Ross: bitter, sharp | experienced, wry | cheerful storytelling | admiring | laughing, tired | reassuring | experienced, wry
+on-the-table | Ross: stubborn, dignified | professional, calm | excited | businesslike | firm | open-minded | professional, calm
+so-tan | Rachel: puzzled | admiring | cheerful | rueful | amused | admiring | puzzled
+maid-of-honor | Rachel: shocked | touched, excited | amused | fond | cheerful | happy | touched, excited
+be-a-thing | Barry: sheepish | gossiping, excited | amused, surprised | enthusiastic | firm, laughing | gossiping | gossiping, excited
+not-quite | Barry: alarmed, embarrassed | hurried / calling back | kind teacher | patient | sheepish | cheerful cook | calling out
+stick-in | Rachel: baffled | casual | alarmed parent | storytelling | delighted | shivering | casual
+than-ive-ever | Barry: sincere, intense | joyful | tired, proud | overheated | admiring | happy | joyful
+get-credit | Ross: indignant | resentful | supportive, firm | respectful | warm, sincere | fair, firm | resentful
+suggesting | Carol: disbelieving | practical | polite traveler | offended | matter-of-fact | sensible | polite traveler
+border-on | Carol: exasperated, dry | uncomfortable | shocked, laughing | exhausted | puzzled | annoyed | uncomfortable
+wind-up | Susan: shrewd, accusing | amused | laughing storytelling | warning | laughing at self | wise warning | amused
+to-be | Oberman: professional, dry | warm | friendly nurse | cheerful | proud, happy | polite | cheerful
+thanks-for-sharing | Oberman: dry, polite | warm teacher | delighted | dry, disgusted | tender | delighted | warm
+lie-back | Oberman: professional, calm | professional dentist | dreamy | caring | soothing yoga teacher | relaxed | soothing yoga teacher
+this-particular | Ross: hurt, giving up | friendly shop assistant | cheerful | curious | curious / dreamy | moved | cheerful
+tilt-head | Phoebe: whimsical, absorbed | cheerful photographer | polite hairdresser | fond, laughing | friendly | storytelling | cheerful photographer
+well-up | Ross: teasing, tender | moved | sentimental | touched | teasing, laughing | touched | teasing, tender
+cheap-shot | Rachel: giggling, satisfied | hurt | serious commentator | sincere, ashamed | angry | disapproving | sincere, ashamed
+
+D |
+1 | polite, firm | whispering | tired, laughing
+2 | embarrassed, apologetic | sympathetic, warm | hurried, friendly
+3 | calming, warm | easygoing | shocked, caring
+4 | professional, apologetic | encouraging | sly, whispering
+5 | practical, playful | relieved | admiring
+6 | caring, warm | clear, on the phone | easygoing
+7 | touched, excited | admiring, friendly | easygoing
+8 | tender, moved | cheerful photographer | sincere, ashamed
+
+W |
+1 | excited storytelling
+2 | amused storytelling
+3 | reflective, warm
+4 | amused storytelling
+5 | fond, grateful
+6 | honest, then cheerful
+7 | laughing storytelling
+8 | tender, then laughing
