@@ -183,25 +183,14 @@ const epName = h => isFilm(h) ? h.show : `${h.show} mùa ${h.season} tập ${h.e
 const epShort = h => isFilm(h) ? h.show : `Ep. ${h.episode}`;
 /** Cụm đã dạy ở buổi trước và xuất hiện lại trong đoạn phim của buổi này. */
 function metAgain(lesson, si) {
-  if (lesson.levels) return metAgainLevels(lesson, si);
   const s = lesson.sessions[si], out = [];
   for (const [id, e] of PHRASES) {
     if (e.lesson === lesson && e.si >= si) break;            // PHRASES xếp theo thứ tự dạy
-    if (!e.lesson.special !== !lesson.special) continue;     // người học có thể chưa học Special Part, nên hai bên không nhắc cụm của nhau
+    if (e.lesson.show === lesson.show && !e.lesson.special !== !lesson.special) continue;   // người học có thể chưa học Special Part, nên hai bên không nhắc cụm của nhau
     const hit = SEEN[id].find(h => sameEp(h, lesson) && h.t >= s.from && h.t <= s.to);
     if (hit) out.push({ ...e, id, hit });
   }
-  return out.slice(-6);
-}
-/** Bài chia Easy, Medium, Hard: ba mức cùng học một đoạn phim, nên các cụm gặp lại được chia đều cho ba mức. */
-function metAgainLevels(lesson, si) {
-  const s = lesson.sessions[si], out = [];
-  for (const [id, e] of PHRASES) {
-    if (e.lesson === lesson) break;
-    const hit = SEEN[id].find(h => sameEp(h, lesson) && h.t >= s.from && h.t <= s.to);
-    if (hit) out.push({ ...e, id, hit });
-  }
-  return out.filter((_, i) => i % lesson.days.length === dayOf(lesson, si) - 1);
+  return out.slice(isFilm(lesson) ? -15 : -6);
 }
 /** Các lần cụm này xuất hiện ở phim khác, mỗi phim tối đa hai câu. */
 function metElsewhere(id, lesson) {
@@ -221,9 +210,9 @@ const dayOf = (l, si) => l.days.findIndex((_, i) => si < dayRange(l, i + 1)[1]) 
 const groups = (l, d) => { const [a, b] = dayRange(l, d); return l.sessions.slice(a, b).map((s, i) => ({ s, si: a + i, n: i + 1 })); };
 const dayPhrases = (l, d) => groups(l, d).flatMap(g => g.s.phrases);
 const groupName = (l, si) => { const d = dayOf(l, si), n = `nhóm ${si - dayRange(l, d)[0] + 1}`; return l.special ? n : `${dayName(l, d)}, ${n}`; };
-/** @levels yes: bài chia theo ba mức thay cho Day. */
-const LEVELS = [['Easy', 'Cụm hay gặp nhất, dùng được ngay mỗi ngày'], ['Medium', 'Cụm quen thuộc, cần để ý cách dùng'], ['Hard', 'Idiom và phrasal verb hay mà người Mỹ dùng thường xuyên']];
-const dayName = (l, d) => l.levels ? LEVELS[d - 1][0] : `Day ${d}`;
+/** Phim lẻ (@scenes tên ; tên) chia theo phân cảnh nối tiếp nhau trong phim thay cho Day. */
+const dayName = (l, d) => `${l.scenes ? 'Phân cảnh' : 'Day'} ${d}`;
+const sceneTime = (l, d) => { const g = groups(l, d); return `Từ phút ${mmss(g[0].s.from)} đến ${mmss(g[g.length - 1].s.to)}`; };
 /** Special Part (@special yes): các cụm khó của cả tập, chỉ chia nhóm chứ không chia Day. */
 const partName = l => l.special ? 'Special Part' : `Part ${l.part}`;
 
@@ -278,7 +267,7 @@ const EX = [
   ['talk', 'Phản xạ hội thoại', 'Đáp lại một tình huống có thật'],
   ['write', 'Kể chuyện của bạn', 'Viết 3–5 câu với các cụm vừa học'],
 ];
-const doneKey = (l, si, ex) => `${l.id}/${si + 1}/${ex}`;
+const doneKey = (l, si, ex) => `${l.id}/${l.scenes ? 'c' : ''}${si + 1}/${ex}`;
 const doneCount = (l, si) => EX.filter(([k]) => state.done[doneKey(l, si, k)]).length;
 const crumbs = (...links) => `<p class="small muted">${links.map(([t, h]) => `<a href="${h}">${esc(t)}</a>`).join(' › ')}</p>`;
 
@@ -289,7 +278,7 @@ const groupsDone = (l, list) => { const d = list.reduce((a, g) => a + doneCount(
 /** Các bước học: [tên, cách làm, hình vẽ]. */
 const STEPS5 = [
   ['Xem lần 1', 'Xem một nửa tập, bật phụ đề song song Anh – Việt. Cứ xem và tận hưởng, không cần dừng.', '<rect x="9" y="15" width="40" height="27" rx="3"/><path d="M22 49h14M25 22l11 6.500-11 6.500z"/>'],
-  ['Học từ vựng trên web', 'Học từng Day (hoặc từng mức Easy, Medium, Hard) hay học luôn cả Part. Bấm 🎬 để nghe tiếng gốc trong phim, 🔊 để nghe giọng AI. Đọc kỹ xem cụm đó dùng khi nào, cần thì ghi vào vở.', '<path d="M9 13q11-3 20 4 9-7 20-4v31q-11-3-20 4-9-7-20-4zM29 17v31"/>'],
+  ['Học từ vựng trên web', 'Học từng Day (phim lẻ thì học từng phân cảnh) hay học luôn cả Part. Bấm 🎬 để nghe tiếng gốc trong phim, 🔊 để nghe giọng AI. Đọc kỹ xem cụm đó dùng khi nào, cần thì ghi vào vở.', '<path d="M9 13q11-3 20 4 9-7 20-4v31q-11-3-20 4-9-7-20-4zM29 17v31"/>'],
   ['Làm bài tập', 'Học xong nhóm nào thì làm bài tập của nhóm đó.', '<path d="M12 46l3-12 24-24 9 9-24 24zM34 15l9 9M12 46l12-3"/>'],
   ['Xem lần 2', 'Vẫn bật phụ đề. Dừng lại vài lần để ngấm cách nhân vật dùng các cụm vừa học.', '<path d="M6 29q23-28 46 0-23 28-46 0z"/><circle cx="29" cy="29" r="7"/>'],
   ['Xem lần 3', 'Tắt hẳn phụ đề, chỉ nghe cho ngấm.', '<path d="M10 36V30a19 19 0 0 1 38 0v6M10 34h7v13h-3a4 4 0 0 1-4-4zM48 34h-7v13h3a4 4 0 0 0 4-4z"/>'],
@@ -350,7 +339,7 @@ function episodePage(name, sn, ep) {
     <details class="phrase"><summary>Các nhân vật</summary><div class="body"><dl class="people">${info.people.map(([n, t]) => `<div><dt>${esc(n)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl></div></details>
     <h2>Chọn phần để học</h2><ul class="boxes two">${(isFilm(l) ? parts.map(x => x.part) : [1, 2]).map(n => {
       const x = parts.find(y => y.part === n), t = info.parts[n] || '';
-      return x ? box(lessonUrl(x), `Part ${n}`, t, x.levels ? `Từ phút ${mmss(x.from)} đến ${mmss(x.to)} · ${countOf(x)} cụm` : `${countOf(x)} cụm · ${x.days.length} Day · phút ${mmss(x.from)}–${mmss(x.to)}`) : soonBox(`Part ${n}`, t, 'Coming soon');
+      return x ? box(lessonUrl(x), `Part ${n}`, t, x.scenes ? `Từ phút ${mmss(x.from)} đến ${mmss(x.to)} · ${x.scenes.length} phân cảnh · ${countOf(x)} cụm` : `${countOf(x)} cụm · ${x.days.length} Day · phút ${mmss(x.from)}–${mmss(x.to)}`) : soonBox(`Part ${n}`, t, 'Coming soon');
     }).join('')}${parts.filter(x => x.special).map(x => box(lessonUrl(x), partName(x), 'Cụm khó hơn và hay của cả tập: idiom, collocation, phrasal verb không có trong Part 1 và Part 2.',
       `${countOf(x)} cụm`, 'special')).join('')}</ul>
     <h2>Cần ôn lại</h2>${againCard(l)}`;
@@ -396,7 +385,7 @@ function lessonPage(l) {
     <p class="muted">${l.special ? `${countOf(l)} cụm khó hơn của cả tập, không có trong Part 1 và Part 2.` : `Phút ${mmss(l.from)}–${mmss(l.to)} trong phim.`} Bạn đã học phần này <b>${clockText(partTime(l))}</b>.</p>
     ${l.special ? groupList(l, 1) : `<ul class="boxes${l.days.length % 3 ? ' two' : ' three'}">${l.days.map((_, i) => {
       const d = i + 1, list = groups(l, d), t = spent(`${l.id}/d${d}`);
-      return box(dayUrl(l, d), dayName(l, d), l.levels ? LEVELS[i][1] : `${d > 1 ? `Ôn lại Day ${d - 1}, rồi học ` : ''}${dayPhrases(l, d).length} cụm mới`, [l.levels ? `${dayPhrases(l, d).length} cụm` : '', groupsDone(l, list), t ? `⏱ ${clockText(t)}` : ''].filter(Boolean).join(' · '));
+      return box(dayUrl(l, d), dayName(l, d), l.scenes ? l.scenes[i] : `${d > 1 ? `Ôn lại Day ${d - 1}, rồi học ` : ''}${dayPhrases(l, d).length} cụm mới`, [l.scenes ? `${sceneTime(l, d)} · ${dayPhrases(l, d).length} cụm` : '', groupsDone(l, list), t ? `⏱ ${clockText(t)}` : ''].filter(Boolean).join(' · '));
     }).join('')}</ul>`}
     <div class="bar"><a class="btn" href="${lessonUrl(l)}/test">Kiểm tra cả ${partName(l)}</a>
       <button class="ghost" id="word">Tải bài tập (Word)</button><button class="ghost" id="excel">Tải danh sách từ (Excel)</button></div>
@@ -407,8 +396,8 @@ function lessonPage(l) {
 
 function dayPage(l, d) {
   const old = d > 1 && state.done[`${l.id}/d${d}/review`];
-  app.innerHTML = `${crumbs(toHome(), ...toEp(l), toPart(l))}<h1>${l.levels ? `${partName(l)} · ` : ''}${dayName(l, d)}</h1>
-    ${l.levels ? `<p class="muted">${LEVELS[d - 1][1]}.</p>` : ''}${d > 1 && !l.levels ? `<section class="again"><h3>Ôn Day ${d - 1} trước nhé</h3><p>15 câu, ưu tiên các cụm bạn từng trả lời sai.${old ? ` Lần trước bạn đúng <b>${old}</b>.` : ''}</p>
+  app.innerHTML = `${crumbs(toHome(), ...toEp(l), toPart(l))}<h1>${dayName(l, d)}${l.scenes ? `: ${esc(l.scenes[d - 1])}` : ''}</h1>
+    ${l.scenes ? `<p class="muted">${sceneTime(l, d)} trong phim.</p>` : ''}${d > 1 && !l.scenes ? `<section class="again"><h3>Ôn Day ${d - 1} trước nhé</h3><p>15 câu, ưu tiên các cụm bạn từng trả lời sai.${old ? ` Lần trước bạn đúng <b>${old}</b>.` : ''}</p>
       <div class="bar"><a class="btn" href="${dayUrl(l, d)}/review">Ôn tập Day ${d - 1}</a></div></section><h2>Học Day ${d}</h2>` : ''}
     <p>${dayPhrases(l, d).length} cụm mới, chia thành ${groups(l, d).length} nhóm nhỏ. Xong nhóm nào thì nghỉ một chút rồi học tiếp.</p>
     ${groupList(l, d)}
@@ -437,7 +426,7 @@ function phraseCard(p, l) {
 function sessionPage(l, si) {
   const s = l.sessions[si], again = metAgain(l, si), d = dayOf(l, si), last = dayRange(l, d)[1] - 1;
   app.innerHTML = `${crumbs(toHome(), ...toEp(l), ...(l.special ? [] : [toPart(l)]), toDay(l, d))}
-    <h1>${esc(s.title)}</h1><p class="muted">${l.levels ? `${partName(l)} · ${dayName(l, d)} · ` : ''}Đoạn phim ${mmss(s.from)}–${mmss(s.to)} · ${s.phrases.length} cụm mới</p>
+    <h1>${esc(s.title)}</h1><p class="muted">Đoạn phim ${mmss(s.from)}–${mmss(s.to)} · ${s.phrases.length} cụm mới</p>
     <div class="bar"><a class="btn" href="#bai-tap" id="toEx">Tới phần bài tập</a></div>
     ${again.length ? `<section class="again"><h3>Gặp lại</h3><p>Các cụm bạn đã học lại xuất hiện trong đoạn phim này.</p>${again.map(a => `<details class="phrase"><summary lang="en">${esc(a.p.en)}</summary><div class="body">
       <p class="vi">${esc(a.p.vi)}</p><p class="small muted">Học ở ${esc(taughtAt(a, l))}. Lần này ở phút ${mmss(a.hit.t)}:</p>
@@ -668,10 +657,10 @@ let xlsxLib;
 async function excelFile(l) {
   xlsxLib ||= new Promise((ok, no) => { document.head.append(Object.assign(document.createElement('script'), { src: '../xlsx.full.min.js', onload: ok, onerror: () => { xlsxLib = null; no(new Error('xlsx')); } })); });
   await xlsxLib;
-  const rows = l.sessions.flatMap((s, i) => s.phrases.map(p => ({ ...(l.special ? {} : l.levels ? { 'Mức độ': dayName(l, dayOf(l, i)) } : { 'Day': dayOf(l, i) }), 'Nhóm': i - dayRange(l, dayOf(l, i))[0] + 1, 'Cụm từ': p.en, 'Nghĩa': p.vi, 'Mức': p.lv, 'Phút': mmss(p.t), 'Câu trong phim': plain(p.line[0]), 'Dịch': p.line[1], 'Cách dùng': p.use, 'Dễ nhầm': p.tip,
+  const rows = l.sessions.flatMap((s, i) => s.phrases.map(p => ({ ...(l.special ? {} : l.scenes ? { 'Phân cảnh': dayOf(l, i) } : { 'Day': dayOf(l, i) }), 'Nhóm': i - dayRange(l, dayOf(l, i))[0] + 1, 'Cụm từ': p.en, 'Nghĩa': p.vi, 'Mức': p.lv, 'Phút': mmss(p.t), 'Câu trong phim': plain(p.line[0]), 'Dịch': p.line[1], 'Cách dùng': p.use, 'Dễ nhầm': p.tip,
     ...Object.fromEntries(p.x.map((x, k) => [`Ví dụ ${k + 1}`, plain(x[1])])) })));
   const ws = XLSX.utils.json_to_sheet(rows), wb = XLSX.utils.book_new();
-  ws['!cols'] = [...(l.special ? [] : [l.levels ? 9 : 6]), 7, 28, 34, 6, 7, 44, 44, 50, 50, 44, 44, 44, 44].map(wch => ({ wch }));
+  ws['!cols'] = [...(l.special ? [] : [l.scenes ? 10 : 6]), 7, 28, 34, 6, 7, 44, 44, 50, 50, 44, 44, 44, 44].map(wch => ({ wch }));
   XLSX.utils.book_append_sheet(wb, ws, 'Từ vựng'); XLSX.writeFile(wb, fileName(l) + '.xlsx');
 }
 
@@ -742,7 +731,7 @@ function route() {
     if (own && ex === 'on-lai') return kind ? againRun(own, kind) : againPage(own);
     return episodePage(name, +m[1], +m[2]); }
   if (!l) return home();
-  if (day && !l.special) return ex === 'review' && day > 1 && !l.levels ? dayReview(l, day) : ex === 'test' ? testPage(l, day) : dayPage(l, day);
+  if (day && !l.special) return ex === 'review' && day > 1 && !l.scenes ? dayReview(l, day) : ex === 'test' ? testPage(l, day) : dayPage(l, day);
   if (sn === 'test') return testPage(l); if (!l.sessions[si]) return lessonPage(l);
   if (ex === 'talk' || ex === 'write') return openTask(l, si, ex);
   const qs = ex && questions(l, si, ex);

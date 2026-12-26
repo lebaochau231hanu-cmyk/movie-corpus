@@ -255,7 +255,7 @@ footer { position:relative; z-index:1; padding-top:6px; padding-bottom:84px; tex
   .boxes { grid-template-columns:1fr 1fr; gap:12px; } .boxes:is(.two,.three) { grid-template-columns:1fr; } .films { grid-template-columns:repeat(3,1fr); }
   .box > * { min-height:128px; padding:14px; background-position:right 24px top; background-size:8px 100%; }
   .box > *::after { width:48px; height:34px; right:4px; }
-  .box small { padding-right:30px; } .boxes.two .box small { padding-right:46px; }
+  .box small { padding-right:30px; } .boxes.two .box small { padding-right:46px; } .boxes:is(.two,.three) .box span { padding-right:40px; }
   .guide > summary { padding:14px 104px 14px 16px; } .guide > summary b { font-size:20px; } .guide > summary::before { right:42px; } .guide > summary::after { right:17px; } .guide .body { padding:12px 16px 18px; }
   .films .soon b { font-size:16px; padding-right:24px; }
   .films .door > a { min-height:180px; background-size:12px 100%; background-position:right 40px top; } .films .door > a::after { width:88px; height:62px; right:2px; }
