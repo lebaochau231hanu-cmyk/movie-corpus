@@ -1,0 +1,70 @@
+# id | người nói trong phim: cảm xúc | cảm xúc của 4 câu ví dụ | câu "Đổi bối cảnh" | câu "Dịch ngược"
+# "f:" hoặc "m:" ở đầu buộc dùng giọng nữ hoặc nam; "a / b" là hai người trong một đoạn hỏi đáp
+all-set | Doris: chatty, friendly | f: polite / polite | excited | professional | hurried parent | excited | friendly
+best-way-to | Doris: chatty, confused | polite | encouraging | curious | wise | encouraging | polite
+give-a-lift | Jules: warm, relieved | asking a favor | grateful | kind | grateful | kind | asking a favor
+give-a-hand | Jules: gentle, firm | asking a favor | kind | grateful | kind | asking a favor | kind
+wake-me | Davis: hopeful, sleepy | sleepy | whispering | annoyed | apologetic | polite | sleepy
+big-deal | Matt: apologetic, gentle | nervous | f: sorry / easygoing | warm parent | laughing | easygoing | easygoing
+my-turn | Paige: excited little girl | playful | cheerful | polite | friendly | teasing | cheerful
+not-working | Jules: stressed, explaining | annoyed | polite | frustrated | complaining politely | asking a favor | annoyed
+need-a-favor | Jules: serious, embarrassed | friendly | polite | casual | polite | friendly | polite
+accidentally | Jules: embarrassed | sorry | upset | laughing | amused | sorry | upset
+wrong-person | Jules: embarrassed | polite | worried | complaining | worried | polite | worried
+not-until | Jules: anxious, planning | apologetic | warm | informative | firm parent | practical | informative
+look-for | Ben: urgent, commanding | polite | asking a favor | neutral | relieved | worried | polite
+same-as | Davis: friendly, proud | friendly | excited | casual | polite | surprised, happy | excited
+sure-about | Ben: gently worried | cautious | honest | careful | sincere | concerned | concerned
+not-at-all | Ben: kind, soothing | m: polite / friendly | m: caring / energetic | casual | tired | m: hesitant / warm | casual
+check-with | Jules: upset | professional | parent | helpful | organized | friendly | professional
+lot-going-on | Jules: honest, apologetic | tired | caring | busy | apologetic | tired | tired
+out-of-your-way | Ben: soothing | easygoing | whispering | gentle parent | urgent | polite | sincere
+have-room-for | Becky: stressed | playful | hopeful | practical | helpful | practical | hopeful
+once-in-a-while | Ben: caring, gentle | casual | warm, joking | neutral | relaxed | casual | warm, joking
+deal-with | Jules: impressed, hopeful | tired | admiring | curious | calm | overwhelmed | tired
+so-far | Ben: modest | f: curious / cheerful | curious | casual | excited | proud | cheerful
+set-an-alarm | Davis: resigned | neutral | caring | instructive | happy | apologetic | neutral
+deep-sleeper | Davis: hopeful, whiny | easygoing | polite | amused | whispering | amazed | easygoing
+on-top-of-that | Jules: anxious | frustrated | pleased | miserable | happy | upset | frustrated
+count-on | Jules: earnest | sincere | serious, friendly | grateful | wry | sincere | grateful
+break-into | Ben: conspiratorial | worried | upset | laughing | storytelling | worried | worried
+trust-me-on | Jules: confident | enthusiastic | whispering | advising | teasing | enthusiastic | whispering
+go-off | Ben: urgent, whispering | neutral | apologetic | laughing | annoyed | excited | annoyed
+worth-it | Ben: happy, out of breath | satisfied | persuading | encouraging | calming | delighted | persuading
+cant-thank-enough | Jules: deeply grateful | grateful | sincere, professional | emotional | grateful | overjoyed | grateful
+terrible-with-names | Jules: apologetic, tipsy | embarrassed | admiring | laughing | helpful | embarrassed | embarrassed
+sorry-for-loss | Fiona: gentle | gentle | gentle | gentle, professional | soft | gentle | gentle
+could-use | Jules: vulnerable, honest | tired | friendly | caring | sad | tired | tired
+hold-your-horses | Doris: shouting, annoyed | parent, laughing | hurried, laughing | cautious | calm | playful | laughing
+jump-the-gun | Jules: regretful | cautious | amazed | annoyed at herself | calm | calm | cautious
+put-someone-up | Ben: warm, amused | cheerful | shy | grateful | impressed | generous | shy
+too-much-to-ask | Davis: hopeful, cheeky | frustrated | annoyed, polite | dreamy, joking | shy | tired, complaining | frustrated
+flip-out | Jules: anxious, excited | nervous | excited | nervous | worried | amused | nervous
+on-the-fence | Jules: uncertain | uncertain | neutral | thoughtful | persuading | uncertain | uncertain
+for-the-record | Matt: joking, dignified | teasing | firm | serious | triumphant | teasing | firm
+lay-it-on-me | Jules: bracing herself | m: serious / curious | enthusiastic | bracing | confident | worried | bracing
+piece-of-cake | Ben: relaxed, confident | proud | casual | reassuring | wry | confident | proud
+win-win | Lewis: pleased, scheming | cheerful | playful | enthusiastic | professional | excited | excited
+bad-influence | Jason: joking | laughing | hurt | grateful | concerned | laughing | laughing
+self-explanatory | Davis: dry | casual | helpful | dry | helpful | casual | casual
+pull-it-together | Ben: urgent, firm | firm | caring, firm | honest | coach, shouting | firm, kind | firm, kind
+above-and-beyond | Jules: emotional, grateful | admiring | admiring | grateful | grateful | grateful | admiring
+under-pressure | Jules: impressed | professional | concerned | sympathetic | admiring | kind | professional
+fit-in | Jules: thoughtful, tipsy | honest | reassuring | thoughtful | content | happy | reassuring
+icebreaker | Ben: joking | teacher, cheerful | friendly | amused | playful | cheerful | amused
+
+D |
+1 | polite | kind | polite
+2 | friendly | polite | surprised, gentle
+3 | kind, understanding | polite | cheerful
+4 | gentle | overjoyed, grateful | embarrassed
+5 | bracing | calming, amused | indignant, playful
+6 | confident | firm, encouraging | laughing
+
+W |
+1 | amused, telling a story
+2 | amused, telling a story
+3 | fond, gentle
+4 | amused, grateful
+5 | reflective, amused
+6 | cheerful, telling a story

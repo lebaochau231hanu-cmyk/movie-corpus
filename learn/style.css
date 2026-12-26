@@ -252,7 +252,7 @@ footer { position:relative; z-index:1; padding-top:6px; padding-bottom:84px; tex
   #fullBtn { width:28px; height:28px; padding:0; justify-content:center; border-radius:50%; background:#ffffff1f; } #fullBtn svg { width:13px; height:13px; } #fullBtn span { display:none; }
   .card { padding:16px; } .bar button { flex:1 1 auto; } .lights i:nth-child(n+13) { display:none; }
   .list a.item { padding-left:70px; padding-right:14px; } .list a.item::before { left:13px; } .list a.item::after { left:30px; }
-  .boxes { grid-template-columns:1fr 1fr; gap:12px; } .boxes.two { grid-template-columns:1fr; } .films { grid-template-columns:repeat(3,1fr); }
+  .boxes { grid-template-columns:1fr 1fr; gap:12px; } .boxes:is(.two,.three) { grid-template-columns:1fr; } .films { grid-template-columns:repeat(3,1fr); }
   .box > * { min-height:128px; padding:14px; background-position:right 24px top; background-size:8px 100%; }
   .box > *::after { width:48px; height:34px; right:4px; }
   .box small { padding-right:30px; } .boxes.two .box small { padding-right:46px; }

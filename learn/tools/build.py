@@ -86,12 +86,13 @@ def parse(path):
             errors.append(f"{where}: unknown line type {tag!r}")
     for k in ("season", "episode", "part"):
         meta[k] = int(meta[k])
-    if "special" in meta:
-        meta["special"] = meta["special"] == "yes"
+    for k in ("special", "levels"):
+        if k in meta:
+            meta[k] = meta[k] == "yes"
     meta["id"] = path.stem
     meta["from"], meta["to"] = secs(meta["from"]), secs(meta["to"])
     meta["sessions"] = sessions
-    # @days 3 2 = Day 1 has the first 3 groups, Day 2 the next 2
+    # @days 3 2 = Day 1 has the first 3 groups, Day 2 the next 2 (with @levels yes: Easy, Medium, Hard)
     meta["days"] = [int(n) for n in meta.get("days", "").split()]
     if sum(meta["days"]) != len(sessions):
         errors.append(f"{path.name}: @days must add up to {len(sessions)} groups")
@@ -101,7 +102,8 @@ def parse(path):
 def transcript(path):
     ws = openpyxl.load_workbook(path, read_only=True)["Subtitles"]
     rows = []
-    for t, en, vi in ws.iter_rows(min_row=2, max_col=3, values_only=True):
+    for row in ws.iter_rows(min_row=2, max_col=3, values_only=True):
+        t, en, vi = (*row, None, None)[:3]           # some exports have no translation column
         if en and "♪" not in str(en):
             rows.append((secs(t), re.sub(r"\s+", " ", str(en)).strip(), re.sub(r"\s+", " ", str(vi or "")).strip()))
     return rows
@@ -113,11 +115,16 @@ Oberman Robbie Enterprise Daddy English American Mr. Mrs. Monday Tuesday Wednesd
 
 
 # Lines we do not show to students as reminders (the search site still has them)
-SKIP = re.compile(r"\b(naked|sex|sexually|turned on|horny|virgin\w*|orgasms?|spit on)\b", re.I)
+SKIP = re.compile(r"\b(naked|sex|sexually|turned on|horny|virgin\w*|orgasms?|spit on|sle(ep|pt) with|fucking|bitch|(my|your) ass)\b", re.I)
 
 
 def natural(s):
     """Subtitles are often ALL CAPS; make them readable. Mixed-case lines are kept."""
+    if s != s.upper():                           # "-Hi. -BECKY: (SIGHS) Hey." -> "Hi. Hey."
+        s = re.sub(r"\([A-Z][^)a-z]*\)", " ", s)
+        s = re.sub(r"(^|\s)-(?=\S)", " ", s)
+        s = re.sub(r"(^|(?<=\s))[A-Z][A-Z' ]+\d*: ?", "", s)
+        s = re.sub(r"\s+", " ", s).strip()
     s = re.sub(r"^[A-Z][a-z]+: ", "", s)          # speaker's name
     if s != s.upper():
         s = re.sub(r" [A-Z][a-z]+: .*", "", s)   # a second speaker's name, then their line
