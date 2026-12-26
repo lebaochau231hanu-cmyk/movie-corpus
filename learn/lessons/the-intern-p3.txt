@@ -39,6 +39,7 @@ P \bseat ?belts?\b
 
 # best-way-to | the best way to... | cách tốt nhất để... | A2 | 58:37
 L You know {the best way to} get back to headquarters? | Cô biết đường nào về trụ sở là nhanh nhất không?
+H {the best way to} get back to headquarters
 S Bà Doris lái xe mà không biết đường, còn Jules thì bắt đầu sợ.
 U the best way to + động từ + is...: The best way to learn is to practice.
 T Sau "the best way" là "to" + động từ: "the best way to learn". "Way" có hai nghĩa: cách làm và con đường. "What's the best way to the station?" là hỏi đường tới ga.
@@ -52,6 +53,7 @@ P \bbest way to\b
 
 # check-with | check with someone | hỏi lại ai cho chắc | B1 | 58:56
 L That was two days ago. Why didn't you {check with} me? | Chuyện đó hai ngày trước rồi. Sao em không hỏi lại chị?
+H Why didn't you {check with} me?
 S Jules phát hiện Ben đã bị chuyển đi vì một yêu cầu cô quên mất.
 U check with + người (+ first). Hỏi xem được không: I'll check with my boss.
 T "Check with me" là hỏi ý mình trước. "Check me" thì là kiểm tra người mình, nghe rất lạ. "Check on me" lại là ghé xem mình có ổn không.
@@ -65,6 +67,7 @@ P \bcheck with\b
 
 # lot-going-on | have a lot going on | đang có nhiều chuyện | B1 | 59:28
 L Look, I {have a lot going on}, and I'm a very private person. | Bác biết đó, tôi đang có nhiều chuyện, mà tôi lại là người khá kín.
+H I {have a lot going on}
 S Jules xin lỗi Ben và giải thích vì sao lúc đầu cô khó chịu với bác.
 U have a lot going on (at work / at home / right now). Gần nghĩa: be very busy, có nhiều chuyện phải lo.
 T Cụm này nhẹ và tế nhị hơn "I have many problems". Bạn dùng nó để nói mình đang bận hoặc lo nhiều chuyện mà không cần kể chi tiết. Người nghe sẽ hiểu và ít hỏi thêm.
@@ -78,6 +81,7 @@ P \ba lot going on\b
 
 # was-wrong | I was wrong. | Mình sai rồi. | A1 | 59:33
 L And at first, I don't know, I thought maybe this wasn't gonna work, but {I was wrong}. | Lúc đầu, tôi không biết nữa, tôi nghĩ chắc chuyện này không ổn đâu, nhưng tôi đã sai.
+H but {I was wrong}
 S Jules tới xin lỗi Ben vì đã cho anh chuyển sang chỗ khác.
 U I thought..., but I was wrong. Khen người kia: You were right, and I was wrong.
 T Nhiều bạn nói "I'm wrong" khi nhận lỗi. Nếu là chuyện đã qua, hãy nói "I was wrong". Nói thêm "I'm sorry" thì càng chân thành.
@@ -91,6 +95,7 @@ P \bi was wrong\b
 
 # accept-apology | accept someone's apology | nhận lời xin lỗi, tha lỗi | B1 | 59:57
 L I hope you'll {accept my apology} and come back to work for me. | Tôi mong bác nhận lời xin lỗi này và quay lại làm việc cho tôi.
+H I hope you'll {accept my apology}
 S Jules nhận ra mình đã vội vàng nên đi tìm Ben để xin lỗi.
 U accept my apology. Người được xin lỗi có thể đáp: "Apology accepted".
 T "Please accept my apology" khá trang trọng, hợp với email và công việc. Với bạn bè, chỉ cần "I'm really sorry". Khi tha lỗi cho bạn, bạn có thể đáp "It's okay" hoặc "Don't worry about it".
@@ -130,6 +135,7 @@ W Kể về một lần bạn hiểu lầm người khác. | Last month, my frie
 
 # out-of-your-way | stay out of someone's way | không làm vướng, không cản trở | B1 | 1:00:39
 L No, I promise, I'll {stay out of your way}. | Không sao, tôi hứa sẽ không làm vướng cô.
+H I'll {stay out of your way}
 S Hai cái bàn chen trong một góc chật, Ben trấn an Becky.
 U stay / keep / get out of + my/your/his + way. Tránh ra: Get out of my way!
 T "I'll stay out of your way" là lời hứa lịch sự. Còn "Get out of my way!" nghĩa là "Tránh ra!", nghe rất thô. Khi muốn xin đi qua, hãy nói "Excuse me".
@@ -143,6 +149,7 @@ P \bout of (my|your|his|her|the|our|their) way\b
 
 # i-promise | I promise. | Mình hứa đó. | A1 | 1:00:39
 L No, {I promise}, I'll stay out of your way. | Không đâu, tôi hứa là sẽ không làm vướng chân cô.
+H {I promise}
 S Bàn của Ben được dời vào phòng Becky, và cô nói phòng quá chật.
 U I promise + I'll/I won't...: I promise I'll call you. / I promise I won't tell anyone. Đứng cuối câu cũng được: I'll be there, I promise.
 T Muốn hứa là sẽ KHÔNG làm gì, hãy nói "I promise I won't...". Câu "I don't promise" lại nghĩa là "Mình không hứa đâu nha".
@@ -156,6 +163,7 @@ P \bi promise\b
 
 # have-room-for | have room for... | có chỗ cho, còn chỗ cho | B1 | 1:00:41
 L But it's impossible because now I don't {have room for}... | Nhưng không được đâu, vì giờ cháu không còn chỗ cho...
+H I don't {have room for}
 S Becky than chỗ ngồi quá chật khi Ben dọn tới bên cạnh.
 U have (no / enough) room for + đồ/người. "Room" ở đây không đếm được.
 T "Room" ở đây nghĩa là "chỗ trống", không phải "phòng", nên không có "a". "Do you have room?" là "Bạn còn chỗ không?". Còn "Do you have a room?" là hỏi khách sạn còn phòng không.
@@ -169,6 +177,7 @@ P \b(have|has|had|no|enough) room for\b
 
 # give-a-hand | give someone a hand | giúp ai một tay | A2 | 1:00:47
 L Becky, I want you to let Ben {give you a hand}, okay? | Becky, em để bác Ben giúp em một tay nhé?
+H let Ben {give you a hand}
 S Jules cho Ben ngồi cạnh Becky và chia bớt việc.
 U give + người + a hand (with + việc). Hỏi: Do you need a hand?
 T "Give me a hand" là "giúp mình một tay", không phải đưa bàn tay ra. Còn "Give her a big hand!" trên sân khấu nghĩa là "Cho cô ấy một tràng pháo tay lớn!".
@@ -195,6 +204,7 @@ P \bI hear you\b(?! say| come)
 
 # once-in-a-while | (every) once in a while | thỉnh thoảng, lâu lâu | B1 | 1:02:20
 L And maybe you should consider leaving here at a normal hour {once in a while}. | Và có lẽ thỉnh thoảng cô nên về đúng giờ như người bình thường.
+H leaving here at a normal hour {once in a while}
 S Ben an ủi Becky khi cô khóc vì làm 14 tiếng một ngày.
 U Thường đứng cuối câu. Thêm "every" cũng được: every once in a while. Gần nghĩa: sometimes, now and then.
 T "Once in a while" là thỉnh thoảng, lâu lâu một lần, thưa hơn "sometimes". Đừng nhầm với "once", nghĩa là một lần: "I went there once".
@@ -260,6 +270,7 @@ P \bdeal(s|t|ing)? with\b
 
 # huge-help | be a huge / big help | giúp được rất nhiều | A2 | 1:03:57
 L And, Jules, Becky was {a huge help} in this. | Mà Jules nè, việc này Becky đã giúp rất nhiều đó.
+H Becky was {a huge help} in this
 S Jules khen bản phân tích của Ben, và Ben liền nói đỡ cho Becky.
 U Người hoặc vật + be + a big / huge / great help. Khi cảm ơn: You've been a big help!
 T Hãy nói "You were a big help", có "a" và "big". Đừng nói "You helped me very much" vì nghe không tự nhiên. Cách nói khác: "You helped me a lot".
@@ -273,6 +284,7 @@ P \ba (huge|big|great) help\b
 
 # move-in-with | move in (with someone) | dọn vào ở (chung với ai) | A2 | 1:04:18
 L No. My two weeks are up. I'm {movin' in with} my cousin. | Chưa bác ơi. Hết hai tuần rồi. Cháu dọn tới ở chung với anh họ.
+H I'm {movin' in with} my cousin
 S Ben tưởng Davis đã tìm được nhà, nhưng thật ra cậu phải tới ở nhờ người anh họ ở tận Philadelphia.
 U move in with + người. Trái nghĩa: move out (dọn ra), bạn đã gặp trong Friends Ep. 1.
 T "Move in with someone" là tới ở chung nhà lâu dài. Nếu chỉ ở nhờ vài ngày, hãy nói "stay with someone": "I'm staying with my aunt this week".
@@ -299,6 +311,7 @@ P \b(i|you|we) can('t)? handle\b|\bcan you handle\b
 
 # wake-me | wake someone (up) | đánh thức ai | A2 | 1:05:32
 L Will you {wake me} in the morning, or is that too much to ask? | Sáng mai bác gọi cháu dậy nhé, hay vậy là đòi hỏi quá?
+H Will you {wake me} in the morning
 S Davis tới ở nhờ nhà Ben và hỏi nhờ thêm một việc.
 U wake + người + up. Tự mình dậy: wake up. Quá khứ: woke up.
 T "Wake me up at six" là nhờ người khác gọi mình dậy. "I wake up at six" là tự mình thức dậy. Người đứng giữa hai từ: "wake me up", đừng nói "wake up me".
@@ -312,6 +325,7 @@ P \bwake (me|you|him|her|us|them)\b
 
 # set-an-alarm | set an alarm | đặt báo thức | A2 | 1:05:36
 L Understood. I'll just {set an alarm} on my phone. | Cháu hiểu rồi. Cháu sẽ đặt báo thức trên điện thoại.
+H I'll just {set an alarm} on my phone
 S Ben không chịu gọi Davis dậy mỗi sáng, nên cậu phải tự lo.
 U set an alarm (for + giờ). Chuông reo: the alarm goes off.
 T Động từ là "set", đừng nói "put an alarm" hay "make an alarm". Giờ báo thức dùng "for": "I set my alarm for six", nghĩa là đặt báo thức lúc sáu giờ.
@@ -325,6 +339,7 @@ P \bset(ting)? (an|my|the|your) alarm\b
 
 # deep-sleeper | a deep / light sleeper | người ngủ say / tỉnh ngủ | B1 | 1:05:38
 L I hope I can hear it. I'm such {a deep sleeper}. | Mong là cháu nghe được chuông. Cháu ngủ say lắm.
+H I'm such {a deep sleeper}
 S Davis vẫn cố làm Ben mủi lòng để bác gọi dậy.
 U I'm a deep/heavy sleeper (ngủ say). I'm a light sleeper (dễ thức giấc).
 T Đây là cách nói về thói quen ngủ của một người. Nếu nói về một đêm cụ thể, hãy dùng "I slept well". Đừng nói "I am a good sleep".
@@ -450,6 +465,7 @@ P \bwhat('s| is) wrong\b
 
 # not-working | ... isn't working | bị hư, không chạy | A2 | 1:07:59
 L I just found out that the zoom link, the button that you click on to zoom in on a photo, {isn't working}. | Con vừa biết là cái nút zoom, cái nút để bấm phóng to hình ấy, bị hư rồi.
+H you click on to zoom in on a photo, {isn't working}
 S Trang web của Jules gặp lỗi, cô giải thích cho mẹ qua điện thoại.
 U Máy móc, mạng + isn't working. Kế hoạch, cách làm cũng dùng được: This isn't working.
 T Nói về đồ vật, "work" nghĩa là "hoạt động", không phải "làm việc". "My phone isn't working" là điện thoại mình bị hư. Còn "He isn't working" là anh ấy đang không làm việc.
@@ -489,6 +505,7 @@ W Kể về một buổi sáng mọi thứ đều hỏng. | Yesterday my alarm w
 
 # need-a-favor | I need a favor. | Tôi cần nhờ một việc. | A2 | 1:09:31
 L I know the zoom is broken, and I don't mean to pull anyone off of that, but {I need a favor}. | Tôi biết nút zoom đang bị hư, và tôi không muốn kéo ai ra khỏi việc đó, nhưng tôi cần nhờ một chuyện.
+H but {I need a favor}
 S Jules gửi nhầm một email rất tệ và phải nhờ cả nhóm giúp.
 U I need a favor. / Can you do me a favor? Sau đó nói việc cần nhờ.
 T "Do me a favor" nghĩa là làm giúp mình một việc. Động từ là "do", đừng nói "make me a favor". "Favor" khác với "favorite", là "yêu thích nhất".
@@ -502,6 +519,7 @@ P \b(need|do me|ask you( for)?) a favor\b
 
 # accidentally | accidentally | vô tình, lỡ | B1 | 1:09:33
 L I {accidentally} sent an e-mail to the wrong person, and she's at work right now. | Tôi lỡ gửi email nhầm người, và giờ bà ấy đang ở chỗ làm.
+H I {accidentally} sent an e-mail
 S Người nhận nhầm chính là mẹ của Jules.
 U Đứng trước động từ: I accidentally deleted it. Gần nghĩa: by accident, by mistake.
 T "Accidentally" là vô tình, trái nghĩa với "on purpose" là cố ý. Đừng nhầm với "accident" là danh từ, nghĩa là tai nạn hoặc chuyện lỡ xảy ra: "It was an accident".
@@ -515,6 +533,7 @@ P \baccidentally\b
 
 # wrong-person | the wrong + danh từ | nhầm (người, số, đường...) | A2 | 1:09:33
 L I accidentally sent an e-mail to {the wrong person}, and she's at work right now. | Tôi lỡ gửi email nhầm người, và giờ bà ấy đang ở chỗ làm.
+H sent an e-mail to {the wrong person}
 S Cùng câu đó, Jules nói rõ lỗi của mình là gửi sai người.
 U the wrong person / number / bus / way / size. Trái nghĩa: the right...
 T Tiếng Anh không có động từ riêng cho "nhầm" như tiếng Việt. "Mình lên nhầm xe" là "I got on the wrong bus". Nhớ dùng "the wrong", không dùng "a wrong", vì ý là "cái không đúng".
@@ -528,6 +547,7 @@ P \bthe wrong (person|number|bus|way|size|directions|one)\b
 
 # not-until | not... until | mãi tới khi... mới | B1 | 1:09:38
 L I know she {doesn't check her personal e-mail until} she gets home at 5:30. | Tôi biết phải tới lúc về nhà lúc 5 giờ rưỡi bà ấy mới xem email riêng.
+H she {doesn't check her personal e-mail until}
 S Jules tính ra nhóm còn vài tiếng để xóa cái email.
 U not + động từ + until + giờ hoặc câu hiện tại đơn: I can't leave until six.
 T "I won't eat until Dad comes home" nghĩa là "Tới khi ba về mình mới ăn". Tiếng Việt dùng "mới", còn tiếng Anh dùng câu phủ định với "until". Sau "until" không dùng "will".
@@ -541,6 +561,7 @@ P ^until she gets\b|\bn't [\w ']+ until\b
 
 # on-top-of-that | on top of that | thêm vào đó, đã vậy còn | B1 | 1:09:45
 L And {on top of that}, she has a minor heart condition. | Đã vậy bà ấy còn bị bệnh tim nhẹ nữa.
+H {on top of that}, she has a minor heart condition
 S Jules giải thích vì sao mẹ cô không được đọc cái email gửi nhầm.
 U Đứng đầu câu thứ hai để thêm một chuyện nữa. Dùng cho cả chuyện tốt lẫn chuyện xấu.
 T "On top of that" là "thêm vào đó", không nói về vị trí. Nếu nói đồ vật nằm trên cái gì, hãy nói "It's on top of the fridge", nghĩa là nó ở trên nóc tủ lạnh.
@@ -554,6 +575,7 @@ P \bon top of (that|it)\b
 
 # count-on | count on someone | trông cậy vào ai | B1 | 1:09:50
 L So I am {counting on} your good graces and brilliance to figure out a way to save my ass. | Nên tôi trông cậy vào lòng tốt và sự thông minh của mọi người để tìm cách cứu tôi.
+H I am {counting on} your good graces
 S Jules nhờ nhóm công nghệ xóa cái email trước khi mẹ cô đọc được.
 U count on + người (+ to + động từ). Lời hứa: You can count on me.
 T "Count on me" nghĩa là "cứ tin ở mình", không liên quan tới đếm số. "Count to ten" mới là đếm tới mười. Cuối phim, Jules cũng dùng cụm này để cảm ơn Ben.
@@ -567,6 +589,7 @@ P \bcount(ing|ed|s)? on\b
 
 # piece-of-cake | a piece of cake | dễ như ăn bánh | B1 | 1:10:31
 L Oh, relax, fellas. This is gonna be {a piece of cake}. | Thoải mái đi mấy cậu. Vụ này dễ như ăn bánh.
+H This is gonna be {a piece of cake}
 S Ben trấn an mấy cậu trẻ trên đường tới nhà mẹ Jules.
 U It's / was a piece of cake. Nói về một việc rất dễ.
 T Khi nói một việc rất dễ, hãy nói "It was a piece of cake". Còn khi muốn ăn bánh thật, bạn nói "I'd like a piece of cake, please". Nhìn tình huống là phân biệt được.
@@ -635,6 +658,7 @@ P \b(it's|this is|this|is it) an emergency\b
 
 # trust-me-on | Trust me on this. | Chuyện này cứ tin tôi. | B1 | 1:12:39
 L That's 'cause it's a fake. {Trust me on this one}. | Tại nó là đồ giả đó. Vụ này cứ tin tôi đi.
+H {Trust me on this one}
 S Chuông báo động kêu bíp bíp, Jules vẫn cam đoan nó là đồ giả.
 U Trust me on this (one). Nói gọn: Trust me.
 T "Trust me" dùng khi bạn chắc điều mình nói. Ngoài đời, "I trust you" nghĩa là "Mình tin tưởng con người bạn", còn "I believe you" là "Mình tin lời bạn vừa nói".
@@ -645,6 +669,20 @@ X Tình yêu | He likes you. {Trust me on this one}. | Anh ấy thích bạn đ�
 G You'll love that movie. {Trust me on this}! | Bạn sẽ mê phim đó cho coi. Cứ tin mình!
 R Đừng mua ở đây. Cứ tin mình. | Don't buy it here. Trust me on this / Don't buy it here. Trust me on this one / Don't buy it here. Trust me
 P \btrust me\b
+
+# im-positive | I'm positive. | Mình chắc chắn luôn. | B1 | 1:12:59
+L It's white. I got it fixed for her once. {I am positive}. | Máy màu trắng. Tôi từng đem đi sửa cho bà một lần. Tôi chắc chắn luôn.
+H {I am positive}
+S Cả nhóm thấy hai cái máy tính và hỏi Jules cái nào là của mẹ cô.
+U I'm positive. / I'm positive (that) + câu: I'm positive I locked the door. Mạnh hơn "I'm sure".
+T Ở đây "positive" không phải là "tích cực" mà là "chắc chắn một trăm phần trăm". Còn "a positive person" mới là người sống tích cực.
+X Ở nhà | {I'm positive} I locked the door. | Mình chắc chắn là đã khóa cửa rồi.
+X Công việc | "Are you sure it's today?" "{I'm positive}." | "Bạn chắc là hôm nay không?" "Chắc chắn luôn."
+X Bạn bè | That's her! {I'm positive}. | Đúng là cô ấy đó! Mình chắc chắn luôn.
+X Nhà hàng | {I'm positive} we ordered two soups. | Mình chắc chắn là tụi mình gọi hai phần súp.
+G This is the right street. {I'm positive}. | Đúng đường này rồi. Mình chắc chắn luôn.
+R Mình chắc chắn là đã khóa cửa rồi. | I'm positive I locked the door / I'm positive that I locked the door / I am positive I locked the door / I'm positive I've locked the door
+P \bi('m| am) positive\b
 
 # worth-it | be worth it | đáng, bõ công | B1 | 1:14:50
 L But it was {worth it}. Good times! | Nhưng mà đáng lắm. Vui thật!
@@ -674,6 +712,7 @@ P \bgood times?\b
 
 # cant-thank-enough | I can't thank you enough | Tôi không biết cảm ơn sao cho đủ | B1 | 1:14:54
 L I literally {can't thank you enough} for what you just did. | Tôi thật sự không biết cảm ơn mọi người sao cho đủ về chuyện vừa rồi.
+H I literally {can't thank you enough}
 S Jules cảm ơn Ben và mấy cậu trẻ đã cứu cô khỏi rắc rối.
 U I can't thank you enough (for + V-ing / danh từ). Mạnh hơn "Thank you so much".
 T Câu có "can't" nhưng là lời cảm ơn rất sâu, nghĩa là cảm ơn bao nhiêu cũng không đủ. Chỉ nên dùng khi ai đó giúp bạn việc lớn. Khi ai mở cửa giùm, nói "Thanks" là đủ rồi.
@@ -687,6 +726,7 @@ P \bcan't thank you enough\b
 
 # all-taken-care-of | It's all taken care of. | Đã lo xong hết rồi. | B1 | 1:15:08
 L Takes a team, but it's done. {All taken care of}. | Cần cả đội, nhưng xong rồi. Đã lo xong hết rồi.
+H {All taken care of}
 S Cả nhóm báo cho Jules là email đã được xóa.
 U It's all taken care of. / Everything is taken care of. Từ cụm "take care of + việc" = lo việc đó.
 T "Take care!" là lời chào tạm biệt, nghĩa là "Giữ gìn sức khỏe nha". Còn "It's taken care of" là "Việc đó đã được lo xong rồi".
@@ -703,10 +743,12 @@ C I ate there last week. ___, you'll love the soup! | Trust me on this* ; I need
 C Can we stop the bus? ___! My son is very sick. | It's an emergency* ; It's worth it ; Good times | Cần giúp ngay lập tức.
 C Look at this old photo of us! ___! | Good times* ; It's an emergency ; All taken care of | Nhớ lại chuyện vui.
 C "Did you buy the tickets?" "Yes, ___." | it's all taken care of* ; it's an emergency ; I'm looking for it | Báo là đã xong.
+C "Are you sure this is your bag?" "Yes, ___. It has my name on it." | I'm positive* ; it's worth it ; I'm looking for it | Chắc chắn một trăm phần trăm.
 D Bạn vào tiệm giày, người bán hỏi bạn cần gì. | Hi, I'm looking for black shoes. Do you have the same ones as in the window?
 D Người lạ nhặt được hộ chiếu và đem trả cho bạn. | Oh, thank you! I can't thank you enough!
 D Bạn cần gặp bác sĩ ngay vì em trai bị đau. | Please help! It's an emergency!
 D Bạn của bạn lo chưa đặt bàn ở nhà hàng, nhưng bạn đã đặt rồi. | Don't worry. It's all taken care of.
+D Bạn của bạn hỏi có chắc là buổi hẹn lúc bảy giờ không. | Yes, I'm positive. It's at seven.
 W Kể về một lần bạn mất đồ rồi tìm lại được. | Last week, I was looking for my passport at the airport. "It's an emergency!" I said, and I started to cry. "Trust me on this," my brother said. "It's in your bag." It wasn't! Then a young man found it under a chair. I couldn't thank him enough. In the end, it was all taken care of, and the trip was worth it. Good times!
 
 == Uống mừng ở quán và buổi hẹn với Fiona | 1:15:11 | 1:21:57
@@ -739,6 +781,7 @@ P \b(can|could) i (just )?get\b
 
 # terrible-with-names | be terrible / good with... | rất dở / giỏi về khoản... | B1 | 1:15:35
 L I know who you are. {I'm just terrible with} names. | Tôi biết anh là ai mà. Chỉ là tôi rất dở nhớ tên.
+H {I'm just terrible with} names
 S Jason đã làm cho Jules một năm, vậy mà cô vẫn không nhớ tên anh.
 U be good / bad / terrible with + names, numbers, kids, computers, money.
 T Với "names, numbers, kids, money", hãy dùng "with": "She's good with kids". Với môn học hoặc kỹ năng, hãy dùng "at": "She's good at math", "I'm bad at singing".
@@ -791,6 +834,7 @@ P \bsure about\b
 
 # fit-in | fit in | hòa nhập, hợp với mọi người | B1 | 1:16:42
 L And I wonder sometimes how guys {fit in}, you know? | Và đôi khi tôi tự hỏi đàn ông đứng ở đâu trong chuyện này, mọi người hiểu không?
+H And I wonder sometimes how guys {fit in}
 S Ở quán, Jules nói về thế hệ con gái được dạy là làm gì cũng được.
 U fit in (with + nhóm người). Lớp mới, chỗ làm mới: I don't fit in here.
 T "Fit in" là hòa nhập với một nhóm. "Fit" một mình thường nói về cỡ đồ: "These jeans don't fit". Còn "fit into" có thể là vừa với một chỗ: "It doesn't fit into my bag".
@@ -817,6 +861,7 @@ P \bit's all good\b
 
 # not-at-all | not at all | không hề, không sao đâu | A2 | 1:18:39
 L No, {not at all}. You've had a stressful day. | Không, không hề. Cô đã có một ngày căng thẳng mà.
+H No, {not at all}
 S Jules xin lỗi vì say xỉn làm phiền Ben, bác an ủi cô.
 U Trả lời lịch sự khi ai xin lỗi, cảm ơn hoặc hỏi "Do you mind?". Trong câu: I don't like it at all.
 T Khi ai hỏi "Do you mind if I sit here?", câu "Not at all" nghĩa là "Không phiền gì hết, cứ ngồi đi". Đây là lời đồng ý, dù nghe có chữ "not".
@@ -843,6 +888,7 @@ P \bsorry for your loss\b
 
 # first-date | a first date | buổi hẹn hò đầu tiên | A2 | 1:20:58
 L I definitely think it's a good idea to take all {first dates} to a funeral. | Anh thật sự thấy buổi hẹn đầu nào cũng nên dẫn nhau đi đám tang.
+H take all {first dates} to a funeral
 S Buổi hẹn đầu của Ben và Fiona bất ngờ thành đi dự lễ tang một người bạn, và bác đùa về chuyện đó.
 U on a first date. "Date" vừa là buổi hẹn, vừa là người mình hẹn hò: She's my date.
 T Hẹn hò tình cảm thì nói "I have a date". Hẹn bác sĩ hay hẹn công việc thì phải nói "I have an appointment". Đừng nói "I have a date with my doctor", vì nghe như bạn đang hẹn hò với bác sĩ.

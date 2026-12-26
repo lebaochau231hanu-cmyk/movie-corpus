@@ -44,6 +44,7 @@ lets-do-this | Ben: determined, playful | energetic | determined | confident lea
 look-for | Ben: urgent, commanding | polite | asking a favor | neutral | relieved | worried | polite
 its-an-emergency | Ben: urgent | panicked | serious | child: comic, dramatic | nurse: quick, professional | urgent | serious
 trust-me-on | Jules: confident | enthusiastic | whispering | advising | teasing | enthusiastic | whispering
+im-positive | Jules: certain, urgent | confident | doubtful / certain | excited, certain | polite, firm | confident | confident
 worth-it | Ben: happy, out of breath | satisfied | persuading | encouraging | calming | delighted | persuading
 good-times | Ben: amused, relieved | nostalgic, happy | amused, nostalgic | cheerful | child: happy | nostalgic, happy | nostalgic, happy
 cant-thank-enough | Jules: deeply grateful | grateful | sincere, professional | emotional | grateful | overjoyed | grateful
@@ -65,7 +66,7 @@ D |
 2 | polite | polite | cheerful | sympathetic | sincere, whispering | friendly, apologetic
 3 | kind | excited | warm, excited
 4 | friendly | friendly, asking | panicked
-5 | polite | overjoyed, grateful | panicked | calm, reassuring
+5 | polite | overjoyed, grateful | panicked | calm, reassuring | confident
 6 | surprised, gentle | gentle | embarrassed | confident | cheerful | polite, cheerful
 
 W |

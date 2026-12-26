@@ -13,6 +13,7 @@
 
 # time-on-hands | have time on one's hands | rảnh rỗi, dư thời gian | B2 | 1:18
 L As you can imagine, that's given me some {time on my hands}. | Như bạn có thể hình dung, chuyện đó làm tôi có khá nhiều thời gian rảnh.
+H that's given me some {time on my hands}
 S Ben mở đầu video: bác đã nghỉ hưu và vợ bác đã mất.
 U have (some / a lot of / too much) time on my hands.
 T "I have time on my hands" nghĩa là mình đang rảnh, dư thời gian. Câu "You have too much time on your hands" lại là lời chê, ý nói bạn rảnh quá nên làm chuyện vô ích.
@@ -26,6 +27,7 @@ P \btime on (my|your|his|her|our|their) hands\b
 
 # ton-of-bricks | hit someone like a ton of bricks | (cảm xúc, tin buồn) ập tới rất mạnh | B1 | 1:40
 L The problem was, no matter where I went, as soon as I got home, the nowhere-to-be thing {hit me like a ton of bricks}. | Vấn đề là, dù tôi đi đâu, vừa về tới nhà là cảm giác chẳng có nơi nào để tới lại ập tới, nặng như cả tấn gạch.
+H {hit me like a ton of bricks}
 S Ben đi du lịch khắp nơi, nhưng về nhà thì nỗi trống trải ập tới rất mạnh.
 U Tin tức hoặc cảm xúc + hit + người + like a ton of bricks. "Hit" ở quá khứ vẫn viết là "hit".
 T Câu "The news hit me like a ton of bricks" nghĩa là tin đó làm mình sốc và buồn, không phải bị gạch rơi trúng. Chỉ dùng cho tin hoặc cảm xúc mạnh. Với chuyện nhỏ, hãy nói "I was a little sad".
@@ -39,6 +41,7 @@ P \bhit (me|you|him|her|us|them) like a ton of bricks\b
 
 # rain-or-shine | (come) rain or shine | dù mưa hay nắng, dù thế nào | B2 | 1:50
 L {Come rain or shine}, I'm at my Starbucks by 7:15. | Dù mưa hay nắng, 7 giờ 15 là tôi có mặt ở quán Starbucks quen.
+H {Come rain or shine}, I'm at my Starbucks
 S Ben kể thói quen mỗi sáng của mình.
 U Đặt đầu hoặc cuối câu. Nói gọn: rain or shine. Dùng cho thói quen hoặc lời hứa chắc chắn.
 T Cụm này không chỉ nói về thời tiết. "I'll be there, rain or shine" nghĩa là "Dù có chuyện gì mình cũng tới". Nếu chỉ muốn nói trời mưa cũng đi, hãy nói "even if it rains".
@@ -65,6 +68,7 @@ P \blove\w* ('em|\w+( \w+)?) to pieces\b
 
 # corner-of-eye | out of the corner of my eye | liếc thấy, thấy thoáng qua | B2 | 2:57
 L Which brings me to today, when I was leaving the market and caught your flyer {out of the corner of my eye}. | Và đến hôm nay, lúc rời khỏi chợ thì tôi liếc thấy tờ rơi của các bạn.
+H caught your flyer {out of the corner of my eye}
 S Ben kể vì sao bác biết tới chương trình thực tập sinh lớn tuổi.
 U see / notice / catch + something + out of the corner of my eye.
 T "I saw it out of the corner of my eye" là vô tình thấy ở bên cạnh, không nhìn thẳng. Còn nhìn lướt có chủ ý thì nói "I took a quick look".
@@ -91,6 +95,7 @@ P \broll(ed|ing|s)?[- ]up[- ](my|your|his|her|our|their)[- ]sleeves\b
 
 # rain-check | take a rain check | hẹn dịp khác | B2 | 4:17
 L No, no, we gotta do that again, for sure, but okay if we {take a rain check}? | Không, không, chắc chắn mình phải ăn tối lần nữa, nhưng để hôm khác được không?
+H but okay if we {take a rain check}?
 S Bà Patty rủ Ben ăn tối, và bác tìm cách từ chối cho khéo.
 U Can I take a rain check? Hẹn bữa gì thì thêm "on": take a rain check on dinner.
 T Cụm này để từ chối lịch sự lần này và hẹn dịp khác, nên chỉ dùng khi bạn thật sự muốn đi sau. Nếu bạn không muốn đi, hãy nói "Thank you, but I can't". Từ "check" ở đây không phải "kiểm tra".
@@ -104,6 +109,7 @@ P \brain check\b
 
 # not-getting-younger | not getting any younger | đâu còn trẻ nữa | B2 | 4:29
 L Don't take too long, doll. You're {not getting any younger}. | Đừng để lâu quá nha. Ông đâu còn trẻ nữa.
+H You're {not getting any younger}
 S Bà Patty trêu Ben khi bác hẹn dịp khác.
 U I'm / We're not getting any younger. Dùng để giục ai làm gì đó, thường là nói đùa.
 T Nói về mình hoặc "chúng ta" thì vui: "We're not getting any younger, so let's go!". Nói với người khác "You're not getting any younger" thì dễ làm họ buồn, nên chỉ dùng với người rất thân.
@@ -130,6 +136,7 @@ P \beager to\b
 
 # good-in-a-crisis | be good in a crisis | bình tĩnh, giỏi xử lý lúc có chuyện gấp | B1 | 5:22
 L I'm loyal, I'm trustworthy, and I'm {good in a crisis}. | Tôi trung thành, đáng tin, và xử lý tốt khi có chuyện gấp.
+H and I'm {good in a crisis}
 S Ben kể những điểm mạnh của mình trong video xin việc.
 U Người + be + good in a crisis. "Crisis" là lúc có chuyện rất gấp hoặc rất rắc rối.
 T Hãy nói "She's good in a crisis", đừng nói "good at a crisis". Dùng "good at" cho kỹ năng: "She's good at math".
@@ -157,6 +164,7 @@ W Kể về một lần bạn học hoặc làm một việc mới. | My aunt re
 
 # business-as-usual | business as usual | mọi thứ vẫn như bình thường | B1 | 9:34
 L "{Business as usual}" is not really our motto, so we hope you have some fun here. | "Cứ như bình thường" không hẳn là phương châm của tụi em, nên tụi em mong bác sẽ thấy vui khi ở đây.
+H "{Business as usual}" is not really our motto
 S Mấy bạn trẻ phỏng vấn Ben giới thiệu công ty của mình là một nơi khác lạ, thoải mái.
 U Thường dùng: It's business as usual. Hay dùng khi đang có chuyện lạ mà mọi người vẫn làm việc như mọi ngày.
 T "Business as usual" không chỉ dùng cho việc kinh doanh. Câu "It's business as usual at home" nghĩa là ở nhà mọi thứ vẫn như mọi ngày. Đừng thêm "a" hay "the" trước cụm này.
@@ -170,6 +178,7 @@ P \bbusiness as usual\b
 
 # as-opposed-to | as opposed to | chứ không phải, trái với | B2 | 11:42
 L I mean, imagine having an intern with a lifetime of experience {as opposed to} somebody who spent the last four years of their life playing beer pong. | Cứ tưởng tượng mình có một thực tập sinh dày dặn kinh nghiệm, chứ không phải một người bốn năm qua chỉ toàn tiệc tùng.
+H {as opposed to} somebody
 S Cameron thuyết phục Jules nhận thực tập sinh lớn tuổi.
 U A as opposed to B: nhấn mạnh A khác hẳn B. Sau nó là danh từ hoặc V-ing.
 T "As opposed to" dùng để so sánh hai thứ khác nhau, hơi trang trọng. Khi nói chuyện hằng ngày, "instead of" hoặc "not" thường tự nhiên hơn: "I want tea, not coffee".
@@ -209,6 +218,7 @@ P \bback in action\b
 
 # record-high | hit a record high | đạt mức cao nhất từ trước tới nay | B1 | 14:08
 L We just {hit a record high} of 2,500 likes on Instagram. | Tụi mình vừa đạt mức kỷ lục là 2.500 lượt thích trên Instagram.
+H We just {hit a record high}
 S Cả công ty đang làm việc thì có tiếng chuông, và một bạn đứng lên báo tin vui.
 U hit a record high (of + con số). Trái nghĩa là "a record low" (mức thấp nhất từ trước tới nay).
 T Hãy nói "hit a record high". "High" ở đây là danh từ, nghĩa là "mức cao". Đừng nói "hit a highest record". Muốn nói phá kỷ lục, hãy nói "break the record".
@@ -222,6 +232,7 @@ P \brecord high\b
 
 # weird-out | weird someone out | làm ai thấy kỳ, khó chịu | B2 | 17:30
 L Yeah, she hates when people don't blink. It {weirds her out}. | Ừ, chị ấy ghét khi người ta không chớp mắt. Nó làm chị ấy thấy kỳ kỳ.
+H It {weirds her out}
 S Becky dặn Ben nhớ chớp mắt khi nói chuyện với Jules.
 U weird + người + out. Bị động: be/get weirded out by... Rất thân mật.
 T "Weird" bình thường là tính từ nghĩa là "kỳ lạ", còn "weird me out" là động từ, nghĩa là "làm mình thấy ghê ghê, khó chịu". Mạnh hơn nữa là "freak me out". Trong bài viết trang trọng, hãy dùng "make me uncomfortable".
@@ -235,6 +246,7 @@ P \bweird(s|ed|ing)? (me|you|him|her|us|them) out\b
 
 # set-example | set an example (for) | làm gương (cho) | B1 | 18:05
 L And you being assigned to me is kind of just for me to {set an example} for the rest of the team. | Và chuyện bác được phân về đây cũng chỉ là để tôi làm gương cho cả nhóm thôi.
+H {set an example} for the rest of the team
 S Jules nói thật với Ben rằng cô không có nhiều việc cho bác.
 U set a good/bad example for + người. Cũng nói: set an example to + người (Anh-Anh).
 T Hãy nói "set an example", đừng nói "make an example" khi ý bạn là làm gương. "Make an example of someone" có nghĩa khác hẳn: phạt một người để răn đe những người khác.
@@ -300,6 +312,7 @@ P \bplay(ing|ed)? catch-?\s?up\b
 
 # off-your-plate | take something off someone's plate | gánh bớt việc cho ai | B2 | 24:58
 L Our investors just think that a seasoned CEO could {take some things off your plate}. | Các nhà đầu tư chỉ nghĩ là một CEO dày dạn có thể gánh bớt việc cho cô.
+H {take some things off your plate}
 S Cameron cố nói nhẹ nhàng về việc thuê CEO.
 U take + việc + off my/your plate. Bận nhiều việc: have a lot on my plate.
 T "Plate" là cái đĩa, ở đây được ví như phần việc của mỗi người. "I have a lot on my plate" nghĩa là mình đang nhiều việc, không phải đĩa mình đầy đồ ăn. Khi ăn, hãy nói "I have too much food".
@@ -326,6 +339,7 @@ W Kể về một người sếp hoặc giáo viên đặc biệt. | My first bo
 
 # happen-to | happen to + động từ | tình cờ, vô tình | B1 | 30:44
 L Look, I don't wanna make you feel uncomfortable, but I just {happen to} have looked out the window, and it appeared you were drinking something from a paper bag. | Này, tôi không muốn làm anh khó xử, nhưng tôi tình cờ nhìn ra cửa sổ, và hình như anh đang uống gì đó trong cái túi giấy.
+H I just {happen to} have looked out the window
 S Ben thấy tài xế của Jules uống rượu và tới nói chuyện riêng thật khéo.
 U happen to + động từ. Hỏi lịch sự: Do you happen to know...? (Bạn có tình cờ biết...?)
 T "What happened to you?" là hỏi bạn bị sao vậy. Còn "I happened to see him" nghĩa là mình tình cờ thấy anh ấy. Khi "happen to" đứng trước động từ thì nghĩa là "tình cờ".
@@ -365,6 +379,7 @@ P \bstrictly confidential\b
 
 # goes-without-saying | it goes without saying | khỏi cần nói, đương nhiên rồi | B2 | 31:54
 L And everything you hear in the car is strictly confidential. Okay? {Goes without saying}. | Mọi chuyện bác nghe trong xe phải giữ kín. Được chứ? Đương nhiên rồi.
+H {Goes without saying}
 S Jules dặn Ben giữ bí mật những gì cô nói trên xe.
 U It goes without saying (that) + câu. Trả lời ngắn: (That) goes without saying.
 T Câu này nghĩa là chuyện quá rõ, không cần nói cũng hiểu. Khi ai nhờ mình giữ bí mật, đáp "Goes without saying" nghe rất đáng tin. Đừng hiểu theo từng chữ là "đi mà không nói gì".
@@ -378,6 +393,7 @@ P \bgoes without saying\b
 
 # more-likely-to | more likely to | dễ... hơn, có khả năng... hơn | B1 | 32:15
 L It seems like they're 38% {more likely to} experience major weight gain compared to women who slept seven hours a night. | Có vẻ họ dễ tăng cân nhiều hơn 38% so với phụ nữ ngủ bảy tiếng mỗi đêm.
+H {more likely to} experience major weight gain
 S Mẹ Jules gọi điện kể về nghiên cứu giấc ngủ, làm Jules càng lo hơn.
 U be (more / less) likely to + động từ. Dùng khi nói về khả năng, số liệu.
 T "Likely" ở đây là tính từ, nghĩa là "có khả năng", không liên quan tới "like" là "thích". Hãy nói "He's likely to be late", nghĩa là "Anh ấy dễ tới trễ lắm".
@@ -417,6 +433,7 @@ P \b(word|news) travels fast\b
 
 # know-it-all | a know-it-all | người lúc nào cũng tỏ ra biết tuốt | B2 | 34:33
 L I thought he was a condescending, sexist {know-it-all} who did not seem to get what we do at all. | Tôi thấy ông ta trịch thượng, coi thường phụ nữ, tỏ ra biết tuốt mà lại chẳng hiểu gì về việc mình làm.
+H he was a condescending, sexist {know-it-all}
 S Jules kể cho Cameron nghe về ứng viên CEO cô vừa gặp.
 U Danh từ: a know-it-all. Số nhiều: know-it-alls. Mang ý chê.
 T Gọi ai là "a know-it-all" là chê họ kiêu, luôn cho mình đúng. Muốn khen ai hiểu biết rộng, hãy nói "She knows a lot" hoặc "She's very smart".
@@ -443,6 +460,7 @@ P \bbe there or be square\b
 
 # not-to-mention | not to mention | chưa kể, đó là chưa nói tới | B2 | 36:51
 L {Not to mention} that we had an accident with mine, when someone, not to name any names, put her elbow in it. | Đó là chưa kể tới tai nạn với cái bánh của anh, khi có ai đó, anh không nói tên đâu, chống khuỷu tay lên nó.
+H {Not to mention} that we had an accident
 S Matt và Paige khoe hai cái bánh làm bằng đất nặn.
 U not to mention + danh từ, hoặc not to mention that + câu. Thêm một ý nữa, thường mạnh hơn.
 T "Not to mention" thêm một ý cùng hướng: chuyện đã tốt thì tốt thêm, chuyện đã tệ thì tệ thêm. Còn "Don't mention it" là câu đáp khi ai đó cảm ơn, nghĩa là "Không có gì".
@@ -456,6 +474,7 @@ P \bnot to mention\b
 
 # beyond-adj | beyond + tính từ | cực kỳ, trên cả... | B2 | 37:05
 L I am so happy at you. I'm {beyond happy} at you. | Mẹ vui vì con lắm. Mẹ vui hết sức luôn.
+H I'm {beyond happy} at you
 S Paige hỏi mẹ có vui vì cái bánh của con không, và nói sai ngữ pháp rất dễ thương.
 U beyond + tính từ: beyond happy, beyond tired, beyond excited. Rất thân mật.
 T "Beyond" bình thường nghĩa là "vượt quá, phía bên kia": "beyond the river". Đặt trước tính từ, nó mạnh hơn "very". Trong phim, Jules nói "happy at you" là nhại lời con. Câu đúng là "happy with you".
@@ -469,6 +488,7 @@ P \bbeyond (happy|tired|excited|interested|grateful)\b
 
 # crack-up | crack someone up | làm ai cười ngất | B2 | 39:34
 L {Cracks me up}. She looks at me, she says, "You're a very humongous dad, Dad." | Làm anh cười ngất. Con nhìn anh rồi nói: "Ba là một ông ba rất khổng lồ."
+H {Cracks me up}
 S Matt kể cho Jules nghe hôm nay Paige học được từ mới.
 U crack + người + up. Tự mình bật cười: I cracked up.
 T "You crack me up!" là lời khen vui, nghĩa là "Bạn làm mình cười chết mất". Đừng nhầm với "crack" là làm nứt: "My phone screen is cracked".
@@ -499,6 +519,7 @@ W Kể về một thành viên trong gia đình làm bạn cười. | My brother
 
 # loud-and-clear | loud and clear | nghe/hiểu rất rõ | B1 | 41:08
 L And you're hearing me, right? {Loud and clear}, boss. | Bác nghe rõ cháu nói chứ? Rõ như ban ngày, sếp.
+H {Loud and clear}
 S Becky gọi điện nhờ Ben đón Jules và dặn rất kỹ.
 U I hear you loud and clear. Dùng khi nghe điện thoại, hoặc để nói "mình hiểu ý bạn rồi".
 T Có hai cách hiểu: nghe âm thanh rõ, hoặc hiểu rất rõ ý người khác. Khi sếp dặn dò, đáp "Loud and clear" thì hơi đùa vui. Trong email trang trọng, hãy viết "I understand".
@@ -538,6 +559,7 @@ P \bstay-at-home\b
 
 # take-off | take off | bắt đầu thành công, phất lên | B1 | 44:13
 L He actually had a great job in marketing, but, um, when About The Fit {took off}, he left to be a full-time dad. | Thật ra anh ấy từng có việc rất ngon bên tiếp thị, nhưng khi About The Fit phất lên, anh ấy nghỉ việc để ở nhà chăm con.
+H when About The Fit {took off}
 S Jules kể cho Ben nghe Matt từng có công việc rất tốt.
 U Công việc, sản phẩm, sự nghiệp + take off. Quá khứ: took off. Nghĩa khác: máy bay cất cánh, cởi đồ.
 T Cùng là "take off" nhưng tùy chủ ngữ: "The plane took off" là máy bay cất cánh, "Her business took off" là việc làm ăn phất lên, "Take off your shoes" là cởi giày ra.
@@ -551,6 +573,7 @@ P \b(take|takes|took|taking) off(?! (of|your|my))\b
 
 # save-butt | save someone's butt | cứu ai một bàn thua trông thấy | B1 | 44:18
 L He actually had a great job in marketing, but, um, when About The Fit took off, he left to be a full-time dad. {Totally saved our butts}. | Thật ra anh ấy từng có việc rất ngon bên tiếp thị, nhưng khi công ty phát triển mạnh, anh ấy nghỉ để ở nhà chăm con. Nhờ vậy mà cứu cả nhà tôi.
+H {Totally saved our butts}
 S Jules kể nhờ Matt chịu ở nhà lo cho Paige nên cô mới có thể điều hành công ty.
 U You saved my butt! Nói để cảm ơn bạn bè đã giúp mình thoát chuyện rắc rối. "Butt" là cái mông.
 T "You saved my butt" là câu vui và thân mật, chỉ nên nói với bạn bè. Với sếp, khách hoặc thầy cô, hãy nói "You really saved me" hoặc "You saved the day".
@@ -590,6 +613,7 @@ P \bdress(ed|es|ing)? to impress\b
 
 # tuck-in | tuck in (your shirt) | bỏ áo vào quần | B1 | 49:47
 L {Tuck in the shirt}. Why doesn't anybody {tuck anything in} anymore? | Bỏ áo vào quần đi. Sao bây giờ chẳng ai chịu bỏ áo vào quần nữa vậy?
+H {Tuck in the shirt}
 S Ben chỉ cho mấy bạn trẻ cách ăn mặc gọn gàng để gây ấn tượng tốt.
 U tuck in your shirt / tuck your shirt in. "Tuck a child in" là đắp mền cho bé trước khi ngủ.
 T "Tuck in your shirt" là bỏ áo vào quần. "Tuck in the baby" lại là đắp mền cho em bé ngủ. Nhìn từ đi sau để biết nghĩa nào.
@@ -616,6 +640,7 @@ P \bforce of habit\b
 
 # end-of-the-day | at the end of the day | xét cho cùng, rốt cuộc thì | B2 | 53:56
 L I just knew, {at the end of the day}, that a woman with a glass of wine and a laptop had real shopping potential. | Tôi chỉ biết rằng, xét cho cùng, một phụ nữ có ly rượu vang và cái laptop thì rất dễ mua sắm.
+H I just knew, {at the end of the day}
 S Ben nói Jules truyền cảm hứng cho bác, Jules khiêm tốn kể ý tưởng mở công ty.
 U Đặt đầu hoặc giữa câu, trước điều quan trọng nhất. Nghĩa đen: vào cuối ngày.
 T Cụm này có hai nghĩa. "I was tired at the end of the day" là "cuối ngày mình mệt". Còn "At the end of the day, family is everything" là "Xét cho cùng, gia đình là tất cả".
@@ -657,6 +682,7 @@ P \bhold your horses\b
 
 # private-person | a private person | người kín đáo, ít kể chuyện riêng | B1 | 59:28
 L Look, I have a lot going on, and I'm {a very private person}. | Bác à, tôi đang có nhiều chuyện quá, mà tôi lại là người rất kín đáo.
+H and I'm {a very private person}
 S Jules giải thích vì sao cô đã đẩy Ben qua phòng khác: bác thấy quá nhiều chuyện riêng của cô.
 U be a private person. Tương tự: a morning person (người dậy sớm khỏe), a people person (người thích tiếp xúc).
 T "A private person" là người không thích kể chuyện riêng, đây không phải lời chê. Nếu muốn nói ai nhút nhát, hãy dùng "shy". Người kín đáo chưa chắc đã nhút nhát.
@@ -670,6 +696,7 @@ P \ba (very )?private person\b
 
 # could-use | could use something | đang cần, có thì tốt quá | B2 | 59:52
 L Something about you makes me feel calm or more centered or something. And I {could use} that. | Ở bác có gì đó làm tôi thấy bình tĩnh, vững vàng hơn. Và tôi đang rất cần điều đó.
+H And I {could use} that
 S Jules xin lỗi Ben và nhờ bác quay lại làm việc với cô.
 U could use + danh từ: a coffee, a break, some help, a friend. Cách nói nhẹ của "I need".
 T "I could use a coffee" không có nghĩa là "Mình có thể dùng cà phê", mà là "Có ly cà phê thì tốt quá". Muốn nói "có thể dùng", hãy nói "I can use this computer".
@@ -683,6 +710,7 @@ P \bcould( really)? use\b
 
 # jump-the-gun | jump the gun | hấp tấp, làm quá sớm | B2 | 1:00:15
 L I can't tell you how much I hate that I {jumped the gun}. | Tôi không biết nói sao cho hết, tôi ghét việc mình đã hấp tấp như vậy.
+H I hate that I {jumped the gun}
 S Jules xin lỗi vì vội vàng chuyển Ben đi chỗ khác.
 U Quá khứ: jumped the gun. Hình ảnh gốc: vận động viên chạy trước khi súng hiệu nổ.
 T Cụm này không liên quan tới súng đạn hay bạo lực, chỉ nói ai đó làm quá sớm, chưa kịp suy nghĩ. Khi muốn khuyên nhẹ nhàng, hãy nói "Let's not jump the gun", nghĩa là "Đừng vội".
@@ -696,6 +724,7 @@ P \bjump(ed|ing|s)? the gun\b
 
 # put-someone-up | put someone up | cho ai ở nhờ | B2 | 1:04:34
 L Because I'm gonna save your ass, and I'm gonna {put you up} for a few weeks. | Vì bác sẽ cứu cháu, bác cho cháu ở nhờ vài tuần.
+H I'm gonna {put you up}
 S Davis không tìm được nhà, định đi làm từ tận Philadelphia, nên Ben mời cậu về ở.
 U put + người + up (for + thời gian). Người đứng giữa: put me up.
 T "Put me up" là cho mình ở nhờ, còn "put up with me" là chịu đựng mình. Hai cụm chỉ khác nhau chữ "with". Nếu muốn hỏi thật đơn giản, hãy nói "Can I stay at your place?".
@@ -709,6 +738,7 @@ P \bput(ting)? (me|you|him|her|us|them) up\b
 
 # too-much-to-ask | Is that too much to ask? | Vậy là đòi hỏi quá à? | B2 | 1:05:33
 L Will you wake me in the morning, or {is that too much to ask}? | Sáng mai bác gọi cháu dậy nhé, hay vậy là đòi hỏi quá?
+H or {is that too much to ask}?
 S Davis đã được ở nhờ mà còn xin Ben gọi dậy mỗi sáng.
 U I just want + điều gì. Is that too much to ask? Cũng nói: It's not too much to ask.
 T Tùy giọng nói, câu này có thể là hỏi thật, nhẹ nhàng, hoặc là trách móc: "Mình chỉ muốn chút yên tĩnh. Vậy cũng khó lắm sao?". Khi nhờ vả lịch sự, hãy nói "I hope that's not too much to ask".
@@ -722,6 +752,7 @@ P \btoo much to ask\b
 
 # flip-out | flip out (about) | phát điên lên, cuống lên | B2 | 1:06:22
 L Everyone's {flipping out} about it, but you know I'm still on the fence at best. | Ai cũng phát sốt lên vì chuyện đó, nhưng anh biết đó, em vẫn còn phân vân lắm.
+H Everyone's {flipping out} about it
 S Một CEO nổi tiếng quan tâm tới công ty của Jules.
 U flip out (about / over + chuyện). Có thể vì vui, giận hoặc hoảng. Gần nghĩa: freak out.
 T "Flip out" rất thân mật, chỉ dùng với bạn bè. Tùy tình huống, nó có thể là giận dữ hoặc phấn khích quá mức. Trong công việc, hãy nói "They're very excited" hoặc "He got very angry".
@@ -735,6 +766,7 @@ P \bflip(ped|ping|s)? out\b
 
 # on-the-fence | on the fence (about) | còn phân vân | B2 | 1:06:23
 L Everyone's flipping out about it, but you know I'm still {on the fence} at best. | Ai cũng phát sốt lên vì chuyện đó, nhưng anh biết đó, em vẫn còn phân vân lắm.
+H I'm still {on the fence}
 S Jules kể cho Matt nghe về ứng viên CEO mới mà cô chưa chắc có muốn gặp không.
 U be on the fence about + danh từ/V-ing. Chưa quyết theo bên nào.
 T Hình ảnh là ngồi trên hàng rào, chưa bước xuống bên nào. "I'm on the fence" nghĩa là mình chưa quyết định. Nếu đã nghĩ kỹ và không muốn, hãy nói "I don't think I want to".
@@ -748,6 +780,7 @@ P \bon the fence\b
 
 # for-the-record | for the record | nói cho rõ là, xin nói thẳng | B2 | 1:07:22
 L And {for the record}, it's never been my turn. | Và xin nói cho rõ là chưa bao giờ tới lượt anh.
+H {for the record}, it's never been my turn
 S Matt đùa về chuyện được đóng vai nàng tiên cá khi chơi với con gái.
 U Đặt đầu hoặc cuối câu để nhấn mạnh điều mình muốn mọi người biết rõ.
 T Ngoài đời, "for the record" hay dùng để đùa hoặc để nói rõ quan điểm. Cụm này không nói tới đĩa nhạc hay kỷ lục. Kỷ lục là "a record": "She broke the record".
@@ -774,6 +807,7 @@ P \blay it on me\b
 
 # shut-down | shut down | đóng cửa, ngừng hoạt động | B1 | 1:08:46
 L We have to get them all back, {shut down} the warehouse, spray for bedbugs, then we can start shipping again. | Mình phải lấy lại hết hàng, đóng cửa kho, phun thuốc diệt rệp, rồi mới giao hàng lại được.
+H {shut down} the warehouse
 S Người quản lý báo tin xấu: trong kho hàng vừa phát hiện một con rệp giường.
 U shut down + nơi chốn, máy móc: shut down a factory, shut down the computer. Cũng nói: The café shut down.
 T "Close" là đóng cửa bình thường mỗi ngày: "The shop closes at nine". "Shut down" là ngừng hẳn hoặc ngừng một thời gian vì có chuyện: "The shop shut down last year".
@@ -801,6 +835,7 @@ W Kể về một lần bạn quyết định quá vội. | Last month, my roomm
 
 # break-into | break into... | đột nhập vào | B1 | 1:10:07
 L Me and the boys take off, we {break into} your mom's house, and we steal her computer. | Tôi với mấy cậu này đi ngay, đột nhập vào nhà mẹ cô rồi lấy cái máy tính.
+H we {break into} your mom's house
 S Ben đưa ra một kế hoạch điên rồ, nhưng Jules lại thấy quá hay.
 U break into + nhà, xe. Bị trộm vào nhà: Someone broke into our house. Danh từ: a break-in.
 T "Break into a house" là vào trái phép, thường để ăn trộm. "Break" một mình là làm bể, làm hư. Nếu bạn quên chìa khóa và trèo cửa sổ vào nhà mình, người ta hay nói đùa "I had to break into my own house".
@@ -814,6 +849,7 @@ P \bbr(eak|oke|eaking|oken) into\b
 
 # good-deed | a good deed | một việc tốt | B1 | 1:10:26
 L The woman has a heart condition. Think of it as {a good deed}. | Bác gái bị bệnh tim đó. Cứ nghĩ như mình đang làm một việc tốt đi.
+H Think of it as {a good deed}
 S Cả nhóm lái xe tới nhà mẹ Jules để xóa cái email gửi nhầm. Ben trấn an mấy cậu trai đang sợ.
 U do a good deed. "My good deed for the day" = việc tốt mình đã làm hôm nay, câu nói vui.
 T Hãy nói "do a good deed", đừng nói "make a good deed". "Deed" hơi trang trọng. Nói hằng ngày thì "do something nice for someone" cũng rất hay.
@@ -827,6 +863,7 @@ P \bgood deeds?\b
 
 # bad-influence | a bad influence on | ảnh hưởng xấu tới | B2 | 1:10:29
 L I never thought you'd be {a bad influence on} me, Whittaker. | Cháu không ngờ bác lại dạy hư cháu đó, bác Whittaker.
+H {a bad influence on} me
 S Jason trêu Ben vì bác nghĩ ra kế hoạch đột nhập.
 U a good/bad influence on + người. Nhớ dùng "on".
 T Trong phim, đây là lời trêu. Khi bạn bè rủ mình ăn khuya, bạn cũng có thể đùa "You're a bad influence!". Nhưng khi phụ huynh nói thật về ai đó, đây là lời chê khá nặng.
@@ -840,6 +877,7 @@ P \b(bad|good) influence\b
 
 # win-win | a win-win | đôi bên cùng có lợi | B2 | 1:10:43
 L Jules said she'd buy her a new one, so it's {a win-win}. | Jules nói sẽ mua cho mẹ cái máy mới, nên đôi bên cùng có lợi.
+H so it's {a win-win}
 S Mấy cậu tính nếu không xóa được email thì lấy luôn cái máy tính.
 U It's a win-win (for everyone). Trước danh từ: a win-win situation.
 T Cụm này dùng khi tất cả các bên đều được lợi, không chỉ mình bạn. Nếu chỉ một mình bạn có lợi, hãy nói "It's good for me".
@@ -879,6 +917,7 @@ P \bbehind the wheel\b
 
 # on-hold | put someone on hold | bắt ai chờ máy | B1 | 1:11:56
 L She {put me on hold}. What is wrong with that girl? | Cô ấy bắt tôi chờ máy. Cái cô này bị sao vậy trời?
+H She {put me on hold}
 S Chuông báo trộm sắp reo, Ben gọi gấp cho Jules nhưng Becky lại bắt bác chờ máy.
 U put + người + on hold. Mình đang chờ thì nói: I'm on hold.
 T "On hold" dùng khi gọi điện: bạn phải giữ máy chờ. Với kế hoạch, "on hold" nghĩa là tạm hoãn: "Our trip is on hold". Khi làm việc, hãy hỏi lịch sự: "May I put you on hold?".
@@ -892,6 +931,7 @@ P \bput(ting|s)? ((me|you|him|her|us|them|it)|(my|our|your|the) \w+) on hold\b
 
 # go-off | go off | (chuông) reo, kêu lên | B1 | 1:12:17
 L Yes, she does. I'm in her kitchen. It's about to {go off}. | Có mà. Tôi đang ở trong bếp nhà bà ấy. Nó sắp kêu rồi.
+H It's about to {go off}
 S Ben báo cho Jules biết nhà mẹ cô thật sự có chuông báo động.
 U Chuông báo thức, chuông báo cháy + go off. Quá khứ: went off.
 T "My alarm went off at six" nghĩa là chuông reo lúc sáu giờ, không phải chuông bị tắt. Đây là chỗ rất dễ hiểu ngược, vì "off" thường nghĩa là "tắt". Muốn nói tắt chuông, hãy nói "I turned off my alarm".
@@ -905,6 +945,7 @@ P \bgo(ing)? off\b|\bwent off\b
 
 # scare-off | scare off | làm cho sợ mà bỏ chạy | B1 | 1:12:25
 L It's not connected. It's just to {scare off} burglars. | Nó đâu có nối dây. Để dọa trộm thôi.
+H It's just to {scare off} burglars
 S Jules quả quyết cái chuông báo trộm ở nhà mẹ là đồ giả.
 U scare off + người, con vật; scare them off / scare them away đều được.
 T "Scare" là làm sợ. "Scare off" là làm sợ tới mức bỏ đi luôn. Ví dụ "The high price scared off customers" nghĩa là giá cao làm khách bỏ đi, không mua nữa.
@@ -918,6 +959,7 @@ P \bscar(e|es|ed|ing) (\w+ )?off\b
 
 # commit-a-crime | commit a crime | phạm tội | B1 | 1:13:42
 L I'm gonna be a felon and I have not {committed a crime}! | Tôi sắp thành tội phạm rồi mà tôi có phạm tội gì đâu!
+H I have not {committed a crime}
 S Nghe còi xe cảnh sát, Davis hoảng loạn vì nghĩ mình sắp bị bắt.
 U commit a crime. "Crime" luôn đi với "commit", không đi với "do" hay "make".
 T Hãy nói "He committed a crime", đừng nói "He did a crime" hay "He made a crime". Khi muốn nói phạm lỗi nhỏ, hãy dùng "make a mistake".
@@ -944,6 +986,7 @@ P \bpull(ed|ing)? (it|yourself|myself|himself|herself) together\b
 
 # through-the-roof | through the roof | (giá, con số) tăng vọt, rất cao | B1 | 1:14:48
 L I'm sure my blood pressure was {through the roof}. But it was worth it. | Chắc lúc đó huyết áp tôi tăng vọt luôn. Nhưng cũng đáng.
+H my blood pressure was {through the roof}
 S Trốn thoát xong, cả nhóm vui mừng kể lại với Jules trong quán.
 U be / go through the roof. Hay dùng với prices, sales, blood pressure.
 T "Prices are through the roof" nghĩa là giá tăng rất cao. Khi nói về người, "Dad went through the roof" lại nghĩa là ba nổi giận đùng đùng. Nhìn chủ ngữ để biết nghĩa.
@@ -957,6 +1000,7 @@ P \bthrough the roof\b
 
 # above-and-beyond | above and beyond | hơn cả mong đợi, vượt trên trách nhiệm | B2 | 1:14:59
 L So {above and beyond} and brave and loyal, I am indebted to you forever. | Quá tận tình, dũng cảm và trung thành, tôi mang ơn mọi người mãi mãi.
+H So {above and beyond} and brave and loyal
 S Jules cảm ơn cả nhóm ở quán sau vụ lấy lại máy tính.
 U go above and beyond (for + người). Dùng để khen người làm nhiều hơn việc phải làm.
 T Đây là lời khen rất hợp trong công việc: "She always goes above and beyond". Cụm này không nói về độ cao. Nó mạnh hơn "She works hard" vì có ý làm hơn cả phần mình.
@@ -983,6 +1027,7 @@ P \bthe big(ger)? picture\b
 
 # left-behind | be / get left behind | bị bỏ lại phía sau | B1 | 1:16:33
 L And I think guys got, maybe not {left behind}, but not quite as nurtured, you know? | Và tôi nghĩ con trai thì, có lẽ không phải là bị bỏ lại phía sau, nhưng không được chăm chút bằng, bác hiểu không?
+H I think guys got, maybe not {left behind}
 S Jules nói ai cũng khích lệ con gái "làm gì cũng được", còn con trai thì ít ai nói vậy.
 U be / get left behind. Khi mình bỏ quên đồ hay bỏ ai lại: leave something / someone behind.
 T "I left my phone at home" là quên điện thoại ở nhà. "I got left behind" là người khác đi mất, còn mình bị bỏ lại. Chú ý ai làm hành động.
@@ -1038,6 +1083,7 @@ W Kể về một chuyến đi có nhiều rắc rối. | My friend is a bad inf
 
 # on-fire | be on fire | quá sung, quá đỉnh | B2 | 1:22:23
 L Did you see the Yankees last night? {They were on fire}. | Tối qua anh có xem đội Yankees không? Họ chơi quá sung.
+H {They were on fire}
 S Ben nói chuyện bóng chày với Matt vào buổi sáng.
 U Nghĩa bóng: đang làm rất giỏi, liên tục thành công. Nghĩa đen: đang cháy.
 T Tùy tình huống: "The house is on fire!" là "Nhà cháy rồi!", phải gọi cứu hỏa ngay. "You're on fire today!" lại là lời khen. Gần nghĩa với "be on a roll" trong Friends.
@@ -1090,6 +1136,7 @@ P \b(your|my|his|her|their)( whole)? take on\b
 
 # lot-on-shoulders | have a lot on one's shoulders | gánh vác nhiều trách nhiệm | B2 | 1:28:00
 L {She's got a lot on her shoulders}. The pressure is unbelievable. | Cô ấy gánh vác nhiều lắm. Áp lực không thể tin được.
+H {She's got a lot on her shoulders}
 S Matt nói về Jules, vừa thương vợ vừa thấy có lỗi.
 U have (got) a lot on my/your/her shoulders. Nói về trách nhiệm nặng.
 T "A lot on my shoulders" nói về trách nhiệm nặng với gia đình, công ty. "A lot on my plate" nói về nhiều việc phải làm. Hai cụm gần nhau, nhưng "shoulders" nghe nặng nề hơn.
@@ -1103,6 +1150,7 @@ P \bon (my|your|his|her|their|our) shoulders\b
 
 # sensitive | sensitive | nhạy cảm, dễ xúc động | B1 | 1:31:11
 L You know, {I'm a sensitive man}. People don't think that about me. | Cô biết không, tôi là người nhạy cảm. Mọi người không nghĩ vậy về tôi đâu.
+H {I'm a sensitive man}
 S Ben biết bí mật của Matt mà không dám nói, nên cả ngày cư xử lạ lùng.
 U be sensitive (about + chuyện): dễ buồn. be sensitive to + ánh sáng, mùi: dễ bị ảnh hưởng.
 T "Sensitive" là nhạy cảm, còn "sensible" là biết suy nghĩ, hợp lý. "She's sensitive" nghĩa là cô ấy dễ xúc động. "She's sensible" nghĩa là cô ấy chín chắn. Hai từ nhìn rất giống nhau.
@@ -1116,6 +1164,7 @@ P \bsensitive\b
 
 # carry-on | carry-on (luggage) | hành lý xách tay | B1 | 1:32:22
 L Please make sure your seat backs and tray tables are in their full, upright positions, and {all carry-on luggage} is stowed under the seat in front of you. | Xin quý khách dựng thẳng lưng ghế, gập bàn ăn lại, và để toàn bộ hành lý xách tay dưới ghế phía trước.
+H {all carry-on luggage} is stowed
 S Máy bay của Ben và Jules sắp hạ cánh xuống San Francisco.
 U carry-on luggage, a carry-on bag, hoặc chỉ cần "a carry-on". Hành lý ký gửi là "checked luggage".
 T "Luggage" không đếm được, nên đừng nói "two luggages". Hãy nói "two bags" hoặc "two pieces of luggage". Còn "a carry-on" thì đếm được: "two carry-ons".
@@ -1129,6 +1178,7 @@ P \bcarry-ons?\b
 
 # pull-off | pull (something) off | làm được (việc khó) | B2 | 1:35:45
 L And what was amazing is, she never really changed. That's a hard thing to {pull off}. | Và điều tuyệt vời là bà ấy chưa bao giờ thật sự thay đổi. Đó là điều khó làm được.
+H That's a hard thing to {pull off}
 S Ben kể về Molly, người luôn nhẹ nhàng với cuộc sống.
 U pull it off = làm được chuyện khó. Quá khứ: pulled it off. Nói về quần áo: Can I pull off this hat? (Mình đội cái mũ này có hợp không?)
 T Nghĩa đen của "pull off" là kéo ra, như kéo giày. Nghĩa bóng là làm được một việc mà ai cũng nghĩ khó. "We did it!" cũng đúng, nhưng "We pulled it off!" có ý "Không ngờ mà được!".
@@ -1155,6 +1205,7 @@ P \benvy\b
 
 # run-a-company | run a company / business | điều hành công ty, làm chủ việc kinh doanh | B1 | 1:36:15
 L Benjamin, I {run a very big Internet company}. Let's go crazy. | Benjamin à, tôi điều hành cả một công ty mạng rất lớn đó. Mình chơi lớn luôn đi.
+H I {run a very big Internet company}
 S Ben nhắc đồ ăn vặt trong khách sạn mắc lắm, và Jules đùa rằng cô dư sức trả.
 U run a company / a business / a shop / a restaurant. Quá khứ là "ran".
 T "Run" ở đây không phải là chạy, mà là quản lý, điều hành. Câu "She runs a hotel" nghĩa là cô ấy quản lý một khách sạn. Người điều hành chưa chắc là chủ. Nếu là chủ, hãy nói "She owns a hotel".
@@ -1201,6 +1252,7 @@ P \bcheat(ing|ed|s)? on\b
 
 # faith-in | have faith in | tin tưởng vào | B1 | 1:38:34
 L {I have faith in} us because I believe he still loves me. | Tôi tin vào tụi tôi, vì tôi tin anh ấy vẫn còn yêu tôi.
+H {I have faith in} us
 S Ben thấy khó tha thứ cho Matt, còn Jules vẫn muốn cho chồng cơ hội.
 U have faith in + người/điều gì. Mất niềm tin: lose faith in.
 T "Have faith in you" là tin vào khả năng, vào con người bạn. "Believe you" là tin lời bạn nói. Khi động viên ai trước thử thách, hãy nói "I have faith in you!".
@@ -1214,6 +1266,7 @@ P \bfaith in\b
 
 # know-better | know better | đủ hiểu biết để không làm vậy | B2 | 1:39:05
 L I know him, and I know he {knows better}. | Tôi hiểu anh ấy, và tôi biết anh ấy thừa hiểu là không nên làm vậy.
+H and I know he {knows better}
 S Jules vừa khóc vừa bênh Matt.
 U You should know better (than to + động từ). Trách nhẹ người đáng lẽ phải biết.
 T "You should know better" là lời trách: "Bạn lớn rồi, phải biết chứ". Nó không có nghĩa là "Bạn nên biết rõ hơn". Muốn nói biết nhiều hơn, hãy nói "learn more about it".
@@ -1240,6 +1293,7 @@ P \brising stars?\b
 
 # back-on-track | back on track | trở lại đúng hướng | B2 | 1:39:43
 L I'm sure that's why I'm even considering this whole CEO thing, thinking maybe someone else coming in will help me {get my life back on track}. | Chắc vì vậy mà tôi mới nghĩ tới chuyện thuê CEO, tôi nghĩ có người khác vào thì cuộc sống của tôi sẽ trở lại quỹ đạo.
+H help me {get my life back on track}
 S Jules giải thích vì sao cô nghĩ tới chuyện thuê CEO.
 U get / be back on track. Đưa cái gì trở lại: get my life / the project back on track.
 T "Track" là đường ray. "Back on track" là quay lại đúng đường ray sau khi trục trặc. Khi cuộc họp đi lạc đề, hãy nói "Let's get back on track".
@@ -1266,6 +1320,7 @@ P \bsuch is life\b
 
 # keep-me-up | keep someone up | làm ai mất ngủ, không cho ngủ | B1 | 1:40:31
 L Forgive me, but this does {keep me up} in the middle of the night. | Bác thông cảm, nhưng chuyện này làm tôi mất ngủ giữa đêm.
+H this does {keep me up}
 S Jules thú nhận nỗi sợ sẽ phải sống một mình mãi mãi.
 U keep + người + up. Thường là tiếng ồn, em bé, cà phê hoặc nỗi lo.
 T "Keep me up" là làm mình thức, không ngủ được. "Wake me up" là đang ngủ thì bị đánh thức. Còn "keep up with" là theo kịp, bạn đã học ở Part 1.
@@ -1279,6 +1334,7 @@ P \bke(ep|pt|eps|eping) (me|you|him|her|us|them) up\b
 
 # call-the-shots | call the shots | nắm quyền quyết định | B2 | 1:45:56
 L I figure if someone else can {call some of the shots} at work, then maybe we can get back to where we were 18 months ago. | Em nghĩ nếu có người khác quyết định bớt ở chỗ làm thì mình có thể trở lại như 18 tháng trước.
+H {call some of the shots} at work
 S Jules giải thích với Matt rằng cô thuê CEO cũng vì gia đình.
 U call the shots = là người quyết định. Ai quyết định ở đây: Who calls the shots here?
 T Cụm này không liên quan tới bắn súng hay tiêm thuốc, dù "shot" có những nghĩa đó. Gần nghĩa với "It's your call", bạn đã học ở Part 1: "call" đều là quyết định.
@@ -1292,6 +1348,7 @@ P \b(call|calls|called|calling) (some of )?the shots\b|\bsome of the shots\b
 
 # get-back-to | get back to | trở lại (như trước, việc gì đó) | B1 | 1:46:00
 L I figure if someone else can call some of the shots at work, then maybe we can {get back to} where we were 18 months ago. | Em nghĩ nếu có người khác quyết định bớt ở chỗ làm thì mình có thể trở lại như 18 tháng trước.
+H we can {get back to} where we were
 S Jules nói với Matt lý do cô chịu thuê CEO.
 U get back to + nơi / việc / trạng thái: get back to work, get back to normal. Trả lời sau: I'll get back to you.
 T "I'll get back to you" trong công việc nghĩa là "Tôi sẽ trả lời bạn sau", không phải "quay lại chỗ bạn". Còn "get back to work" là quay lại làm việc.
@@ -1305,6 +1362,7 @@ P \bg(et|ot|etting) back to\b
 
 # field-trip | a field trip | chuyến đi thực tế, đi tham quan của trường | A2 | 1:48:32
 L So I was ready kinda early this morning, since about 4:00, and Matt and Paige left an hour ago for {a field trip}, so I thought I'd come by. | Sáng nay tôi chuẩn bị xong hơi sớm, từ khoảng 4 giờ, mà Matt với Paige thì đi tham quan với trường từ một tiếng trước, nên tôi ghé qua.
+H Paige left an hour ago for {a field trip}
 S Jules kiếm cớ giải thích vì sao mới sáng sớm cô đã tới nhà Ben.
 U go on a field trip (to + nơi chốn).
 T "Field trip" là chuyến đi học ngoài lớp cùng trường. Đi chơi với gia đình thì gọi là "a family trip" hoặc "a vacation". Hãy nói "go on a field trip", đừng nói "go to a field trip".
@@ -1331,6 +1389,7 @@ P \badd(s|ed|ing)? up\b
 
 # customer-service | customer service | dịch vụ, chăm sóc khách hàng | A2 | 1:51:19
 L Do you remember taking {a customer service call} about a bride whose bridesmaids' dresses showed up in gray, and we had the vendor remake them overnight and put them on a plane? | Chị nhớ cuộc gọi của cô dâu có váy phù dâu bị giao nhầm màu xám không? Mình đã nhờ bên may làm lại ngay trong đêm rồi gửi máy bay tới đó.
+H taking {a customer service call}
 S Ở đầu phim, Jules tự nghe điện thoại của một cô dâu đang lo lắng. Giờ Becky cho cô xem kết quả.
 U good / bad customer service; call customer service (gọi tổng đài); work in customer service.
 T "Customer service" không đếm được, nên đừng thêm "a" ở trước hay "s" ở sau. Hãy nói "They have great customer service". Chỉ khi có thêm danh từ mới có "a": "a customer service call".
@@ -1344,6 +1403,7 @@ P \bcustomer service\b
 
 # along-the-way | along the way | dọc đường, trong quá trình đó | B1 | 1:52:59
 L And then somewhere {along the way}, I thought I was losing you. | Rồi ở đâu đó dọc đường, anh nghĩ mình đang mất em.
+H somewhere {along the way}, I thought I was losing you
 S Matt giải thích vì sao anh phạm sai lầm.
 U Nghĩa đen: dọc đường đi. Nghĩa bóng: trong suốt quá trình.
 T "On the way" nhấn mạnh đang trên đường tới đâu đó: "I'm on the way". "Along the way" nói về những chuyện xảy ra dọc đường hoặc trong quá trình: "I made mistakes along the way".

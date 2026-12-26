@@ -44,7 +44,7 @@ Các phần cách nhau bằng ` | `. Cụm cần học đặt trong `{ }`; nhi�
 | `@show`, `@season`, `@episode`, `@title`, `@file`, `@part`, `@from`, `@to`, `@days` | Thông tin phần phim; `@file` là tên file transcript, bỏ "Language Reactor - " và ".xlsx"; `@days 3 2` là Day 1 có 3 nhóm, Day 2 có 2 nhóm; `@special yes` là Special Part; `@scenes a ; b` là tên các phân cảnh thay cho Day |
 | `== tên nhóm \| từ \| tới` | Bắt đầu một nhóm khoảng 7 đến 10 cụm |
 | `# id \| cụm \| nghĩa \| mức \| phút` | Bắt đầu một cụm (`id` không trùng ở mọi bài) |
-| `L câu trong phim \| dịch`, `S cảnh`, `U cách dùng`, `T dễ nhầm` | Thẻ từ |
+| `L câu trong phim \| dịch`, `H tiêu đề ngắn`, `S cảnh`, `U cách dùng`, `T dễ nhầm` | Thẻ từ. Câu thoại dài hơn 8 từ thì có dòng `H`: một khúc ngắn của câu, có {cụm}, hiện trên đầu thẻ; cả câu và bản dịch nằm bên dưới |
 | `X bối cảnh \| câu \| dịch` | Đúng 4 dòng cho mỗi cụm |
 | `G câu \| dịch` | Câu cho bài "Đổi bối cảnh" |
 | `R câu tiếng Việt \| đáp án / đáp án` | Câu cho bài "Dịch ngược" |

@@ -47,6 +47,7 @@ hope-thats-okay | Jules: shy, tired | friendly | polite | shy | apologetic | gui
 right-thing-to-do | Jules: unsure, tired | parent, gentle | thoughtful | admiring | uncertain | calm, sincere | parent, gentle
 give-directions | Ben: warm, amused | polite | grateful | annoyed | amused | polite | polite
 by-the-way | Jules: warm | friendly | casual | casual | friendly | cheerful | friendly
+shall-we | Ben: warm, light | polite | professional | romantic | polite | cheerful | professional
 something-to-show-you | Becky: excited | excited | nervous | polite | nervous, loving | excited, playful | nervous
 show-up | Becky: excited | hurt | approving | amused | amazed | disappointed | hurt
 check-this-out | Becky: proud, excited | excited | laughing | curious | enthusiastic | amazed | curious

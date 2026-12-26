@@ -51,6 +51,7 @@ P \bsomething('s| is)? wrong with\b
 
 # go-through | go through something | trải qua (chuyện khó khăn) | B1 | 1:02
 L I don't want her to {go through} what I {went through} with Carl. | Tớ không muốn cậu ấy phải trải qua chuyện như tớ với Carl.
+H I don't want her to {go through}
 S Phoebe hỏi "anh ta có ăn phấn không?" rồi giải thích vì sao lo cho Monica.
 U go through + chuyện khó: a hard time, a divorce, a lot. Quá khứ là went through.
 T "Go through" thường dùng cho chuyện buồn hoặc vất vả, ví dụ "I went through a hard time". Còn khi kể chuyện vui, hãy nói "I had a great time", đừng nói "I went through a great time".
@@ -294,6 +295,7 @@ W Kể về lần bạn hoặc ai đó chuyển nhà. | My brother moved out las
 
 # half-an-hour | half an hour | nửa tiếng | A1 | 4:14
 L It started about a {half hour} before the wedding. | Chuyện bắt đầu chừng nửa tiếng trước lễ cưới.
+H about a {half hour} before the wedding
 S Rachel bắt đầu kể vì sao mình bỏ trốn khỏi đám cưới.
 U half an hour hoặc a half hour đều đúng. Hay đi với about, in, before, for.
 T Nửa tiếng là "half an hour", đừng nói "a half of hour". Còn một tiếng rưỡi là "an hour and a half", đừng nói "one hour half".
@@ -359,6 +361,7 @@ P \b(get|gets|getting|got) out of\b
 
 # anyway | anyway | dù sao thì; mà thôi, nói tiếp nhé | A2 | 4:53
 L So, {anyway}, I just didn't know where to go. | Thôi thì dù sao, tớ cũng chẳng biết đi đâu.
+H So, {anyway}
 S Rachel quay lại câu chuyện chính sau khi nói lan man.
 U Đầu câu: chuyển hoặc quay lại chủ đề. Cuối câu: "dù vậy, vẫn".
 T "Anyway" đứng đầu câu là để chuyển chuyện: "Anyway, I have to go" (Thôi, mình phải đi đây). Đứng cuối câu thì nghĩa là "vẫn": "It was raining, but we went anyway" (Trời mưa nhưng tụi mình vẫn đi).
@@ -500,6 +503,7 @@ P \bwhat (are|were) you up to\b
 
 # supposed-to | be supposed to | đáng lẽ phải, có nhiệm vụ phải | B1 | 8:42
 L I was kind of {supposed to} be headed for Aruba on my honeymoon. | Đáng lẽ giờ tớ đang trên đường tới Aruba hưởng tuần trăng mật.
+H I was kind of {supposed to} be headed for Aruba
 S Rachel trả lời câu hỏi của Ross, khiến cả hai ngượng ngùng.
 U am/is/are supposed to + động từ: phải làm theo kế hoạch, quy định. was/were supposed to: đáng lẽ (nhưng không xảy ra).
 T "I'm supposed to work today" nghĩa là theo lịch, hôm nay mình phải làm. Còn "I was supposed to work today" nghĩa là đáng lẽ mình phải làm, nhưng rồi không làm. Khi viết nhớ có chữ d: "supposed to".
@@ -526,6 +530,7 @@ P \bfe(el|els|lt) like \w+ing\b
 
 # put-together | put something together | lắp ráp, ghép lại | B1 | 9:08
 L Joey and Chandler are helping me {put together} my new furniture. | Joey và Chandler sẽ giúp tớ lắp đồ nội thất mới.
+H helping me {put together} my new furniture
 S Ross mới dọn vào căn hộ mới sau khi ly hôn.
 U put together + đồ, hoặc put + it/them + together. Cũng dùng cho danh sách, kế hoạch, bữa ăn.
 T Khi nói rõ tên đồ, cả hai cách đều đúng: "put together the desk" và "put the desk together". Nhưng khi dùng "it" thì chỉ có một cách: "put it together", đừng nói "put together it".
@@ -552,6 +557,7 @@ P \bexcited about\b
 
 # hang-out | hang out | chơi, tụ tập, ở chơi thong thả | A2 | 9:15
 L Thanks, but I'm going to {hang out} here tonight. | Cảm ơn, nhưng tối nay chắc tớ ở đây thôi.
+H but I'm going to {hang out} here tonight
 S Rachel nhẹ nhàng từ chối lời rủ của Ross.
 U hang out (with + người) (at/in + nơi). Quá khứ: hung out.
 T Người lớn rủ nhau đi chơi thì nói "hang out": "I hung out with my friends". Đừng nói "I played with my friends", vì "play with" nghe như trẻ con chơi đồ chơi.
@@ -589,6 +595,7 @@ P \bbeen a (really |very )?long day\b
 
 # wish-i-could | I wish I could | giá mà mình làm được; tiếc quá mình không... được | B1 | 9:21
 L {I wish I could}, but I don't want to. | Giá mà được, nhưng tớ không muốn.
+H {I wish I could}
 S Phoebe từ chối giúp lắp đồ, thật thà đến buồn cười.
 U I wish I could + động từ: điều mình muốn mà không làm được. "I wish I could, but..." là cách từ chối lịch sự.
 T Khi từ chối lời rủ, đừng chỉ nói "I can't", nghe hơi cụt. Hãy nói "I wish I could, but I have to work". Sau "I wish" luôn là "could", đừng nói "I wish I can".
@@ -680,6 +687,7 @@ P \b(get|gets|getting|got) through\b
 
 # times-a-week | ... times a week | ... lần một tuần | A1 | 10:29
 L She started going to the dentist four and five {times a week}. | Cô ấy bắt đầu đi nha sĩ bốn, năm lần một tuần.
+H four and five {times a week}
 S Paul kể với Monica dấu hiệu đáng ngờ của vợ cũ: chẳng ai đi nha sĩ nhiều đến thế.
 U số + times a + day/week/month/year. Một lần là once, hai lần là twice.
 T Một lần một tuần là "once a week", hai lần là "twice a week". Từ ba lần trở lên mới nói "three times a week". Đừng nói "one time in a week".

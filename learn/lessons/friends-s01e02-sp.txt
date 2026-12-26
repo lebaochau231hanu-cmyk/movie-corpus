@@ -13,6 +13,7 @@
 
 # opening-act | an opening act | tiết mục mở màn | B2 | 0:18
 L Yeah, I think for us, kissing is pretty much like {an opening act}, you know? | Ừ, tớ nghĩ với cánh đàn ông tụi tớ, hôn thì cũng gần như tiết mục mở màn thôi, biết không?
+H kissing is pretty much like {an opening act}
 S Chandler giải thích con trai nghĩ gì về nụ hôn, bằng cách ví với một buổi nhạc.
 U opening act = ca sĩ/nhóm diễn trước ngôi sao chính. open for + tên = diễn mở màn cho ai.
 T "Opening act" là tiết mục diễn trước ngôi sao chính, thường ít người biết. Đừng nhầm với "opening scene", nghĩa là cảnh mở đầu của phim, hay "opening night", nghĩa là đêm diễn đầu tiên.
@@ -26,6 +27,7 @@ P \bopening act\b
 
 # sit-through | sit through something | ráng ngồi xem/nghe cho hết | B2 | 0:20
 L It's like the stand-up comedian you have to {sit through} before Pink Floyd comes in. | Giống như anh hề tấu hài mà mình phải ráng ngồi xem cho xong rồi Pink Floyd mới ra.
+H the stand-up comedian you have to {sit through}
 S Chandler nói tiếp phần ví von của mình, các cô gái nghe mà lắc đầu.
 U sit through + buổi họp, phim, bài nói dài. Luôn có ý chán hoặc phải chịu đựng.
 T "I sat through the movie" có ý là phim chán nhưng mình ráng xem hết. Nếu phim hay, hãy nói "I watched the whole movie". Quá khứ của "sit" là "sat".
@@ -52,6 +54,7 @@ P \bf(ight|ighting|ought) (the )?traffic\b
 
 # get-smell-out | get something out of... | tẩy, lấy cái gì ra khỏi... | B1 | 2:17
 L She sits at home trying to {get the mastodon smell out of} the carpet. | Cô ấy ngồi nhà ráng tẩy mùi voi ma mút ra khỏi tấm thảm.
+H {get the mastodon smell out of} the carpet
 S Ở bảo tàng, Marsha tưởng tượng về cuộc sống của cô người tiền sử trong tủ kính.
 U get + vết bẩn/mùi/đồ vật + out of + chỗ. Nói gọn: I can't get it out.
 T "I can't get this out of my shirt" là không tẩy được vết bẩn. "I can't get this song out of my head" lại nghĩa là bài hát cứ vang trong đầu hoài. Cả hai đều có "get ... out of", bạn học một công thức dùng được nhiều chỗ.
@@ -91,6 +94,7 @@ P \bparanoid\b
 
 # after-all | after all | hóa ra vẫn, rốt cuộc thì (khác với mình tưởng) | B1 | 3:49
 L It looks like she didn't leave in such a hurry {after all}. | Hóa ra cô ấy đâu có đi vội tới vậy.
+H she didn't leave in such a hurry {after all}
 S Câu thoại trên TV, trong lúc cả nhóm đang tụ tập ở nhà Monica.
 U after all ở cuối câu = khác với điều mình nghĩ trước đó. Ở đầu câu = "dù gì thì": After all, he's your brother.
 T "After all" không có nghĩa là "sau tất cả" theo thứ tự thời gian. "I'm coming after all" nghĩa là "Rốt cuộc mình cũng tới được", tức là mình đổi ý. Muốn nói "cuối cùng, sau một thời gian dài" thì dùng "finally".
@@ -104,6 +108,7 @@ P \bafter all\b
 
 # misunderstanding | a misunderstanding | sự hiểu lầm | B2 | 3:56
 L I think this is the episode of "Three's Company" where there's some kind of {misunderstanding}. | Tớ nghĩ đây là cái tập "Three's Company" có vụ hiểu lầm gì đó.
+H where there's some kind of {misunderstanding}
 S Chandler đùa, vì tập nào của phim hài này cũng có hiểu lầm.
 U There's been a misunderstanding = Có sự hiểu lầm ở đây. clear up a misunderstanding = giải thích cho hết hiểu lầm.
 T "I think there's been a misunderstanding" là câu rất lịch sự khi khách sạn hay cửa hàng làm sai, vì không đổ lỗi cho ai. Nếu nói "You misunderstood me" thì nghe như trách người ta.
@@ -141,6 +146,7 @@ P \bthat would be mine\b
 
 # note-to-self | write a note to oneself | ghi chú lại cho mình nhớ | B1 | 4:14
 L See, I {wrote a note to myself}, then I realized I didn't need it, so I balled it up. | Thì tớ ghi giấy nhắc mình, rồi tớ nhận ra là không cần nữa, nên tớ vo lại.
+H I {wrote a note to myself}
 S Chandler giải thích về cục giấy, càng nói càng run vì Monica đang căng thẳng.
 U write a note to + myself/yourself. leave someone a note = để lại lời nhắn. Nói đùa: Note to self: ...
 T "Note to self" là câu tự nhắc vui, ví dụ "Note to self: never do that again" nghĩa là "Tự nhắc mình: đừng bao giờ làm vậy nữa". Còn "take notes" là ghi chép khi nghe giảng, không phải ghi nhắc mình.
@@ -154,6 +160,7 @@ P \bwrote a note\b
 
 # ball-up | ball something up | vo tròn lại | B2 | 4:17
 L See, I wrote a note to myself, then I realized I didn't need it, so I {balled it up}. | Thì tớ ghi giấy nhắc mình, rồi tớ nhận ra là không cần nữa, nên tớ vo nó lại.
+H so I {balled it up}
 S Chandler vẫn đang giải trình về cục giấy với Monica.
 U ball up + giấy, áo, vớ. Giống: crumple up (vò nát). Trái nghĩa: fold (gấp gọn).
 T Hãy nói "ball it up", chữ "it" đứng giữa. "Ball up" dùng cho giấy hay quần áo bị vo thành cục. Còn "roll up" là cuộn lại cho gọn, ví dụ "roll up the map" là cuộn tấm bản đồ.
@@ -180,6 +187,7 @@ P \bfluffed\b
 
 # ammunition | give someone ammunition | cho ai thêm cớ để chê mình | C1 | 4:27
 L I don't want to {give them any more ammunition} than they already have. | Tớ không muốn cho họ thêm cớ để chê tớ nữa.
+H {give them any more ammunition}
 S Monica giải thích vì sao cô phải dọn từng chút một trước khi bố mẹ tới.
 U ammunition gốc là đạn dược. Nghĩa bóng: thông tin để người khác dùng chống lại mình.
 T Trong câu này không có súng đạn gì cả. "Don't give him ammunition" nghĩa là "Đừng cho anh ta cớ để nói xấu bạn". Từ này nghe hơi mạnh, còn nói đơn giản thì có thể nói "Don't give him a reason to complain".
@@ -193,6 +201,7 @@ P \bammunition\b
 
 # chaotic | chaotic | lộn xộn, rối tung | B2 | 4:44
 L I mean, you're like {all chaotic} and twirly, you know? | Ý là, nhìn cậu cứ quay cuồng rối tung hết cả lên, biết không?
+H you're like {all chaotic} and twirly
 S Phoebe diễn tả Monica đang chạy khắp nhà trước giờ bố mẹ tới.
 U chaotic (tính từ) + traffic / day / house. Danh từ: chaos. It's total chaos! = Loạn hết cả lên!
 T Chữ "ch" ở đây đọc là "k": "kay-O-tik". "My day was chaotic" nghĩa là ngày của mình rối tung, nhiều việc xảy ra cùng lúc. Nếu chỉ là nhiều việc nhưng vẫn trật tự, hãy nói "My day was busy".
@@ -206,6 +215,7 @@ P \bchaotic and twirly, you\b
 
 # as-far-as-concerned | as far as I'm concerned | theo ý mình thì, đối với mình thì | B2 | 4:57
 L That's because {as far as my parents are concerned}, Ross can do no wrong. | Đó là vì trong mắt bố mẹ tớ, Ross không bao giờ làm gì sai.
+H {as far as my parents are concerned}
 S Monica giải thích vì sao anh cô chẳng bao giờ căng thẳng như cô.
 U as far as + người + be concerned = theo ý ai. as far as + việc + be concerned = nói về chuyện đó thì.
 T "As far as I'm concerned" nêu ý riêng khá chắc chắn, đôi khi nghe hơi bướng. Khi góp ý nhẹ nhàng, hãy nói "In my opinion" hoặc "I think". Ở đây "concerned" không có nghĩa là lo lắng.
@@ -219,6 +229,7 @@ P \bas far as .*\bconcerned\b
 
 # do-no-wrong | can do no wrong | làm gì cũng đúng (trong mắt ai) | C1 | 5:00
 L That's because as far as my parents are concerned, Ross {can do no wrong}. | Đó là vì trong mắt bố mẹ tớ, Ross không bao giờ làm gì sai.
+H Ross {can do no wrong}
 S Monica ganh tị vì bố mẹ lúc nào cũng khen Ross.
 U In + người's eyes, he can do no wrong = trong mắt ai đó, anh ấy hoàn hảo.
 T "She can do no wrong" thường có ý hơi mỉa, nghĩa là người ta thiên vị cô ấy, chứ không phải cô ấy hoàn hảo thật. Đừng nói "can't do no wrong", vì câu đúng chỉ có một chữ phủ định là "no".
@@ -256,6 +267,7 @@ P \bengagement ring\b
 
 # dread | dread something | rất sợ, rất ngán chuyện sắp tới | B2 | 5:33
 L Oh, like I wasn't {dreading} tomorrow enough, having to give it back to him. | Trời, làm như mình chưa đủ sợ ngày mai vậy, đã phải đi trả nhẫn cho anh ấy rồi.
+H like I wasn't {dreading} tomorrow enough
 S Rachel cuống lên vì mai phải gặp Barry mà nhẫn lại mất.
 U dread + danh từ / V-ing: I dread Mondays. I'm dreading going back. Danh từ: a feeling of dread.
 T "Dread" là sợ một chuyện sắp xảy ra, thường là chuyện mình không tránh được, như đi nha sĩ hay đi thi. Còn sợ rắn, sợ ma thì nói "I'm afraid of snakes", không dùng "dread".
@@ -269,6 +281,7 @@ P \bdread(ing|ed|s)?\b
 
 # stomp-on | stomp on something | giẫm mạnh lên, chà đạp | C1 | 5:41
 L I'm the girl in the veil that {stomped on} your heart in front of your entire family. | Em là cô gái đội khăn voan đã giẫm nát trái tim anh trước mặt cả nhà anh.
+H {stomped on} your heart
 S Rachel tập trước câu sẽ nói khi gặp lại Barry.
 U stomp on + vật = giẫm mạnh. Nghĩa bóng: stomp on someone's heart / feelings = làm ai đau lòng.
 T "Stomp on" là giẫm mạnh, cố ý. Nếu bạn lỡ giẫm chân ai đó, hãy nói "Sorry, I stepped on your foot". Khi nói về tình cảm, câu thường gặp hơn là "You broke my heart".
@@ -295,6 +308,7 @@ P \beasy, rach\b
 
 # in-perspective | put something in perspective | giúp nhìn sự việc đúng mức | C1 | 7:15
 L Kind of {puts that whole pillow thing in perspective}, huh, Mon? | Nghe xong thì thấy vụ cái gối chẳng là gì cả, ha Mon?
+H {puts that whole pillow thing in perspective}
 S Ross vừa báo tin Carol có thai, chuyện Monica lo về cái gối bỗng thành nhỏ xíu.
 U put things in(to) perspective = khiến mình thấy chuyện của mình không lớn như mình tưởng.
 T "That puts things in perspective" là câu nói khi nghe một chuyện lớn hơn, nghĩa là "Nghe vậy mới thấy chuyện của mình nhỏ xíu". Còn "from my perspective" lại nghĩa là "theo góc nhìn của mình".
@@ -358,6 +372,7 @@ W Kể về một chuyện bạn rất sợ nhưng rồi thấy cũng ổn. | I 
 
 # unbelievably | unbelievably + tính từ | ... không tin nổi, cực kỳ | B2 | 9:12
 L I know this is going to sound {unbelievably selfish} on my part, but were you planning on bringing up the whole baby-lesbian thing? | Em biết nói ra nghe ích kỷ không tin nổi, nhưng anh có định nhắc tới chuyện em bé với chuyện Carol yêu phụ nữ không?
+H sound {unbelievably selfish}
 S Trong bếp, Monica nhờ Ross báo tin động trời để bố mẹ thôi chê cô.
 U unbelievably + tính từ: unbelievably good / expensive / cold. Mạnh hơn "very".
 T "Unbelievably good" là khen "ngon không tin nổi". Chữ "unbelievable!" đứng một mình thì tùy giọng: nói vui là khen "Không thể tin được!", nói bực là chê "Hết nói nổi!".
@@ -371,6 +386,7 @@ P \bunbelievably\b
 
 # on-my-part | on my part | về phía mình, do mình | C1 | 9:12
 L I know this is going to sound unbelievably selfish {on my part}, but were you planning on bringing up the whole baby-lesbian thing? | Em biết nói ra nghe ích kỷ không tin nổi, nhưng anh có định nhắc tới chuyện em bé với chuyện Carol yêu phụ nữ không?
+H unbelievably selfish {on my part}
 S Monica rào trước khi nhờ Ross một chuyện khó xử.
 U a mistake on my part = lỗi do mình. on + his/her/their + part. Nghe lịch sự, hơi trang trọng.
 T "It was a mistake on my part" là cách nhận lỗi lịch sự, hợp với email công việc. Với bạn bè, chỉ cần nói "My mistake" hoặc "My bad". Đừng nhầm với "for my part", nghĩa là "riêng tôi thì".
@@ -384,6 +400,7 @@ P \bon my part\b
 
 # take-heat-off | take the heat off someone | đỡ bị chú ý/chỉ trích, gánh bớt giùm ai | C1 | 9:18
 L 'Cause I think it might {take some of the heat off me}. | Vì em nghĩ làm vậy thì em cũng đỡ bị soi một chút.
+H {take some of the heat off me}
 S Monica muốn tin của Ross làm bố mẹ quên chuyện chê cô.
 U the heat = áp lực, chỉ trích. take the heat = chịu trận. take the heat off + người = đỡ cho người đó.
 T Ở đây "heat" không phải là cái nóng. "Take the heat" nghĩa là đứng ra chịu chỉ trích, còn "take the heat off me" nghĩa là giúp mình đỡ bị chỉ trích. Nếu muốn nói trời nóng, hãy nói "I can't stand the heat".
@@ -397,6 +414,7 @@ P \bheat off\b
 
 # at-the-altar | leave someone at the altar | bỏ rơi ai ngay trong ngày cưới | C1 | 9:38
 L Well, at least she had the chance to {leave a man at the altar}. | Thì ít ra con bé còn có cơ hội bỏ chú rể ngay trong lễ cưới.
+H {leave a man at the altar}
 S Bà Geller nhắc chuyện Rachel để chê khéo Monica chưa có ai.
 U altar = bàn thờ trong nhà thờ, nơi làm lễ cưới. be left at the altar = bị bỏ rơi ngày cưới.
 T "Altar" (bàn thờ, lễ đường) đọc gần giống "alter" (thay đổi), nên nhìn chữ để khỏi nhầm. "Left at the altar" nghĩa là bị bỏ ngay ngày cưới, còn nếu hủy cưới từ trước thì nói "They called off the wedding".
@@ -423,6 +441,7 @@ P \ban expression\b
 
 # chubby | chubby | mũm mĩm, tròn trịa | B2 | 9:57
 L Even when you were a kid and were {chubby}, and had no friends, you were just fine. | Kể cả hồi con còn nhỏ, mập mạp, không có bạn bè, con vẫn ổn mà.
+H when you were a kid and were {chubby}
 S Ông Geller tưởng mình đang khen Monica tự lập, mà nghe càng đau.
 U chubby = mập một chút, nghe dễ thương hơn "fat": chubby cheeks (má phúng phính).
 T "Chubby" nghe dễ thương khi nói về em bé: "chubby cheeks" là má phúng phính. Với người lớn, bạn đừng nói "You're chubby", vì ở nước nói tiếng Anh, nhận xét cân nặng của người khác là mất lịch sự.
@@ -436,6 +455,7 @@ P \bchubby\b
 
 # shoot-for-stars | shoot for the stars | nhắm tới ước mơ thật cao | C1 | 10:09
 L Look, there are people like Ross who need to {shoot for the stars}, with his museum, and his papers getting published. | Này con, có những người như Ross thì phải vươn tới những ước mơ thật cao, nào là bảo tàng, nào là bài nghiên cứu được đăng.
+H people like Ross who need to {shoot for the stars}
 S Ông Geller so sánh hai đứa con, và lại vô tình chê Monica.
 U shoot for + mục tiêu = nhắm tới: shoot for a promotion, shoot for five o'clock. Cũng nói: reach for the stars.
 T "Shoot for the stars" là câu động viên, không liên quan tới súng. "Shoot for" còn dùng cho giờ giấc: "Let's shoot for seven" nghĩa là "Cố gắng bảy giờ nha".
@@ -449,6 +469,7 @@ P \bshoot for\b
 
 # get-published | get published | được đăng, được xuất bản | B2 | 10:13
 L Look, there are people like Ross who need to shoot for the stars, with his museum, and his papers {getting published}. | Này con, có những người như Ross thì phải vươn tới những ước mơ thật cao, nào là bảo tàng, nào là bài nghiên cứu được đăng.
+H and his papers {getting published}
 S Ông Geller tự hào khoe thành tích của Ross ngay trước mặt Monica.
 U get + V3 = được/bị: get published, get paid, get fired, get promoted. Thân mật hơn "be + V3".
 T Hãy dùng "get" với động từ cột ba: "I got fired" nghĩa là "Mình bị đuổi việc", "I got paid" nghĩa là "Mình được trả lương". "Get published" chỉ dùng cho bài viết hoặc sách, còn đăng hình lên mạng thì nói "I posted a photo".
@@ -486,6 +507,7 @@ W Kể về một bữa ăn gia đình mà bạn thấy khó xử. | Last month 
 
 # have-it-all | have it all | có tất cả (sự nghiệp, gia đình...) | B2 | 10:25
 L I read about these women trying to {have it all}, and I thank God our little Harmonica doesn't seem to have that problem. | Bố có đọc về mấy người phụ nữ muốn có tất cả mọi thứ, và bố tạ ơn trời là bé "Harmonica" nhà mình không bị vậy.
+H these women trying to {have it all}
 S Ông Geller vẫn tiếp tục "khen" Monica vì cô không có tham vọng.
 U have it all = có cả công việc tốt, gia đình, tiền bạc. Câu hay gặp: You can't have it all.
 T "She has it all" là khen ai đó có mọi thứ mà người khác mơ ước. "You can't have it all" nghĩa là "Đâu có được hết mọi thứ", dùng để an ủi khi phải chọn một trong hai.
@@ -499,6 +521,7 @@ P \bha(ve|s|d) it all\b
 
 # thank-god | thank God | tạ ơn trời, may quá | B1 | 10:28
 L I read about these women trying to have it all, and I {thank God} our little Harmonica doesn't seem to have that problem. | Bố có đọc về mấy người phụ nữ muốn có tất cả mọi thứ, và bố tạ ơn trời là bé "Harmonica" nhà mình không bị vậy.
+H I {thank God} our little Harmonica
 S Ông Geller gọi Monica bằng tên thân mật, nhưng câu nói thì đâm thẳng vào tim cô.
 U Thank God (+ câu) = may quá là... Bản nhẹ nhàng hơn: Thank goodness.
 T "Thank God you're here!" nghĩa là "May quá, bạn đây rồi!". Đừng nhầm với "Thanks to you", nghĩa là "Nhờ có bạn". Với người theo đạo, dùng "God" tùy tiện có thể nghe khó chịu, nên "Thank goodness" an toàn hơn.
@@ -512,6 +535,7 @@ P \bthank god\b
 
 # share-with | share something with... | kể, chia sẻ cái gì với ai | B1 | 10:42
 L No news? No little anecdotes to {share with} the folks? | Không có tin gì hả? Không có chuyện vui nho nhỏ nào kể cho bố mẹ nghe sao?
+H No little anecdotes to {share with} the folks?
 S Ông Geller hỏi han Ross, không ngờ sắp nghe một tin rất lớn.
 U share + chuyện/đồ ăn/phòng + with + người. the folks = bố mẹ, người nhà. an anecdote = chuyện vui ngắn.
 T "Share" vừa là kể cho nghe, vừa là dùng chung. "I share a room with my sister" nghĩa là ở chung phòng với chị. Nhớ dùng "share something WITH someone", đừng nói "share me your story", mà nói "share your story with me".
@@ -590,6 +614,7 @@ P \bdriven\b
 
 # imaginary-friend | an imaginary friend | người bạn tưởng tượng | B2 | 12:18
 L Well, no, although I did have {an imaginary friend} who my parents actually preferred. | À không, nhưng tớ từng có một người bạn tưởng tượng, mà bố mẹ tớ còn thích nó hơn tớ.
+H I did have {an imaginary friend}
 S Chandler là con một, và kể một chuyện vừa buồn cười vừa tội.
 U imaginary = do tưởng tượng ra. Khác với imaginative = giàu trí tưởng tượng.
 T "Imaginary" là không có thật, còn "imaginative" là giàu trí tưởng tượng, dùng để khen. Câu "He's an imaginary boy" nghĩa là cậu bé đó không có thật, nên nếu muốn khen, hãy nói "He's an imaginative boy".
@@ -627,6 +652,7 @@ W Kể về một người thân trong gia đình bạn. | My mother raised thre
 
 # get-dumped | get dumped | bị đá, bị bồ bỏ | B2 | 13:05
 L So, got any advice? You know, as someone who's recently {been dumped}? | Vậy cậu có lời khuyên nào không? Kiểu như từ một người mới bị bỏ gần đây ấy?
+H as someone who's recently {been dumped}?
 S Rachel hỏi xin Ross lời khuyên trước khi gặp Barry, mà lỡ chạm nỗi đau của anh.
 U dump + người = bỏ ai; get/be dumped = bị bỏ. Tiếng lóng, chỉ nói với bạn bè.
 T "He dumped me" nghĩa là "Anh ta đá mình", nghe đau và hơi phũ. Nếu muốn nói nhẹ nhàng, hãy nói "We broke up" (Tụi mình chia tay), vì câu này không nói ai bỏ ai.
@@ -640,6 +666,7 @@ P \bdumped\b
 
 # steer-clear | steer clear of... | tránh xa, né | C1 | 13:09
 L Well, you may want to {steer clear of} the word "dumped." | À, chắc em nên tránh chữ "bị đá" đi.
+H {steer clear of} the word "dumped."
 S Ross nhắc khéo Rachel rằng chữ đó làm người ta đau lòng.
 U steer clear of + người/món/đề tài. steer = lái, nên hình ảnh là lái xe né ra. Giống: stay away from.
 T "Steer clear of" gần nghĩa với "stay away from", nhưng nghe giống lời khuyên hơn. "Stay away from me!" thì có thể là câu giận dữ "Tránh xa tôi ra!".
@@ -653,6 +680,7 @@ P \bsteer clear of\b
 
 # shell-of | a shell of a man | người như mất hồn, không còn như xưa | C1 | 13:14
 L Chances are, he's going to be this, this {broken shell of a man}, so you should try not to look too terrific. | Khả năng cao anh ấy sẽ như cái xác không hồn, nên cậu ráng đừng có đẹp quá.
+H this {broken shell of a man}
 S Ross tả Barry, nhưng thật ra đang nói về chính mình.
 U shell = cái vỏ. a shell of + người, hoặc a shell of his former self = chỉ còn cái vỏ của ngày xưa.
 T "He's a shell of a man" là cách nói mạnh về người bị suy sụp hoàn toàn. Nếu ai đó chỉ mệt một hôm, hãy nói "He looks exhausted". Từ "shell" bình thường là vỏ ốc, vỏ trứng.
@@ -820,6 +848,7 @@ P \bsticking your\b
 
 # than-ive-ever | more than I've ever... | hơn bất cứ lần nào trước giờ | B2 | 18:41
 L A month ago, I wanted to hurt you {more than I've ever} wanted to hurt anyone. | Một tháng trước, anh muốn làm em đau hơn bất cứ ai anh từng muốn.
+H hurt you {more than I've ever}
 S Barry thú thật cảm giác của mình lúc bị bỏ, rồi bất ngờ cảm ơn Rachel.
 U so sánh hơn + than I've ever + V3: happier than I've ever been = vui hơn bao giờ hết.
 T Sau "than I've ever" phải là động từ cột ba: "than I've ever seen", "than I've ever been". Đừng nói "than I ever see". Câu này rất hợp để khen: "You look better than I've ever seen you".
@@ -872,6 +901,7 @@ P \bborders? on\b
 
 # wind-up | wind up + V-ing | rốt cuộc lại..., cuối cùng thành ra... | B2 | 20:19
 L No one will say all those names. They'll {wind up calling} her "Geller." | Chẳng ai đọc hết từng đó họ đâu. Rốt cuộc họ sẽ gọi con bé là "Geller".
+H They'll {wind up calling} her "Geller."
 S Susan nhìn thấu mưu của Ross khi anh đặt họ mình lên đầu.
 U wind up = end up. wind up + V-ing / with + danh từ / at + nơi. Quá khứ: wound up.
 T Chữ "wind" ở đây đọc là "waind", không đọc như "gió". "Wind up" và "end up" cùng nghĩa, dùng cái nào cũng được. Sau đó dùng V-ing: "wind up paying", đừng nói "wind up to pay".
@@ -896,6 +926,7 @@ W Kể về một đám cưới hoặc bữa tiệc bạn từng dự. | At my c
 
 # to-be | mother-to-be / bride-to-be | người sắp làm mẹ / cô dâu tương lai | C1 | 20:39
 L I was just wondering about {the mother-to-be}, but thanks for sharing. | Tôi chỉ hỏi thăm người mẹ tương lai thôi, nhưng cảm ơn anh đã chia sẻ.
+H I was just wondering about {the mother-to-be}
 S Bác sĩ hỏi có ai buồn nôn không, Ross lại trả lời trước cả Carol.
 U danh từ + -to-be = người sắp là... : bride-to-be, father-to-be, husband-to-be. Số nhiều: mothers-to-be.
 T "-to-be" đứng sau danh từ và có gạch nối. "The bride-to-be" là cô dâu sắp cưới, còn cưới rồi thì là "the new bride" hoặc "the wife". Đừng viết "to be mother".
@@ -909,6 +940,7 @@ P \b(mother|father|bride|husband|wife)-to-be\b
 
 # thanks-for-sharing | thanks for sharing | cảm ơn đã chia sẻ (thật lòng hoặc mỉa) | B1 | 20:42
 L I was just wondering about the mother-to-be, but {thanks for sharing}. | Tôi chỉ hỏi thăm người mẹ tương lai thôi, nhưng cảm ơn anh đã chia sẻ.
+H but {thanks for sharing}
 S Bác sĩ đáp khéo khi Ross kể mình cũng hơi buồn nôn.
 U Thanks for sharing (+ danh từ) = cảm ơn vì đã kể. Nói với giọng tỉnh thì thành mỉa: "không cần kể đâu".
 T Cùng một câu mà giọng quyết định ý nghĩa. Nói ấm áp thì là cảm ơn thật. Nói tỉnh bơ sau khi ai đó kể chuyện quá riêng tư thì có ý "Thôi, đừng kể nữa". Để chắc là thật lòng, bạn thêm: "Thank you for sharing that with me".
@@ -935,6 +967,7 @@ P \blie back\b
 
 # this-particular | this particular... / in particular | riêng cái này; cụ thể là, đặc biệt là | B2 | 20:48
 L I don't think I can be involved in {this particular} family. | Tôi nghĩ tôi không thể là một phần của gia đình này được.
+H involved in {this particular} family
 S Ross thấy mình thừa ra và định bỏ về.
 U this particular + danh từ = riêng cái này thôi. in particular = đặc biệt là. Anything in particular? = Có gì cụ thể không?
 T "Particular" nhấn vào đúng một thứ trong nhiều thứ. "Nothing in particular" nghĩa là "Không có gì đặc biệt cả". Còn "He's particular about food" lại nghĩa là anh ấy kỹ tính, kén chọn chuyện ăn uống.
@@ -948,6 +981,7 @@ P \bparticular\b
 
 # tilt-head | tilt your head | nghiêng đầu | B2 | 21:34
 L If you {tilt your head} to the left and relax your eyes, it kind of looks like an old potato. | Nếu cậu nghiêng đầu sang trái và thả lỏng mắt thì nó hơi giống củ khoai tây cũ.
+H If you {tilt your head} to the left
 S Cả nhóm xem hình siêu âm mà không ai thấy em bé ở đâu.
 U tilt + head / chair / screen = làm nghiêng. to the left/right = sang trái/phải. nod = gật đầu, shake = lắc đầu.
 T "Tilt your head" là nghiêng đầu, "turn your head" là quay đầu, "nod" là gật và "shake your head" là lắc đầu. Mấy câu này rất hay gặp khi đi khám bệnh, cắt tóc hoặc chụp hình.
@@ -974,6 +1008,7 @@ P \bwell(ed|ing)? up\b
 
 # cheap-shot | a cheap shot | câu nói đâm chọc, chơi xấu | C1 | 22:34
 L Okay, I know it was {a cheap shot} but I feel so much better now. | Rồi, mình biết nói vậy là chơi xấu, nhưng giờ mình thấy nhẹ cả người.
+H I know it was {a cheap shot}
 S Rachel vừa gọi cho Mindy chúc mừng, rồi đá xoáy tóc của Barry và mũi của Mindy.
 U a cheap shot = lời chê không công bằng, đánh vào điểm yếu. take a cheap shot at + người.
 T Ở đây "cheap" không có nghĩa là rẻ, còn "shot" không phải là chụp hình. "That was a cheap shot" là câu nhắc người ta "Nói vậy là chơi xấu đó". Nếu muốn nhẹ hơn, hãy nói "That wasn't very nice".

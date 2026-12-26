@@ -78,6 +78,7 @@ P \ba lot of pain\b|\bin pain\b
 
 # it-hit-me | it hit me (that)... | mình chợt nhận ra..., bừng tỉnh | B2 | 4:34
 L I got really freaked out, and that's when {it hit me}. | Mình hoảng hết cả lên, và đúng lúc đó mình chợt nhận ra.
+H and that's when {it hit me}
 S Rachel kể khoảnh khắc trước đám cưới, khi cô thấy mình không muốn lấy Barry.
 U it hit me (that) + câu = ý nghĩ tới rất đột ngột. Cũng nói "it hit me how much...".
 T "It hit me that I was alone" nghĩa là "Mình chợt nhận ra mình chỉ có một mình", không phải có vật gì đánh trúng bạn. Quá khứ của "hit" vẫn là "hit". "I realized" thì bình thường hơn, còn "it hit me" nghe bất ngờ hơn.
@@ -104,6 +105,7 @@ P \bdrift(ed|ing)? apart\b
 
 # was-hoping | I was (kind of) hoping... | mình đang mong là..., tính nhờ là... | B1 | 5:02
 L Oh, {I was kind of hoping} that wouldn't be an issue. | À, mình cũng đang mong là chuyện đó không thành vấn đề.
+H {I was kind of hoping} that wouldn't be an issue
 S Monica nhắc khéo là cô không được mời dự đám cưới, Rachel ngượng.
 U I was hoping (that) + câu, hoặc I was hoping to + động từ. Dùng quá khứ để nghe nhẹ và lịch sự hơn "I want".
 T "I was hoping you could help me" là câu nhờ rất lịch sự, dù chữ "was" ở quá khứ, ý vẫn là bây giờ. Nếu nói "I want you to help me", người nghe sẽ thấy như bị ra lệnh.
@@ -117,6 +119,7 @@ P \bi was (kind of |just )?hoping\b
 
 # be-an-issue | be an issue | là vấn đề, là chuyện đáng ngại | B2 | 5:02
 L Oh, I was kind of hoping that wouldn't {be an issue}. | À, mình cũng đang mong là chuyện đó không thành vấn đề.
+H I was kind of hoping that wouldn't {be an issue}
 S Rachel biết mình có lỗi vì đã không mời Monica.
 U be an issue = gây rắc rối. Hay gặp: Is that an issue? (Có vấn đề gì không?), Money isn't an issue.
 T "Is that an issue?" hỏi "Chuyện đó có gì bất tiện không?", nghe lịch sự hơn "Is that a problem?" một chút. Còn "She has issues" lại nói về tâm lý của một người, nghĩa là "Cô ấy có vấn đề", nên bạn đừng lẫn hai câu này.
@@ -141,6 +144,7 @@ W Kể về một người bạn mà bạn không còn thân như trước. | Ma
 
 # im-guessing | I'm guessing (that)... | mình đoán là... | B1 | 5:19
 L Now, {I'm guessing} that he bought her the big pipe organ, and she's really not happy about it. | Giờ tớ đoán là anh ta mua cho cô ấy cây đàn ống to đùng, mà cô ấy chẳng vui chút nào.
+H {I'm guessing} that he bought her
 S Cả nhóm xem một phim tiếng Tây Ban Nha và tự đoán cốt truyện.
 U I'm guessing + câu = đoán dựa vào những gì đang thấy. Nghe thân mật, nhẹ hơn "I'm sure".
 T "I'm guessing you're tired" nghĩa là "Chắc bạn mệt rồi hả", nghe nhẹ nhàng và chừa chỗ cho người ta đính chính. Nếu bạn nói "You're tired", đó là lời khẳng định và người nghe có thể khó chịu.
@@ -180,6 +184,7 @@ P \bcan see (why|where)\b
 
 # establish | establish (that)... | xác định rõ, coi như đã rõ là... | B2 | 6:32
 L Well, I guess {we've established} she's staying here with Monica. | Chà, vậy coi như đã rõ là cô ấy sẽ ở lại đây với Monica.
+H {we've established} she's staying here
 S Rachel vừa cãi nhau với bố vừa tự quyết định ở lại, trước mặt cả nhóm.
 U we've established (that) + câu = chuyện này đã rõ, khỏi bàn nữa. Trong đời thường hay dùng để đùa.
 T "We've established that you can't cook" là câu đùa, nghĩa là "Tụi mình đã xác nhận là bạn không biết nấu ăn". Bạn nói với bạn thân thì vui. Trong công việc, "Let's establish the rules" lại nghiêm túc, nghĩa là "Hãy đặt ra quy định rõ ràng".
@@ -256,6 +261,7 @@ W Kể về chỗ bạn ở và hàng xóm của bạn. | I live on the third fl
 
 # pull-out | pull (something) out | nhổ ra, rút ra, lấy ra | B1 | 8:34
 L I just {pulled out} four eyelashes. That can't be good. | Mình vừa làm rụng bốn cọng lông mi. Chắc không ổn rồi.
+H I just {pulled out} four eyelashes
 S Monica vội trang điểm trước khi đi ăn với Paul.
 U pull out + vật, hoặc pull + it/them + out. Dùng khi kéo một thứ từ bên trong ra ngoài.
 T "Pull out a tooth" là nhổ răng, "pull out your phone" là rút điện thoại ra. Nếu chỉ lấy một thứ ra nhẹ nhàng, bạn có thể nói "take out". Còn khi lái xe, "pull out" lại nghĩa là chạy xe ra đường.
@@ -269,6 +275,7 @@ P \bpull(ed|ing|s)? out\b
 
 # cant-be-good | That can't be good. | Chắc chắn không ổn rồi. | B1 | 8:34
 L I just pulled out four eyelashes. {That can't be good}. | Mình vừa làm rụng bốn cọng lông mi. Chắc không ổn rồi.
+H {That can't be good}
 S Monica nhìn mấy cọng lông mi trên tay và lo.
 U can't be + tính từ = suy đoán "chắc chắn không phải". Đổi được: That can't be right. (Sao mà đúng được.)
 T "That can't be good" nghĩa là "Chắc có chuyện không hay rồi", thường nói khi nghe tiếng động lạ hay thấy dấu hiệu xấu. Đừng dịch là "Cái đó không thể tốt". Nếu bạn chắc chắn nó dở, hãy nói "That's bad".
@@ -282,6 +289,7 @@ P \bcan't be (good|right)\b
 
 # headed-for | be headed for / to... | đang trên đường tới, sắp đi tới... | B2 | 8:42
 L I was kind of supposed to {be headed for} Aruba on my honeymoon. | Đáng lẽ giờ này mình đang trên đường đi Aruba hưởng tuần trăng mật.
+H {be headed for} Aruba
 S Ross hỏi tối nay Rachel làm gì, và cô nhớ ra kế hoạch đã hỏng.
 U be headed for/to + nơi chốn. Hỏi: Where are you headed? (Bạn đang đi đâu đó?)
 T "Where are you headed?" là cách hỏi "Bạn đang đi đâu vậy?" rất tự nhiên của người Mỹ. "Headed for trouble" thì không phải đi tới một nơi, mà nghĩa là sắp gặp rắc rối.
@@ -295,6 +303,7 @@ P \bheaded (for|to|home)\b
 
 # honeymoon | on one's honeymoon | đi hưởng tuần trăng mật | B1 | 8:42
 L I was kind of supposed to be headed for Aruba {on my honeymoon}. | Đáng lẽ giờ này mình đang trên đường đi Aruba hưởng tuần trăng mật.
+H headed for Aruba {on my honeymoon}
 S Đám cưới không thành nên chuyến trăng mật của Rachel cũng mất luôn.
 U on my/our/their honeymoon. Tương tự: on vacation (đang đi nghỉ), on a trip (đang đi chuyến nào đó).
 T Hãy nói "on our honeymoon", đừng nói "in our honeymoon". Ngoài ra "the honeymoon is over" còn là câu ví von, nghĩa là giai đoạn vui vẻ ban đầu đã hết.
@@ -308,6 +317,7 @@ P \bon (my|our|your|their|her|his) honeymoon\b
 
 # time-of-year | this time of year | vào mùa này, tầm này trong năm | B1 | 8:55
 L {This time of year}, talk about your big lizards. | Tầm này trong năm thì thằn lằn ở đó to khỏi nói.
+H {This time of year}
 S Ross cố an ủi Rachel bằng cách chê Aruba, nhưng chỉ nghĩ ra được chuyện thằn lằn.
 U (at) this time of year. Tương tự: this time of day (giờ này trong ngày).
 T Hãy nói "this time of year", không có chữ "the" và không thêm "s". Nếu muốn nói "giờ này năm sau" thì dùng "this time next year", hai cụm này khác nhau.
@@ -321,6 +331,7 @@ P \bthis time of (year|day)\b
 
 # talk-about-wow | talk about + danh từ! | ... khỏi nói luôn!, đúng là...! | B2 | 8:55
 L This time of year, {talk about} your big lizards. | Tầm này trong năm thì thằn lằn ở đó to khỏi nói.
+H {talk about} your big lizards
 S Ross vẫn đang cố nói Aruba không có gì vui.
 U Talk about + danh từ! = nhấn mạnh một điều ở mức rất cao: Talk about bad luck! (Xui hết chỗ nói!)
 T Trong câu này, "talk about" không có nghĩa là "nói về". "Talk about expensive!" nghĩa là "Mắc khỏi nói luôn!". Đây là câu cảm thán, bạn dùng với bạn bè khi kể chuyện.
@@ -334,6 +345,7 @@ P \btalk about your\b
 
 # attach-to | attach something to... | gắn, đính cái gì vào... | B1 | 9:32
 L I'm supposed to {attach} a brackety thing {to} the side things, using a bunch of these little worm guys. | Tớ phải gắn cái miếng gì đó giống cái ke vào hai bên hông, bằng một đống mấy con ốc bé tí như con sâu này.
+H {attach} a brackety thing {to} the side things
 S Ross đọc tờ hướng dẫn lắp tủ mà không hiểu gì.
 U attach A to B. Trong email, attach a file = đính kèm tệp; attached = được đính kèm.
 T Trong email, hãy viết "I've attached the file" (Tôi đã đính kèm tệp). Đừng viết "I attached with this email". Còn "I'm attached to this bag" lại nghĩa là "Tôi quyến luyến cái túi này", nói về tình cảm.
@@ -347,6 +359,7 @@ P \battach\b
 
 # bunch-of | a bunch of... | một đống, cả mớ, nhiều | B1 | 9:37
 L I'm supposed to attach a brackety thing to the side things, using {a bunch of} these little worm guys. | Tớ phải gắn cái miếng gì đó giống cái ke vào hai bên hông, bằng một đống mấy con ốc bé tí như con sâu này.
+H using {a bunch of} these little worm guys
 S Ross không biết tên mấy con ốc nên gọi chúng là "mấy con sâu".
 U a bunch of + danh từ số nhiều = nhiều, nói thân mật. a bunch of friends, a bunch of things.
 T "A bunch of people" nghĩa là "một đám đông người", chỉ dùng khi nói chuyện thoải mái. Khi viết trang trọng, hãy dùng "many" hoặc "a number of". Còn "a bunch of flowers" là một bó hoa, "a bunch of bananas" là một nải chuối.
@@ -360,6 +373,7 @@ P \ba bunch of\b
 
 # whatsoever | no... whatsoever | hoàn toàn không... chút nào | C1 | 9:41
 L I have no brackety thing. I see {no} worm guys {whatsoever}. And I cannot feel my legs. | Tớ không có cái ke nào. Tớ không thấy con sâu nào hết. Và chân tớ tê cứng rồi.
+H I see {no} worm guys {whatsoever}
 S Ross ngồi giữa đống đồ gỗ và tuyệt vọng.
 U no + danh từ + whatsoever = nhấn mạnh "không hề có". Mạnh hơn "no ... at all".
 T Chữ "whatsoever" luôn đứng cuối và phải đi với câu phủ định: "I have no money whatsoever". Đừng nói "I have money whatsoever". Khi nói chuyện nhẹ nhàng, "no money at all" là đủ.
@@ -410,6 +424,7 @@ P \bg[oe]t screwed\b
 
 # catch-on | catch on | hiểu ra, nhận ra (hơi trễ) | B2 | 10:27
 L I guess I should have {caught on} when she started going to the dentist four and five times a week. | Chắc đáng lẽ mình phải hiểu ra từ lúc cô ấy bắt đầu đi nha sĩ bốn năm lần một tuần.
+H I guess I should have {caught on}
 S Ross tự trách mình quá ngây thơ về Carol.
 U catch on (to something) = từ từ hiểu ra. Nghĩa khác: trở nên phổ biến (The song caught on).
 T "He caught on quickly" nghĩa là "Anh ấy hiểu ra rất nhanh". Đừng nhầm với "catch up", nghĩa là đuổi kịp. Nếu một trào lưu "catches on" thì nó đang trở nên phổ biến.
@@ -423,6 +438,7 @@ P \bca(tch|ught|tching|tches) on\b
 
 # a-mess | be (such) a mess | rối bời, tơi tả; bừa bộn | B1 | 10:34
 L My brother's going through that now. He's {such a mess}. | Anh mình cũng đang trải qua chuyện đó. Ảnh tơi tả lắm.
+H He's {such a mess}
 S Monica kể cho Paul nghe về Ross ngay trong bữa tối đầu tiên.
 U Người + be a mess = tinh thần rối bời hoặc trông tơi tả. Chỗ ở + be a mess = bừa bộn.
 T "I'm a mess" nghĩa là "Mình đang rối bời" hoặc "Trông mình tơi tả quá", bạn tự nói về mình thì vui. Còn "You're a mess" nói với người khác nghe khá nặng. Nếu muốn quan tâm, hãy hỏi "Are you okay?".
@@ -462,6 +478,7 @@ P \bwent for the\b
 
 # all-about | be all about... | toàn là về..., quan trọng nhất là... | B2 | 10:54
 L I know you probably think {this is all about} what I said the other night. | Em biết chắc anh nghĩ chuyện này toàn là vì điều em nói tối hôm nọ.
+H you probably think {this is all about}
 S Rachel để lại lời nhắn dài cho Barry để giải thích vì sao cô bỏ đi.
 U It's (not) all about + danh từ. Thêm nghĩa: be all about + sở thích = rất mê: I'm all about coffee.
 T "Life is all about balance" nghĩa là "Cuộc sống quan trọng nhất là cân bằng". Còn "It's not all about you" là câu trách, nghĩa là "Không phải chuyện gì cũng xoay quanh bạn", nên bạn chỉ nói khi thật sự muốn nhắc nhở ai đó.
@@ -538,6 +555,7 @@ P \bwalk(ed|ing|s)? out\b
 
 # spell-it-out | spell it out | nói thẳng ra, giải thích rõ từng chút | B2 | 12:13
 L What, you want to {spell it out} with noodles? | Sao, anh muốn xếp chữ bằng mì để nói ra à?
+H you want to {spell it out} with noodles?
 S Paul ngại nói chuyện khó nói, Monica đùa cho anh bớt căng.
 U spell it out = nói thật rõ ràng: Do I have to spell it out for you? spell = đánh vần.
 T "Do I have to spell it out?" nghĩa là "Phải để tôi nói toạc ra hả?", nghe khá bực. Nếu bạn chỉ muốn nhờ giải thích, hãy nói "Could you explain that again?". Khi hỏi đánh vần tên, hãy nói "How do you spell your name?".
@@ -551,6 +569,7 @@ P \bspell(s|ed|ing)? it out\b
 
 # mean-anything | Does ... mean anything to you? | ... có gợi cho bạn điều gì không? | B2 | 13:37
 L Do the words "Billy, don't be a hero" {mean anything to you}? | Mấy chữ "Billy, đừng làm anh hùng" có gợi cho cậu điều gì không?
+H {mean anything to you}?
 S Ross nhắc tên một bài hát rất cũ để nói rằng lâu lắm rồi anh chưa hẹn hò.
 U Does + tên/số + mean anything to you? = nghe quen không, có nhớ không. Trả lời: It rings a bell. (Nghe quen quen.)
 T "Does this name mean anything to you?" nghĩa là "Bạn có nhớ cái tên này không?". Nhưng "Do I mean anything to you?" lại là câu hỏi tình cảm, nghĩa là "Em có chút ý nghĩa nào với anh không?".
@@ -564,6 +583,7 @@ P \bmean anything to\b
 
 # get-it-together | get it together | lấy lại tinh thần, sắp xếp lại bản thân | B2 | 13:45
 L Even if I could {get it together} enough to ask a woman out, who am I going to ask? | Cho dù tớ có lấy lại được tinh thần để mời một cô đi chơi, thì tớ mời ai đây?
+H Even if I could {get it together}
 S Ross thú nhận với bạn bè rằng anh chưa sẵn sàng hẹn hò.
 U get it together = bình tĩnh, làm việc có tổ chức trở lại. Mạnh hơn: Pull yourself together!
 T "Get it together!" nói với người khác nghe như ra lệnh "Tỉnh táo lại đi!", hợp với bạn thân hoặc đồng đội. Với người đang khóc, hãy nói nhẹ "Take a deep breath". Đừng nhầm với "get together", nghĩa là tụ họp gặp nhau.
@@ -577,6 +597,7 @@ P \bg[eo]t it together\b
 
 # catch-a-show | catch (a show / a movie) | xem (phim, chương trình) | B2 | 15:44
 L Unless you happened to {catch} the Wee Ones' production of "Pinocchio." | Trừ khi cô có xem vở "Pinocchio" của nhóm kịch thiếu nhi.
+H {catch} the Wee Ones' production of "Pinocchio."
 S Rachel hỏi có từng thấy Joey trong phim nào chưa, Monica nhắc tới một vở kịch thiếu nhi.
 U catch + a movie / a show / the news = xem được. catch the last bus = kịp chuyến xe cuối.
 T "Let's catch a movie" nghĩa là "Đi xem phim đi", nghe rất thân mật. "Did you catch the game?" nghĩa là "Bạn có xem trận đấu không?", không phải là bắt được cái gì.
@@ -614,6 +635,7 @@ W Kể về một lần bạn thấy quá sức và đã vượt qua như thế 
 
 # or-else | or else | nếu không thì, hoặc là | B1 | 16:40
 L I am just going to get up, go to work, and not think about him all day. {Or else} I'm just going to get up and go to work. | Mình sẽ dậy, đi làm và không nghĩ về anh ấy cả ngày. Còn không thì mình chỉ dậy và đi làm thôi.
+H {Or else} I'm just going to get up
 S Monica đang yêu nên không ngừng nghĩ tới Paul được.
 U or else + câu = nếu không thì. Giống otherwise nhưng thân mật hơn.
 T Nếu câu dừng lại ở "or else" thì đó là lời đe dọa: "Do it now, or else!" nghĩa là "Làm ngay, không thì biết tay!". Còn "Hurry up, or else we'll be late" chỉ là lời nhắc bình thường.
@@ -653,6 +675,7 @@ P \bwas a line\b
 
 # some-sort-of | some sort of... | một kiểu/loại ... nào đó | B1 | 17:43
 L Is it like I have {some sort of} beacon that only dogs and men with severe emotional problems can hear? | Bộ trên người tớ có cái máy phát tín hiệu gì đó mà chỉ có chó và mấy ông bất ổn nặng mới nghe được hả?
+H I have {some sort of} beacon
 S Monica tự hỏi sao cô toàn gặp những người đàn ông có vấn đề.
 U some sort of = some kind of + danh từ: khi không biết gọi tên chính xác.
 T Dùng "some sort of" khi bạn không rõ đó là gì: "It's some sort of fruit" (Hình như là một loại trái cây). Đừng nhầm với "sort of", nghĩa là "hơi hơi": "I'm sort of tired".
@@ -666,6 +689,7 @@ P \bsome sort of\b
 
 # severe | severe (pain / problems) | nặng, nghiêm trọng | B2 | 17:46
 L Is it like I have some sort of beacon that only dogs and men with {severe emotional problems} can hear? | Bộ trên người tớ có cái máy phát tín hiệu gì đó mà chỉ có chó và mấy ông bất ổn nặng mới nghe được hả?
+H men with {severe emotional problems}
 S Monica vừa than vừa để Joey xoa chân cho.
 U severe + pain / problem / headache / storm / weather. Trạng từ: severely.
 T "Severe" dùng cho bệnh, vấn đề, thời tiết ở mức nặng. "Serious" thì rộng hơn và dùng được cho người: "He's a serious man" (người nghiêm túc). Đừng nói "He is severe" khi ý bạn là anh ấy bị bệnh nặng, mà nói "He's seriously ill".
@@ -718,6 +742,7 @@ P \bupbeat\b
 
 # percent-off | ... percent off | giảm ... phần trăm | A2 | 18:25
 L You would be, too, if you found Joan and David boots on sale, {fifty percent off}. | Cậu cũng sẽ vui như vậy nếu tìm được đôi bốt Joan and David đang giảm năm mươi phần trăm.
+H boots on sale, {fifty percent off}
 S Rachel khoe đôi giày vừa mua, bằng thẻ của bố.
 U số + percent off (+ món đồ). Hỏi: How much is it with the discount? half off = giảm một nửa.
 T "Fifty percent off" nghĩa là được giảm 50%. "Twenty percent off" là bớt 20%, tức là bạn vẫn trả 80%, đừng hiểu nhầm là chỉ trả 20%. Khi nói miệng, luôn đọc cả chữ "off".
@@ -755,6 +780,7 @@ P \bword you're looking for\b
 
 # real-world | the real world | đời thật, thực tế cuộc sống | B1 | 19:43
 L Welcome to {the real world}! It sucks. You're going to love it. | Chào mừng cậu đến với đời thật! Nó chán lắm. Rồi cậu sẽ thích cho xem.
+H Welcome to {the real world}!
 S Rachel vừa cắt hết thẻ tín dụng của bố, Monica ôm cô chúc mừng.
 U in the real world = ngoài đời thật, khác với trường học, phim ảnh.
 T "The real world" nghĩa là cuộc sống tự lập, có công việc và hóa đơn, chứ không chỉ là "thế giới có thật". "Welcome to the real world" thường là câu đùa với người mới đi làm. Bạn đừng nói với người đang thật sự khổ, vì nghe hơi vô tâm.
@@ -768,6 +794,7 @@ P \bthe real world\b
 
 # it-sucks | it sucks | chán quá, tệ quá | B1 | 19:43
 L Welcome to the real world! {It sucks}. You're going to love it. | Chào mừng cậu đến với đời thật! Nó chán lắm. Rồi cậu sẽ thích cho xem.
+H {It sucks}
 S Monica vừa nói thật vừa đùa để Rachel can đảm lên.
 U Something sucks = tệ, chán. That sucks = Xui vậy, tiếc ghê (để chia buồn). Tiếng lóng.
 T "That sucks" là câu chia buồn thân mật, nghĩa là "Chán ghê vậy", chỉ nói với bạn bè. Với người lớn tuổi hoặc ở chỗ làm, hãy nói "I'm sorry to hear that". Đừng nói "You suck" vì nghĩa là "Bạn tệ lắm", rất dễ mất lòng.
@@ -781,6 +808,7 @@ P \b(it|that) sucks\b
 
 # geeky | geeky / a geek | mọt sách, hơi khờ, mê chuyện khoa học máy tính | B2 | 20:53
 L I always figured you just thought I was Monica's {geeky} older brother. | Anh cứ nghĩ em chỉ xem anh là ông anh mọt sách của Monica thôi.
+H I was Monica's {geeky} older brother
 S Ross thú nhận anh thích Rachel từ hồi trung học.
 U geeky (tính từ), a geek (danh từ). Ngày nay: a computer geek, a movie geek = người mê và rành về cái gì.
 T Ngày xưa "geek" là chê ai đó khờ và mọt sách. Bây giờ nhiều người tự gọi mình là "a movie geek" để khoe mình mê phim. Tự nói về mình thì vui, nhưng gọi người khác là "geeky" thì chỉ nên nói với bạn thân.
@@ -794,6 +822,7 @@ P \bgeek(y|s)?\b
 
 # a-factor | be / become a factor | là yếu tố có ảnh hưởng | B2 | 21:07
 L And try not to let my intense vulnerability {become any kind of a factor} here. | Em cố đừng để sự yếu đuối này của anh ảnh hưởng gì tới câu trả lời nhé.
+H {become any kind of a factor}
 S Ross chuẩn bị xin phép mời Rachel đi chơi và rất run.
 U be a (big) factor = là một yếu tố quan trọng khi quyết định. a factor in + việc.
 T "Price is a big factor" nghĩa là "Giá cả là yếu tố quan trọng". Trong lời nói thường ngày, câu "It depends on the price" (Còn tùy giá) đơn giản hơn. "Factor" nghe hợp khi bàn công việc hoặc khi cân nhắc chuyện lớn.
@@ -820,6 +849,7 @@ P \bwould you stop\b
 
 # just-serving | serve | mang ra phục vụ (đồ ăn, thức uống) | B1 | 22:24
 L Did you make it, or are you just {serving it}? | Cậu pha hay cậu chỉ bưng ra thôi?
+H or are you just {serving it}?
 S Cả nhóm sợ cà phê Rachel pha, nên hỏi kỹ trước khi uống.
 U serve + đồ ăn/khách: serve coffee, serve dinner, serve customers. Breakfast is served = Bữa sáng đã dọn.
 T "Do you serve breakfast?" nghĩa là "Quán có bán bữa sáng không?", rất tiện khi đi du lịch. Đừng hỏi "Do you sell breakfast?" ở nhà hàng, vì "sell" nghe như bán hàng trong tiệm.
