@@ -7,6 +7,14 @@
    "t": 49,
    "en": "It's just some guy I work with.",
    "vi": "Có gì để kể đâu. Chỉ là một anh chàng cùng chỗ làm thôi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2509,
+   "en": "Hey, Paige, this is Ben. He works with Mommy.",
+   "vi": ""
   }
  ],
  "go-out-with": [
@@ -61,6 +69,30 @@
    "t": 644,
    "en": "That's one way of going through it.",
    "vi": "Đó cũng là một cách, phải."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2193,
+   "en": "We go through this every other day.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4983,
+   "en": "I can't believe we're still going through this.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5919,
+   "en": "And, you know, we've been going through so much that...",
+   "vi": ""
   }
  ],
  "sounds-like": [
@@ -71,6 +103,22 @@
    "t": 72,
    "en": "Sounds like a date to me.",
    "vi": "Với tôi thì giống hẹn hò đấy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2385,
+   "en": "You know I hate to sound like the other moms.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4081,
+   "en": "Well, that doesn't sound like such a big deal.",
+   "vi": ""
   }
  ],
  "in-the-middle-of": [
@@ -81,6 +129,14 @@
    "t": 76,
    "en": "So I'm back in high school. I'm standing in the middle of the cafeteria",
    "vi": "Rồi. Chuyện là, tôi về trường trung học, đứng giữa căng tin"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6034,
+   "en": "in the middle of the night.",
+   "vi": ""
   }
  ],
  "realize": [
@@ -107,6 +163,22 @@
    "t": 647,
    "en": "Look, I realize you guys have been wondering what exactly happened",
    "vi": "Này, con thấy bố mẹ vẫn băn khoăn"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 102,
+   "en": "I realized the key",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 648,
+   "en": "Wait. Did not realize you were 70.",
+   "vi": ""
   }
  ],
  "instead-of": [
@@ -117,6 +189,14 @@
    "t": 92,
    "en": "Instead of..? that's right.",
    "vi": "- Thay vì là... - Đúng vậy!"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1278,
+   "en": "I like that there's four faves instead of three,",
+   "vi": ""
   }
  ],
  "all-of-a-sudden": [
@@ -171,6 +251,30 @@
    "t": 1169,
    "en": "Are you okay?",
    "vi": "Em có sao không?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3339,
+   "en": "Are you... Are you okay with that?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5380,
+   "en": "Are you okay? Yeah.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5617,
+   "en": "Are you okay? This alarm going off",
+   "vi": ""
   }
  ],
  "feel-like-clause": [
@@ -197,6 +301,54 @@
    "t": 153,
    "en": "I think she'd feel like we're ganging up on her.",
    "vi": "Cảm ơn, nhưng tôi sợ cô ấy cảm thấy bị ta hội đồng."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 91,
+   "en": "Sort of felt like I was playing hooky.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 685,
+   "en": "I told you I felt like we needed",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1130,
+   "en": "Also, don't feel like you have to dress up.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2388,
+   "en": "But I'm starting to feel like I need a little me time.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2817,
+   "en": "Our package should feel like they're getting a little gift",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6530,
+   "en": "I still feel like it's the right thing to do.",
+   "vi": ""
   }
  ],
  "move-out": [
@@ -225,6 +377,14 @@
    "t": 222,
    "en": "Can I get you some coffee? Decaf.",
    "vi": "- Tôi lấy cà phê cho cô nhé? - Không caffeine."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5227,
+   "en": "Can I get you something before you hit the road?",
+   "vi": ""
   }
  ],
  "leave-alone": [
@@ -253,6 +413,22 @@
    "t": 479,
    "en": "Please, no, go. I'll be fine.",
    "vi": "- Đừng. Đi đi. Tôi sẽ ổn. - Được rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2011,
+   "en": "No, I eat too much mercury. I'll be fine.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5455,
+   "en": "I'm a big girl. I'll be fine.",
+   "vi": ""
   }
  ],
  "how-should-i-know": [
@@ -283,6 +459,30 @@
    "t": 183,
    "en": "You're feeling a lot of pain right now.",
    "vi": "Được rồi, Ross, nghe này. Lúc này cậu đang thấy rất đau."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4175,
+   "en": "and she's at work right now.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4322,
+   "en": "Go look for the computer. Right now. Go! Go! Go! No!",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6056,
+   "en": "Let's take that one off your plate right now.",
+   "vi": ""
   }
  ],
  "this-is": [
@@ -329,6 +529,14 @@
    "t": 274,
    "en": "And then I got really freaked out and that's when it hit me",
    "vi": "Rồi tôi thấy rất hoảng loạn, đúng lúc đó tôi mới thấy"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2966,
+   "en": "I'm a little freaked out.",
+   "vi": ""
   }
  ],
  "look-like": [
@@ -339,14 +547,6 @@
    "t": 276,
    "en": "How much Barry looks like Mr. Potato head.",
    "vi": "Barry rất giống Ông Đầu Khoai Tây."
-  },
-  {
-   "show": "Friends",
-   "season": 1,
-   "episode": 1,
-   "t": 970,
-   "en": "I can see that. You look like you slept with a hanger in your mouth.",
-   "vi": "Tôi thấy mà. Cứ như cậu để móc trong miệng rồi ngủ ấy."
   },
   {
    "show": "Friends",
@@ -387,6 +587,70 @@
    "t": 1243,
    "en": "Except everything looks like jammies now.",
    "vi": "Trừ việc mọi thứ bây giờ trông cứ như đồ ngủ ấy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 514,
+   "en": "what it looks like if you're, like, over 35.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 943,
+   "en": "Looks like I'm gonna be a personal intern.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1118,
+   "en": "Well, then looks like you're stuck with me.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1246,
+   "en": "Looks like you're gonna be here a while.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2514,
+   "en": "Oh, yeah. Looks like you're about to win.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4445,
+   "en": "Look like you're real good to me",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4997,
+   "en": "Oh, boy. This looks like a nice party.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5398,
+   "en": "You don't look like you. You're all flushed.",
+   "vi": ""
   }
  ],
  "look-familiar": [
@@ -415,6 +679,14 @@
    "t": 1258,
    "en": "Now, come on. Get out of my way.",
    "vi": "Nào, giờ thì tránh đường cho tôi đi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 105,
+   "en": "Get up, get out of the house, and go somewhere. Anywhere.",
+   "vi": ""
   }
  ],
  "anyway": [
@@ -505,6 +777,30 @@
    "t": 1063,
    "en": "So, anyway, um...",
    "vi": "Nên là..."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 583,
+   "en": "but we're gonna go for it anyway, okay?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3985,
+   "en": "Anyway, the only thing is,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5936,
+   "en": "And anyway, there is something to be said",
+   "vi": ""
   }
  ],
  "happy-about": [
@@ -525,6 +821,14 @@
    "t": 333,
    "en": "Well, it matters to me.",
    "vi": "Nhưng có quan trọng với con!"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1157,
+   "en": "Doesn't matter.",
+   "vi": ""
   }
  ],
  "what-if": [
@@ -551,6 +855,22 @@
    "t": 678,
    "en": "What if you get one woman and that's it?",
    "vi": "Ý là, nếu cậu chỉ có một người phụ nữ là hết thì sao?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2972,
+   "en": "Whoa, what if Beyoncé opens the door?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4239,
+   "en": "What if there's, like, a password on the e-mail?",
+   "vi": ""
   }
  ],
  "have-trouble": [
@@ -677,6 +997,30 @@
    "t": 750,
    "en": "I mean, am I supposed to use one machine for shirts",
    "vi": "Tôi đúng là không biết giặt đồ nhỉ? Vậy có phải tôi nên giặt áo ở một máy"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1981,
+   "en": "He's supposed to be brilliant. And the VCs love him. A lot.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4004,
+   "en": "and I'm supposed to be in the class with her.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4318,
+   "en": "This is so not good. What are we supposed to do, Ben?",
+   "vi": ""
   }
  ],
  "feel-like-ing": [
@@ -697,6 +1041,14 @@
    "t": 548,
    "en": "Joey and Chandler are helping me put together",
    "vi": "Joey và Chandler sẽ qua nhà giúp tôi lắp đồ đạc mới."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1921,
+   "en": "Well, your dad and I are finally putting together",
+   "vi": ""
   }
  ],
  "excited-about": [
@@ -707,6 +1059,14 @@
    "t": 552,
    "en": "And we're very excited about it.",
    "vi": "Phải, và bọn tôi đang rất háo hức đây."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5376,
+   "en": "So you excited about our trip to San Francisco tomorrow?",
+   "vi": ""
   }
  ],
  "hang-out": [
@@ -717,6 +1077,14 @@
    "t": 555,
    "en": "Thanks, but I'm going to hang out here tonight.",
    "vi": "À, thật ra, cảm ơn. Nhưng chắc tối nay tôi chỉ loanh quanh trong nhà."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4914,
+   "en": "I actually wanna hang out with.",
+   "vi": ""
   }
  ],
  "long-day": [
@@ -763,6 +1131,22 @@
    "t": 129,
    "en": "I mean, you're sitting there with her. She has no idea what's happening.",
    "vi": "Ý tôi là, cô ấy ngồi bên cạnh cậu và không biết chuyện gì sắp xảy ra,"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 216,
+   "en": "How that works, I have no idea.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4338,
+   "en": "What's her code? I have no idea.",
+   "vi": ""
   }
  ],
  "done-with": [
@@ -799,6 +1183,14 @@
    "t": 410,
    "en": "Look, I made a huge mistake. I never should have broke up with her.",
    "vi": "Tôi đã phạm phải sai lầm lớn rồi. Tôi không nên chia tay cô ấy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 375,
+   "en": "That package should have arrived by now.",
+   "vi": ""
   }
  ],
  "let-me-ask": [
@@ -843,6 +1235,22 @@
    "t": 721,
    "en": "Well, that's because you're such a sweet, gentle, uh...",
    "vi": "Thì đó là bởi vì cậu rất dịu dàng và dễ thương..."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3938,
+   "en": "I hope I can hear it. I'm such a deep sleeper.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4081,
+   "en": "Well, that doesn't sound like such a big deal.",
+   "vi": ""
   }
  ],
  "get-through": [
@@ -853,6 +1261,14 @@
    "t": 636,
    "en": "How did you get through it?",
    "vi": "Sao anh vượt qua được?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3774,
+   "en": "Let's get through this stuff. Let's do it together.",
+   "vi": ""
   }
  ],
  "times-a-week": [
@@ -863,6 +1279,14 @@
    "t": 629,
    "en": "Four and five times a week.",
    "vi": "bốn, năm lần một tuần."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1127,
+   "en": "a few times a day, check in...",
+   "vi": ""
   }
  ],
  "cut-off": [
@@ -907,6 +1331,38 @@
    "t": 615,
    "en": "That's it?",
    "vi": "Thế thôi à?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4393,
+   "en": "That's it! We're done!",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5486,
+   "en": "That's it?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5983,
+   "en": "Okay, that's it. I hate to be the feminist here,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6977,
+   "en": "That's it, out there.",
+   "vi": ""
   }
  ],
  "in-my-case": [
@@ -917,6 +1373,14 @@
    "t": 682,
    "en": "Unfortunately, in my case there was only one woman for her.",
    "vi": "Không may là, trong trường hợp của tôi, chỉ có một người phụ nữ dành cho cô ấy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1028,
+   "en": "Which won't be great in your case.",
+   "vi": ""
   }
  ],
  "talking-about": [
@@ -975,6 +1439,14 @@
    "t": 1016,
    "en": "Hey, Monica. Frannie, welcome back.",
    "vi": "- Chào Monica. - Chào Franny. Mừng cô quay lại."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6675,
+   "en": "Welcome back, you two.",
+   "vi": ""
   }
  ],
  "stay-out-of": [
@@ -985,6 +1457,14 @@
    "t": 723,
    "en": "Then stay out of my freezer.",
    "vi": "Tránh xa tủ lạnh của tôi ra."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3639,
+   "en": "No, I promise, I'll stay out of your way.",
+   "vi": ""
   }
  ],
  "ever-since": [
@@ -1023,6 +1503,14 @@
    "t": 749,
    "en": "What were you going to say?",
    "vi": "Anh đang định nói gì nhỉ?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6776,
+   "en": "that I told you I was going to be.",
+   "vi": ""
   }
  ],
  "how-long-since": [
@@ -1043,6 +1531,22 @@
    "t": 782,
    "en": "I-I-I'm glad you smashed her watch.",
    "vi": "Em mừng là anh đã đập vỡ đồng hồ cô ta."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1064,
+   "en": "I'm glad you also see the humor in this.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2295,
+   "en": "I'm glad you did.",
+   "vi": ""
   }
  ],
  "heres-the-thing": [
@@ -1071,6 +1575,14 @@
    "t": 825,
    "en": "Even if I could get it together enough to ask a woman out",
    "vi": "Kể cả khi tôi có thu được can đảm để mời một cô gái đi chơi..."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1785,
+   "en": "Okay, and even if you know",
+   "vi": ""
   }
  ],
  "never-in-life": [
@@ -1109,6 +1621,38 @@
    "t": 862,
    "en": "If you feel like you got to make a western omelet or something...",
    "vi": "cậu có muốn làm trứng chiên kiểu miền Tây hay gì không?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3590,
+   "en": "or more centered or something.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4343,
+   "en": "of some infomercial or something, okay?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5024,
+   "en": "Freprino or something.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6329,
+   "en": "like vodka or something?",
+   "vi": ""
   }
  ],
  "not-that": [
@@ -1155,6 +1699,22 @@
    "t": 1212,
    "en": "Put it back where you found it.",
    "vi": "Cậu cứ để lại chỗ cũ là được."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2880,
+   "en": "Put your head back. -",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6365,
+   "en": "They say you can't put a genie back in the bottle,",
+   "vi": ""
   }
  ],
  "get-to-work": [
@@ -1263,6 +1823,30 @@
    "t": 1019,
    "en": "How was Florida?",
    "vi": "Florida thế nào?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2179,
+   "en": "So how was your day? Kind of okay.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2197,
+   "en": "Oh, how was your meeting? It was today, right?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5233,
+   "en": "Okay. How was she? She give you any trouble?",
+   "vi": ""
   }
  ],
  "are-you-kidding": [
@@ -1281,6 +1865,30 @@
    "t": 1093,
    "en": "Are you kidding? I'm trained for nothing.",
    "vi": "Cậu đùa hả? Tôi có được đào tạo gì đâu."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1941,
+   "en": "Are you kidding me?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4212,
+   "en": "Are you kidding me?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4864,
+   "en": "I know you're kidding,",
+   "vi": ""
   }
  ],
  "like-that": [
@@ -1317,6 +1925,38 @@
    "t": 1140,
    "en": "I can't believe I did this.",
    "vi": "Tôi xin lỗi. Không tin được tôi lại làm vậy. Tôi chỉ không thể ngừng cười vì câu chuyện Norman Mailer của anh."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3781,
+   "en": "I cannot believe how well that sweater is doing.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4983,
+   "en": "I can't believe we're still going through this.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5508,
+   "en": "I can't believe I'm saying that,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5519,
+   "en": "Look, I couldn't believe it.",
+   "vi": ""
   }
  ],
  "guess-what": [
@@ -1335,6 +1975,14 @@
    "t": 348,
    "en": "So guess what?",
    "vi": "Nên đoán xem nào?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4027,
+   "en": "Guess what, Ben? Yes?",
+   "vi": ""
   }
  ],
  "on-sale": [
@@ -1363,6 +2011,14 @@
    "t": 1119,
    "en": "And who pays for that?",
    "vi": "Và ai thanh toán hóa đơn?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4350,
+   "en": "Listen, my parents would never pay for an alarm, okay?",
+   "vi": ""
   }
  ],
  "live-off": [
@@ -1383,6 +2039,30 @@
    "t": 1128,
    "en": "I know that. That's why I was getting married.",
    "vi": "Tôi biết. Thế nên tôi mới kết hôn."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3153,
+   "en": "That's why the floor dips back there.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5437,
+   "en": "That's why you haven't looked at me once",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5975,
+   "en": "I'm sure that's why I'm even considering",
+   "vi": ""
   }
  ],
  "on-your-own": [
@@ -1515,6 +2195,14 @@
    "t": 1245,
    "en": "Major crush on you.",
    "vi": "mê cậu như điếu đổ đấy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4892,
+   "en": "I have a crush on a girl I met at work.",
+   "vi": ""
   }
  ],
  "figure": [
@@ -1563,6 +2251,14 @@
    "t": 1314,
    "en": "What's with you?",
    "vi": "Này, anh sao thế?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4953,
+   "en": "What's with the waterworks, little one?",
+   "vi": ""
   }
  ],
  "would-you-like": [
@@ -1573,6 +2269,14 @@
    "t": 1340,
    "en": "Would anybody like more coffee?",
    "vi": "Ai muốn thêm cà phê không?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2883,
+   "en": "So when would you like to reschedule?",
+   "vi": ""
   }
  ],
  "got-to-be": [
@@ -1603,6 +2307,30 @@
    "t": 164,
    "en": "Why does everyone keep fixating on that?",
    "vi": "Sao mọi người chỉ để ý vào chuyện đó?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 103,
+   "en": "to this whole deal was to keep moving.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2955,
+   "en": "Well, if I were you, I'd keep looking.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3053,
+   "en": "You know, you don't actually have to keep doing that.",
+   "vi": ""
   }
  ],
  "fixate-on": [
@@ -1613,6 +2341,14 @@
    "t": 164,
    "en": "Why does everyone keep fixating on that?",
    "vi": "Sao mọi người chỉ để ý vào chuyện đó?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2597,
+   "en": "Okay, I'm sorry. I was fixated on this tissue paper.",
+   "vi": ""
   }
  ],
  "in-pain": [
@@ -1831,6 +2567,22 @@
    "t": 577,
    "en": "Using a bunch of these little worm guys.",
    "vi": "bằng đám ốc vít tí hon này."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 449,
+   "en": "and I guess you e-mailed a bunch of people",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4532,
+   "en": "I met Matt a bunch of times.",
+   "vi": ""
   }
  ],
  "whatsoever": [
@@ -1881,6 +2633,14 @@
    "t": 634,
    "en": "My brother's going through that now. He's such a mess.",
    "vi": "Anh trai em đang trải qua chuyện đó. Anh ấy thê thảm lắm."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 469,
+   "en": "Oh, what a mess.",
+   "vi": ""
   }
  ],
  "one-way-of": [
@@ -1911,6 +2671,22 @@
    "t": 654,
    "en": "I know you probably think this is all about what I said the other night",
    "vi": "Em biết chắc anh nghĩ chuyện này là vì điều em nói đêm nọ,"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 784,
+   "en": "we are all about communication",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1720,
+   "en": "See what it's all about.",
+   "vi": ""
   }
  ],
  "est-part-is": [
@@ -1931,6 +2707,30 @@
    "t": 695,
    "en": "Let me tell you something, Ross. There's lot of flavors out there.",
    "vi": "Để tôi nói cậu nghe, Ross. Ngoài kia có vô vàn vị kem. Nào là..."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5050,
+   "en": "One of your own out there every day,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6794,
+   "en": "It's a confusing world out there,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6977,
+   "en": "That's it, out there.",
+   "vi": ""
   }
  ],
  "grab": [
@@ -1965,6 +2765,14 @@
    "t": 1317,
    "en": "I just grabbed a spoon.",
    "vi": "Anh vừa nhập cuộc rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 859,
+   "en": "New interns, grab a seat",
+   "vi": ""
   }
  ],
  "walk-out-on": [
@@ -2113,6 +2921,14 @@
    "t": 1099,
    "en": "Yet you're upbeat.",
    "vi": "Thế mà cậu vẫn vui vẻ đến lạ."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4482,
+   "en": "(Upbeat music playing)",
+   "vi": ""
   }
  ],
  "percent-off": [
@@ -2211,6 +3027,14 @@
    "t": 2,
    "en": "For us, kissing is as important as any part of it.",
    "vi": "Với phụ nữ chúng tôi, hôn là phần không thể thiếu."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1775,
+   "en": "You're not as old as I thought you were.",
+   "vi": ""
   }
  ],
  "need-to-know": [
@@ -2247,6 +3071,14 @@
    "t": 847,
    "en": "Yep. Pretty much.",
    "vi": "Ừ, cũng coi là vậy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4543,
+   "en": "We're pretty much besties, and I'm his mentee.",
+   "vi": ""
   }
  ],
  "its-not-that": [
@@ -2275,6 +3107,14 @@
    "t": 475,
    "en": "No matter what I do, though",
    "vi": "Tôi không biết. Nhưng dù có làm gì, tôi vẫn sắp làm bố rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 97,
+   "en": "The problem was, no matter where I went,",
+   "vi": ""
   }
  ],
  "stay-awake": [
@@ -2405,6 +3245,78 @@
    "t": 1022,
    "en": "Everything's kind of pink.",
    "vi": "tất cả đều hơi hồng hồng."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1082,
+   "en": "And you being assigned to me is kind of just",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1305,
+   "en": "Well, it kind of depends on what you did.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2013,
+   "en": "I'm good. I'm actually kind of nauseous, so...",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2179,
+   "en": "So how was your day? Kind of okay.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2862,
+   "en": "Yeah, that's kind of the point. May I?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4005,
+   "en": "It's kind of a big deal. Right.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4256,
+   "en": "I'll be Matt Damon 'cause I'm kind of an outsider.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4263,
+   "en": "I think that's kind of self-explanatory.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6558,
+   "en": "that kind of commitment to your company, Jules.",
+   "vi": ""
   }
  ],
  "speaking-of": [
@@ -2459,6 +3371,22 @@
    "t": 245,
    "en": "Joey. You look good.",
    "vi": "- Joey. - Em trông tuyệt quá."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 656,
+   "en": "You look great, by the way, so great,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1298,
+   "en": "Hey, Beck. What's up? You look really nice.",
+   "vi": ""
   }
  ],
  "whats-new": [
@@ -2603,6 +3531,14 @@
    "t": 292,
    "en": "You don't see Ross getting all chaotic and twirly every time they come.",
    "vi": "Ross có hỗn loạn và hấp tấp như thế mỗi khi họ đến đâu."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4461,
+   "en": "Every time I come through",
+   "vi": ""
   }
  ],
  "thats-because": [
@@ -2667,6 +3603,14 @@
    "t": 341,
    "en": "That stomped on your heart in front of your entire family.\"",
    "vi": "Cô gái đội khăn voan làm tim anh tan vỡ trước mặt cả gia đình anh đây.\""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5543,
+   "en": "is stowed under the seat in front of you.",
+   "vi": ""
   }
  ],
  "so-much-harder": [
@@ -2685,6 +3629,30 @@
    "t": 1354,
    "en": "Okay, I know it was a cheap shot but I feel so much better now.",
    "vi": "Rồi, tôi biết là thật hèn hạ nhưng giờ tôi thấy tốt hơn nhiều rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1089,
+   "en": "I think that you'd be much better off",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2778,
+   "en": "Uh, I think we should take 4th to Flatbush. Much faster.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6810,
+   "en": "and I will do so much better if you'll let me.",
+   "vi": ""
   }
  ],
  "have-on": [
@@ -2695,6 +3663,22 @@
    "t": 356,
    "en": "All right, when did you have it on last?",
    "vi": "Được rồi. Cậu đeo nhẫn lần cuối khi nào?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3568,
+   "en": "Look, I have a lot going on, and I'm a very private person.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4892,
+   "en": "I have a crush on a girl I met at work.",
+   "vi": ""
   }
  ],
  "right-before": [
@@ -2715,6 +3699,14 @@
    "t": 363,
    "en": "You don't get a lot of \"doy\" these days.",
    "vi": "Thời buổi này không có nhiều thứ rõ ràng đâu."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 150,
+   "en": "The only traveling I do these days is out to San Diego",
+   "vi": ""
   }
  ],
  "dont-be-mad": [
@@ -2799,6 +3791,38 @@
    "t": 536,
    "en": "Well, they don't have to know that.",
    "vi": "Họ đâu cần biết chuyện đó."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1952,
+   "en": "Oh, you don't have to.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1993,
+   "en": "Oh, thanks, but you don't have to. I can open the door.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2056,
+   "en": "You really didn't have to do...",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5697,
+   "en": "We don't have to talk about work or anything.",
+   "vi": ""
   }
  ],
  "basically": [
@@ -2861,6 +3885,14 @@
    "t": 852,
    "en": "You know what I miss the most about her?",
    "vi": "Anh biết tôi nhớ gì nhất ở cô ấy không?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 83,
+   "en": "I miss her in every way.",
+   "vi": ""
   }
  ],
  "ruined": [
@@ -2899,6 +3931,14 @@
    "t": 525,
    "en": "She just graduated, and she wants to be something",
    "vi": "Ồ, con bé vừa tốt nghiệp, và muốn làm về nấu ăn, hoặc ẩm thực, hay..."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2842,
+   "en": "I just came by because I found out",
+   "vi": ""
   }
  ],
  "help-me-with": [
@@ -2909,6 +3949,22 @@
    "t": 542,
    "en": "Ross, could you come and help me with the spaghetti, please?",
    "vi": "Ross, anh đến đây giúp em - làm món mì spaghetti được chứ? - Ừ."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1411,
+   "en": "Hi, something I can help you with?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2228,
+   "en": "Daddy helped me with the icing.",
+   "vi": ""
   }
  ],
  "were-having": [
@@ -2987,6 +4043,38 @@
    "t": 578,
    "en": "Well, at least she had the chance to leave a man at the altar.",
    "vi": "Chà, ít ra con bé đã có cơ hội bỏ một gã ở lễ cưới."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1140,
+   "en": "Exactly. At least I'll stand out.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2783,
+   "en": "By 12 minutes, at least.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4427,
+   "en": "We've got at least 30 seconds until they're here.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5504,
+   "en": "Let's at least have a little fun.",
+   "vi": ""
   }
  ],
  "have-the-chance": [
@@ -2997,6 +4085,14 @@
    "t": 578,
    "en": "Well, at least she had the chance to leave a man at the altar.",
    "vi": "Chà, ít ra con bé đã có cơ hội bỏ một gã ở lễ cưới."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2086,
+   "en": "as soon as he got the chance.",
+   "vi": ""
   }
  ],
  "supposed-to-mean": [
@@ -3033,6 +4129,22 @@
    "t": 669,
    "en": "What's going on?",
    "vi": "- Sao thế? - Chào."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5297,
+   "en": "The CEO's gonna fix what's going on here, Matt?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6005,
+   "en": "But don't think that I don't feel what's going on here.",
+   "vi": ""
   }
  ],
  "wonder": [
@@ -3051,6 +4163,14 @@
    "t": 1239,
    "en": "I was just wondering about the mother-to-be",
    "vi": "Ồ, tôi chỉ hỏi người mẹ tương lai thôi,"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1711,
+   "en": "I wondered who you were.",
+   "vi": ""
   }
  ],
  "that-bad": [
@@ -3081,6 +4201,14 @@
    "t": 703,
    "en": "They take their time.",
    "vi": "Họ rất thư thả."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 636,
+   "en": "And take your time.",
+   "vi": ""
   }
  ],
  "get-job-done": [
@@ -3101,6 +4229,14 @@
    "t": 728,
    "en": "What does she do?",
    "vi": "Cô ấy làm gì?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2260,
+   "en": "What do you do?",
+   "vi": ""
   }
  ],
  "clean-up": [
@@ -3119,6 +4255,14 @@
    "t": 757,
    "en": "I'm just cleaning up.",
    "vi": "Tôi chỉ đang dọn thôi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1645,
+   "en": "Oh, my God. Somebody cleaned up that desk.",
+   "vi": ""
   }
  ],
  "only-child": [
@@ -3149,6 +4293,14 @@
    "t": 773,
    "en": "Nervous about Barry tomorrow?",
    "vi": "Vậy cậu lo về chuyện Barry ngày mai sao?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5662,
+   "en": "I'm ridiculously nervous about tomorrow.",
+   "vi": ""
   }
  ],
  "any-advice": [
@@ -3205,6 +4357,14 @@
    "t": 825,
    "en": "Remember in high school?",
    "vi": "Nhớ hồi ta cùng học trung học không?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 679,
+   "en": "Seniors in high school or college?",
+   "vi": ""
   }
  ],
  "fall-in-love": [
@@ -3283,6 +4443,22 @@
    "t": 891,
    "en": "So, uh, we're just waiting for...",
    "vi": "Vậy, ta đang chờ..."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 438,
+   "en": "Okay, Cameron was waiting for you, but had another meeting.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2234,
+   "en": "Wait, hang on. I was waiting for your call.",
+   "vi": ""
   }
  ],
  "familiar-with": [
@@ -3311,6 +4487,94 @@
    "t": 943,
    "en": "Barry? Come on in.",
    "vi": "- Barry? - Vào đi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1374,
+   "en": "Oh, did yesterday's numbers come in?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2490,
+   "en": "Uh, she's on a call. Do you wanna come in?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2499,
+   "en": "Good to meet you. Come on in.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2833,
+   "en": "Come on in. Didn't expect this.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3453,
+   "en": "I didn't hear you come in.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3804,
+   "en": "No, no, come on in. That was fast.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4785,
+   "en": "Hi. Oh. Come on in.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5225,
+   "en": "Hey, come on in the kitchen.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5654,
+   "en": "I mean, do you actually wanna come in?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6463,
+   "en": "Jules! Come on in.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6568,
+   "en": "Someone may come in with more experience than you,",
+   "vi": ""
   }
  ],
  "how-you-doing": [
@@ -3329,6 +4593,22 @@
    "t": 955,
    "en": "How you doing?",
    "vi": "Vậy em thế nào rồi?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 805,
+   "en": "Hey. How you doing? I'm Davis.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1010,
+   "en": "How you doing?",
+   "vi": ""
   }
  ],
  "be-right-there": [
@@ -3349,6 +4629,14 @@
    "t": 969,
    "en": "Be back in a second.",
    "vi": "Sẽ quay lại ngay."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1220,
+   "en": "I'm going to a meeting. I'll be back in an hour.",
+   "vi": ""
   }
  ],
  "how-going-to-work": [
@@ -3403,6 +4691,38 @@
    "t": 1029,
    "en": "How about \"Julia\"?",
    "vi": "Vậy còn Julia?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1274,
+   "en": "How about I push, you deliver?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2232,
+   "en": "So, how about I give you your bath?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2858,
+   "en": "Okay, how about a foot massage?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3732,
+   "en": "How about if you, just as an experiment,",
+   "vi": ""
   }
  ],
  "agree-on": [
@@ -3451,6 +4771,14 @@
    "t": 1056,
    "en": "I got a job. That's great.",
    "vi": "- Em có việc làm rồi. - Ồ, thật tuyệt!"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2256,
+   "en": "That's right, homey. Ben's got a job.",
+   "vi": ""
   }
  ],
  "you-were-right": [
@@ -3461,6 +4789,14 @@
    "t": 1127,
    "en": "You know, you were right.",
    "vi": "Em biết đấy, em đã đúng."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5339,
+   "en": "You were right. Total classic.",
+   "vi": ""
   }
  ],
  "belong-to": [
@@ -3497,6 +4833,78 @@
    "t": 1242,
    "en": "But thanks for sharing.",
    "vi": "nhưng cảm ơn đã chia sẻ."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 412,
+   "en": "Oh, thank you so much for your patience,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2129,
+   "en": "I just wanted to say thank you for helping out",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2602,
+   "en": "Thank you for the coffee.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2604,
+   "en": "Thanks for letting me play.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4167,
+   "en": "Hey, guys. Thanks for coming.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4558,
+   "en": "I tried to be chill. Thanks for noticing.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4739,
+   "en": "Thanks for everything.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5374,
+   "en": "Thank you so much for doing that.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5644,
+   "en": "Well, thanks for escorting me back.",
+   "vi": ""
   }
  ],
  "dont-think-so": [
@@ -3525,6 +4933,14 @@
    "t": 1187,
    "en": "Well, wait a minute.",
    "vi": "Ồ, khoan đã."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5801,
+   "en": "Wait a minute. You know about this?",
+   "vi": ""
   }
  ],
  "stop-it": [
@@ -3553,6 +4969,14 @@
    "t": 1211,
    "en": "Uh, of course not.",
    "vi": "Tất nhiên là không."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1346,
+   "en": "No, of course not. I, like, texted her a billion times.",
+   "vi": ""
   }
  ],
  "get-way": [
@@ -3573,6 +4997,30 @@
    "t": 1225,
    "en": "Believe me, of all the ways I ever imagined",
    "vi": "- Đây là ý tôi sao? - Phải. Tin tôi đi. Trong tất cả viễn cảnh tôi tưởng tượng"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 136,
+   "en": "Translation, \"Believe me, I've tried everything.\"",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1099,
+   "en": "You'll be happier, believe me.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4939,
+   "en": "But believe me, I look better than I feel.",
+   "vi": ""
   }
  ],
  "too-hard": [
@@ -3583,6 +5031,22 @@
    "t": 1232,
    "en": "This is too hard-- I can't...",
    "vi": "Em biết không? Việc này quá khó. Anh không thể làm... Cốc cốc. Hôm nay sao rồi?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5428,
+   "en": "or working you too hard,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6733,
+   "en": "I hope I'm not too late.",
+   "vi": ""
   }
  ],
  "isnt-that": [
@@ -3611,6 +5075,30 @@
    "t": 1288,
    "en": "I don't know, but I think it's about to attack the Enterprise.",
    "vi": "Tôi không biết, nhưng tôi nghĩ nó sắp tấn công tàu Enterprise."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2514,
+   "en": "Oh, yeah. Looks like you're about to win.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4337,
+   "en": "It's about to go off.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6863,
+   "en": "I was just about to call him",
+   "vi": ""
   }
  ],
  "what-do-you-think": [
@@ -3621,6 +5109,22 @@
    "t": 1308,
    "en": "What do you think?",
    "vi": "em nghĩ sao?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5336,
+   "en": "Benjamin, what do you think? I found it on eBay.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5899,
+   "en": "What do you think about that?",
+   "vi": ""
   }
  ],
  "i-hope": [
@@ -3647,6 +5151,62 @@
    "t": 1347,
    "en": "I hope they have his old hairline and your old nose.",
    "vi": "mong bọn trẻ sẽ có tóc cũ của Barry và mũi cũ của cô."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1900,
+   "en": "I hope you don't mind if I don't get in the front.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2908,
+   "en": "I hope I can help her.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3597,
+   "en": "I hope you'll accept my apology",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3938,
+   "en": "I hope I can hear it. I'm such a deep sleeper.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5384,
+   "en": "Oh, I hope you don't have what Matt has.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6515,
+   "en": "so I thought I'd come by. I hope that's okay.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6733,
+   "en": "I hope I'm not too late.",
+   "vi": ""
   }
  ],
  "work-out": [
@@ -3693,6 +5253,30 @@
    "t": 1354,
    "en": "Okay, I know it was a cheap shot but I feel so much better now.",
    "vi": "Rồi, tôi biết là thật hèn hạ nhưng giờ tôi thấy tốt hơn nhiều rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1883,
+   "en": "and feel better, okay?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4692,
+   "en": "Feeling better?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5450,
+   "en": "Like, if you don't feel better tonight or late...",
+   "vi": ""
   }
  ],
  "opening-act": [
@@ -4067,6 +5651,14 @@
    "t": 628,
    "en": "And I thank God our little harmonica doesn't seem to have that problem.",
    "vi": "và bố tạ ơn Chúa là Harmonica bé nhỏ của chúng ta không gặp vấn đề đó."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 778,
+   "en": "Thank God.",
+   "vi": ""
   }
  ],
  "share-with": [
@@ -4269,6 +5861,14 @@
    "t": 1041,
    "en": "I believe Julia's on the table.",
    "vi": "Anh thấy nên cân nhắc tên Julia."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2554,
+   "en": "On the table.",
+   "vi": ""
   }
  ],
  "so-tan": [
@@ -4417,6 +6017,14 @@
    "t": 1248,
    "en": "I don't think I can be involved in this particular family.",
    "vi": "Anh không nghĩ mình có thể can dự vào chuyện gia đình này."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 865,
+   "en": "to one particular person or one particular team.",
+   "vi": ""
   }
  ],
  "tilt-head": [
@@ -4455,6 +6063,3148 @@
    "t": 1354,
    "en": "Okay, I know it was a cheap shot but I feel so much better now.",
    "vi": "Rồi, tôi biết là thật hèn hạ nhưng giờ tôi thấy tốt hơn nhiều rồi."
+  }
+ ],
+ "as-soon-as": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 99,
+   "en": "as soon as I got home, the nowhere-to-be thing",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2086,
+   "en": "as soon as he got the chance.",
+   "vi": ""
+  }
+ ],
+ "mind-if": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 114,
+   "en": "Excuse me, mind if we join you here?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1900,
+   "en": "I hope you don't mind if I don't get in the front.",
+   "vi": ""
+  }
+ ],
+ "make-feel": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 119,
+   "en": "but it makes me feel part of something.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1842,
+   "en": "I know. Look, I don't wanna make you feel uncomfortable,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3426,
+   "en": "it would make you feel good",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3589,
+   "en": "Something about you makes me feel calm",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3615,
+   "en": "that I jumped the gun and I made you feel...",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5868,
+   "en": "makes him feel more like a man.",
+   "vi": ""
+  }
+ ],
+ "to-be-honest": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 158,
+   "en": "But to be honest, I think I probably relied on them",
+   "vi": ""
+  }
+ ],
+ "look-forward-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 234,
+   "en": "\"We look forward to meeting you.\"",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1167,
+   "en": "Look forward to it.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2847,
+   "en": "I was really looking forward to it.",
+   "vi": ""
+  }
+ ],
+ "good-time-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 460,
+   "en": "Um, is now a good time to call your mom back?",
+   "vi": ""
+  }
+ ],
+ "take-a-seat": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 490,
+   "en": "Excellent. Take a seat around the corner,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 859,
+   "en": "New interns, grab a seat",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 877,
+   "en": "Take a seat.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2507,
+   "en": "Have a seat, Ben. -",
+   "vi": ""
+  }
+ ],
+ "want-me-to": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 62,
+   "en": "Just 'cause I don't want her to go through what I went through with Carl.",
+   "vi": "Vì tôi không muốn cậu ấy trải qua chuyện như tôi với Carl."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 371,
+   "en": "No, I don't want you to buy me a hat. I'm saying that I am a hat...",
+   "vi": "Không, con đâu cần bố mua mũ, ý nói con là mũ..."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 481,
+   "en": "Ross, are you okay? I mean, do you want me to stay?",
+   "vi": "Được. Ross, anh ổn không? Ý em là, anh muốn em ở lại không?"
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 2,
+   "t": 445,
+   "en": "Want me to be involved",
+   "vi": "Ồ, Carol nói cô ấy và Susan muốn tôi tham gia. Nhưng nếu không thấy thoải mái, tôi có thể không cần dính vào."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 2,
+   "t": 466,
+   "en": "Anyway they want me to go down to this sonogram thing with them tomorrow.",
+   "vi": "Dù sao thì họ cũng muốn tôi cùng đi siêu âm với họ ngày mai."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 319,
+   "en": "Also, I want you to know",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 518,
+   "en": "but if I could, what do you want me to see?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 523,
+   "en": "Well, both, but what I really want you to see",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 634,
+   "en": "so I want you to, like, this is the one",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3647,
+   "en": "Uh, Becky, I want you to let Ben give you a hand, okay?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3751,
+   "en": "I just don't want her to think that I can't do my job",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5306,
+   "en": "I want it to be good for her. I want her to be happy.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6749,
+   "en": "Then do it. I don't want you to be unhappy.",
+   "vi": ""
+  }
+ ],
+ "first-of-all": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 716,
+   "en": "First of all, I'm not great with older people.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1307,
+   "en": "Well, first of all, nothing on purpose.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3539,
+   "en": "First of all, that was yesterday.",
+   "vi": ""
+  }
+ ],
+ "you-bet": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 840,
+   "en": "You bet. -",
+   "vi": ""
+  }
+ ],
+ "any-tips": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1036,
+   "en": "Any tips before I go in?",
+   "vi": ""
+  }
+ ],
+ "dont-forget-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1045,
+   "en": "And don't forget to blink.",
+   "vi": ""
+  }
+ ],
+ "mad-at": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1303,
+   "en": "How long can a woman be mad at you for?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1331,
+   "en": "How long do you think she'll be mad at me for?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5952,
+   "en": "and I am so mad at him.",
+   "vi": ""
+  }
+ ],
+ "depends-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1305,
+   "en": "Well, it kind of depends on what you did.",
+   "vi": ""
+  }
+ ],
+ "on-purpose": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1307,
+   "en": "Well, first of all, nothing on purpose.",
+   "vi": ""
+  }
+ ],
+ "on-my-way": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1587,
+   "en": "On my way, boss.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6470,
+   "en": "I'm just on my way to work.",
+   "vi": ""
+  }
+ ],
+ "stay-late": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1648,
+   "en": "I swear, I was gonna stay late and do this myself.",
+   "vi": ""
+  }
+ ],
+ "the-key-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 102,
+   "en": "I realized the key",
+   "vi": ""
+  }
+ ],
+ "dont-get-me-wrong": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 162,
+   "en": "Don't get me wrong, I'm not an unhappy person.",
+   "vi": ""
+  }
+ ],
+ "rely-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 158,
+   "en": "But to be honest, I think I probably relied on them",
+   "vi": ""
+  }
+ ],
+ "figure-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 310,
+   "en": "The tech stuff might take a bit to figure out.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 454,
+   "en": "I want to figure out a way for friends",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3186,
+   "en": "Well, I've been trying to figure it out.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4180,
+   "en": "So I have until then to figure out how to delete it.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4605,
+   "en": "They still seem to be trying to figure it out.",
+   "vi": ""
+  }
+ ],
+ "find-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 314,
+   "en": "just to find out what a USB connector was.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1933,
+   "en": "And what'd you find out? It's interesting.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2842,
+   "en": "I just came by because I found out",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3974,
+   "en": "Well, we just found out he's beyond interested.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4074,
+   "en": "Oh, Mom, hi. Um, I just found out that the zoom link,",
+   "vi": ""
+  }
+ ],
+ "make-sure": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 571,
+   "en": "We wanna make sure that we both find the right fit.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5538,
+   "en": "please make sure your seat backs and tray tables",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6872,
+   "en": "I'm gonna make sure we make it.",
+   "vi": ""
+  }
+ ],
+ "in-charge-of": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 611,
+   "en": "I was in charge of overseeing the printing",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3112,
+   "en": "I was in charge of printing,",
+   "vi": ""
+  }
+ ],
+ "your-call": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 654,
+   "en": "It's your call, Justin. Okay, that one's gone.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2234,
+   "en": "Wait, hang on. I was waiting for your call.",
+   "vi": ""
+  }
+ ],
+ "nail-it": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 665,
+   "en": "You nailed it, Ben. Congrats.",
+   "vi": ""
+  }
+ ],
+ "waste-time": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 797,
+   "en": "That woman does not like to waste time.",
+   "vi": ""
+  }
+ ],
+ "no-offense": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 811,
+   "en": "for a regular-age intern, no offense.",
+   "vi": ""
+  }
+ ],
+ "if-you-ask-me": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1087,
+   "en": "If you ask me,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4631,
+   "en": "because if you ask me, this is what cool is.",
+   "vi": ""
+  }
+ ],
+ "get-along-with": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1104,
+   "en": "but I can get along with anyone,",
+   "vi": ""
+  }
+ ],
+ "stuck-with": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1118,
+   "en": "Well, then looks like you're stuck with me.",
+   "vi": ""
+  }
+ ],
+ "stand-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1140,
+   "en": "Exactly. At least I'll stand out.",
+   "vi": ""
+  }
+ ],
+ "get-used-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1165,
+   "en": "You'll get used to me.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1702,
+   "en": "My body's not used to it.",
+   "vi": ""
+  }
+ ],
+ "run-out-of": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1478,
+   "en": "We're running out of inventory.",
+   "vi": ""
+  }
+ ],
+ "come-up-with": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1503,
+   "en": "You come up with the ideas,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3828,
+   "en": "Maybe come up with a better plan?",
+   "vi": ""
+  }
+ ],
+ "time-on-hands": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 78,
+   "en": "some time on my hands.",
+   "vi": ""
+  }
+ ],
+ "rain-or-shine": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 110,
+   "en": "Come rain or shine, I'm at my Starbucks by 7:15.",
+   "vi": ""
+  }
+ ],
+ "corner-of-eye": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 177,
+   "en": "and caught your flyer out of the corner of my eye.",
+   "vi": ""
+  }
+ ],
+ "rain-check": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 257,
+   "en": "but okay if we take a rain check?",
+   "vi": ""
+  }
+ ],
+ "not-getting-younger": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 269,
+   "en": "You're not getting any younger.",
+   "vi": ""
+  }
+ ],
+ "roll-up-sleeves": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 205,
+   "en": "\"and a roll-up-your-sleeves attitude.\"",
+   "vi": ""
+  }
+ ],
+ "a-bit-of-a": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 393,
+   "en": "which we don't even sell, so that is a bit of a mystery.",
+   "vi": ""
+  }
+ ],
+ "as-opposed-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 702,
+   "en": "as opposed to somebody who spent",
+   "vi": ""
+  }
+ ],
+ "hang-in-there": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 951,
+   "en": "Hang in there.",
+   "vi": ""
+  }
+ ],
+ "set-example": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1085,
+   "en": "for me to set an example for the rest of the team.",
+   "vi": ""
+  }
+ ],
+ "weird-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1050,
+   "en": "It weirds her out.",
+   "vi": ""
+  }
+ ],
+ "old-school": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1137,
+   "en": "No, it's fine. Old-school.",
+   "vi": ""
+  }
+ ],
+ "see-that-coming": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1434,
+   "en": "I did not see that coming.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5515,
+   "en": "But he didn't see it coming.",
+   "vi": ""
+  }
+ ],
+ "by-the-book": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1445,
+   "en": "My methods aren't by the book?",
+   "vi": ""
+  }
+ ],
+ "keep-up-with": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1459,
+   "en": "Exactly. Jules, we can't keep up",
+   "vi": ""
+  }
+ ],
+ "off-your-plate": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1498,
+   "en": "could take some things off your plate.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6056,
+   "en": "Let's take that one off your plate right now.",
+   "vi": ""
+  }
+ ],
+ "baby-steps": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1564,
+   "en": "Baby steps.",
+   "vi": ""
+  }
+ ],
+ "day-off": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1881,
+   "en": "Oh, sure. Yeah, no, you should take the day off",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6901,
+   "en": "I'm not sure. He said he was taking the day off.",
+   "vi": ""
+  }
+ ],
+ "hope-you-dont-mind": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1900,
+   "en": "I hope you don't mind if I don't get in the front.",
+   "vi": ""
+  }
+ ],
+ "pick-up-buy": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2008,
+   "en": "Should I pick you up some sushi?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2052,
+   "en": "Oh, I picked you up some soup from a place I know.",
+   "vi": ""
+  }
+ ],
+ "smell-good": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2059,
+   "en": "Oh, my God, that smells so good.",
+   "vi": ""
+  }
+ ],
+ "all-by-yourself": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2145,
+   "en": "You started this business all by yourself",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5453,
+   "en": "I'm just saying I can go by myself. Okay?",
+   "vi": ""
+  }
+ ],
+ "not-anymore": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2183,
+   "en": "my friend anymore. Aw!",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4905,
+   "en": "I was sick a few years back. I'm not anymore.",
+   "vi": ""
+  }
+ ],
+ "fall-asleep": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2348,
+   "en": "I'm sorry I fell asleep in there.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3407,
+   "en": "I never fall asleep in the car,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5239,
+   "en": "and she just fell asleep in the car,",
+   "vi": ""
+  }
+ ],
+ "stay-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2345,
+   "en": "I tried to stay up.",
+   "vi": ""
+  }
+ ],
+ "watch-your-step": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2501,
+   "en": "Uh, Legos everywhere, so watch your step.",
+   "vi": ""
+  }
+ ],
+ "thanks-for-letting": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2604,
+   "en": "Thanks for letting me play.",
+   "vi": ""
+  }
+ ],
+ "drop-at": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2610,
+   "en": "Ben, we're gonna drop Paige at school, okay? Here we go.",
+   "vi": ""
+  }
+ ],
+ "pick-someone-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2461,
+   "en": "So can you pick her up this morning?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2893,
+   "en": "What time should I pick you up?",
+   "vi": ""
+  }
+ ],
+ "know-what-i-mean": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3351,
+   "en": "you know what I mean?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3357,
+   "en": "I know what you mean.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3429,
+   "en": "You know what I mean?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4577,
+   "en": "Do you know what I mean? Yeah.",
+   "vi": ""
+  }
+ ],
+ "yell-at": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2997,
+   "en": "It was great. I mean, she yelled at me, but...",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3000,
+   "en": "She yells at me all the time, too.",
+   "vi": ""
+  }
+ ],
+ "so-do-i": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3051,
+   "en": "I hate eating alone. So do I.",
+   "vi": ""
+  }
+ ],
+ "other-side-of": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3160,
+   "en": "You know the sycamores on the other side of the building?",
+   "vi": ""
+  }
+ ],
+ "pretty-sure": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3255,
+   "en": "But I'm pretty sure Mark Twain said it first.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5622,
+   "en": "Oh, I'm pretty sure it's not.",
+   "vi": ""
+  }
+ ],
+ "in-no-rush": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1802,
+   "en": "Hey, I'm in no rush, but apparently they are.",
+   "vi": ""
+  }
+ ],
+ "happen-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1844,
+   "en": "but I just happen to have looked out the window,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3709,
+   "en": "I happen to think you do a lot of things right.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6061,
+   "en": "I happen to have space, okay?",
+   "vi": ""
+  }
+ ],
+ "cover-for": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1889,
+   "en": "I'm happy to cover for Mike.",
+   "vi": ""
+  }
+ ],
+ "more-likely-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1935,
+   "en": "It seems like they're 38% more likely",
+   "vi": ""
+  }
+ ],
+ "compared-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1939,
+   "en": "compared to women who slept seven hours a night.",
+   "vi": ""
+  }
+ ],
+ "look-over": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1963,
+   "en": "Did you look over the material on Atwood?",
+   "vi": ""
+  }
+ ],
+ "mean-it": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 2,
+   "t": 1176,
+   "en": "No, I mean it's not Geller.",
+   "vi": "Không. Ý em là không phải Geller."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2186,
+   "en": "You know what? I don't think she meant it.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5993,
+   "en": "Right on. I mean it.",
+   "vi": ""
+  }
+ ],
+ "good-fit": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 571,
+   "en": "We wanna make sure that we both find the right fit.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2237,
+   "en": "He wasn't a good fit for me.",
+   "vi": ""
+  }
+ ],
+ "pass-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2350,
+   "en": "I just passed out.",
+   "vi": ""
+  }
+ ],
+ "go-over": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2546,
+   "en": "just gotta go over a couple things.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3660,
+   "en": "And I need to go over the data on customer purchase patterns.",
+   "vi": ""
+  }
+ ],
+ "prefer-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2641,
+   "en": "They actually prefer to be called stay-at-home dads.",
+   "vi": ""
+  }
+ ],
+ "take-off": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2653,
+   "en": "but, um, when About The Fit took off,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4205,
+   "en": "Me and the boys take off,",
+   "vi": ""
+  }
+ ],
+ "stop-by": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1126,
+   "en": "Or I could just stop by",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2768,
+   "en": "I wanna stop by the warehouse. 480 Greenpoint.",
+   "vi": ""
+  }
+ ],
+ "make-a-right": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2773,
+   "en": "No, no, no. You wanna make a right.",
+   "vi": ""
+  }
+ ],
+ "if-i-were-you": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2955,
+   "en": "Well, if I were you, I'd keep looking.",
+   "vi": ""
+  }
+ ],
+ "make-progress": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2994,
+   "en": "We made some progress.",
+   "vi": ""
+  }
+ ],
+ "better-late": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3189,
+   "en": "Well, better late than never. Do you want some help?",
+   "vi": ""
+  }
+ ],
+ "look-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3202,
+   "en": "Uh, if you wanna look up",
+   "vi": ""
+  }
+ ],
+ "goes-without-saying": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1914,
+   "en": "Okay? Goes without saying.",
+   "vi": ""
+  }
+ ],
+ "word-travels-fast": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2066,
+   "en": "Word travels fast.",
+   "vi": ""
+  }
+ ],
+ "know-it-all": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2073,
+   "en": "sexist know-it-all",
+   "vi": ""
+  }
+ ],
+ "hate-to-say": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2157,
+   "en": "And I hate to say it,",
+   "vi": ""
+  }
+ ],
+ "not-to-mention": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2211,
+   "en": "Not to mention that we had an accident with mine,",
+   "vi": ""
+  }
+ ],
+ "beyond-adj": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2225,
+   "en": "I am so happy at you. I'm beyond happy at you.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3974,
+   "en": "Well, we just found out he's beyond interested.",
+   "vi": ""
+  }
+ ],
+ "crack-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2374,
+   "en": "Cracks me up.",
+   "vi": ""
+  }
+ ],
+ "me-time": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2388,
+   "en": "But I'm starting to feel like I need a little me time.",
+   "vi": ""
+  }
+ ],
+ "loud-and-clear": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2468,
+   "en": "And you're hearing me, right? Loud and clear, boss.",
+   "vi": ""
+  }
+ ],
+ "slammed": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1476,
+   "en": "Customer service is slammed.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2587,
+   "en": "Oh, I'm so slammed next week.",
+   "vi": ""
+  }
+ ],
+ "high-road": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2734,
+   "en": "Taking the high road is exhausting.",
+   "vi": ""
+  }
+ ],
+ "dress-to-impress": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2981,
+   "en": "Dress to impress, Lewis.",
+   "vi": ""
+  }
+ ],
+ "force-of-habit": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3055,
+   "en": "Well, force of habit.",
+   "vi": ""
+  }
+ ],
+ "couldnt-agree-more": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3098,
+   "en": "I couldn't agree more. I find that surprising.",
+   "vi": ""
+  }
+ ],
+ "end-of-the-day": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3236,
+   "en": "I just knew, at the end of the day,",
+   "vi": ""
+  }
+ ],
+ "all-time-favorite": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3262,
+   "en": "Uh, jeez. Sam Cooke, one of my all-time favorites.",
+   "vi": ""
+  }
+ ],
+ "all-set": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3509,
+   "en": "Are you all set back there?",
+   "vi": ""
+  }
+ ],
+ "best-way-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3517,
+   "en": "Um, you know the best way to get back to headquarters?",
+   "vi": ""
+  }
+ ],
+ "give-a-lift": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3621,
+   "en": "Can I give you a lift back to the office?",
+   "vi": ""
+  }
+ ],
+ "give-a-hand": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3647,
+   "en": "Uh, Becky, I want you to let Ben give you a hand, okay?",
+   "vi": ""
+  }
+ ],
+ "wake-me": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3932,
+   "en": "Will you wake me in the morning,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3941,
+   "en": "Oh, my God. I'll wake you.",
+   "vi": ""
+  }
+ ],
+ "big-deal": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4005,
+   "en": "It's kind of a big deal. Right.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4007,
+   "en": "Yeah, it's a really big deal.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4034,
+   "en": "You guys think finding a CEO is a big deal?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4081,
+   "en": "Well, that doesn't sound like such a big deal.",
+   "vi": ""
+  }
+ ],
+ "my-turn": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4030,
+   "en": "It's his turn.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4042,
+   "en": "And for the record, it's never been my turn.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5094,
+   "en": "Your turn, Ben. Okay.",
+   "vi": ""
+  }
+ ],
+ "not-working": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4079,
+   "en": "isn't working.",
+   "vi": ""
+  }
+ ],
+ "need-a-favor": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4171,
+   "en": "but I need a favor.",
+   "vi": ""
+  }
+ ],
+ "accidentally": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 638,
+   "en": "He might try accidentally breaking",
+   "vi": "Chà, có thể thử vô tình phá hỏng một thứ quý giá của cô ta."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4173,
+   "en": "I accidentally sent an e-mail to the wrong person,",
+   "vi": ""
+  }
+ ],
+ "wrong-person": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4173,
+   "en": "I accidentally sent an e-mail to the wrong person,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6544,
+   "en": "You were giving me the wrong directions and all that?",
+   "vi": ""
+  }
+ ],
+ "not-until": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4178,
+   "en": "until she gets home at 5:30.",
+   "vi": ""
+  }
+ ],
+ "look-for": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 1055,
+   "en": "I assume we're looking for an answer",
+   "vi": "Xem ra ta đang tìm một câu trả lời tinh tế hơn là..."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 2,
+   "t": 43,
+   "en": "You girls are always looking for the comedian again.",
+   "vi": "phụ nữ các cậu cứ luôn muốn gặp anh nghệ sĩ hài thôi."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 2,
+   "t": 392,
+   "en": "That's not how you look for an engagement ring",
+   "vi": "Monica, cậu biết đó không phải cách tìm nhẫn đính hôn trong đĩa mì lasagna mà."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 192,
+   "en": "I think an Internet place is looking for senior interns.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4322,
+   "en": "Go look for the computer. Right now. Go! Go! Go! No!",
+   "vi": ""
+  }
+ ],
+ "same-as": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 729,
+   "en": "Ugh. That's like the same age as my mom. That's too weird.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4540,
+   "en": "Yeah. I'm Davis. I started work the same day as Ben.",
+   "vi": ""
+  }
+ ],
+ "sure-about": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4581,
+   "en": "Another? You sure about that?",
+   "vi": ""
+  }
+ ],
+ "not-at-all": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4719,
+   "en": "No, not at all. You've had a stressful day.",
+   "vi": ""
+  }
+ ],
+ "check-with": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3536,
+   "en": "That was two days ago. Why didn't you check with me?",
+   "vi": ""
+  }
+ ],
+ "lot-going-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3568,
+   "en": "Look, I have a lot going on, and I'm a very private person.",
+   "vi": ""
+  }
+ ],
+ "out-of-your-way": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 1258,
+   "en": "Now, come on. Get out of my way.",
+   "vi": "Nào, giờ thì tránh đường cho tôi đi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3639,
+   "en": "No, I promise, I'll stay out of your way.",
+   "vi": ""
+  }
+ ],
+ "have-room-for": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3641,
+   "en": "But it's impossible because now I don't have room for...",
+   "vi": ""
+  }
+ ],
+ "once-in-a-while": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3740,
+   "en": "at a normal hour once in a while.",
+   "vi": ""
+  }
+ ],
+ "deal-with": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3827,
+   "en": "Can you, like, deal with that for me?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3903,
+   "en": "Okay, what's the deal with the handkerchief?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5851,
+   "en": "'Cause, honestly, I'm not ready to deal with it.",
+   "vi": ""
+  }
+ ],
+ "so-far": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3822,
+   "en": "That's what I could tell so far.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4308,
+   "en": "Oh, great plan so far. Oh, my God.",
+   "vi": ""
+  }
+ ],
+ "set-an-alarm": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3936,
+   "en": "Understood. I'll just set an alarm on my phone.",
+   "vi": ""
+  }
+ ],
+ "deep-sleeper": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3399,
+   "en": "Apparently, I'm a classic noisy sleeper.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3938,
+   "en": "I hope I can hear it. I'm such a deep sleeper.",
+   "vi": ""
+  }
+ ],
+ "on-top-of-that": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4185,
+   "en": "And on top of that, she has a minor heart condition.",
+   "vi": ""
+  }
+ ],
+ "count-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4190,
+   "en": "So I am counting on your good graces and brilliance",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6633,
+   "en": "when you need someone you know you can count on.",
+   "vi": ""
+  }
+ ],
+ "break-into": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4207,
+   "en": "we break into your mom's house,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4211,
+   "en": "Break into her house and steal the computer?",
+   "vi": ""
+  }
+ ],
+ "trust-me-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4359,
+   "en": "Trust me on this one. Have you found the computer?",
+   "vi": ""
+  }
+ ],
+ "go-off": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4337,
+   "en": "It's about to go off.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5617,
+   "en": "Are you okay? This alarm going off",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5632,
+   "en": "a smoke alarm went off in one of the rooms,",
+   "vi": ""
+  }
+ ],
+ "worth-it": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4490,
+   "en": "But it was worth it. Good times!",
+   "vi": ""
+  }
+ ],
+ "cant-thank-enough": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4494,
+   "en": "I literally can't thank you enough for what you just did.",
+   "vi": ""
+  }
+ ],
+ "terrible-with-names": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 716,
+   "en": "First of all, I'm not great with older people.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4535,
+   "en": "I know who you are. I'm just terrible with names.",
+   "vi": ""
+  }
+ ],
+ "sorry-for-loss": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4800,
+   "en": "Hello. Fiona. I'm so sorry for your loss.",
+   "vi": ""
+  }
+ ],
+ "could-use": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3592,
+   "en": "And I could use that.",
+   "vi": ""
+  }
+ ],
+ "hold-your-horses": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3525,
+   "en": "Hold your horses, maniac!",
+   "vi": ""
+  }
+ ],
+ "jump-the-gun": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3615,
+   "en": "that I jumped the gun and I made you feel...",
+   "vi": ""
+  }
+ ],
+ "put-someone-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3874,
+   "en": "and I'm gonna put you up for a few weeks. Obviously.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6449,
+   "en": "Yeah, Ben's been putting me up until I can find a place.",
+   "vi": ""
+  }
+ ],
+ "too-much-to-ask": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3933,
+   "en": "or is that too much to ask?",
+   "vi": ""
+  }
+ ],
+ "flip-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3982,
+   "en": "Everyone's flipping out about it,",
+   "vi": ""
+  }
+ ],
+ "on-the-fence": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3983,
+   "en": "but you know I'm still on the fence at best.",
+   "vi": ""
+  }
+ ],
+ "for-the-record": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4042,
+   "en": "And for the record, it's never been my turn.",
+   "vi": ""
+  }
+ ],
+ "lay-it-on-me": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4116,
+   "en": "What? Okay. Lay it on me.",
+   "vi": ""
+  }
+ ],
+ "piece-of-cake": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4231,
+   "en": "Oh, relax, fellas. This is gonna be a piece of cake.",
+   "vi": ""
+  }
+ ],
+ "win-win": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4243,
+   "en": "Jules said she'd buy her a new one, so it's a win-win.",
+   "vi": ""
+  }
+ ],
+ "bad-influence": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4229,
+   "en": "a bad influence on me, Whittaker.",
+   "vi": ""
+  }
+ ],
+ "self-explanatory": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4263,
+   "en": "I think that's kind of self-explanatory.",
+   "vi": ""
+  }
+ ],
+ "pull-it-together": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4425,
+   "en": "Davis, pull it together.",
+   "vi": ""
+  }
+ ],
+ "above-and-beyond": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4499,
+   "en": "So above and beyond and brave and loyal,",
+   "vi": ""
+  }
+ ],
+ "under-pressure": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4555,
+   "en": "You were very cool under pressure.",
+   "vi": ""
+  }
+ ],
+ "fit-in": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4602,
+   "en": "And I wonder sometimes how guys fit in, you know?",
+   "vi": ""
+  }
+ ],
+ "icebreaker": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4861,
+   "en": "A real icebreaker, don't ya think?",
+   "vi": ""
+  }
+ ],
+ "feel-sick": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4958,
+   "en": "to Maddie's birthday party because Matt's feeling sick.",
+   "vi": ""
+  }
+ ],
+ "which-one": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4373,
+   "en": "We found two. Which one is hers?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5002,
+   "en": "So which one is Maddie?",
+   "vi": ""
+  }
+ ],
+ "the-one-in": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 557,
+   "en": "The one with the little vegetables--",
+   "vi": "lần chụp với rau quả nhỏ ấy. Ảnh xấu kinh khủng."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5003,
+   "en": "The one in the pink.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5006,
+   "en": "Okay. The one in the pink.",
+   "vi": ""
+  }
+ ],
+ "leave-early": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5238,
+   "en": "so we left early,",
+   "vi": ""
+  }
+ ],
+ "i-guess": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 392,
+   "en": "Well, I guess we've established she's staying here with Monica.",
+   "vi": "À, có vẻ ta đã biết cậu ấy sẽ ở đây với Monica."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 627,
+   "en": "I guess I should have caught on when she started going to the dentist",
+   "vi": "Lẽ ra anh phải biết khi cô ấy bắt đầu khám răng"
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 2,
+   "t": 1148,
+   "en": "I guess, uh... I guess this belongs to you.",
+   "vi": "Em nghĩ thứ này là của anh."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 1241,
+   "en": "Oh, I guess.",
+   "vi": "Có lẽ vậy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 236,
+   "en": "Well, I guess that's meeting me.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 308,
+   "en": "and I guess I might even wanna be needed.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 449,
+   "en": "and I guess you e-mailed a bunch of people",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4089,
+   "en": "I guess I don't go to your website enough",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5045,
+   "en": "I guess that's how she became an Internet sensation.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5255,
+   "en": "Um, I guess I just needed a little downtime.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5867,
+   "en": "Girlfriend, I guess,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6604,
+   "en": "I guess you came over here",
+   "vi": ""
+  }
+ ],
+ "on-the-phone": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5446,
+   "en": "Cameron's on the phone. Okay.",
+   "vi": ""
+  }
+ ],
+ "get-tired": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5432,
+   "en": "Jules, people my age get tired sometimes.",
+   "vi": ""
+  }
+ ],
+ "lie-down": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5669,
+   "en": "You can lie down.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5692,
+   "en": "Please let me be here. I need to lie down, too.",
+   "vi": ""
+  }
+ ],
+ "what-was-it-like": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5728,
+   "en": "Wow. What was that like?",
+   "vi": ""
+  }
+ ],
+ "how-long-have-you": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5827,
+   "en": "How long have you known?",
+   "vi": ""
+  }
+ ],
+ "ready-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5851,
+   "en": "'Cause, honestly, I'm not ready to deal with it.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6801,
+   "en": "ready to give all this up for me.",
+   "vi": ""
+  }
+ ],
+ "be-okay-with": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3339,
+   "en": "Are you... Are you okay with that?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6311,
+   "en": "And you're okay with it?",
+   "vi": ""
+  }
+ ],
+ "be-good-for": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5054,
+   "en": "So, bravo, good for her. Right?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5306,
+   "en": "I want it to be good for her. I want her to be happy.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5556,
+   "en": "If you think Townsend is gonna be good for you",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5558,
+   "en": "and good for the company, then do it. And if not...",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6316,
+   "en": "I think it'll be good for us.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6342,
+   "en": "Did \"good for us\" mean",
+   "vi": ""
+  }
+ ],
+ "by-the-way": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 1339,
+   "en": "Hey. I'm fine, by the way.",
+   "vi": "Này, anh vẫn ổn đấy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 656,
+   "en": "You look great, by the way, so great,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2573,
+   "en": "Not great, by the way.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6640,
+   "en": "I like your house so much, by the way.",
+   "vi": ""
+  }
+ ],
+ "be-over": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4420,
+   "en": "Oh, my God! My life is over!",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6761,
+   "en": "Just tell me, is it almost over?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6765,
+   "en": "No, it's over.",
+   "vi": ""
+  }
+ ],
+ "get-lost": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6792,
+   "en": "I got lost.",
+   "vi": ""
+  }
+ ],
+ "change-mind": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6864,
+   "en": "and tell him I changed my mind.",
+   "vi": ""
+  }
+ ],
+ "do-you-know-where": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6911,
+   "en": "Do you know where Ben is?",
+   "vi": ""
+  }
+ ],
+ "make-proud": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5048,
+   "en": "Must make you guys proud, huh?",
+   "vi": ""
+  }
+ ],
+ "hit-the-road": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5069,
+   "en": "Tough crowd, Paigey. You wanna hit the road?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5227,
+   "en": "Can I get you something before you hit the road?",
+   "vi": ""
+  }
+ ],
+ "give-trouble": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5233,
+   "en": "Okay. How was she? She give you any trouble?",
+   "vi": ""
+  }
+ ],
+ "downtime": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5255,
+   "en": "Um, I guess I just needed a little downtime.",
+   "vi": ""
+  }
+ ],
+ "deserve": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5313,
+   "en": "She deserves that.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5318,
+   "en": "Yeah, she does deserve it.",
+   "vi": ""
+  }
+ ],
+ "take-care-of": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1536,
+   "en": "taken care of on your jacket.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4508,
+   "en": "All taken care of.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5634,
+   "en": "but the problem has been taken care of.",
+   "vi": ""
+  }
+ ],
+ "grow-old": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5731,
+   "en": "You know when people say they wanna grow old together?",
+   "vi": ""
+  }
+ ],
+ "or-anything": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5697,
+   "en": "We don't have to talk about work or anything.",
+   "vi": ""
+  }
+ ],
+ "lots-to-do": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5415,
+   "en": "Got a lot of work to do. It's all good.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5422,
+   "en": "Let's move on, kids. Big day. Lots to do.",
+   "vi": ""
+  }
+ ],
+ "give-up-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5942,
+   "en": "I don't wanna give up on him.",
+   "vi": ""
+  }
+ ],
+ "keep-me-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6031,
+   "en": "Forgive me, but this does keep me up",
+   "vi": ""
+  }
+ ],
+ "get-divorced": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6014,
+   "en": "Also, if we got divorced, he'd remarry.",
+   "vi": ""
+  }
+ ],
+ "get-back-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3517,
+   "en": "Um, you know the best way to get back to headquarters?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6360,
+   "en": "we can get back to where we were 18 months ago.",
+   "vi": ""
+  }
+ ],
+ "right-thing-to-do": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3251,
+   "en": "\"You're never wrong to do the right thing.\"",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4728,
+   "en": "to say the right thing,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4730,
+   "en": "do the right thing, be the right thing?",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6530,
+   "en": "I still feel like it's the right thing to do.",
+   "vi": ""
+  }
+ ],
+ "show-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6682,
+   "en": "showed up in gray,",
+   "vi": ""
+  }
+ ],
+ "make-it": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6870,
+   "en": "We're gonna make it.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6872,
+   "en": "I'm gonna make sure we make it.",
+   "vi": ""
+  }
+ ],
+ "feel-right": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6737,
+   "en": "Just do what feels right for you.",
+   "vi": ""
+  }
+ ],
+ "faith-in": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5914,
+   "en": "I have faith in us",
+   "vi": ""
+  }
+ ],
+ "on-fire": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4943,
+   "en": "the Yankees last night? They were on fire.",
+   "vi": ""
+  }
+ ],
+ "your-take-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5264,
+   "en": "What's your whole take on the CEO thing?",
+   "vi": ""
+  }
+ ],
+ "lot-on-shoulders": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5278,
+   "en": "She's got a lot on her shoulders.",
+   "vi": ""
+  }
+ ],
+ "sensitive": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 478,
+   "en": "It, what? It says I'm a sensitive, warm kind of guy",
+   "vi": "Tôi...Nó... Sao chứ? Nó chứng minh tôi là người đàn ông ấm áp và nhạy cảm mà."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5471,
+   "en": "You know, I'm a sensitive man.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5490,
+   "en": "That you're a sensitive bowl of mush?",
+   "vi": ""
+  }
+ ],
+ "its-a-sign": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5620,
+   "en": "It's a sign, Ben.",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5639,
+   "en": "Definitely a sign.",
+   "vi": ""
+  }
+ ],
+ "pull-off": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 918,
+   "en": "It's just like pulling off a band-aid.",
+   "vi": "Này, cậu có thể làm được. Giống như bóc băng vết thương ra thôi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5745,
+   "en": "That's a hard thing to pull off.",
+   "vi": ""
+  }
+ ],
+ "envy": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5755,
+   "en": "God, I envy that.",
+   "vi": ""
+  }
+ ],
+ "go-crazy": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5777,
+   "en": "Let's go crazy.",
+   "vi": ""
+  }
+ ],
+ "know-better": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5945,
+   "en": "I know him, and I know he knows better.",
+   "vi": ""
+  }
+ ],
+ "back-on-track": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5981,
+   "en": "will help me get my life back on track.",
+   "vi": ""
+  }
+ ],
+ "such-is-life": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5995,
+   "en": "Me, too. But such is life, my friend.",
+   "vi": ""
+  }
+ ],
+ "sleep-on-it": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6249,
+   "en": "He told me to sleep on it and that we'd talk tomorrow,",
+   "vi": ""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6524,
+   "en": "I slept on it.",
+   "vi": ""
+  }
+ ],
+ "call-the-shots": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6357,
+   "en": "some of the shots at work, then maybe",
+   "vi": ""
+  }
+ ],
+ "add-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6589,
+   "en": "I don't see how that adds up.",
+   "vi": ""
+  }
+ ],
+ "along-the-way": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6779,
+   "en": "And then somewhere along the way...",
+   "vi": ""
+  }
+ ],
+ "mess-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6796,
+   "en": "and who I am got messed up for a minute.",
+   "vi": ""
   }
  ]
 }

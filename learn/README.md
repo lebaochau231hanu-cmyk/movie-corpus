@@ -13,6 +13,10 @@ Mỗi tập khoảng 100 cụm (ưu tiên cụm, chỉ lấy từ đơn khi th�
 
 Mỗi tập có thêm một Special Part (`lessons/<tập>-sp.txt`): 50 đến 100 cụm khó hơn (B1 trở lên: idiom, collocation, phrasal verb) không có trong Part 1 và Part 2. Phần này không chia Day, chỉ chia nhóm để làm bài tập, và không tính vào danh sách "Chưa làm" khi người học chưa đụng tới.
 
+Phim lẻ (ví dụ The Intern): `@season 0`, `@episode 0`, bối cảnh ghi ở khóa `"0-0"` trong `shows.json`. Phim chia thành 3 đến 4 Part theo mạch truyện, ghi rõ từ phút nào tới phút nào. Mỗi Part có `@levels yes` và `@days 2 2 2`: ba mức Easy, Medium, Hard thay cho Day, mỗi mức có hai nhóm theo hai nửa của đoạn phim. Không chọn từ hiếm.
+
+Cụm xuất hiện ở phim khác được nhắc hai chiều: thẻ từ có mục "Cũng gặp ở phim khác", và bài của phim sau có mục "Gặp lại" cho các cụm đã học ở phim trước.
+
 ## Đăng nhập
 
 - Trang hỏi tên đăng nhập và mật khẩu, trình duyệt nhớ cho lần sau. `data/login.json` chỉ chứa mã băm. Đổi mật khẩu: `python3 learn/tools/login.py`, rồi commit tệp đó. Không ghi mật khẩu vào repo.
@@ -37,7 +41,7 @@ Các phần cách nhau bằng ` | `. Cụm cần học đặt trong `{ }`; nhi�
 
 | Dòng | Nội dung |
 | --- | --- |
-| `@show`, `@season`, `@episode`, `@title`, `@file`, `@part`, `@from`, `@to`, `@days` | Thông tin phần phim; `@file` là tên file transcript, bỏ "Language Reactor - " và ".xlsx"; `@days 3 2` là Day 1 có 3 nhóm, Day 2 có 2 nhóm; `@special yes` là Special Part |
+| `@show`, `@season`, `@episode`, `@title`, `@file`, `@part`, `@from`, `@to`, `@days` | Thông tin phần phim; `@file` là tên file transcript, bỏ "Language Reactor - " và ".xlsx"; `@days 3 2` là Day 1 có 3 nhóm, Day 2 có 2 nhóm; `@special yes` là Special Part; `@levels yes` là chia Easy, Medium, Hard |
 | `== tên nhóm \| từ \| tới` | Bắt đầu một nhóm khoảng 7 đến 10 cụm |
 | `# id \| cụm \| nghĩa \| mức \| phút` | Bắt đầu một cụm (`id` không trùng ở mọi bài) |
 | `L câu trong phim \| dịch`, `S cảnh`, `U cách dùng`, `T dễ nhầm` | Thẻ từ |

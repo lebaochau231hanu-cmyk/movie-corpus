@@ -44,5 +44,35 @@
         }
       }
     }
+  },
+  "The Intern": {
+    "slug": "the-intern",
+    "intro": "Phim lẻ năm 2015, tên tiếng Việt là Bố già học việc. Một bác 70 tuổi đi thực tập ở một công ty thời trang trên mạng toàn người trẻ. Lời thoại có nhiều cách nói hằng ngày và cách nói lịch sự ở chỗ làm.",
+    "soon": [],
+    "episodes": {
+      "0-0": {
+        "vi": "Bố già học việc",
+        "about": [
+          "Ben Whittaker 70 tuổi, đã nghỉ hưu và vợ đã mất. Ngày nào bác cũng cố tìm việc để làm mà vẫn thấy trống vắng. Một hôm, bác thấy tờ rơi tuyển thực tập sinh lớn tuổi của About The Fit, một công ty bán quần áo trên mạng, và quyết định nộp đơn.",
+          "Bác được xếp làm việc cho Jules Ostin, người lập ra công ty. Jules rất giỏi nhưng lúc nào cũng bận, và lúc đầu cô không muốn có một thực tập sinh lớn tuổi. Trong khi đó, nhà đầu tư muốn cô thuê một CEO khác, còn chuyện gia đình cô cũng không ổn. Dần dần, sự điềm tĩnh và tử tế của Ben làm cô coi bác là người bạn thân nhất."
+        ],
+        "people": [
+          ["Ben", "70 tuổi, từng làm ở công ty in danh bạ điện thoại, lịch sự và điềm tĩnh"],
+          ["Jules", "người lập ra About The Fit, giỏi, bận rộn, nói nhanh"],
+          ["Matt", "chồng của Jules, nghỉ việc để ở nhà chăm con"],
+          ["Paige", "con gái nhỏ của Jules và Matt"],
+          ["Cameron", "cánh tay phải của Jules ở công ty"],
+          ["Becky", "trợ lý của Jules, làm việc quá sức"],
+          ["Jason, Davis và Lewis", "ba đồng nghiệp trẻ, thân với Ben"],
+          ["Fiona", "người mát-xa ở công ty, có tình cảm với Ben"]
+        ],
+        "parts": {
+          "1": "Ben đi làm lại. Bác quay video xin việc, đi phỏng vấn với toàn người trẻ, rồi bắt đầu những ngày đầu mà sếp chẳng giao việc gì.",
+          "2": "Ben giúp Jules. Bác thành tài xế của Jules, gặp gia đình cô, rồi hai người ăn pizza ở văn phòng buổi tối và bắt đầu hiểu nhau.",
+          "3": "Cả nhóm thân nhau. Jules xin lỗi và mời Ben quay lại. Rồi một email gửi nhầm dẫn tới vụ đột nhập rất hài.",
+          "4": "Bí mật và quyết định. Ben biết chuyện của Matt, đi San Francisco với Jules, và cô phải chọn có thuê CEO hay không."
+        }
+      }
+    }
   }
 }
