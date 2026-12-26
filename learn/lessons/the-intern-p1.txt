@@ -13,6 +13,7 @@
 
 # as-soon-as | as soon as | ngay khi, vừa... là... | A2 | 1:39
 L The problem was, no matter where I went, {as soon as} I got home, the nowhere-to-be thing hit me like a ton of bricks. | Vấn đề là, dù tôi đi đâu, vừa về tới nhà là cảm giác chẳng có nơi nào để tới lại đè nặng lên tôi.
+H {as soon as} I got home
 S Ben kể rằng sau khi nghỉ hưu, bác đi du lịch khắp nơi nhưng về nhà vẫn thấy trống trải.
 U as soon as + câu ở hiện tại đơn khi nói chuyện tương lai: I'll call you as soon as I get home.
 T Trong câu "I'll call you as soon as I get home", phần sau "as soon as" dùng "I get", không dùng "I will get". Nếu chỉ muốn nói "càng sớm càng tốt", hãy nói "as soon as possible".
@@ -26,6 +27,7 @@ P \bas soon as\b
 
 # the-key-to | the key to... | bí quyết, chìa khóa để... | B1 | 1:42
 L I realized {the key to} this whole deal was to keep moving. | Tôi nhận ra bí quyết của toàn bộ chuyện này là phải luôn vận động.
+H I realized {the key to} this whole deal
 S Ben nói về cách mình vượt qua những ngày nghỉ hưu buồn chán.
 U the key to + danh từ hoặc V-ing: the key to success, the key to learning English.
 T Sau "the key to" là danh từ hoặc động từ thêm "-ing". Hãy nói "the key to learning English", đừng nói "the key to learn English". Nếu nói về chìa khóa thật, hãy nói "the key to my house".
@@ -52,6 +54,7 @@ P \bmind if\b
 
 # make-feel | make someone feel... | làm ai cảm thấy... | A2 | 1:59
 L Can't explain it, but it {makes me feel} part of something. | Tôi không giải thích được, nhưng nó làm tôi thấy mình thuộc về một nơi nào đó.
+H but it {makes me feel} part of something
 S Ben nói vì sao bác thích ngồi ở quán cà phê đông người mỗi sáng.
 U make + người + feel + tính từ. Không có "to" trước "feel".
 T Hãy nói "It makes me feel happy", đừng nói "It makes me to feel happy". Nói ngắn hơn cũng được: "It makes me happy".
@@ -78,6 +81,7 @@ P \byou name it\b
 
 # to-be-honest | to be honest | nói thật là, thành thật mà nói | A2 | 2:38
 L But {to be honest}, I think I probably relied on them way more than I should. | Nhưng nói thật, tôi nghĩ mình đã dựa vào tụi nó nhiều hơn mức nên có.
+H {to be honest}, I think I probably relied on them
 S Ben kể về gia đình con trai ở San Diego, nơi bác hay bay tới thăm.
 U Đặt đầu câu hoặc cuối câu, trước khi nói một điều hơi khó nói. Trong tin nhắn viết tắt là "tbh".
 T "To be honest" thường báo trước một điều không vui hoặc hơi bất ngờ, nên đừng dùng khi khen. Câu "To be honest, you look nice" dễ nghe như bình thường bạn hay nói dối. Khi khen, chỉ cần nói "You look nice".
@@ -91,6 +95,7 @@ P \bto be honest\b
 
 # rely-on | rely on someone/something | dựa vào, trông cậy vào | B1 | 2:38
 L But to be honest, I think I probably {relied on} them way more than I should. | Nhưng nói thật, tôi nghĩ mình đã dựa vào tụi nó nhiều hơn mức nên có.
+H I probably {relied on} them
 S Ben nói về việc bác hay tới thăm gia đình con trai.
 U rely on + người/vật, hoặc rely on + người + to + động từ. Gần nghĩa: depend on, count on.
 T "Rely on" luôn đi với "on". Hãy nói "You can rely on me", nghĩa là "Bạn cứ tin ở mình", đừng nói "You can rely me".
@@ -167,6 +172,7 @@ P \bwhat are you doing (tonight|tomorrow|this weekend|on (fri|satur|sun)day)\b
 
 # for-sure | for sure | chắc chắn rồi | A2 | 4:14
 L No, no, we gotta do that again, {for sure}, but okay if we take a rain check? | Không, không, chắc chắn mình phải làm lại bữa đó, nhưng để dịp khác được không?
+H we gotta do that again, {for sure}
 S Patty rủ Ben ăn tối. Ben từ chối thật khéo để Patty không buồn.
 U Đặt cuối câu để nhấn mạnh: I'll be there for sure. Đứng một mình để đồng ý: For sure!
 T Khi bạn rủ mà mình rất muốn đi, hãy trả lời "For sure!". Câu này thân mật như "Chắc chắn rồi!". Còn "I know for sure" nghĩa là "Mình biết chắc".
@@ -180,6 +186,7 @@ P \bfor sure\b
 
 # figure-out | figure (something) out | tìm ra cách, hiểu ra | B1 | 5:10
 L The tech stuff might take a bit to {figure out}. | Mấy thứ công nghệ chắc tôi phải mất một lúc mới hiểu.
+H might take a bit to {figure out}
 S Ben quay video xin việc và thành thật nói mình chưa rành công nghệ.
 U figure out + what/how/why..., hoặc figure it out. Đại từ đứng giữa: figure it out.
 T "Figure out" là tự suy nghĩ rồi hiểu ra. "Find out" là biết được nhờ hỏi hoặc tra. Ví dụ: "I found out the price" (hỏi là biết), còn "I figured out how to use it" (tự mày mò).
@@ -193,6 +200,7 @@ P \bfigur(e|es|ed|ing)( it| this| that)? out\b
 
 # find-out | find out | biết được, tìm hiểu ra | A2 | 5:14
 L I had to call my 9-year-old grandson just to {find out} what a USB connector was. | Tôi phải gọi cho thằng cháu 9 tuổi chỉ để biết đầu cắm USB là gì.
+H {find out} what a USB connector was
 S Ben kể một chuyện vui trong video xin việc.
 U find out + what/when/if..., find out about + chuyện. Quá khứ: found out.
 T "Find" là tìm thấy đồ vật: "I found my keys". "Find out" là biết được một thông tin: "I found out the truth". Hãy nói "I found out that he's married", đừng nói "I found that he's married" khi kể một tin mới nghe.
@@ -219,6 +227,7 @@ W Kể về lần bạn rủ ai đó đi ăn hoặc nấu ăn. | "What are you d
 
 # a-bit-of-a | a bit of a + danh từ | hơi, có chút | B1 | 6:33
 L You ordered six of the silk chiffon Antoinette dresses in pink, and the dresses just arrived all in charcoal gray, which we don't even sell, so that is {a bit of a} mystery. | Chị đặt sáu chiếc váy Antoinette màu hồng, vậy mà váy giao tới toàn màu xám đậm. Màu đó bên tôi còn không bán, nên chuyện này hơi bí ẩn.
+H so that is {a bit of a} mystery
 S Jules nghe điện thoại của khách: váy phù dâu màu hồng lại thành màu xám.
 U a bit of a + danh từ đếm được: a problem, a mess, a surprise. Dùng để nói nhẹ đi.
 T "A bit" đi với tính từ: "I'm a bit tired". "A bit of a" đi với danh từ: "It's a bit of a problem". Đừng nói "It's a bit problem".
@@ -232,6 +241,7 @@ P \ba bit of a\b
 
 # just-in-case | just in case | phòng khi cần, cho chắc | A2 | 6:48
 L You know what, let me give you my cell {just in case}. | Vầy đi, để tôi cho chị số di động của tôi, phòng khi cần.
+H let me give you my cell {just in case}
 S Jules đang nói chuyện điện thoại với một khách hàng và cho luôn số riêng của mình.
 U Đặt cuối câu: Take an umbrella, just in case. Cũng có thể thêm một câu phía sau: just in case it rains.
 T Phần sau "just in case" dùng hiện tại đơn, dù nói về tương lai. Hãy nói "Take a coat, just in case it gets cold", đừng nói "just in case it will get cold".
@@ -284,6 +294,7 @@ P \bhow('s| is) it go(ing|in)\b
 
 # take-a-seat | take a seat | mời ngồi | A2 | 8:10
 L {Take a seat} around the corner, and someone from talent acquisition will come get you. | Bác ngồi chờ ở góc kia nhé, sẽ có người bên tuyển dụng ra đón bác.
+H {Take a seat} around the corner
 S Ben tới phỏng vấn, cô lễ tân mời bác ngồi chờ.
 U take a seat = have a seat. Lịch sự hơn "sit down". Thêm please khi mời khách.
 T Với khách, hãy nói "Please take a seat" hoặc "Have a seat". Câu "Sit down!" nghe như ra lệnh, thường chỉ dùng với trẻ con hoặc khi đang bực. Còn hỏi "Is this seat taken?" nghĩa là chỗ này có ai ngồi chưa.
@@ -323,6 +334,7 @@ P \bhere you go\b
 
 # make-sure | make sure (that)... | bảo đảm, kiểm tra cho chắc | A2 | 9:31
 L We wanna {make sure} that we both find the right fit. | Chúng tôi muốn chắc rằng cả hai bên đều thấy phù hợp.
+H We wanna {make sure}
 S Người phỏng vấn giải thích với Ben vì sao hôm nay có vài buổi phỏng vấn.
 U make sure + câu, hoặc make sure to + động từ: Make sure to call me.
 T "Make sure you lock the door" là nhờ người khác nhớ làm. Còn "Are you sure?" là hỏi "Bạn chắc không?". Đừng nói "make sure to you lock", chỉ nói "make sure you lock" hoặc "make sure to lock".
@@ -349,6 +361,7 @@ P \bgo(ing)? for it\b
 
 # in-charge-of | be in charge of... | phụ trách, chịu trách nhiệm | B1 | 10:11
 L I was {in charge of} overseeing the printing of the physical phonebook. | Tôi phụ trách giám sát việc in danh bạ điện thoại.
+H I was {in charge of} overseeing the printing
 S Ben kể về công việc hơn 20 năm của mình trong buổi phỏng vấn.
 U be in charge of + danh từ hoặc V-ing. Hỏi ai phụ trách: Who's in charge here?
 T "I'm in charge of the kitchen" nghĩa là mình phụ trách bếp. Đừng nhầm với "charge" trong "charge my phone" (sạc điện thoại) hay "free of charge" (miễn phí).
@@ -431,6 +444,7 @@ P \bwast(e|es|ed|ing)( of)?( my| your)? time\b
 
 # no-offense | no offense | không có ý xúc phạm đâu | B1 | 13:31
 L They had one opening for a regular-age intern, {no offense}. I got it. | Họ chỉ có một chỗ cho thực tập sinh tuổi bình thường, cháu không có ý gì đâu nha. Và cháu được nhận.
+H {no offense}
 S Davis khoe mình được nhận, rồi chợt nhớ Ben đã 70 tuổi.
 U Đặt trước hoặc sau câu có thể làm người nghe buồn. Đáp lại: None taken. (Không sao đâu.)
 T "No offense" chỉ làm câu nói nhẹ đi một chút, không biến câu nặng thành câu lịch sự. Câu "No offense, but you look old" vẫn làm người ta buồn. Với chuyện nhạy cảm, tốt nhất là đừng nói.
@@ -444,6 +458,7 @@ P \bno offense\b
 
 # you-bet | You bet. | Tất nhiên rồi. | A2 | 14:00
 L Hey, Ben, are you gonna wear a suit every day? {You bet}. | Bác Ben ơi, ngày nào bác cũng mặc vest hả? Tất nhiên rồi.
+H {You bet}
 S Các bạn trẻ ăn mặc thoải mái, chỉ có Ben mặc vest đi làm.
 U Trả lời thân mật thay cho "Yes" hoặc "Of course". Cũng dùng thay "You're welcome" khi ai cảm ơn mình.
 T "You bet" ở đây không liên quan tới cá cược, chỉ có nghĩa "tất nhiên rồi". Cụm này thân mật, nên trong buổi phỏng vấn hoặc email trang trọng hãy nói "Of course" hoặc "Certainly".
@@ -467,6 +482,19 @@ X Gia đình | {Hang in there}, honey. We're almost home. | Ráng chút nữa nh
 G I know it's hard right now, but {hang in there}. | Mình biết giờ đang khó, nhưng cố lên nhé.
 R Cố lên! Sắp xong rồi. | Hang in there! It's almost over / Hang in there! We're almost done / Hang in there, it's almost over / Hang in there! You're almost done
 P \bhang in there\b
+
+# yeah-right | Yeah, right. | Ừ, chắc vậy đó. (nói mỉa, không tin) | A2 | 17:13
+L "I actually thought you looked younger." "{Yeah, right}." | "Thật ra tôi thấy cô trông trẻ hơn tuổi đó." "Ừ, chắc vậy."
+S Becky nói cô 24 tuổi mà trông già vì công việc, Ben khen cô trẻ nhưng cô không tin.
+U Nói với giọng kéo dài, xuống giọng để tỏ ý không tin. Thân mật, dùng với bạn bè.
+T Câu này nhìn thì giống "Ừ, đúng rồi", nhưng thường có nghĩa ngược lại: "Làm gì có chuyện đó". Muốn đồng ý thật lòng, hãy nói "That's right" hoặc "Yeah, you're right".
+X Bạn bè | "I'll wake up at five tomorrow." "{Yeah, right}!" | "Mai mình sẽ dậy lúc năm giờ." "Ừ, dữ chưa!"
+X Gia đình | "I didn't eat the cake." "{Yeah, right}. It's on your face!" | "Con đâu có ăn bánh." "Ừ, chắc vậy. Bánh còn dính trên mặt con kìa!"
+X Công việc | "This will only take a minute." "{Yeah, right}." | "Việc này chỉ mất một phút thôi." "Ừ, chắc vậy đó."
+X Mua sắm | One dollar for a new phone? {Yeah, right}. | Một đô mà mua được điện thoại mới hả? Làm gì có.
+G "I'm never going to eat candy again." "{Yeah, right}!" | "Mình sẽ không bao giờ ăn kẹo nữa." "Ừ, để coi!"
+R "Mai mình sẽ dậy lúc năm giờ." "Ừ, dữ chưa!" | I'll wake up at five tomorrow. Yeah, right / I'll get up at five tomorrow. Yeah, right / Tomorrow I'll wake up at five. Yeah, right
+P \byeah, right\b
 
 # any-tips | Any tips...? | Có mẹo/lời khuyên gì không? | A2 | 17:16
 L {Any tips} before I go in? | Có lời khuyên gì trước khi tôi vào không?
@@ -498,6 +526,7 @@ C ___ call Grandma. It's her birthday today! | Don't forget to* ; Any tips ; You
 C ___, but I think your hair looked better before. | No offense* ; If you ask me to ; Don't waste time | Nói một điều dễ làm người ta buồn.
 C ___! The doctor will be here soon. | Hang in there* ; You bet ; Any tips | Động viên người đang đau.
 C We only have one hour. Let's not ___ it. | waste* ; mad at ; hang in there | Không còn nhiều thời gian.
+C "I finished the whole book in ten minutes." "___!" | Yeah, right* ; You bet ; Hang in there | Không tin lời bạn mình.
 D Đồng nghiệp mới hỏi bạn có đi ăn trưa cùng không. | You bet! And don't forget to bring your umbrella. It's raining.
 D Đồng nghiệp than công việc mới quá khó. | Hang in there! Take baby steps. It gets easier.
 D Bạn sắp đi Đà Lạt lần đầu, đồng nghiệp đã đi nhiều lần. | You go to Da Lat every year, right? Any tips?
@@ -507,6 +536,7 @@ W Kể về ngày đầu tiên ở một nơi mới. | On my first day at the ne
 
 # if-you-ask-me | if you ask me | theo tôi thì, nếu hỏi tôi | B1 | 18:07
 L {If you ask me}, I think that you'd be much better off working in creative or marketing. | Theo tôi thì bác làm ở bộ phận sáng tạo hoặc marketing sẽ hợp hơn nhiều.
+H {If you ask me}, I think that you'd be much better off
 S Jules không muốn có thực tập sinh riêng nên khuyên Ben đổi sang nhóm khác.
 U Đặt đầu hoặc cuối câu để nêu ý kiến riêng. Thân mật hơn "In my opinion".
 T Cụm này dùng được cả khi không ai hỏi bạn. Câu "If you ask me, he's wrong" chỉ là "Theo mình thì anh ta sai". Với cấp trên, hãy nói "In my opinion" cho lịch sự hơn.
@@ -520,6 +550,7 @@ P \bif you ask me\b
 
 # better-off | be better off... | ... thì tốt hơn (cho ai) | B1 | 18:09
 L If you ask me, I think that you'd {be much better off} working in creative or marketing. | Theo tôi thì bác làm ở bộ phận sáng tạo hoặc tiếp thị sẽ hợp hơn nhiều.
+H you'd {be much better off}
 S Jules không muốn có thực tập sinh nên khéo léo khuyên Ben qua phòng khác.
 U would be better off + V-ing, hoặc be better off with/without + người, vật.
 T Câu "You'd be better off without him" nghĩa là không có anh ta thì đời bạn tốt hơn. Đây là lời khuyên khá thẳng, chỉ nên nói với bạn thân. Khi khuyên nhẹ nhàng, hãy nói "Maybe you could...".
@@ -533,6 +564,7 @@ P \bbetter off\b
 
 # get-along-with | get along (with someone) | hòa thuận, hợp với ai | B1 | 18:24
 L That's what I gather, but I can {get along with} anyone, and I'm here to learn about your world. | Tôi cũng nghe vậy, nhưng tôi hợp được với mọi người, và tôi tới đây để tìm hiểu thế giới của cô.
+H but I can {get along with} anyone
 S Jules cảnh báo mình khó tính, còn Ben đáp thật nhẹ nhàng.
 U get along with + người. Hai người hợp nhau: We get along well.
 T "Get along with" là hòa hợp với ai đó. Nhớ có "with" khi nhắc tới người kia: "I get along with my boss". Khi chủ ngữ là cả hai thì bỏ "with": "My boss and I get along".
@@ -572,6 +604,7 @@ P \bstuck with\b
 
 # dress-up | dress up | ăn mặc đẹp, chỉnh tề hơn ngày thường | A2 | 18:50
 L Also, don't feel like you have to {dress up}. | Với lại, bác đừng nghĩ là phải ăn mặc chỉnh tề nha.
+H don't feel like you have to {dress up}
 S Jules nói với Ben rằng ở công ty ai cũng mặc thoải mái, không cần vest và cà vạt.
 U dress up (for a party, for work). Dress up as + nhân vật = hóa trang thành ai.
 T Mỗi sáng mặc quần áo thì nói "I get dressed", đừng nói "I dress up". "Dress up" là mặc đẹp hơn ngày thường để đi tiệc, đi đám cưới, hoặc hóa trang.
@@ -595,6 +628,19 @@ X Xin việc | I had an interview, but I haven't {heard from} them yet. | Mình 
 G I texted Nam three times, but I haven't {heard from} him. | Mình nhắn cho Nam ba lần mà chưa thấy bạn ấy trả lời.
 R Dạo này bạn có tin gì của anh trai không? | Have you heard from your brother lately / Did you hear from your brother lately / Have you heard from your brother recently
 P \bhear(d|s|ing)? from (you|me|him|her|them|us|your|my)\b
+
+# doesnt-matter | It doesn't matter. | Sao cũng được. / Không quan trọng đâu. | A2 | 19:17
+L "Want the door open or closed?" "{Doesn't matter}." | "Cô muốn mở cửa hay đóng cửa?" "Sao cũng được."
+S Ben hỏi Jules trước khi ra khỏi phòng cô.
+U It doesn't matter. / It doesn't matter + what/when/who: It doesn't matter what time you come. (Bạn tới giờ nào cũng được.)
+T Nếu ai hỏi bạn muốn gì mà bạn đáp "I don't care", câu đó nghe hơi lạnh lùng, giống như "Kệ". Hãy nói "It doesn't matter to me" hoặc "Either one is fine".
+X Ăn uống | "Rice or noodles?" "{It doesn't matter}." | "Cơm hay mì?" "Sao cũng được."
+X Bạn bè | {It doesn't matter} what you wear. | Bạn mặc gì cũng được.
+X Công việc | "Sorry, my desk is a mess." "{It doesn't matter}." | "Xin lỗi, bàn mình bừa quá." "Không sao đâu."
+X Thể thao | We lost, but {it doesn't matter}. We had fun. | Mình thua, nhưng không quan trọng. Mình chơi vui mà.
+G Red or blue, {it doesn't matter}. I like both. | Đỏ hay xanh cũng được. Mình thích cả hai.
+R Bạn mặc gì cũng được. | It doesn't matter what you wear / Doesn't matter what you wear / It does not matter what you wear
+P \bdoesn't matter\b
 
 # get-used-to | get used to... | quen dần với... | B1 | 19:25
 L You'll {get used to} me. | Rồi bác sẽ quen với tôi thôi.
@@ -650,6 +696,7 @@ P \bhave a (good|nice|great) (night|day|evening|weekend|trip|one)\b
 
 # mad-at | be mad at someone | giận ai | A2 | 21:43
 L How long can a woman {be mad at} you for? | Một người phụ nữ có thể giận mình bao lâu vậy?
+H How long can a woman {be mad at} you
 S Jason làm Becky giận và chạy tới hỏi ý kiến Ben.
 U be mad at + người. Giận chuyện gì thì nói: be mad about + chuyện.
 T Ở Mỹ, "She's mad at me" nghĩa là cô ấy đang giận mình, không phải cô ấy bị điên. Nhớ dùng "at" với người: đừng nói "mad with me" khi học theo tiếng Anh Mỹ.
@@ -663,6 +710,7 @@ P \bmad at\b
 
 # depends-on | it depends on... | tùy vào... | A2 | 21:45
 L Well, it kind of {depends on} what you did. | Cái đó cũng tùy vào cậu đã làm gì.
+H it kind of {depends on} what you did
 S Ben trả lời câu hỏi của Jason bằng một câu rất khôn ngoan.
 U It depends on + danh từ, hoặc + what/how/when... Trả lời gọn: It depends.
 T Hãy nói "It depends on the weather", đừng nói "It depends the weather" hoặc "It's depend on". "Depend" là động từ, nên không có "is" ở trước.
@@ -698,6 +746,7 @@ C "Did you like the movie?" "___. It was too long." | Not really* ; On purpose ;
 C I saw your message. ___? | What's up* ; Not really ; Have a good night | Hỏi có chuyện gì không.
 C It's late. I'm going to bed. ___! | See you in the morning* ; What's up ; Not really | Chào trước khi đi ngủ.
 C "Have a nice weekend!" "___!" | You, too* ; Not really ; What's up | Chúc lại người kia.
+C "Do you want to sit here or there?" "___." | It doesn't matter* ; I'm mad at it ; On purpose | Ngồi đâu cũng được.
 D Bạn làm đổ nước lên áo của em trai, em ấy giận. | Please don't be mad at me. I didn't do it on purpose!
 D Bạn thân phân vân giữa hai công việc và hỏi ý bạn. | If you ask me, you should take the first one. You get along with the people there.
 D Bạn mới chuyển tới thành phố của bạn và than nóng quá. | I know! It's hard at first, but you'll get used to it.
@@ -706,6 +755,7 @@ D Bạn được hỏi có thích cà phê không. Bạn không thích lắm. | 
 D Bạn thân gọi điện cho bạn. | Hey! What's up?
 D Tan làm, bạn chào đồng nghiệp. Mai hai người lại gặp nhau. | I'm going home. See you tomorrow!
 D Cô thu ngân nói với bạn "Have a nice day!". | Thanks. You, too!
+D Bạn được hỏi thích xem phim lúc sáu giờ hay tám giờ. Bạn rảnh cả tối. | It doesn't matter. I'm free all night.
 W Kể về một người mà lúc đầu bạn không thích, sau lại thân. | At first, I didn't like my boss. "Do you like her?" my friend asked. "Not really," I said. One day, she was mad at me because I was late. I didn't do it on purpose! But then I got used to her, and now we get along well. Every day she says, "See you in the morning. Have a good night!" If you ask me, she's the best boss in the city.
 
 == Tin xấu từ Cameron và bàn làm việc gọn gàng | 23:01 | 29:37
@@ -764,6 +814,7 @@ P \b(see|saw|seen) (that|it|this) coming\b
 
 # keep-up-with | keep up with | theo kịp | B1 | 24:19
 L Jules, we can't {keep up with} our own success. | Jules, chúng ta không theo kịp thành công của chính mình nữa.
+H we can't {keep up with} our own success
 S Cameron giải thích công ty lớn quá nhanh, ai cũng quá tải.
 U keep up with + người, tin tức, công việc. Lời khen: Keep up the good work!
 T "Keep up with" là giữ được cùng tốc độ, không bị bỏ lại. "Catch up with" là đang ở phía sau và cố đuổi cho kịp. Nếu bạn nghỉ học một tuần, hãy nói "I need to catch up".
@@ -777,6 +828,7 @@ P \bkeep(s|ing)? up\b|\bkept up\b
 
 # hours-in-day | only so many hours in the day | một ngày chỉ có chừng đó giờ, không làm hết nổi | B1 | 24:29
 L And look, I get it. {There's only so many hours in the day}. | Mà nè, tôi hiểu mà. Một ngày chỉ có chừng đó giờ thôi.
+H {There's only so many hours in the day}
 S Cameron nhẹ nhàng nói với Jules rằng cô ôm quá nhiều việc và luôn trễ họp.
 U There are only so many hours in the day. Khi nói nhanh, người Mỹ hay dùng "There's".
 T Câu này là cách nhẹ nhàng để nói "việc nhiều quá, không ai làm hết được". Nó hợp để an ủi người đang quá tải. Nếu dùng để từ chối ai, hãy thêm "Sorry" ở đầu cho lịch sự.
@@ -803,6 +855,7 @@ P \b(run|runs|ran|running) out of\b
 
 # come-up-with | come up with | nghĩ ra (ý tưởng, cách) | B1 | 25:03
 L You {come up with} the ideas, and let somebody else make the trains run on time. | Cô cứ nghĩ ra ý tưởng, còn để người khác lo cho mọi thứ chạy đúng giờ.
+H You {come up with} the ideas
 S Cameron khuyên Jules thuê một CEO để cô đỡ việc.
 U come up with + an idea, a plan, a name, an answer. Quá khứ: came up with.
 T "Come up with" là tự nghĩ ra một điều mới. Còn "think of" cũng là nghĩ ra, nhưng còn có nghĩa "nhớ tới". Đừng nhầm với "catch up with", nghĩa là theo kịp hoặc gặp lại chuyện trò.
@@ -816,6 +869,7 @@ P \b(come|comes|came|coming) up with\b
 
 # baby-steps | baby steps | từng bước nhỏ thôi | B1 | 26:04
 L Let's just take a look at the list. Explore it, then decide. {Baby steps}. | Cứ xem danh sách đã. Tìm hiểu rồi quyết định sau. Từng bước nhỏ thôi.
+H {Baby steps}
 S Cameron thuyết phục Jules ít nhất hãy xem qua danh sách ứng viên CEO.
 U Đứng một mình như lời khuyên: Baby steps! Hoặc: take baby steps.
 T Cụm này nói về việc làm từ từ từng chút một, dùng được với người lớn, không phải chỉ nói về em bé tập đi. Khi em bé bước những bước đầu đời, hãy nói "the baby's first steps".
@@ -842,6 +896,7 @@ P \bon (my|your|his|her|its|our|their) way\b
 
 # stay-late | stay late | ở lại muộn | A2 | 27:28
 L I swear, I was gonna {stay late} and do this myself. | Thề luôn, tôi đã định ở lại muộn để tự dọn chỗ này.
+H I was gonna {stay late}
 S Jules thấy cái bàn bừa bộn làm cô khó chịu bấy lâu đã được dọn sạch.
 U stay late (at work / at the office). Làm việc tới khuya cũng có thể nói "work late".
 T "Stay late" là ở lại một nơi muộn hơn bình thường. Còn "stay up late" là thức khuya. Nếu bạn xem phim tới một giờ sáng ở nhà, hãy nói "I stayed up late".

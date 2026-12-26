@@ -32,6 +32,7 @@ waste-time | Jason: amused, admiring | parent, firm | bored | energetic | caring
 no-offense | Davis: excited, awkward | hesitant | friendly | direct | teasing | awkward | hesitant
 you-bet | Ben: cheerful, confident | cheerful | easygoing | hungry, playful | professional | cheerful | cheerful
 hang-in-there | Davis: sympathetic, awkward | encouraging | caring | reassuring | loving parent | sincere | encouraging
+yeah-right | Becky: sarcastic, tired | confident / sarcastic, teasing | child: innocent / amused, sarcastic | casual / sarcastic | sarcastic | determined / teasing | confident / sarcastic, teasing
 any-tips | Ben: curious, friendly | curious | excited | curious | nervous | nervous | curious
 dont-forget-to | Becky: fast, serious | caring | caring | helpful | practical | caring | caring
 if-you-ask-me | Jules: polite, persuading | confident | casual | caring | practical | confident | casual
@@ -41,6 +42,7 @@ not-really | Ben: awkward, apologetic | asking / relaxed | asking / polite | ask
 stuck-with | Jules: dry, resigned | complaining | resigned | playful, loving | complaining | annoyed | resigned
 dress-up | Jules: polite, a little awkward | relaxed | amused | cheerful | excited | curious | relaxed
 hear-from | Ben: polite, patient | professional | delighted | curious | worried | worried | curious
+doesnt-matter | Jules: distracted | asking / easygoing | relaxed | embarrassed / kind | cheerful | easygoing | relaxed
 get-used-to | Jules: dry, a little warm | cold, complaining | encouraging | calm | proud | reassuring | reassuring
 whats-up | man: friendly, casual | cheerful | casual | helpful | casual / relaxed | a little worried | helpful
 see-you-in-the-morning | Davis: tired, friendly | loving | cheerful | happy | cheerful, teacher | in a hurry | cheerful
@@ -67,7 +69,7 @@ D |
 2 | reassuring | friendly | excited
 3 | polite | proud, excited | polite, organized | excited, surprised | cheerful | friendly
 4 | cheerful | encouraging | curious
-5 | apologetic | caring | cheerful, reassuring | relaxed, friendly | polite, relaxed | cheerful | friendly | friendly
+5 | apologetic | caring | cheerful, reassuring | relaxed, friendly | polite, relaxed | cheerful | friendly | friendly | easygoing
 6 | hurried | hurried, encouraging | shocked | comforting | friendly | warm
 
 W |

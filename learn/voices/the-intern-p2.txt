@@ -2,12 +2,14 @@
 # "f:" hoặc "m:" ở đầu buộc dùng giọng nữ hoặc nam; "a / b" là hai người trong một đoạn hỏi đáp
 not-gonna-happen | Davis: worried, joking | firm, tired | amused parent | tired | wishful | laughing | firm
 in-no-rush | Davis: casual, joking | friendly | easygoing | calm | relaxed | kind | relaxed
+out-of-ideas | Jason: honest, casual | tired | casual | polite, apologetic | tired | stuck, playful | casual
 not-so-hot | man: weak, apologetic | weak, polite | quiet, caring | uncomfortable | tired | weak | weak, polite
 day-off | Jules: kind | polite | caring | cheerful | warm | tired | polite
 hope-you-dont-mind | Jules: polite | friendly | shy | polite | apologetic | polite | friendly
 hows-everything | Jules: casual, a little busy | loving | friendly waiter | curious | happy | warm | happy
 look-over | Cameron: businesslike | polite | casual | firm, caring | polite | helpful | polite
 pull-up | Jules: giving directions, calm | storytelling | helpful | practical | excited whisper | helpful | storytelling
+dont-worry | Ben: calm, warm | reassuring | apologetic / relaxed | generous | warm | relaxed | reassuring
 pick-up-buy | Ben: kind | asking a favor | cheerful | cheerful | warm | helpful | asking a favor
 smell-good | Jules: delighted | happy, curious | friendly | delighted | suspicious | hungry | happy
 what-happened | Cameron: surprised, curious | caring | shocked, comic | confused | worried | confused | caring
@@ -44,6 +46,7 @@ stop-by | Jules: brisk | warm | practical | polite | cheerful | friendly | warm
 make-a-right | Jules: impatient | directing | helpful | warning | embarrassed | helpful | helpful
 let-me-know | man: warm, helpful | professional, friendly | caring | friendly | cheerful | polite | caring
 pick-someone-up | Ben: warm, charming | charming | asking a favor | happy | practical | caring | charming
+i-knew-it | Fiona: warm, happy | excited | playful, accusing | excited | loving | annoyed, amused | excited
 if-i-were-you | Ben: wise, friendly | concerned | caring | honest | encouraging | caring | concerned
 put-on-clothes | Ben: calm, fatherly | caring | hurried | friendly | caring | caring | caring
 make-progress | Jason: excited, proud | encouraging | satisfied | hopeful | optimistic | proud | encouraging
@@ -51,6 +54,7 @@ yell-at | Jason: proud, excited | parent, firm | grateful | shaken | sorry | ple
 so-do-i | Ben: friendly | m: cheerful / cheerful | m: tired / tired | m: content / content | m: nervous / nervous | m: casual / surprised | cheerful
 howd-that-go | Ben: gentle, curious | curious | excited, teasing | caring | curious / happy | curious | curious
 couldnt-agree-more | Ben: sincere | f: serious / sincere | m: bored / amused | sincere | f: happy / cheerful | m: tired / sincere | sincere
+no-way | Jules: amazed | amazed | excited | teasing / disgusted, funny | happily surprised | amazed | happily surprised
 other-side-of | Ben: nostalgic | helpful | informative | quiet, pointing | wistful | helpful | helpful
 feel-like-home | Ben: nostalgic, soft | peaceful | happy | warm | warm | content | peaceful
 better-late | Jules: warm, joking | cheerful | proud | dry | teasing | playful | cheerful
@@ -63,11 +67,11 @@ get-to-know | Jules: embarrassed, joking | shy, warm | cheerful | enthusiastic |
 
 D |
 1 | relaxed | polite, weak | loving
-2 | delighted | impressed | polite | friendly, laughing | worried, caring | warm
+2 | delighted | impressed | polite | friendly, laughing | worried, caring | warm | caring
 3 | apologetic | apologetic | gentle, tired | sleepy, amused | proud, excited | casual, amused | happy, loving
 4 | grateful | organized | cheerful, helpful | apologetic | polite, friendly
-5 | sorry | encouraging | caring
-6 | helpful | grateful, joking | sincere | excited, curious
+5 | sorry | encouraging | caring | teasing
+6 | helpful | grateful, joking | sincere | excited, curious | excited, surprised
 
 W |
 1 | cheerful, telling a story

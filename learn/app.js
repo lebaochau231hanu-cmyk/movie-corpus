@@ -418,8 +418,8 @@ function dayReview(l, d) {
 const formula = p => `<div class="formula"><p lang="en">${esc(p.en)}</p><p class="vi">${esc(p.vi)} <span class="tag">${esc(p.lv)}</span></p></div>`;
 function phraseCard(p, l) {
   const before = metBefore(p.id, l), other = metElsewhere(p.id, l);
-  return `<details class="phrase"><summary lang="en"><span>${marked(p.line[0])}</span></summary><div class="body">
-    <div class="film"><p>${sayBtn(plain(p.line[0]))} ${filmBtn(l, p.t)}</p><p><b>${esc(p.line[1])}</b></p><p class="small muted">Phút ${mmss(p.t)}. ${esc(p.scene)}</p></div>
+  return `<details class="phrase"><summary lang="en"><span>${marked(p.head || p.line[0])}</span></summary><div class="body">
+    <div class="film"><p>${sayBtn(plain(p.line[0]))} ${filmBtn(l, p.t)}</p>${p.head ? `<p class="full" lang="en">${marked(p.line[0])}</p>` : ''}<p><b>${esc(p.line[1])}</b></p><p class="small muted">Phút ${mmss(p.t)}. ${esc(p.scene)}</p></div>
     ${formula(p)}
     <dl><dt>Cách dùng</dt><dd>${esc(p.use)}</dd><div class="warn"><dt>Dễ nhầm</dt><dd>${esc(p.tip)}</dd></div></dl>
     <h4>Ví dụ khác</h4>

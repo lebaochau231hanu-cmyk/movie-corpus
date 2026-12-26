@@ -25,6 +25,7 @@ P \bthat's it\b
 
 # in-my-case | in my case | với trường hợp của mình thì | B1 | 11:22
 L Unfortunately, {in my case} there was only one woman for her. | Không may, với trường hợp của tớ thì cũng chỉ có một người phụ nữ dành cho cô ấy.
+H {in my case} there was only one woman for her
 S Ross nói đùa mà buồn, vì vợ cũ của anh đã yêu một người phụ nữ khác.
 U Dùng khi chuyện của mình khác với mọi người. Đổi người: in your case, in her case.
 T "In my case" nghĩa là "với hoàn cảnh của mình thì", dùng để kể chuyện thật của mình. Còn khi muốn nêu ý kiến, hãy nói "In my opinion" hoặc đơn giản là "I think".
@@ -51,6 +52,7 @@ P \bwhat are (you|we|they) (guys )?talking about\b
 
 # like-saying | that's like saying... | nói vậy khác nào nói... | B1 | 11:30
 L {That's like saying} there's only one flavor of ice cream for you. | Nói vậy khác nào bảo cả đời cậu chỉ có một vị kem.
+H {That's like saying} there's only one flavor
 S Joey so sánh chuyện tình yêu với các vị kem cho Ross dễ hiểu.
 U That's like saying + câu. Dùng để cho thấy điều người kia vừa nói là vô lý.
 T Câu "That's like saying..." dùng để cãi lại một ý mà bạn thấy vô lý, nên chỉ hợp khi nói chuyện thoải mái với bạn bè. Với sếp hoặc thầy cô, hãy nói nhẹ hơn: "I see it a bit differently".
@@ -64,6 +66,7 @@ P \bthat's like saying\b
 
 # let-me-tell-you | let me tell you something | để mình nói cho bạn nghe điều này | A2 | 11:35
 L {Let me tell you something}, Ross. There's lots of flavors out there. | Để tớ nói cậu nghe, Ross. Ngoài kia có vô vàn vị kem.
+H {Let me tell you something}
 S Joey chuẩn bị đưa ra lời khuyên "để đời" cho Ross.
 U Nói trước một lời khuyên hoặc một điều quan trọng, để người nghe chú ý.
 T Câu "Let me tell you something" nói với bạn bè thì ấm áp, nhưng nói với giọng gắt sẽ nghe như đang dạy đời. Với người lớn tuổi hoặc cấp trên, hãy nói "Can I share something with you?".
@@ -140,6 +143,7 @@ P \bever since\b
 
 # more-of-a | it's more of a... | nó giống ... hơn, đúng ra là kiểu... | B1 | 12:16
 L No, {it's more of a} fifth date kind of revelation. | Không, đây giống kiểu chuyện để dành đến buổi hẹn thứ năm hơn.
+H {it's more of a} fifth date kind of revelation
 S Paul nói đùa rằng chuyện này chưa nên kể trong buổi hẹn đầu.
 U It's more of a + danh từ. Để nói chính xác hơn một thứ là gì. Hay đi với "than": more of a cat person than a dog person.
 T Sau "more of a" là danh từ: "He's more of a listener". Nếu là tính từ thì bỏ "of a": nói "He's more quiet than shy", đừng nói "He's more of a quiet".
@@ -166,6 +170,7 @@ P \b(was|were)( you| i| we| they| he| she)? (just )?going to\b
 
 # how-long-since | how long it's been since... | đã bao lâu rồi kể từ khi... | B1 | 13:34
 L Do you know {how long it's been since} I grabbed a spoon? | Các cậu có biết đã bao lâu rồi tớ chưa cầm thìa không?
+H {how long it's been since} I grabbed a spoon
 S Ross mượn chuyện ăn kem của Joey để nói rằng lâu lắm rồi anh chưa hẹn hò với ai.
 U Hỏi thẳng: How long has it been since...? Nằm trong câu khác thì đổi thứ tự: Do you know how long it's been since...?
 T Khi hỏi thẳng, nói "How long has it been since we met?". Nhưng sau "Do you know" thì phải nói "how long it's been", đừng nói "Do you know how long has it been".
@@ -205,6 +210,7 @@ P \bhere's the thing\b
 
 # even-if | even if | cho dù, kể cả khi | B1 | 13:45
 L {Even if} I could get it together enough to ask a woman out, who am I going to ask? | Kể cả khi tớ đủ can đảm để mời một cô gái đi chơi, thì tớ mời ai bây giờ?
+H {Even if} I could get it together
 S Ross thấy mình vừa không đủ can đảm, vừa chẳng quen ai để mời.
 U Even if + câu, nói về chuyện có thể xảy ra hoặc không. Kết quả vẫn không đổi.
 T "Even if it rains" nghĩa là "cho dù có mưa" (chưa biết có mưa không). Còn "even though it's raining" nghĩa là "mặc dù trời đang mưa" (mưa thật rồi).
@@ -242,6 +248,7 @@ P \bin (my|your|his|her|our|their) (entire|whole) (life|lives)\b
 
 # on-a-roll | be on a roll | đang đà thuận lợi, đang làm ngon trớn | B1 | 14:21
 L {While you're on a roll}, if you feel like you got to make a Western omelet or something... | Đang ngon trớn thì nếu cậu thấy cần làm thêm món trứng chiên kiểu miền Tây hay gì đó...
+H {While you're on a roll}
 S Chandler thấy Rachel đang vui nên đùa để cô ấy nấu luôn bữa sáng.
 U Dùng khi làm tốt nhiều việc liên tiếp. while you're on a roll = nhân lúc bạn đang ngon trớn.
 T Cụm này là "on a roll", phải có chữ "a" và chữ "roll". Đừng nhầm với "in a row" nghĩa là "liên tiếp", như "three days in a row" (ba ngày liền).
@@ -255,6 +262,7 @@ P \bon a roll\b
 
 # or-something | or something | hay gì đó, hay sao đó | B1 | 14:22
 L ...if you feel like you got to make a Western omelet {or something}... | ...nếu cậu thấy cần làm món trứng chiên kiểu miền Tây hay gì đó...
+H make a Western omelet {or something}
 S Chandler nói vòng vo để nhờ Rachel làm bữa sáng.
 U Đặt sau một ví dụ khi không cần nói chính xác. Rất hay dùng để rủ rê cho nhẹ nhàng.
 T "Or something" chỉ dùng khi nói chuyện hằng ngày. Khi viết email công việc hoặc cần rõ ràng, hãy nói cụ thể là cái gì, đừng để "or something".
@@ -307,6 +315,7 @@ P \bput (\w+ ){1,2}back\b
 
 # get-to-work | get to work | đi làm, tới chỗ làm | A2 | 15:18
 L All right, kids, {I got to get to work}. | Thôi nào mấy đứa, tớ phải đi làm đây.
+H {I got to get to work}
 S Chandler gọi đùa cả nhóm là "mấy đứa nhỏ" rồi đứng dậy đi làm.
 U I've got to / I have to get to work = mình phải đi làm đây. How do you get to work? = Bạn đi làm bằng gì?
 T Nói "get to work", không có "the": đừng nói "get to the work". Còn khi nói tới nơi nào khác thì có thể cần "the", như "get to the airport".
@@ -320,6 +329,7 @@ P \b(get|gets|got|getting) to work\b
 
 # make-a-difference | make a difference | tạo ra khác biệt, có tác dụng | B1 | 15:23
 L If I don't input those numbers, {it doesn't make much of a difference}. | Nếu tớ không nhập mấy con số đó thì... cũng chẳng khác gì mấy.
+H {it doesn't make much of a difference}
 S Chandler tự chê công việc văn phòng nhàm chán của mình.
 U make a (big) difference = có tác dụng rõ. It doesn't make any difference = làm hay không cũng vậy.
 T Động từ đi với "difference" là "make", đừng nói "do a difference". Câu "It makes no difference to me" nghĩa là "Với mình thì sao cũng được".
@@ -357,6 +367,7 @@ P \bi doubt\b
 
 # unless | unless | trừ khi | B1 | 15:44
 L {Unless} you happened to catch the Wee Ones' production of Pinocchio. | Trừ khi cậu tình cờ xem vở Pinocchio của nhóm kịch Wee Ones.
+H {Unless} you happened to catch
 S Joey cố nhớ xem Rachel có thể đã thấy anh diễn ở đâu.
 U unless + câu khẳng định = nếu ... không. We'll go unless it rains = Tụi mình sẽ đi, trừ khi trời mưa.
 T "Unless" đã có nghĩa "nếu không", nên đừng thêm "not" ở sau. Nói "Unless you hurry, you'll be late", đừng nói "Unless you don't hurry".
@@ -370,6 +381,7 @@ P \bunless\b
 
 # sleep-okay | Did you sleep okay? | Bạn ngủ ngon không? | A1 | 16:04
 L So how you doing today? {Did you sleep okay?} | Hôm nay cậu sao rồi? Ngủ có ngon không?
+H {Did you sleep okay?}
 S Monica hỏi thăm Rachel sau đêm đầu tiên ở nhà mình.
 U Hỏi buổi sáng khi có người ngủ lại nhà. Cách khác: Did you sleep well? Trả lời: Yes, like a baby.
 T Buổi sáng, hỏi "Did you sleep okay?" vì đêm đã qua. Đừng hỏi "Do you sleep okay?", vì câu đó là hỏi thói quen ngủ mỗi ngày.
@@ -511,6 +523,7 @@ P \bguess what\b
 
 # on-sale | on sale | đang giảm giá | A2 | 18:21
 L You would be, too, if you found Joan and David boots {on sale}, fifty percent off. | Cậu cũng sẽ vui thế thôi nếu thấy đôi bốt Joan & David đang giảm giá 50%.
+H if you found Joan and David boots {on sale}
 S Rachel không tìm được việc, nhưng lại mua được giày đẹp.
 U be on sale / buy something on sale. Nói mức giảm: 50 percent off = giảm 50%.
 T "On sale" nghĩa là đang giảm giá. Còn "for sale" chỉ nghĩa là "để bán", chưa chắc rẻ hơn. Ví dụ "This house is for sale" là "Nhà này đang rao bán".
@@ -537,6 +550,7 @@ P \b(pay|pays|paid|paying) for\b
 
 # live-off | live off someone | sống dựa vào (tiền của) ai | B1 | 18:46
 L Come on. You can't {live off your parents} your whole life. | Thôi nào. Cậu đâu thể sống dựa vào bố mẹ cả đời.
+H You can't {live off your parents}
 S Monica nói thẳng với Rachel về chuyện dùng thẻ của bố.
 U live off + người hoặc nguồn tiền: live off my savings (sống bằng tiền tiết kiệm).
 T Câu "He lives off his parents" nghe có ý chê là không chịu tự lập. Nếu chỉ muốn nói ai đó ở chung nhà với bố mẹ, hãy nói "He lives with his parents".
@@ -550,6 +564,7 @@ P \bliv(e|es|ed|ing) off\b
 
 # thats-why | that's why... | vậy nên..., đó là lý do... | A2 | 18:48
 L I know that. {That's why} I was getting married. | Tớ biết chứ. Vậy nên tớ mới định lấy chồng.
+H {That's why} I was getting married
 S Rachel trả lời thật thà đến mức buồn cười.
 U That's why + kết quả. Nguyên nhân nói trước, kết quả nói sau.
 T Sau "That's why" là kết quả: "I was sick. That's why I stayed home". Còn sau "That's because" là nguyên nhân: "I stayed home. That's because I was sick".
@@ -613,6 +628,7 @@ P \bend(s|ed|ing)? up\b
 
 # know-how-you-feel | I know (exactly) how you feel | mình hiểu cảm giác của bạn mà | A2 | 19:16
 L So believe me, {I know exactly how you feel}. | Nên tin tớ đi, tớ hiểu rõ cảm giác của cậu lắm.
+H {I know exactly how you feel}
 S Phoebe kể xong một câu chuyện dài và rất khác với chuyện của Rachel.
 U Dùng để an ủi khi bạn cũng từng trải qua chuyện tương tự. "Exactly" nhấn mạnh "y như vậy".
 T Câu "I know exactly how you feel" chỉ nên nói khi bạn từng gặp chuyện giống vậy. Nếu chưa từng, hãy nói "I can't imagine how hard this is", người nghe sẽ thấy được thông cảm hơn.
@@ -626,6 +642,7 @@ P \bknow (exactly )?how (you|i|he|she|they) feels?\b
 
 # going-to-love-it | You're going to love it | Rồi bạn sẽ thích cho xem | A2 | 19:46
 L Welcome to the real world! It sucks. {You're going to love it}. | Chào mừng tới đời thật! Nó tệ lắm. Rồi cậu sẽ thích cho xem.
+H {You're going to love it}
 S Monica ôm Rachel sau khi Rachel cắt hết thẻ tín dụng của bố.
 U Dùng khi giới thiệu món ăn, phim, nơi chốn. Khi nói nhanh nghe như "You're gonna love it".
 T Phải có "it" ở cuối: "You're going to love it", đừng nói "You're going to love" rồi dừng lại. Còn chữ "It sucks" trong câu phim nghĩa là "chán lắm, tệ lắm", chỉ nói với bạn bè thân.
@@ -652,6 +669,7 @@ P \bcrash(es|ed|ing)? (on|at)\b
 
 # look-what | look what I found | xem mình tìm được gì nè | A2 | 20:04
 L Hey, Mon, {look what I just found} on the floor. | Này Mon, xem tớ nhặt được gì dưới sàn nè.
+H {look what I just found} on the floor
 S Rachel nhặt được chiếc đồng hồ của Paul.
 U look what + người + động từ quá khứ: look what I made, look what you did.
 T "Look what I found!" là khoe một điều hay. Nhưng "Look what you did!" nói với giọng gắt lại là trách móc: "Coi bạn làm gì nè!". Phần sau "what" giữ thứ tự bình thường, đừng nói "Look what did I find".
@@ -689,6 +707,7 @@ W Kể về một ngày không diễn ra như kế hoạch. | I remember when my
 
 # back-in | back in high school | hồi còn (học cấp ba) | B1 | 20:40
 L You probably didn't know this, but {back in high school} I had a... | Chắc cậu không biết đâu, nhưng hồi cấp ba tớ đã...
+H but {back in high school} I had a..
 S Chỉ còn Ross và Rachel trong phòng, Ross lấy can đảm nói thật.
 U back in + thời gian đã qua: back in college, back in 2010, back in the day (ngày xưa).
 T "Back" ở đây nghĩa là "hồi đó", không phải "cái lưng" hay "quay lại". Chỉ dùng cho chuyện đã qua: nói "back in 2015", đừng nói "back in next year".
@@ -702,6 +721,7 @@ P \bback in (high school|college|the day|university|\d{4})\b
 
 # crush-on | have a crush on someone | thích thầm ai, cảm nắng ai | B1 | 20:45
 L ...but back in high school, I {had a major crush on you}. | ...nhưng hồi cấp ba tớ thích thầm cậu ghê lắm.
+H I {had a major crush on you}
 S Ross thú nhận với Rachel chuyện từ hồi cấp ba.
 U have a crush on + người. Mức độ: a big crush, a major crush. my crush = người mình thích thầm.
 T Giới từ là "on": "I have a crush on him", đừng nói "a crush with him". "Crush" chỉ là cảm nắng nhẹ nhàng; khi yêu thật lòng rồi, hãy nói "I'm in love with him".
@@ -715,6 +735,7 @@ P \bcrush on\b
 
 # figure | I figured (that)... | mình đoán là, mình cứ nghĩ là... | B1 | 20:53
 L {I always figured} you just thought I was Monica's geeky older brother. | Tớ cứ nghĩ cậu chỉ xem tớ là ông anh mọt sách của Monica thôi.
+H {I always figured} you just thought
 S Ross bất ngờ vì Rachel đã biết chuyện anh thích cô từ lâu.
 U I figured + câu quá khứ. Giống "I thought" nhưng có ý mình tự đoán ra. I figured = Mình đoán vậy mà.
 T "I figured" nghĩa là "mình tự đoán". Còn thêm "out" thành "I figured it out" thì nghĩa là "mình tìm ra cách rồi, mình hiểu ra rồi". Hai nghĩa khác nhau.
@@ -728,6 +749,7 @@ P \bfigured\b(?! out| it out)
 
 # try-not-to | try not to... | cố gắng đừng... | A2 | 21:05
 L And {try not to} let my intense vulnerability become any kind of a factor here. | Và cậu cố đừng để chuyện tớ đang yếu lòng ảnh hưởng gì nhé.
+H And {try not to} let
 S Ross sắp hỏi một câu quan trọng nên nói vòng vo vì hồi hộp.
 U try not to + động từ nguyên mẫu. "Not" đứng trước "to".
 T Khi khuyên, nói "Try not to worry" (Cố đừng lo nhé). Đừng nói "Try to don't worry". Câu "Try not to worry" cũng nghe nhẹ và cảm thông hơn "Don't worry".
@@ -741,6 +763,7 @@ P \btry(ing)? not to\b
 
 # would-it-be-okay | Would it be okay if I...? | Mình ... có được không? | B1 | 21:11
 L But do you think {it would be okay if I} asked you out sometime, maybe? | Nhưng cậu thấy hôm nào đó tớ mời cậu đi chơi thì có được không?
+H {it would be okay if I} asked you out
 S Cuối cùng Ross cũng lấy hết can đảm hỏi Rachel.
 U Would it be okay if I + động từ quá khứ. Rất lịch sự. Ross còn thêm Do you think ở đầu, nên đổi thành it would be. Kém trang trọng hơn: Is it okay if I + động từ hiện tại?
 T Sau "Would it be okay if I" dùng động từ quá khứ dù nói chuyện tương lai: "Would it be okay if I left early?". Còn sau "Is it okay if I" thì dùng hiện tại: "Is it okay if I leave early?".

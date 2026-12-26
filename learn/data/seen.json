@@ -6793,6 +6793,24 @@
    "vi": "Cố lên nhé."
   }
  ],
+ "yeah-right": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 2,
+   "t": 5,
+   "en": "Yeah, right.",
+   "vi": "Phải, đúng thế."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1033,
+   "en": "Yeah, right.",
+   "vi": "Phải rồi."
+  }
+ ],
  "any-tips": [
   {
    "show": "The Intern",
@@ -6913,6 +6931,16 @@
    "t": 1150,
    "en": "I'll wait to hear from you.",
    "vi": "Tôi sẽ đợi tin từ cô."
+  }
+ ],
+ "doesnt-matter": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1157,
+   "en": "Doesn't matter.",
+   "vi": "Không quan trọng."
   }
  ],
  "get-used-to": [
@@ -7335,6 +7363,24 @@
    "vi": "Tôi đâu có vội vàng gì, nhưng họ thì rõ ràng là vội."
   }
  ],
+ "out-of-ideas": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 1120,
+   "en": "I'm out of here. Wait. Wait. Wait.",
+   "vi": "- Tôi đi đây. - Khoan! Thôi mà."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1812,
+   "en": "Then I am out of ideas.",
+   "vi": "Vậy thì tôi hết ý tưởng rồi."
+  }
+ ],
  "not-so-hot": [
   {
    "show": "The Intern",
@@ -7401,6 +7447,40 @@
    "t": 2002,
    "en": "and then you can just pull up...",
    "vi": "sau đó ông chỉ cần lái đến..."
+  }
+ ],
+ "dont-worry": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 771,
+   "en": "Uh, well, don't worry, I'll use the gentle cycle.",
+   "vi": "Ồ, đừng lo. Tôi sẽ dùng chế độ giặt nhẹ."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2004,
+   "en": "Don't worry. I'll be here.",
+   "vi": "Đừng lo. Tôi sẽ ở đây."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3667,
+   "en": "Don't worry, Becky. Backup's good.",
+   "vi": "Đừng lo, Becky. Có người phụ là tốt."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4665,
+   "en": "Don't worry. -",
+   "vi": "Đừng lo."
   }
  ],
  "pick-up-buy": [
@@ -8003,6 +8083,40 @@
    "vi": "Tôi nên đón cô lúc mấy giờ?"
   }
  ],
+ "i-knew-it": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 585,
+   "en": "That's so sweet. I knew you had the rockys",
+   "vi": "- Đáng yêu quá. - Em biết anh đã có đôi Rocky."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2911,
+   "en": "I knew you were gonna be a good guy.",
+   "vi": "Tôi biết anh sẽ là người tốt mà."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2914,
+   "en": "I knew it.",
+   "vi": "Tôi đã biết từ trước."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4391,
+   "en": "We're gonna get arrested! I knew it!",
+   "vi": "Ta sẽ bị bắt mất thôi! Tôi biết mà!"
+  }
+ ],
  "if-i-were-you": [
   {
    "show": "The Intern",
@@ -8095,6 +8209,16 @@
    "t": 3098,
    "en": "I couldn't agree more. I find that surprising.",
    "vi": "Tôi không thể đồng ý hơn. Tôi thấy thật ngạc nhiên."
+  }
+ ],
+ "no-way": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3155,
+   "en": "No way.",
+   "vi": "Không thể nào."
   }
  ],
  "other-side-of": [
@@ -8921,6 +9045,16 @@
    "t": 4359,
    "en": "Trust me on this one. Have you found the computer?",
    "vi": "Tin tôi đi. Ông đã thấy cái máy tính chưa?"
+  }
+ ],
+ "im-positive": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4379,
+   "en": "It's white. I got it fixed for her once. I am positive.",
+   "vi": "Màu trắng. Tôi sửa cho bà ấy một lần mà. Chắc chắn."
   }
  ],
  "worth-it": [
@@ -10029,6 +10163,24 @@
    "t": 6640,
    "en": "I like your house so much, by the way.",
    "vi": "Mà nhân tiện, tôi rất thích ngôi nhà của ông."
+  }
+ ],
+ "shall-we": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4654,
+   "en": "Let's bring it back, shall we?",
+   "vi": "Ta hãy đưa nó quay lại, nhỉ?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6665,
+   "en": "Shall we?",
+   "vi": "Ta đi chứ?"
   }
  ],
  "something-to-show-you": [
