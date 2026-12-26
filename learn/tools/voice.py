@@ -31,7 +31,8 @@ PAIRS = [('Aoede', 'Achird'), ('Kore', 'Puck'), ('Autonoe', 'Iapetus'), ('Laomed
 plain = lambda s: re.sub(r'\{([^{}]+)\}', lambda m: m[1].split('|')[0], s)
 def pretty(s):   # giống pretty() trong app.js
     if s[-1] in '.?!': return s
-    ask = re.match(r'(do|does|did|can|could|would|may|what|how|want|is|are) ', s, re.I) and not re.match(r'what a ', s, re.I)
+    last = re.split(r'(?<=[.?!]) ', s)[-1]
+    ask = re.match(r"(do|does|did|can|could|would|will|should|may|what|what's|how|how's|how'd|which|where|where's|when|why|who|who's|want|need|is|are|am|anybody|anyone|anything) ", last, re.I) and not re.match(r'(what an?|do not|when) ', last, re.I)
     return s[0].upper() + s[1:] + ('?' if ask else '.')
 name = lambda text: hashlib.sha1(text.encode()).hexdigest()[:10]
 

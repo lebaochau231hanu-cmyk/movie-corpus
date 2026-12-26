@@ -139,7 +139,7 @@ R Mình hồi hộp về ngày mai. | I'm nervous about tomorrow / I am so nervo
 P \bnervous about\b
 
 # any-advice | (Have you) got any advice? | Bạn có lời khuyên nào không? | A2 | 13:03
-L So, {got any advice}? | Vậy cậu có lời khuyên nào không?
+L So, {got any advice}? You know, as someone who's recently been dumped? | Vậy cậu có lời khuyên nào không? Kiểu như từ một người mới bị bỏ gần đây ấy?
 S Rachel hỏi Ross, vì anh vừa bị vợ bỏ nên hiểu cảm giác của Barry.
 U Nói đầy đủ: Have you got any advice? / Do you have any advice for me? Đổi được: got any plans? got any ideas?
 T "Got any...?" là câu nói tắt, chỉ dùng với bạn bè. Với thầy cô hoặc cấp trên, hãy nói đầy đủ: "Do you have any advice for me?". Nhớ là "advice" không thêm "s".
@@ -152,7 +152,7 @@ R Bạn có lời khuyên nào cho mình không? | Do you have any advice for me
 P \b(got|have) any (advice|plans|ideas)\b
 
 # chances-are | chances are... | nhiều khả năng là, có lẽ là | B1 | 13:14
-L {Chances are}, he's going to be this broken shell of a man. | Nhiều khả năng là anh ta sẽ suy sụp như người mất hồn.
+L {Chances are}, he's going to be this, this broken shell of a man, so you should try not to look too terrific. | Nhiều khả năng là anh ta sẽ suy sụp như người mất hồn, nên cậu ráng đừng có đẹp quá.
 S Ross đoán tâm trạng của Barry, nhưng thật ra đang nói về chính mình.
 U Chances are, + câu. Dùng khi bạn khá chắc một chuyện sẽ xảy ra.
 T "Chances are" luôn dùng dạng số nhiều và nghĩa là "khả năng cao là". Nếu bạn chỉ đoán chừng, không chắc lắm, hãy dùng "maybe": "Maybe he's busy".
@@ -293,7 +293,7 @@ R Mình đang chờ bạn mình. | I'm waiting for my friend / I'm waiting for a
 P \bwait(ing|ed|s)? for\b
 
 # familiar-with | familiar with... | biết rõ, quen thuộc với | B1 | 15:00
-L Is she {familiar with} our special situation? | Cô ấy có biết hoàn cảnh đặc biệt của chúng ta không?
+L She, uh, {familiar with} our special situation? | Cô ấy, ờ, có biết hoàn cảnh đặc biệt của chúng ta không?
 S Ross hỏi về bác sĩ Oberman. Carol nói cô ấy biết và rất ủng hộ.
 U be familiar with + thứ gì = biết rõ. Chủ ngữ là người.
 T "I'm familiar with this song" nghĩa là "mình biết bài này". Còn "This song sounds familiar" nghĩa là "bài này nghe quen quen", chưa chắc đã nhớ ra. Câu thứ nhất nói về người, câu thứ hai nói về vật.
@@ -369,7 +369,7 @@ W Viết tin nhắn xin lỗi vì sẽ tới trễ một buổi hẹn. | Hi Lan,
 == Chuyện khó nói | 16:35 | 18:12
 
 # how-going-to-work | How is this going to work? | Chuyện này sẽ tính sao đây? | B1 | 16:36
-L So {how's this going to work}? | Vậy chuyện này sẽ tính sao đây?
+L So {how's this}, uh... {how's this going to work}? | Vậy chuyện này, ờ... chuyện này sẽ tính sao đây?
 S Ross hỏi Carol và Susan ba người sẽ cùng nuôi em bé như thế nào.
 U work ở đây nghĩa là "diễn ra được, ổn". It's not going to work: không ổn đâu.
 T "Work" không chỉ là "làm việc". "The TV doesn't work" nghĩa là "tivi hư", còn "This plan won't work" nghĩa là "kế hoạch này không ổn". Khi muốn hỏi cách sắp xếp, "How is this going to work?" rất tự nhiên.
@@ -523,7 +523,7 @@ R Mình không nghĩ vậy. | I don't think so
 P \bi don't think so\b
 
 # wait-a-minute | wait a minute | khoan đã, chờ chút | A1 | 19:47
-L {Wait a minute}. Why is she in the title? | Khoan đã. Sao lại có họ của cô ta trong đó?
+L Well, {wait a minute}. Why is she in the title? | Ơ khoan đã. Sao lại có họ của cô ta trong đó?
 S Ross vừa nghe thấy họ của Susan cũng nằm trong tên em bé.
 U Nói khi vừa nhận ra điều lạ, hoặc nhờ người khác chờ. Giống vậy: Wait a second. Hold on.
 T "Wait a minute" có hai cách dùng. Nói nhẹ nhàng thì nghĩa là "chờ chút nha". Nói với giọng ngạc nhiên thì nghĩa là "khoan, có gì đó sai sai". Với khách hàng, hãy nói lịch sự: "One moment, please".
@@ -677,7 +677,7 @@ R Đừng lo. Mọi chuyện rồi sẽ ổn thôi. | Don't worry. Everything wi
 P \bwork(s|ed|ing)? out\b
 
 # get-married | get married (to) | kết hôn, cưới | A2 | 22:23
-L You guys end up {getting married} and having kids and everything... | Hai người cuối cùng cưới nhau, có con các kiểu...
+L If everything works out, and you guys end up {getting married} and having kids and everything... | Nếu mọi chuyện suôn sẻ, rồi hai người cuối cùng cưới nhau, có con các kiểu...
 S Rachel vẫn đang nói chuyện điện thoại với Mindy.
 U get married to + người; be married: đã có gia đình. have kids: có con.
 T "Get married" là đám cưới, thời điểm kết hôn. "Be married" là tình trạng đã có gia đình. Hãy nói "She got married to a doctor" hoặc "She married a doctor", đừng nói "She married with a doctor".
@@ -690,7 +690,7 @@ R Tháng sau chị mình cưới. | My sister is getting married next month / My
 P \b(get|gets|got|getting) married\b
 
 # feel-better | feel (so much) better | thấy khá hơn, đỡ hơn | A2 | 22:34
-L I know it was a cheap shot, but {I feel so much better} now. | Tớ biết chơi vậy là hơi xấu, nhưng giờ tớ thấy nhẹ người hẳn.
+L Okay, I know it was a cheap shot, but {I feel so much better} now. | Rồi, tớ biết chơi vậy là hơi xấu, nhưng giờ tớ thấy nhẹ người hẳn.
 S Rachel vừa chúc con của Mindy "giống tóc cũ của Barry và mũi cũ của cô".
 U feel better về sức khỏe hoặc tâm trạng. make + người + feel better: làm ai thấy đỡ hơn.
 T "I feel better" nghĩa là đỡ hơn lúc trước, chưa chắc đã khỏe hẳn. Khi khỏe hẳn rồi, hãy nói "I'm all better now". Khi bạn mình bị bệnh, hãy nói "Feel better soon!" thay vì chỉ nói "Take medicine".

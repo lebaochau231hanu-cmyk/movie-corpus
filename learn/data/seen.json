@@ -6065,16 +6065,6 @@
    "vi": "Rồi, tôi biết là thật hèn hạ nhưng giờ tôi thấy tốt hơn nhiều rồi."
   }
  ],
- "time-on-hands": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 77,
-   "en": "As you can imagine, that's given me some time on my hands.",
-   "vi": "Như bạn có thể hình dung, tôi có khá nhiều thời gian."
-  }
- ],
  "as-soon-as": [
   {
    "show": "The Intern",
@@ -6101,16 +6091,6 @@
    "t": 102,
    "en": "I realized the key to this whole deal was to keep moving.",
    "vi": "Tôi nhận ra vấn đề mấu chốt ở đây là phải không ngừng hoạt động."
-  }
- ],
- "rain-or-shine": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 110,
-   "en": "Come rain or shine, I'm at my Starbucks by 7:15.",
-   "vi": "Dù nắng hay mưa, tôi có mặt ở Starbucks gần nhà trước 7:15."
   }
  ],
  "mind-if": [
@@ -6181,6 +6161,16 @@
    "vi": "khiến anh ấy thấy mình đàn ông hơn."
   }
  ],
+ "you-name-it": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 126,
+   "en": "You name it. Golf, books, movies, pinochle.",
+   "vi": "Liệt kê thử xem. Đánh golf, đọc xách, xem phim, chơi bài."
+  }
+ ],
  "to-be-honest": [
   {
    "show": "The Intern",
@@ -6211,24 +6201,30 @@
    "vi": "Đừng hiểu lầm, tôi không chán đời."
   }
  ],
- "corner-of-eye": [
+ "let-me-see": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 177,
-   "en": "and caught your flyer out of the corner of my eye.",
-   "vi": "tôi thoáng nhìn thấy tờ rơi của các anh."
-  }
- ],
- "roll-up-sleeves": [
+   "t": 195,
+   "en": "Am I reading this right? Let me see.",
+   "vi": "- Tôi đọc có đúng không? - Để tôi xem nào."
+  },
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 205,
-   "en": "\"and a roll-up-your-sleeves attitude.\"",
-   "vi": "và thái độ cầu tiến tích cực.\""
+   "t": 1707,
+   "en": "Let me see what I can do.",
+   "vi": "Để tôi xem tôi có thể làm được gì."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1805,
+   "en": "All right, here. Let me see your phone.",
+   "vi": "Được rồi. Để tôi xem điện thoại anh nào."
   }
  ],
  "look-forward-to": [
@@ -6257,24 +6253,40 @@
    "vi": "Tôi đã thực sự rất mong. Nhưng tôi hy vọng là ta có thể hẹn một buổi tối khác."
   }
  ],
- "rain-check": [
+ "doing-tonight": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 262,
+   "en": "So, Rachel what are you... what are you doing tonight?",
+   "vi": "Rachel này, cậu có kế hoạch gì tối nay?"
+  },
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 257,
-   "en": "but okay if we take a rain check?",
-   "vi": "nhưng để lần sau nhé?"
+   "t": 241,
+   "en": "What are you doing tonight, Ben?",
+   "vi": "Tối nay anh làm gì Ben?"
   }
  ],
- "not-getting-younger": [
+ "for-sure": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 269,
-   "en": "You're not getting any younger.",
-   "vi": "Anh không trẻ lại thêm nữa đâu."
+   "t": 254,
+   "en": "Oh, yeah. No, no, we gotta do that again, for sure,",
+   "vi": "Ừ. Không, dĩ nhiên là ta nên làm lại lần nữa, chắc chắn,"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5057,
+   "en": "Yeah. No, for sure.",
+   "vi": "Ừ. Không, dĩ nhiên rồi."
   }
  ],
  "figure-out": [
@@ -6371,6 +6383,42 @@
    "vi": "mà chúng tôi thậm chí không có bán, vì thế nên hơi khó hiểu chút."
   }
  ],
+ "just-in-case": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 408,
+   "en": "You know what, let me give you my cell just in case,",
+   "vi": "Số điện thoại của tôi đây nhé,"
+  }
+ ],
+ "how-did-that-happen": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 823,
+   "en": "How did that happen? Oh, my God!",
+   "vi": "- Sao lại thế được? - Ôi Chúa ơi!"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 428,
+   "en": "Oh, my God, how did that happen?",
+   "vi": "Lạy Chúa, sao chuyện đó có thể xảy ra chứ?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1395,
+   "en": "Okay, seriously? How did this even happen?",
+   "vi": "Nghiêm chỉnh đấy à? Nguyên nhân của chuyện này là từ đâu?"
+  }
+ ],
  "good-time-to": [
   {
    "show": "The Intern",
@@ -6379,6 +6427,40 @@
    "t": 460,
    "en": "Um, is now a good time to call your mom back?",
    "vi": "Giờ có phải lúc nên gọi lại cho mẹ chị?"
+  }
+ ],
+ "hows-it-going": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 487,
+   "en": "Hey, Ben. How's it goin'?",
+   "vi": "Chào, Ben. Ông sao rồi?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1834,
+   "en": "Hey, how's it going? Hey. Good.",
+   "vi": "- Chào, mọi việc thế nào? - Chào. Tốt cả."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2899,
+   "en": "So how's it going? How's Jules?",
+   "vi": "Mọi việc của anh thế nào? Jules thế nào?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3853,
+   "en": "Hey. How's it goin' up here in first class?",
+   "vi": "Chào. Tình hình ở khoang hạng nhất thế nào rồi?"
   }
  ],
  "take-a-seat": [
@@ -6521,6 +6603,48 @@
    "vi": "Vậy thì làm đi. Anh không muốn em mất hạnh phúc."
   }
  ],
+ "here-you-go": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 553,
+   "en": "Okay, here you go.",
+   "vi": "Được rồi, đây."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1749,
+   "en": "Here you go.",
+   "vi": "Ông cầm lấy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3057,
+   "en": "Here you go. Swiped these from the tech fridge.",
+   "vi": "Của ông đây. Lấy từ tủ lạnh của IT."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3659,
+   "en": "Here you go. Thanks.",
+   "vi": "- Đây. - Cảm ơn."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5684,
+   "en": "Here you go.",
+   "vi": "Của ông đây."
+  }
+ ],
  "make-sure": [
   {
    "show": "The Intern",
@@ -6545,6 +6669,16 @@
    "t": 6872,
    "en": "I'm gonna make sure we make it.",
    "vi": "Em sẽ bảo đảm là làm được."
+  }
+ ],
+ "go-for-it": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 583,
+   "en": "but we're gonna go for it anyway, okay?",
+   "vi": "nhưng ta vẫn cứ tiến hành, được chứ?"
   }
  ],
  "in-charge-of": [
@@ -6591,16 +6725,6 @@
    "t": 662,
    "en": "You had great interviews, great video. You nailed it, Ben. Congrats.",
    "vi": "Ông phỏng vấn thành công, video rất tuyệt. Ông đã thành công, Ben. Chúc mừng ông."
-  }
- ],
- "as-opposed-to": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 702,
-   "en": "as opposed to somebody who spent",
-   "vi": "so với một người dành"
   }
  ],
  "first-of-all": [
@@ -6689,26 +6813,6 @@
    "vi": "Và đừng quên chớp mắt."
   }
  ],
- "weird-out": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 1048,
-   "en": "Yeah, she hates when people don't blink. It weirds her out.",
-   "vi": "Phải, người không chớp mắt làm chị ấy mất tự nhiên."
-  }
- ],
- "set-example": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 1085,
-   "en": "for me to set an example for the rest of the team.",
-   "vi": "để tôi làm gương cho tất cả mọi người."
-  }
- ],
  "if-you-ask-me": [
   {
    "show": "The Intern",
@@ -6727,6 +6831,16 @@
    "vi": "vì nếu các cậu hỏi tôi, thế này mới là hay."
   }
  ],
+ "better-off": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1089,
+   "en": "I think that you'd be much better off working in creative or marketing.",
+   "vi": "tôi nghĩ làm ở Thiết kế hay Marketing sẽ tốt hơn cho ông nhiều."
+  }
+ ],
  "get-along-with": [
   {
    "show": "The Intern",
@@ -6735,6 +6849,40 @@
    "t": 1104,
    "en": "but I can get along with anyone,",
    "vi": "nhưng tôi có thể ăn ý với bất cứ ai,"
+  }
+ ],
+ "not-really": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 1109,
+   "en": "Not really true, is it?",
+   "vi": "không thật, phải không? Ai nói thứ gì là thật cơ? Ý tớ là, cậu..."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 574,
+   "en": "\"Business as usual\" is not really our motto,",
+   "vi": "\"Công việc thường ngày\" không phải phong cách ở đây,"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1112,
+   "en": "Not really, sir. I'm terribly sorry.",
+   "vi": "Không hẳn, thưa ngài. Tôi rất xin lỗi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4018,
+   "en": "Uh, not really. Not one that takes me to San Francisco.",
+   "vi": "Không hẳn. Không có gì đưa tôi đến San Francisco."
   }
  ],
  "stuck-with": [
@@ -6747,24 +6895,24 @@
    "vi": "Vậy là có vẻ như ông bị kẹt với tôi rồi."
   }
  ],
- "old-school": [
+ "dress-up": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 1137,
-   "en": "No, it's fine. Old-school.",
-   "vi": "Không, không sao. Cổ điển."
+   "t": 1130,
+   "en": "Also, don't feel like you have to dress up.",
+   "vi": "Còn nữa, ông không cần phải đóng bộ đâu."
   }
  ],
- "stand-out": [
+ "hear-from": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 1140,
-   "en": "Exactly. At least I'll stand out.",
-   "vi": "Chính xác. Ít nhất tôi sẽ nổi trội."
+   "t": 1150,
+   "en": "I'll wait to hear from you.",
+   "vi": "Tôi sẽ đợi tin từ cô."
   }
  ],
  "get-used-to": [
@@ -6783,6 +6931,148 @@
    "t": 1702,
    "en": "My body's not used to it.",
    "vi": "Cơ thể tôi chưa quen."
+  }
+ ],
+ "whats-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 437,
+   "en": "Okay, what's up? What am I doing?",
+   "vi": "Rồi, có chuyện gì? Giờ tôi làm gì?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1199,
+   "en": "What's up, Ben? Are you good?",
+   "vi": "Sao rồi, Ben? Ông ổn chứ?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1298,
+   "en": "Hey, Beck. What's up? You look really nice.",
+   "vi": "Chào, Beck. Khỏe không? Trông cô tuyệt lắm."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1919,
+   "en": "So, what's up? How's everything?",
+   "vi": "Mẹ sao rồi ạ? Mọi chuyện thế nào?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2452,
+   "en": "From Jules' office? Yeah, hey. What's up?",
+   "vi": "- Ở văn phòng của Jules ấy? - Ừ, phải rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2719,
+   "en": "Hey, Maddie. What's up?",
+   "vi": "Chào, Maddie. Khỏe không?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2956,
+   "en": "Okay. Hey, Lewis. What's up?",
+   "vi": "- Được rồi. - Chào, Lewis. Sao rồi?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4331,
+   "en": "Ben, what's up?",
+   "vi": "Ben, chuyện gì thế?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5060,
+   "en": "What's up, kiddo?",
+   "vi": "Gì thế nhóc?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5404,
+   "en": "What's up?",
+   "vi": "Có chuyện gì thế?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6721,
+   "en": "Hey, Alonzo, what's up?",
+   "vi": "Chào, Alonzo, có gì không?"
+  }
+ ],
+ "see-you-in-the-morning": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1248,
+   "en": "All right. See you in the morning, Ben.",
+   "vi": "Được rồi. Gặp lại ông sáng mai, Ben."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1765,
+   "en": "See you later? Love to.",
+   "vi": "- Gặp anh sau chứ? - Hy vọng thế."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2097,
+   "en": "See you in the a.m.?",
+   "vi": "Sáng mai gặp anh chứ?"
+  }
+ ],
+ "have-a-good-night": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1250,
+   "en": "Have a good night. You, too.",
+   "vi": "- Buổi tối vui vẻ. - Cậu cũng thế."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2704,
+   "en": "All right. Have a great day, sweet pea.",
+   "vi": "Chúc một ngày vui nhé, con yêu."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5096,
+   "en": "Oh, I have a good one.",
+   "vi": "Có một câu hay đây."
   }
  ],
  "mad-at": [
@@ -6831,6 +7121,44 @@
    "vi": "Ừ, trước tiên, việc đó không có chủ đích."
   }
  ],
+ "big-hit": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1381,
+   "en": "Mr. Congeniality. He's a very big hit.",
+   "vi": "Quý ngài Thân thiện. Rất được ưa chuộng."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4850,
+   "en": "Well, you were a big hit.",
+   "vi": "À, ai cũng thích cô."
+  }
+ ],
+ "drive-crazy": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1387,
+   "en": "It's like the office junk drawer. It's just gonna drive you crazy.",
+   "vi": "Như là tủ rác của văn phòng ấy mà. Nó sẽ chỉ làm cô phát điên thôi."
+  }
+ ],
+ "help-you-with": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1411,
+   "en": "Hi, something I can help you with?",
+   "vi": "Chào, có chuyện gì tôi giúp được à?"
+  }
+ ],
  "see-that-coming": [
   {
    "show": "The Intern",
@@ -6849,16 +7177,6 @@
    "vi": "Nhưng anh ta không ngờ."
   }
  ],
- "by-the-book": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 1445,
-   "en": "My methods aren't by the book?",
-   "vi": "Các phương pháp của tôi không theo truyền thống?"
-  }
- ],
  "keep-up-with": [
   {
    "show": "The Intern",
@@ -6869,6 +7187,16 @@
    "vi": "Chính xác. Jules, ta không theo kịp với thành công của chính ta. Cô biết thế mà."
   }
  ],
+ "hours-in-day": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1469,
+   "en": "And look, I get it. There's only so many hours in the day.",
+   "vi": "Và tôi hiểu chứ. Một ngày chỉ có ngần ấy thời gian."
+  }
+ ],
  "run-out-of": [
   {
    "show": "The Intern",
@@ -6877,24 +7205,6 @@
    "t": 1478,
    "en": "We're running out of inventory.",
    "vi": "Trong kho hết hàng để bán."
-  }
- ],
- "off-your-plate": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 1498,
-   "en": "could take some things off your plate.",
-   "vi": "có thể đỡ cô một số việc. Có vậy thôi."
-  },
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 6056,
-   "en": "Let's take that one off your plate right now.",
-   "vi": "Giờ ta giải quyết chuyện đó luôn."
   }
  ],
  "come-up-with": [
@@ -6953,6 +7263,68 @@
    "vi": "Tôi thề, tôi đang định ở lại muộn để tự dọn."
   }
  ],
+ "job-well-done": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1686,
+   "en": "This is your gift for a job well done.",
+   "vi": "Đây là món quà cho một việc tốt."
+  }
+ ],
+ "nice-to-meet-you": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1759,
+   "en": "Well, it was nice to meet you, Ben.",
+   "vi": "Rất vui được gặp anh, Ben."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1764,
+   "en": "Nice to meet you.",
+   "vi": "Rất vui được gặp cô."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2291,
+   "en": "It was great meeting you today.",
+   "vi": "Rất vui được gặp anh hôm nay."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2499,
+   "en": "Good to meet you. Come on in.",
+   "vi": "Rất vui được gặp ông. Vào đi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2804,
+   "en": "Good meeting you. Let me know",
+   "vi": "- Rất vui được gặp anh. - Cần gì bảo tôi."
+  }
+ ],
+ "not-gonna-happen": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1799,
+   "en": "and that's just not gonna happen.",
+   "vi": "nhưng chuyện đó sẽ không xảy ra."
+  }
+ ],
  "in-no-rush": [
   {
    "show": "The Intern",
@@ -6963,30 +7335,14 @@
    "vi": "Tôi đâu có vội vàng gì, nhưng họ thì rõ ràng là vội."
   }
  ],
- "happen-to": [
+ "not-so-hot": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 1844,
-   "en": "but I just happen to have looked out the window,",
-   "vi": "nhưng vừa rồi tôi tình cờ nhìn xuống,"
-  },
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 3709,
-   "en": "I happen to think you do a lot of things right.",
-   "vi": "Tôi thì cho là cô làm tốt rất nhiều việc."
-  },
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 6061,
-   "en": "I happen to have space, okay?",
-   "vi": "Tình cờ tôi có đủ chỗ, được chứ?"
+   "t": 1876,
+   "en": "but I'm actually not feeling so hot.",
+   "vi": "nhưng thật ra tôi thấy không khỏe."
   }
  ],
  "day-off": [
@@ -7007,16 +7363,6 @@
    "vi": "Tôi không chắc. Ông ấy xin nghỉ hôm nay."
   }
  ],
- "cover-for": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 1889,
-   "en": "I'm happy to cover for Mike.",
-   "vi": "Tôi rất sẵn lòng thay cho Mike."
-  }
- ],
  "hope-you-dont-mind": [
   {
    "show": "The Intern",
@@ -7027,34 +7373,14 @@
    "vi": "Hy vọng ông không phiền vì tôi ngồi phía sau."
   }
  ],
- "goes-without-saying": [
+ "hows-everything": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 1914,
-   "en": "Okay? Goes without saying.",
-   "vi": "- Được chứ? - Không cần phải nói."
-  }
- ],
- "more-likely-to": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 1935,
-   "en": "It seems like they're 38% more likely to experience major weight gain",
-   "vi": "Có vẻ như khả năng tăng cân nhanh chóng của họ nhiều hơn 38%"
-  }
- ],
- "compared-to": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 1939,
-   "en": "compared to women who slept seven hours a night.",
-   "vi": "so với những phụ nữ ngủ bảy tiếng một đêm."
+   "t": 1919,
+   "en": "So, what's up? How's everything?",
+   "vi": "Mẹ sao rồi ạ? Mọi chuyện thế nào?"
   }
  ],
  "look-over": [
@@ -7065,6 +7391,16 @@
    "t": 1963,
    "en": "Did you look over the material on Atwood?",
    "vi": "Cô đã xem tài liệu về Atwood chưa?"
+  }
+ ],
+ "pull-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2002,
+   "en": "and then you can just pull up...",
+   "vi": "sau đó ông chỉ cần lái đến..."
   }
  ],
  "pick-up-buy": [
@@ -7095,24 +7431,66 @@
    "vi": "Ôi, lạy Chúa, mùi thơm quá."
   }
  ],
- "word-travels-fast": [
+ "what-happened": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 2066,
-   "en": "Word travels fast.",
-   "vi": "Tin đi nhanh nhỉ."
+   "t": 2070,
+   "en": "Really? What happened?",
+   "vi": "Thật à? Đã có chuyện gì?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3511,
+   "en": "What happened to Ben?",
+   "vi": "Chuyện gì đã xảy ra với Ben?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5509,
+   "en": "but that's what happened the last time.",
+   "vi": "nhưng lần trước là vậy đấy."
   }
  ],
- "know-it-all": [
+ "youre-very-welcome": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 2071,
-   "en": "I thought he was a condescending, sexist know-it-all",
-   "vi": "Ông ta là kẻ khệnh khạng, coi thường phụ nữ, biết tuốt"
+   "t": 2137,
+   "en": "You're very welcome.",
+   "vi": "Không có gì."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4502,
+   "en": "No, you're not. Well, you're very welcome.",
+   "vi": "- Thôi mà. - Không có gì."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4776,
+   "en": "You're welcome.",
+   "vi": "Không có gì."
+  }
+ ],
+ "wont-bite": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2141,
+   "en": "It's okay. I really won't bite.",
+   "vi": "Không sao. Thực sự là tôi sẽ không cắn đâu."
   }
  ],
  "all-by-yourself": [
@@ -7141,6 +7519,32 @@
    "t": 2157,
    "en": "And I hate to say it, but try to get some sleep.",
    "vi": "Và tôi ghét phải nói điều đó, nhưng cô nên ngủ một chút đi."
+  }
+ ],
+ "get-some-sleep": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2157,
+   "en": "And I hate to say it, but try to get some sleep.",
+   "vi": "Và tôi ghét phải nói điều đó, nhưng cô nên ngủ một chút đi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3923,
+   "en": "But I have to get some sleep, kid. I'm pooped.",
+   "vi": "Nhưng tôi cần phải ngủ, nhóc ạ. Tôi díp mắt rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4736,
+   "en": "You get some rest. I will.",
+   "vi": "- Cô nghỉ ngơi đi. - Tôi sẽ nghỉ."
   }
  ],
  "not-anymore": [
@@ -7187,32 +7591,66 @@
    "vi": "- Chính xác. - Tôi nói thật đấy."
   }
  ],
- "not-to-mention": [
+ "every-other-day": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 2211,
-   "en": "Not to mention that we had an accident with mine,",
-   "vi": "Đấy là chưa kể bên anh gặp một tai nạn,"
+   "t": 2193,
+   "en": "We go through this every other day.",
+   "vi": "Cứ cách một ngày chuyện này lại xảy ra."
   }
  ],
- "beyond-adj": [
+ "good-job": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 2225,
-   "en": "I am so happy at you. I'm beyond happy at you.",
-   "vi": "Mẹ rất vui vì con. Con làm mẹ hơn cả vui."
+   "t": 2231,
+   "en": "Good job, you guys.",
+   "vi": "Hai bố con làm tốt lắm."
   },
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 3974,
-   "en": "Well, we just found out he's beyond interested.",
-   "vi": "À, bọn em vừa được biết là ông ta còn hơn cả có hứng."
+   "t": 2651,
+   "en": "He actually had a great job in marketing,",
+   "vi": "Thật ra anh ấy có công việc rất tốt làm marketing,"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3958,
+   "en": "Perfect. Good job.",
+   "vi": "Tuyệt vời. Làm tốt lắm."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4349,
+   "en": "Oh, well, it's doing a good job.",
+   "vi": "Vậy thì nó làm tốt đấy."
+  }
+ ],
+ "hang-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2234,
+   "en": "Wait, hang on. I was waiting for your call.",
+   "vi": "Khoan đã. Anh đã đợi em gọi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2484,
+   "en": "Hang on. I'm comin'.",
+   "vi": "Đợi một chút. Tôi ra đây."
   }
  ],
  "good-fit": [
@@ -7231,6 +7669,42 @@
    "t": 2237,
    "en": "He wasn't a good fit for me.",
    "vi": "Ông ta không hợp với em."
+  }
+ ],
+ "never-mind": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2261,
+   "en": "Never mind. It's Patty.",
+   "vi": "Thôi bỏ đi. Patty đây."
+  }
+ ],
+ "good-to-hear-voice": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2287,
+   "en": "It's good to hear your voice.",
+   "vi": "Rất vui được nghe giọng anh."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2289,
+   "en": "Oh, it's good to hear your voice, too.",
+   "vi": "Tôi cũng rất vui được nghe giọng cô."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2682,
+   "en": "Hi. Nice to see you here. Hi.",
+   "vi": "- Chào. Thật vui gặp chị ở đây. - Chào."
   }
  ],
  "stay-up": [
@@ -7279,16 +7753,6 @@
    "vi": "Xin lỗi vì em đã ngủ quên trong đó. Em bất tỉnh luôn."
   }
  ],
- "crack-up": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 2374,
-   "en": "Cracks me up.",
-   "vi": "Anh phá ra cười."
-  }
- ],
  "me-time": [
   {
    "show": "The Intern",
@@ -7299,14 +7763,74 @@
    "vi": "Nhưng anh bắt đầu thấy cần thời gian cho riêng mình."
   }
  ],
- "loud-and-clear": [
+ "keep-eyes-open": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 2468,
-   "en": "And you're hearing me, right? Loud and clear, boss.",
-   "vi": "- Và ông nghe thấy tôi nói, đúng không? - To và rõ, sếp."
+   "t": 2411,
+   "en": "Can't keep my eyes open, Jule.",
+   "vi": "Jule, anh không mở nổi mắt."
+  }
+ ],
+ "got-it": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 813,
+   "en": "I got it. I'm so psyched.",
+   "vi": "Tôi được tuyển. Tôi thật phấn khích."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2474,
+   "en": "Ring bell, walk away. Got it.",
+   "vi": "Bấm chuông, đi chỗ khác. Hiểu rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4370,
+   "en": "Found it! Got it!",
+   "vi": "- Đây rồi! - Tìm được rồi!"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4379,
+   "en": "It's white. I got it fixed for her once. I am positive.",
+   "vi": "Màu trắng. Tôi sửa cho bà ấy một lần mà. Chắc chắn."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4413,
+   "en": "Got it. -",
+   "vi": "Xong rồi."
+  }
+ ],
+ "make-coffee": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 855,
+   "en": "I have never made coffee in my entire life.",
+   "vi": "Ý tôi là, cả đời tôi chưa từng pha cà phê đâu."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2492,
+   "en": "I just made some coffee.",
+   "vi": "Tôi vừa pha ít cà phê."
   }
  ],
  "watch-your-step": [
@@ -7317,6 +7841,16 @@
    "t": 2501,
    "en": "Uh, Legos everywhere, so watch your step.",
    "vi": "Lego xếp hình ở khắp nơi, ông bước cẩn thận nhé."
+  }
+ ],
+ "you-got-it": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2543,
+   "en": "If they could just... Thanks. You got it.",
+   "vi": "- Nếu họ có thể... Cảm ơn. - Xong."
   }
  ],
  "go-over": [
@@ -7335,24 +7869,6 @@
    "t": 3660,
    "en": "And I need to go over the data on customer purchase patterns.",
    "vi": "Và tôi cần xem số liệu về thói quen mua hàng của khách."
-  }
- ],
- "slammed": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 1476,
-   "en": "Customer service is slammed.",
-   "vi": "Dịch vụ khách hàng không kịp thở."
-  },
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 2587,
-   "en": "Oh, I'm so slammed next week.",
-   "vi": "Tuần tới em bận lắm."
   }
  ],
  "thanks-for-letting": [
@@ -7375,6 +7891,42 @@
    "vi": "Ben, chúng ta sẽ thả Paige ở trường, được chứ? Đi nào."
   }
  ],
+ "didnt-mean-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2626,
+   "en": "Oh, sorry, didn't mean to interrupt.",
+   "vi": "Xin lỗi, tôi không có ý xen ngang."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4566,
+   "en": "I'm sorry. I didn't mean to call you \"boys.\"",
+   "vi": "Xin lỗi. Tôi không có ý gọi các cậu là \"bé.\""
+  }
+ ],
+ "i-agree": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2628,
+   "en": "Uh, that's okay. I agree. He is.",
+   "vi": "Không sao. Tôi đồng ý. Anh ấy tuyệt mà."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5566,
+   "en": "I agree.",
+   "vi": "Tôi đồng ý."
+  }
+ ],
  "prefer-to": [
   {
    "show": "The Intern",
@@ -7385,32 +7937,14 @@
    "vi": "Thật ra họ thích được gọi là các ông bố ở nhà hơn."
   }
  ],
- "take-off": [
+ "not-a-problem": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 2653,
-   "en": "but, um, when About The Fit took off,",
-   "vi": "nhưng khi About The Fit thành công,"
-  },
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 4205,
-   "en": "Me and the boys take off, we break into your mom's house,",
-   "vi": "Tôi và đám con trai đi tới đó, đột nhập vào nhà mẹ cô,"
-  }
- ],
- "high-road": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 2734,
-   "en": "Taking the high road is exhausting.",
-   "vi": "Ra vành ra vẻ thật mệt mỏi."
+   "t": 2696,
+   "en": "No, I can make it. It's not a problem.",
+   "vi": "Không. Tôi làm được. Không vấn đề gì."
   }
  ],
  "stop-by": [
@@ -7441,6 +7975,16 @@
    "vi": "Không, không. Ông nên rẽ phải."
   }
  ],
+ "let-me-know": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2804,
+   "en": "Good meeting you. Let me know",
+   "vi": "- Rất vui được gặp anh. - Cần gì bảo tôi."
+  }
+ ],
  "pick-someone-up": [
   {
    "show": "The Intern",
@@ -7469,14 +8013,14 @@
    "vi": "Nếu là cậu tôi sẽ tìm tiếp."
   }
  ],
- "dress-to-impress": [
+ "put-on-clothes": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 2981,
-   "en": "Dress to impress, Lewis.",
-   "vi": "Mặc để gây ấn tượng, Lewis."
+   "t": 2977,
+   "en": "Well, maybe you should put on a proper shirt with a collar.",
+   "vi": "Hay là cậu mặc một cái áo tử tế có cổ."
   }
  ],
  "make-progress": [
@@ -7517,14 +8061,30 @@
    "vi": "- Tôi không thích ăn một mình. - Tôi cũng thế."
   }
  ],
- "force-of-habit": [
+ "howd-that-go": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 1327,
+   "en": "Hey. How did it go?",
+   "vi": "- Chào. - Chào. - Chào. - Thế nào rồi?"
+  },
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 3055,
-   "en": "Well, force of habit.",
-   "vi": "À, sức mạnh của thói quen."
+   "t": 3080,
+   "en": "I saw him arrive. How'd that go?",
+   "vi": "Tôi thấy anh ta đến. Cuộc gặp thế nào?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5368,
+   "en": "So how did it go? -",
+   "vi": "Bữa tiệc thế nào?"
   }
  ],
  "couldnt-agree-more": [
@@ -7547,6 +8107,16 @@
    "vi": "Cô biết mấy cây sung dâu ở bên kia tòa nhà chứ?"
   }
  ],
+ "feel-like-home": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3172,
+   "en": "Well, it feels like home. It's...",
+   "vi": "À, cảm giác như về nhà. Nó..."
+  }
+ ],
  "better-late": [
   {
    "show": "The Intern",
@@ -7557,6 +8127,16 @@
    "vi": "À, muộn còn hơn không. Ông có cần giúp không?"
   }
  ],
+ "better-things-to-do": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3192,
+   "en": "I'd love some, but, really, you've got better things to do.",
+   "vi": "Tôi cũng muốn, nhưng nói thật, cô còn việc quan trọng hơn phải làm."
+  }
+ ],
  "look-up": [
   {
    "show": "The Intern",
@@ -7565,16 +8145,6 @@
    "t": 3202,
    "en": "Uh, if you wanna look up all those hotties from high school, you do.",
    "vi": "Nếu ông muốn tìm tất cả các cô gái nóng bỏng từ hồi trung học thì có đấy."
-  }
- ],
- "end-of-the-day": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 3236,
-   "en": "I just knew, at the end of the day, that a woman with a glass of wine",
-   "vi": "Tôi chỉ biết là, đến cuối ngày, một phụ nữ với một ly rượu"
   }
  ],
  "pretty-sure": [
@@ -7639,6 +8209,16 @@
    "vi": "- Hiểu tôi nói gì không - Ừ."
   }
  ],
+ "get-to-know": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3401,
+   "en": "Fun getting to know me, huh?",
+   "vi": "Hiểu thêm về tôi thật vui, nhỉ?"
+  }
+ ],
  "all-set": [
   {
    "show": "The Intern",
@@ -7649,6 +8229,16 @@
    "vi": "Hôm nay họ bảo tôi lái xe cho cô. Ở sau đó cô sẵn sàng rồi chứ?"
   }
  ],
+ "seat-belt": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3510,
+   "en": "You got your seat belt fastened?",
+   "vi": "Dây an toàn cài rồi chứ?"
+  }
+ ],
  "best-way-to": [
   {
    "show": "The Intern",
@@ -7657,16 +8247,6 @@
    "t": 3517,
    "en": "Um, you know the best way to get back to headquarters?",
    "vi": "Cô có biết đường ngắn nhất về trụ sở chính không?"
-  }
- ],
- "hold-your-horses": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 3525,
-   "en": "Hold your horses, maniac!",
-   "vi": "Từ từ nào, đồ điên!"
   }
  ],
  "check-with": [
@@ -7689,24 +8269,24 @@
    "vi": "Xem này, đang có nhiều việc xảy ra quá, và tôi là một người rất kín đáo."
   }
  ],
- "could-use": [
+ "was-wrong": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 3592,
-   "en": "And I could use that.",
-   "vi": "Và tôi cần nó."
+   "t": 3573,
+   "en": "maybe this wasn't gonna work, but I was wrong.",
+   "vi": "Lúc đầu, tôi không biết nữa, tôi đã nghĩ có thể không hợp, nhưng tôi đã sai."
   }
  ],
- "jump-the-gun": [
+ "accept-apology": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 3615,
-   "en": "that I jumped the gun and I made you feel...",
-   "vi": "quyết định vội vàng và khiến ông..."
+   "t": 3597,
+   "en": "I hope you'll accept my apology and come back to work for me.",
+   "vi": "Hy vọng ông sẽ chấp nhận lời xin lỗi và quay lại làm việc cho tôi."
   }
  ],
  "give-a-lift": [
@@ -7737,6 +8317,24 @@
    "vi": "Tôi hứa sẽ không ngáng đường cô."
   }
  ],
+ "i-promise": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 404,
+   "en": "and I promise you they will be at your front door",
+   "vi": "và tôi hứa là chúng sẽ ở trước cửa nhà cô"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3639,
+   "en": "No, I promise, I'll stay out of your way.",
+   "vi": "Tôi hứa sẽ không ngáng đường cô."
+  }
+ ],
  "have-room-for": [
   {
    "show": "The Intern",
@@ -7757,6 +8355,24 @@
    "vi": "Becky, tôi muốn cô để Ben giúp cô một tay, được chứ?"
   }
  ],
+ "i-hear-you": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1924,
+   "en": "That's great. I hear you typing.",
+   "vi": "- Tuyệt quá. - Mẹ nghe thấy con đánh máy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3697,
+   "en": "I hear you. That's frustrating. I mean, totally.",
+   "vi": "- Tôi hiểu. Thật bực dọc. - Ý tôi là, còn gì nữa."
+  }
+ ],
  "once-in-a-while": [
   {
    "show": "The Intern",
@@ -7765,6 +8381,50 @@
    "t": 3738,
    "en": "And maybe you should consider leaving here at a normal hour once in a while.",
    "vi": "Và có thể cô nên xem xét thỉnh thoảng ra về đúng giờ."
+  }
+ ],
+ "id-love-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3748,
+   "en": "I would love to, actually.",
+   "vi": "Thật ra tôi rất vui lòng."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4022,
+   "en": "If you want the company, I'd love to go.",
+   "vi": "Nếu cô muốn có người đi cùng thì tôi muốn đi."
+  }
+ ],
+ "that-was-fast": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2049,
+   "en": "That was fast.",
+   "vi": "Vừa rồi nhanh đấy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2132,
+   "en": "Oh, and for cleaning that mess. That was awesome. Seriously.",
+   "vi": "Và vì đã dọn cái đống hổ lốn đó. Thật tuyệt vời. Thật đấy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3804,
+   "en": "No, no, come on in. That was fast.",
+   "vi": "Không, không, vào đi. Nhanh vậy."
   }
  ],
  "so-far": [
@@ -7811,22 +8471,42 @@
    "vi": "Vì, nói thật, tôi vẫn chưa sẵn sàng đối mặt với nó."
   }
  ],
- "put-someone-up": [
+ "huge-help": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 3874,
-   "en": "and I'm gonna put you up for a few weeks. Obviously.",
-   "vi": "và tôi sẽ cho cậu ở nhờ vài tuần. Rõ ràng là thế."
+   "t": 3837,
+   "en": "And, Jules, Becky was a huge help in this.",
+   "vi": "Jules này, Becky có công lớn trong chuyện này."
+  }
+ ],
+ "move-in-with": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3858,
+   "en": "No. My two weeks are up. I'm movin' in with my cousin.",
+   "vi": "Chưa. Hết hai tuần rồi. Tôi sẽ dọn vào ở với anh họ tôi."
+  }
+ ],
+ "i-can-handle-it": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3609,
+   "en": "I know you can handle more work. If you'd like more. I...",
+   "vi": "Tôi biết ông có thể nhận thêm việc. Nếu ông muốn thêm. Tôi..."
   },
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 6449,
-   "en": "Yeah, Ben's been putting me up until I can find a place.",
-   "vi": "Ừ, Ben cho tôi ở nhờ cho đến khi tôi tìm được nhà."
+   "t": 3866,
+   "en": "by 11:00, leave at 5:00. It's cool. I can handle it.",
+   "vi": "Tôi sẽ về đến nhà lúc 11h, đi làm lúc 5h. Không sao. Tôi sẽ làm được."
   }
  ],
  "wake-me": [
@@ -7845,16 +8525,6 @@
    "t": 3941,
    "en": "Oh, my God. I'll wake you.",
    "vi": "Ôi, lạy Chúa. Tôi sẽ gọi cậu."
-  }
- ],
- "too-much-to-ask": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 3932,
-   "en": "Will you wake me in the morning, or is that too much to ask?",
-   "vi": "Buổi sáng ông gọi tôi dậy được không, hay thế là quá đáng?"
   }
  ],
  "set-an-alarm": [
@@ -7885,24 +8555,14 @@
    "vi": "Hy vọng là tôi nghe được. Tôi ngủ rất sâu."
   }
  ],
- "flip-out": [
+ "that-sounds": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 3982,
-   "en": "Everyone's flipping out about it,",
-   "vi": "Vì nó ai cũng kích động,"
-  }
- ],
- "on-the-fence": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 3983,
-   "en": "but you know I'm still on the fence at best.",
-   "vi": "nhưng anh biết là em thì vẫn do dự."
+   "t": 3996,
+   "en": "Oh, that sounds awesome.",
+   "vi": "Nghe tuyệt đấy."
   }
  ],
  "big-deal": [
@@ -7939,6 +8599,76 @@
    "vi": "À, nghe có gì to tát đâu nhỉ."
   }
  ],
+ "i-forgot": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 452,
+   "en": "Oh, good, I forgot about that.",
+   "vi": "Tốt, tôi quên khuấy đi mất."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2007,
+   "en": "I think I forgot to eat today.",
+   "vi": "Hình như hôm nay tôi quên ăn."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3842,
+   "en": "I mean, I forgot, but I know.",
+   "vi": "Ý tôi là, tôi quên mất, nhưng tôi biết."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4009,
+   "en": "No, I know, sweetie. I'm sorry. I forgot.",
+   "vi": "Mẹ biết mà, con yêu. Mẹ xin lỗi. Mẹ quên."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4695,
+   "en": "Yeah, I forgot you gotta eat before you drink.",
+   "vi": "Tôi quên mất là phải ăn trước khi uống."
+  }
+ ],
+ "good-idea": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4014,
+   "en": "Yeah, that's a good idea.",
+   "vi": "Ừ, ý hay đấy."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4857,
+   "en": "I definitely think it's a good idea",
+   "vi": "Tôi nghĩ nhất định"
+  }
+ ],
+ "have-a-life": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4017,
+   "en": "Guys, Ben has a life.",
+   "vi": "Kìa, Ben còn có cuộc sống của ông ấy."
+  }
+ ],
  "my-turn": [
   {
    "show": "The Intern",
@@ -7965,14 +8695,38 @@
    "vi": "- Đến lượt ông, Ben. - Được rồi."
   }
  ],
- "for-the-record": [
+ "whats-wrong": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 2,
+   "t": 1166,
+   "en": "Oh, please. What's wrong with Helen?",
+   "vi": "Ồ, thôi nào. Helen thì sao chứ?"
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 473,
+   "en": "Okay, okay, now, what is wrong with my snuggles?",
+   "vi": "Được rồi. Chai Snuggles của tôi thì sao chứ?"
+  },
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 4042,
-   "en": "And for the record, it's never been my turn.",
-   "vi": "Và nói lại, tôi chưa bao giờ đến lượt cả."
+   "t": 4072,
+   "en": "This is Jules. What's wrong?",
+   "vi": "- Jules đây. - Có chuyện gì thế?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4316,
+   "en": "She put me on hold. What is wrong with that girl?",
+   "vi": "Bắt tôi chờ. Cô ta làm sao thế?"
   }
  ],
  "not-working": [
@@ -7985,14 +8739,22 @@
    "vi": "cái nút mà mẹ bấm vào để phóng to ảnh ấy, không hoạt động."
   }
  ],
- "lay-it-on-me": [
+ "call-back": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 4116,
-   "en": "What? Okay. Lay it on me.",
-   "vi": "Cái gì? Được rồi. Nói tôi nghe."
+   "t": 998,
+   "en": "I'll call you back.",
+   "vi": "Tôi sẽ gọi lại chị sau."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4101,
+   "en": "Mom, I'm sorry. Can I call you back? No need.",
+   "vi": "- Con xin lỗi. Con gọi lại mẹ sau nhé? - Không cần."
   }
  ],
  "need-a-favor": [
@@ -8079,34 +8841,6 @@
    "vi": "Chính những lúc như thế này người ta cần ai đó có thể trông cậy được."
   }
  ],
- "break-into": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 4205,
-   "en": "Me and the boys take off, we break into your mom's house,",
-   "vi": "Tôi và đám con trai đi tới đó, đột nhập vào nhà mẹ cô,"
-  },
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 4211,
-   "en": "Break into her house and steal the computer?",
-   "vi": "Đột nhập vào nhà bà ấy lấy cái máy tính?"
-  }
- ],
- "bad-influence": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 4228,
-   "en": "I never thought you'd be a bad influence on me, Whittaker.",
-   "vi": "Tôi chưa từng nghĩ là ông sẽ xúi giục tôi làm chuyện xẩu đấy."
-  }
- ],
  "piece-of-cake": [
   {
    "show": "The Intern",
@@ -8117,24 +8851,14 @@
    "vi": "Bình tĩnh đi, các cậu. Chuyện này sẽ dễ như ăn kẹo."
   }
  ],
- "win-win": [
+ "lets-do-this": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 4243,
-   "en": "Jules said she'd buy her a new one, so it's a win-win.",
-   "vi": "Jules nói sẽ mua cho bà ấy cái mới, vậy là hai bên đều có lợi."
-  }
- ],
- "self-explanatory": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 4263,
-   "en": "I think that's kind of self-explanatory.",
-   "vi": "Tôi tưởng điều đó đã rõ ràng."
+   "t": 4284,
+   "en": "All right, let's do this.",
+   "vi": "Được rồi, hành động thôi."
   }
  ],
  "look-for": [
@@ -8179,30 +8903,14 @@
    "vi": "Đi tìm cái máy tính đi. Đi ngay. Đi! Đi!"
   }
  ],
- "go-off": [
+ "its-an-emergency": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 4335,
-   "en": "Yes, she does. I'm in her kitchen. It's about to go off.",
-   "vi": "Có đấy. Tôi đang ở trong bếp. Nó sắp báo động rồi."
-  },
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 5617,
-   "en": "Are you okay? This alarm going off",
-   "vi": "- Cô ổn chứ? - Chuông báo cháy này"
-  },
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 5632,
-   "en": "a smoke alarm went off in one of the rooms,",
-   "vi": "một chuông báo khói bị kích hoạt trong phòng,"
+   "t": 4327,
+   "en": "Don't screw around. Put Jules on. It's an emergency.",
+   "vi": "Đừng lằng nhằng. Nối máy cho Jules. Chuyện khẩn cấp."
   }
  ],
  "trust-me-on": [
@@ -8215,17 +8923,25 @@
    "vi": "Tin tôi đi. Ông đã thấy cái máy tính chưa?"
   }
  ],
- "pull-it-together": [
+ "worth-it": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 4425,
-   "en": "Davis, pull it together.",
-   "vi": "Davis, trấn tĩnh lại đi."
+   "t": 4490,
+   "en": "But it was worth it. Good times!",
+   "vi": "Nhưng cũng đáng. Những ngày vui!"
   }
  ],
- "worth-it": [
+ "good-times": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 460,
+   "en": "Um, is now a good time to call your mom back?",
+   "vi": "Giờ có phải lúc nên gọi lại cho mẹ chị?"
+  },
   {
    "show": "The Intern",
    "season": 0,
@@ -8245,14 +8961,82 @@
    "vi": "Thực sự là tôi không thể cảm ơn cho đủ về việc mọi người vừa làm."
   }
  ],
- "above-and-beyond": [
+ "all-taken-care-of": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 4499,
-   "en": "So above and beyond and brave and loyal, I am indebted to you forever.",
-   "vi": "trên cả nghĩa vụ và công việc và dũng cảm và trung thành, tôi nợ mọi người mãi mãi."
+   "t": 1536,
+   "en": "taken care of on your jacket.",
+   "vi": "xử lý cái gì đó trên áo khoác của cô."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4508,
+   "en": "All taken care of.",
+   "vi": "Đã giải quyết gọn."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5634,
+   "en": "but the problem has been taken care of.",
+   "vi": "nhưng sự cố đã được giải quyết."
+  }
+ ],
+ "anybody-else": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 169,
+   "en": "Does anybody want anything else? Oh, yeah.",
+   "vi": "- Có ai muốn dùng gì nữa không? - À, có."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4511,
+   "en": "I'm gonna have another. Anybody else?",
+   "vi": "Tôi sẽ làm một ly nữa. Ai nữa không?"
+  }
+ ],
+ "could-i-get": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 1,
+   "t": 222,
+   "en": "Can I get you some coffee? Decaf.",
+   "vi": "- Tôi lấy cà phê cho cô nhé? - Không caffeine."
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 552,
+   "en": "Can I get an espresso and a latte over here, please?",
+   "vi": "Cho tôi một ly espresso và một ly latte ở đây nhé?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4514,
+   "en": "But could I just get a half this time?",
+   "vi": "Nhưng lần này cho tôi nửa ly được không?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5227,
+   "en": "Can I get you something before you hit the road?",
+   "vi": "Tôi lấy gì cho ông ăn trước khi đi nhé?"
   }
  ],
  "terrible-with-names": [
@@ -8321,6 +9105,32 @@
    "vi": "Và đôi lúc tôi tự hỏi đàn ông hòa nhập bằng cách nào?"
   }
  ],
+ "its-all-good": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 869,
+   "en": "It's all good.",
+   "vi": "Tất cả đều tốt."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4689,
+   "en": "Humiliating. It's all good.",
+   "vi": "- Thật xấu hổ. - Không có gì."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5415,
+   "en": "Got a lot of work to do. It's all good.",
+   "vi": "Tôi còn nhiều việc phải làm. Tất cả đều ổn."
+  }
+ ],
  "not-at-all": [
   {
    "show": "The Intern",
@@ -8341,24 +9151,14 @@
    "vi": "Chào. Tôi là Fiona. Chia buồn cùng anh."
   }
  ],
- "icebreaker": [
+ "first-date": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 4861,
-   "en": "A real icebreaker, don't ya think?",
-   "vi": "Đề tài nói chuyện tuyệt vời, cô nghĩ vậy không?"
-  }
- ],
- "on-fire": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 4942,
-   "en": "- Did you see the Yankees last night? They were on fire.",
-   "vi": "- Tối qua ông có xem Yankees không? - Họ đúng là được lắp tên lửa."
+   "t": 4858,
+   "en": "to take all first dates to a funeral. Yeah.",
+   "vi": "buổi hẹn đầu tiên ở đám ma là một ý tưởng hay."
   }
  ],
  "feel-sick": [
@@ -8415,6 +9215,24 @@
    "vi": "Được rồi. Đồ màu hồng."
   }
  ],
+ "help-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2129,
+   "en": "I just wanted to say thank you for helping out",
+   "vi": "Tôi chỉ muốn cảm ơn ông vì đã giúp"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5030,
+   "en": "Hi, Emily. I'm helping Matt and Jules out today.",
+   "vi": "- Jane. - Emily. Chào cô, Emily. Hôm nay tôi giúp Matt và Jules một tay."
+  }
+ ],
  "make-proud": [
   {
    "show": "The Intern",
@@ -8423,6 +9241,16 @@
    "t": 5048,
    "en": "Must make you guys proud, huh?",
    "vi": "Hẳn các cô tự hào lắm nhỉ?"
+  }
+ ],
+ "good-for-you": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5054,
+   "en": "So, bravo, good for her. Right?",
+   "vi": "Thật dũng cảm, mừng cho cô ấy. Đúng không?"
   }
  ],
  "hit-the-road": [
@@ -8443,6 +9271,42 @@
    "vi": "Tôi lấy gì cho ông ăn trước khi đi nhé?"
   }
  ],
+ "bite-to-eat": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5228,
+   "en": "Want a cup of coffee or a bite to eat?",
+   "vi": "Một cốc cà phê hay gì đó để ăn chăng?"
+  }
+ ],
+ "im-good-thanks": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2013,
+   "en": "I'm good. I'm actually kind of nauseous, so...",
+   "vi": "Tôi ổn. Thật ra tôi hơi nôn nao, nên..."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4701,
+   "en": "I'm good now.",
+   "vi": "Giờ tôi ổn rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5231,
+   "en": "No, I'm good, thanks.",
+   "vi": "Không, tôi ổn, cảm ơn."
+  }
+ ],
  "give-trouble": [
   {
    "show": "The Intern",
@@ -8461,6 +9325,34 @@
    "t": 5237,
    "en": "She wasn't feeling so great at the party, so we left early,",
    "vi": "Ở bữa tiệc nó thấy không khỏe, nên bọn tôi về sớm,"
+  }
+ ],
+ "take-a-nap": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5241,
+   "en": "so I let her get a nap in.",
+   "vi": "nên tôi để yên cho nó ngủ."
+  }
+ ],
+ "so-nice-of-you": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4766,
+   "en": "Really so nice of you to do this. Most women would have just rescheduled.",
+   "vi": "Cô thật tốt vì đã đồng ý chuyện này. Những phụ nữ khác đã hẹn lần sau rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5243,
+   "en": "So nice of you. Thank you.",
+   "vi": "Ông thật tốt. Cảm ơn ông."
   }
  ],
  "i-guess": [
@@ -8561,36 +9453,6 @@
    "vi": "Có lẽ cô đến đây vì cô muốn nghe điều gì đó đại loại như thế."
   }
  ],
- "downtime": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 5255,
-   "en": "Um, I guess I just needed a little downtime.",
-   "vi": "Có lẽ tôi chỉ cần nghỉ ngơi một chút."
-  }
- ],
- "your-take-on": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 5264,
-   "en": "What's your whole take on the CEO thing?",
-   "vi": "Ông nghĩ thế nào về vụ CEO này?"
-  }
- ],
- "lot-on-shoulders": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 5278,
-   "en": "She's got a lot on her shoulders.",
-   "vi": "Gánh nặng trên vai cô ấy rất lớn."
-  }
- ],
  "deserve": [
   {
    "show": "The Intern",
@@ -8607,6 +9469,24 @@
    "t": 5318,
    "en": "Yeah, she does deserve it.",
    "vi": "Đúng thế, cô ấy xứng đáng."
+  }
+ ],
+ "why-dont-you": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1853,
+   "en": "Why don't you tell her you can't drive her today,",
+   "vi": "Anh bảo cô ấy là hôm nay không lái xe được,"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5400,
+   "en": "Why don't you go see Fiona, the masseuse,",
+   "vi": "Sao ông không đi gặp Fiona để mát-xa"
   }
  ],
  "lots-to-do": [
@@ -8647,30 +9527,14 @@
    "vi": "- Cameron gọi điện. - Được."
   }
  ],
- "sensitive": [
-  {
-   "show": "Friends",
-   "season": 1,
-   "episode": 5,
-   "t": 478,
-   "en": "It, what? It says I'm a sensitive, warm kind of guy",
-   "vi": "Tôi...Nó... Sao chứ? Nó chứng minh tôi là người đàn ông ấm áp và nhạy cảm mà."
-  },
+ "big-girl": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 5471,
-   "en": "You know, I'm a sensitive man.",
-   "vi": "Cô biết không, tôi là một người nhạy cảm."
-  },
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 5490,
-   "en": "That you're a sensitive bowl of mush?",
-   "vi": "Vì ông là một bát bùn nhão."
+   "t": 5455,
+   "en": "I'm a big girl. I'll be fine.",
+   "vi": "Tôi lớn rồi. Tôi sẽ ổn thôi."
   }
  ],
  "its-a-sign": [
@@ -8745,6 +9609,16 @@
    "vi": "Ta không phải nói về công việc hay gì."
   }
  ],
+ "what-should-we": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5699,
+   "en": "All right. What should we talk about?",
+   "vi": "Được rồi. Ta nên nói chuyện gì đây?"
+  }
+ ],
  "what-was-it-like": [
   {
    "show": "The Intern",
@@ -8765,32 +9639,24 @@
    "vi": "Cô biết người ta vẫn hay nói về già cùng nhau không?"
   }
  ],
- "pull-off": [
-  {
-   "show": "Friends",
-   "season": 1,
-   "episode": 5,
-   "t": 918,
-   "en": "It's just like pulling off a band-aid.",
-   "vi": "Này, cậu có thể làm được. Giống như bóc băng vết thương ra thôi."
-  },
+ "are-you-hungry": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 5745,
-   "en": "That's a hard thing to pull off.",
-   "vi": "Cái đó rất khó."
+   "t": 5759,
+   "en": "Are you hungry?",
+   "vi": "Ông có đói không?"
   }
  ],
- "envy": [
+ "the-whole-thing": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 5755,
-   "en": "God, I envy that.",
-   "vi": "Trời ạ, tôi thật ghen tị."
+   "t": 5768,
+   "en": "Yup. I'm just gonna bring the whole thing.",
+   "vi": "Đúng thế. Tôi cứ mang tất cả ra."
   }
  ],
  "go-crazy": [
@@ -8801,6 +9667,16 @@
    "t": 5777,
    "en": "Let's go crazy.",
    "vi": "Ta tới bến đi."
+  }
+ ],
+ "what-does-that-mean": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5804,
+   "en": "What does that mean?",
+   "vi": "Nghĩa là sao?"
   }
  ],
  "how-long-have-you": [
@@ -8831,14 +9707,88 @@
    "vi": "Giờ anh nhìn thấy em sẵn sàng từ bỏ tất cả vì anh."
   }
  ],
- "faith-in": [
+ "i-get-that": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 5914,
-   "en": "I have faith in us",
-   "vi": "Tôi có niềm tin ở chúng tôi"
+   "t": 624,
+   "en": "Oh, no, no. Yeah, I get it.",
+   "vi": "Không, không. À, tôi hiểu rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1469,
+   "en": "And look, I get it. There's only so many hours in the day.",
+   "vi": "Và tôi hiểu chứ. Một ngày chỉ có ngần ấy thời gian."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1703,
+   "en": "No, I get it.",
+   "vi": "Không, tôi hiểu mà."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1968,
+   "en": "and I get it. He's major.",
+   "vi": "và tôi hiểu. Ông ta là hàng khủng."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3835,
+   "en": "Yeah, no, I get it.",
+   "vi": "Ừ, không, tôi hiểu."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5881,
+   "en": "He is the one doing something wrong. I get that.",
+   "vi": "Anh ấy sai. Tôi hiểu."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5905,
+   "en": "It would be unusual. I get that.",
+   "vi": "- Sẽ là hiếm gặp. - Tôi biết thế."
+  }
+ ],
+ "stay-together": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5931,
+   "en": "\"Staying together after the affair.\"",
+   "vi": "\"Ở lại sau ngoại tình.\""
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5933,
+   "en": "And a lot of couples, I mean, a lot stay together.",
+   "vi": "Và nhiều đôi, ý tôi là, rất nhiều, đã ở lại với nhau."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6051,
+   "en": "Not that, that is a reason to stay together.",
+   "vi": "Không phải đó là lý do tiếp tục sống với nhau."
   }
  ],
  "give-up-on": [
@@ -8851,36 +9801,6 @@
    "vi": "Tôi không muốn từ bỏ anh ấy."
   }
  ],
- "know-better": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 5945,
-   "en": "I know him, and I know he knows better.",
-   "vi": "Tôi hiểu anh ấy, và tôi biết anh ấy đủ khôn ngoan."
-  }
- ],
- "back-on-track": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 5981,
-   "en": "will help me get my life back on track.",
-   "vi": "sẽ giúp tôi trở lại đúng hướng."
-  }
- ],
- "such-is-life": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 5995,
-   "en": "Me, too. But such is life, my friend.",
-   "vi": "Tôi cũng thế. Nhưng cuộc đời tôi là vậy đấy."
-  }
- ],
  "get-divorced": [
   {
    "show": "The Intern",
@@ -8891,7 +9811,7 @@
    "vi": "Còn nữa, nếu bọn tôi ly dị, anh ấy sẽ tái hôn."
   }
  ],
- "keep-me-up": [
+ "middle-of-night": [
   {
    "show": "The Intern",
    "season": 0,
@@ -8987,32 +9907,50 @@
    "vi": "\"Tốt cho chúng ta\" có nghĩa là..."
   }
  ],
- "call-the-shots": [
+ "find-a-place": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 6356,
-   "en": "I figure if someone else can call some of the shots at work, then maybe",
-   "vi": "Em nghĩ nếu có người có thể ra quyết định một số việc ở công ty, thì có lẽ..."
-  }
- ],
- "get-back-to": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 3517,
-   "en": "Um, you know the best way to get back to headquarters?",
-   "vi": "Cô có biết đường ngắn nhất về trụ sở chính không?"
+   "t": 1796,
+   "en": "My parents gave me two weeks to find a place,",
+   "vi": "Bố mẹ tôi cho tôi hai tuần để tìm chỗ ở,"
   },
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 6360,
-   "en": "we can get back to where we were 18 months ago.",
-   "vi": "ta có thể quay lại như 18 tháng trước."
+   "t": 6449,
+   "en": "Yeah, Ben's been putting me up until I can find a place.",
+   "vi": "Ừ, Ben cho tôi ở nhờ cho đến khi tôi tìm được nhà."
+  }
+ ],
+ "who-knew": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4796,
+   "en": "We had plans. Who knew this was gonna happen?",
+   "vi": "Bọn tôi có kế hoạch. Ai biết được sẽ có vụ này?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6490,
+   "en": "You and Fiona, huh? Who knew.",
+   "vi": "Ông và Fiona hả? Ai mà ngờ."
+  }
+ ],
+ "hope-thats-okay": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6515,
+   "en": "so I thought I'd come by. I hope that's okay.",
+   "vi": "nên tôi tới đây. Hy vọng là không sao."
   }
  ],
  "right-thing-to-do": [
@@ -9049,14 +9987,14 @@
    "vi": "tôi vẫn cảm thấy đó là việc đúng."
   }
  ],
- "add-up": [
+ "give-directions": [
   {
    "show": "The Intern",
    "season": 0,
    "episode": 0,
-   "t": 6589,
-   "en": "I don't see how that adds up.",
-   "vi": "Tôi thấy không hợp lý."
+   "t": 6544,
+   "en": "You were giving me the wrong directions and all that?",
+   "vi": "Cô chỉ đường sai cho tôi ấy?"
   }
  ],
  "by-the-way": [
@@ -9093,6 +10031,24 @@
    "vi": "Mà nhân tiện, tôi rất thích ngôi nhà của ông."
   }
  ],
+ "something-to-show-you": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6677,
+   "en": "Jules, I have something cool to show you.",
+   "vi": "Jules, tôi có cái này hay lắm cho chị xem."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6962,
+   "en": "Got something good to tell you.",
+   "vi": "Tôi có chuyện vui để kể với ông."
+  }
+ ],
  "show-up": [
   {
    "show": "The Intern",
@@ -9101,6 +10057,24 @@
    "t": 6680,
    "en": "about a bride whose bridesmaids' dresses showed up in gray,",
    "vi": "về váy phù dâu được giao có màu ghi,"
+  }
+ ],
+ "check-this-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 521,
+   "en": "\"Five Girls, One Shirt\" or \"Check Out The Fit\"?",
+   "vi": "\"Năm Cô, Một Áo\" hay \"Xem Dáng Này\"?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6689,
+   "en": "Check this out. -",
+   "vi": "Xem đi này."
   }
  ],
  "feel-right": [
@@ -9139,16 +10113,6 @@
    "vi": "Không, nó đã chấm dứt rồi."
   }
  ],
- "along-the-way": [
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 6779,
-   "en": "And then somewhere along the way...",
-   "vi": "Nhưng rồi đâu đó trong quá trình..."
-  }
- ],
  "get-lost": [
   {
    "show": "The Intern",
@@ -9167,6 +10131,16 @@
    "t": 6794,
    "en": "It's a confusing world out there, and who I am got messed up for a minute.",
    "vi": "Thế giới ngoài kia thật phức tạp, và con người của anh bị lạc mất một phút."
+  }
+ ],
+ "make-it-right": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6822,
+   "en": "Let me make it right again.",
+   "vi": "Hãy để anh sửa sai."
   }
  ],
  "change-mind": [
@@ -9205,6 +10179,1136 @@
    "t": 6911,
    "en": "Do you know where Ben is?",
    "vi": "Bà có biết Ben đâu không?"
+  }
+ ],
+ "doing-it-right": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6959,
+   "en": "Am I doing it right? Almost.",
+   "vi": "- Tôi làm có đúng không? - Gần đúng."
+  }
+ ],
+ "tell-me-when": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6964,
+   "en": "Great. Tell me when we're done.",
+   "vi": "Tuyệt. Khi nào xong kể cho tôi."
+  }
+ ],
+ "time-on-hands": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 77,
+   "en": "As you can imagine, that's given me some time on my hands.",
+   "vi": "Như bạn có thể hình dung, tôi có khá nhiều thời gian."
+  }
+ ],
+ "ton-of-bricks": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 100,
+   "en": "hit me like a ton of bricks.",
+   "vi": "đè nặng như một hòn đá tảng."
+  }
+ ],
+ "rain-or-shine": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 110,
+   "en": "Come rain or shine, I'm at my Starbucks by 7:15.",
+   "vi": "Dù nắng hay mưa, tôi có mặt ở Starbucks gần nhà trước 7:15."
+  }
+ ],
+ "to-pieces": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 155,
+   "en": "They're great. I love 'em to pieces.",
+   "vi": "Mọi người rất tuyệt. Tôi yêu chúng."
+  }
+ ],
+ "corner-of-eye": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 177,
+   "en": "and caught your flyer out of the corner of my eye.",
+   "vi": "tôi thoáng nhìn thấy tờ rơi của các anh."
+  }
+ ],
+ "roll-up-sleeves": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 205,
+   "en": "\"and a roll-up-your-sleeves attitude.\"",
+   "vi": "và thái độ cầu tiến tích cực.\""
+  }
+ ],
+ "rain-check": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 257,
+   "en": "but okay if we take a rain check?",
+   "vi": "nhưng để lần sau nhé?"
+  }
+ ],
+ "not-getting-younger": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 269,
+   "en": "You're not getting any younger.",
+   "vi": "Anh không trẻ lại thêm nữa đâu."
+  }
+ ],
+ "eager-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 317,
+   "en": "But I'll get there. Eager to learn.",
+   "vi": "Nhưng tôi sẽ học được. Ham học hỏi."
+  }
+ ],
+ "good-in-a-crisis": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 322,
+   "en": "I'm loyal, I'm trustworthy, and I'm good in a crisis.",
+   "vi": "Tôi trung thành, đáng tin cậy, và ứng xử tốt trong khủng hoảng."
+  }
+ ],
+ "business-as-usual": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 574,
+   "en": "\"Business as usual\" is not really our motto,",
+   "vi": "\"Công việc thường ngày\" không phải phong cách ở đây,"
+  }
+ ],
+ "as-opposed-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 702,
+   "en": "as opposed to somebody who spent",
+   "vi": "so với một người dành"
+  }
+ ],
+ "set-the-tone": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 723,
+   "en": "Because you have to set the tone.",
+   "vi": "Vì cô phải làm gương."
+  }
+ ],
+ "back-in-action": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 775,
+   "en": "Back in action.",
+   "vi": "Quay lại làm việc."
+  }
+ ],
+ "record-high": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 848,
+   "en": "We just hit a record high of 2,500 likes on Instagram.",
+   "vi": "Chúng ta vừa đạt mức kỷ lục 2.500 lượt thích trên Instagram."
+  }
+ ],
+ "weird-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1048,
+   "en": "Yeah, she hates when people don't blink. It weirds her out.",
+   "vi": "Phải, người không chớp mắt làm chị ấy mất tự nhiên."
+  }
+ ],
+ "set-example": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1085,
+   "en": "for me to set an example for the rest of the team.",
+   "vi": "để tôi làm gương cho tất cả mọi người."
+  }
+ ],
+ "old-school": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1137,
+   "en": "No, it's fine. Old-school.",
+   "vi": "Không, không sao. Cổ điển."
+  }
+ ],
+ "stand-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1140,
+   "en": "Exactly. At least I'll stand out.",
+   "vi": "Chính xác. Ít nhất tôi sẽ nổi trội."
+  }
+ ],
+ "by-the-book": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1445,
+   "en": "My methods aren't by the book?",
+   "vi": "Các phương pháp của tôi không theo truyền thống?"
+  }
+ ],
+ "play-catch-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1472,
+   "en": "We're all playing catch-up.",
+   "vi": "Chúng ta đều phải cố bắt kịp."
+  }
+ ],
+ "off-your-plate": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1498,
+   "en": "could take some things off your plate.",
+   "vi": "có thể đỡ cô một số việc. Có vậy thôi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6056,
+   "en": "Let's take that one off your plate right now.",
+   "vi": "Giờ ta giải quyết chuyện đó luôn."
+  }
+ ],
+ "happen-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1844,
+   "en": "but I just happen to have looked out the window,",
+   "vi": "nhưng vừa rồi tôi tình cờ nhìn xuống,"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3709,
+   "en": "I happen to think you do a lot of things right.",
+   "vi": "Tôi thì cho là cô làm tốt rất nhiều việc."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6061,
+   "en": "I happen to have space, okay?",
+   "vi": "Tình cờ tôi có đủ chỗ, được chứ?"
+  }
+ ],
+ "cover-for": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1889,
+   "en": "I'm happy to cover for Mike.",
+   "vi": "Tôi rất sẵn lòng thay cho Mike."
+  }
+ ],
+ "strictly-confidential": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1912,
+   "en": "And everything you hear in the car is strictly confidential.",
+   "vi": "Và tất cả mọi thứ ông nghe được trong xe là tuyệt mật."
+  }
+ ],
+ "goes-without-saying": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1914,
+   "en": "Okay? Goes without saying.",
+   "vi": "- Được chứ? - Không cần phải nói."
+  }
+ ],
+ "more-likely-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1935,
+   "en": "It seems like they're 38% more likely to experience major weight gain",
+   "vi": "Có vẻ như khả năng tăng cân nhanh chóng của họ nhiều hơn 38%"
+  }
+ ],
+ "compared-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1939,
+   "en": "compared to women who slept seven hours a night.",
+   "vi": "so với những phụ nữ ngủ bảy tiếng một đêm."
+  }
+ ],
+ "word-travels-fast": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2066,
+   "en": "Word travels fast.",
+   "vi": "Tin đi nhanh nhỉ."
+  }
+ ],
+ "know-it-all": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2071,
+   "en": "I thought he was a condescending, sexist know-it-all",
+   "vi": "Ông ta là kẻ khệnh khạng, coi thường phụ nữ, biết tuốt"
+  }
+ ],
+ "be-square": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2099,
+   "en": "Be there or be square.",
+   "vi": "Không gặp không về."
+  }
+ ],
+ "not-to-mention": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2211,
+   "en": "Not to mention that we had an accident with mine,",
+   "vi": "Đấy là chưa kể bên anh gặp một tai nạn,"
+  }
+ ],
+ "beyond-adj": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2225,
+   "en": "I am so happy at you. I'm beyond happy at you.",
+   "vi": "Mẹ rất vui vì con. Con làm mẹ hơn cả vui."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3974,
+   "en": "Well, we just found out he's beyond interested.",
+   "vi": "À, bọn em vừa được biết là ông ta còn hơn cả có hứng."
+  }
+ ],
+ "crack-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2374,
+   "en": "Cracks me up.",
+   "vi": "Anh phá ra cười."
+  }
+ ],
+ "loud-and-clear": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2468,
+   "en": "And you're hearing me, right? Loud and clear, boss.",
+   "vi": "- Và ông nghe thấy tôi nói, đúng không? - To và rõ, sếp."
+  }
+ ],
+ "slammed": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1476,
+   "en": "Customer service is slammed.",
+   "vi": "Dịch vụ khách hàng không kịp thở."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2587,
+   "en": "Oh, I'm so slammed next week.",
+   "vi": "Tuần tới em bận lắm."
+  }
+ ],
+ "stay-at-home": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2641,
+   "en": "They actually prefer to be called stay-at-home dads.",
+   "vi": "Thật ra họ thích được gọi là các ông bố ở nhà hơn."
+  }
+ ],
+ "take-off": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2653,
+   "en": "but, um, when About The Fit took off,",
+   "vi": "nhưng khi About The Fit thành công,"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4205,
+   "en": "Me and the boys take off, we break into your mom's house,",
+   "vi": "Tôi và đám con trai đi tới đó, đột nhập vào nhà mẹ cô,"
+  }
+ ],
+ "save-butt": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2658,
+   "en": "Totally saved our butts.",
+   "vi": "Cứu cả nhà chúng tôi."
+  }
+ ],
+ "high-road": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2734,
+   "en": "Taking the high road is exhausting.",
+   "vi": "Ra vành ra vẻ thật mệt mỏi."
+  }
+ ],
+ "dress-to-impress": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2981,
+   "en": "Dress to impress, Lewis.",
+   "vi": "Mặc để gây ấn tượng, Lewis."
+  }
+ ],
+ "tuck-in": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2987,
+   "en": "Tuck in the shirt. Why doesn't anybody tuck anything in anymore?",
+   "vi": "Dắt áo vào. Sao giờ không ai dắt cái gì vào trong nữa nhỉ?"
+  }
+ ],
+ "force-of-habit": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3055,
+   "en": "Well, force of habit.",
+   "vi": "À, sức mạnh của thói quen."
+  }
+ ],
+ "end-of-the-day": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3236,
+   "en": "I just knew, at the end of the day, that a woman with a glass of wine",
+   "vi": "Tôi chỉ biết là, đến cuối ngày, một phụ nữ với một ly rượu"
+  }
+ ],
+ "hold-your-horses": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3525,
+   "en": "Hold your horses, maniac!",
+   "vi": "Từ từ nào, đồ điên!"
+  }
+ ],
+ "private-person": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3568,
+   "en": "Look, I have a lot going on, and I'm a very private person.",
+   "vi": "Xem này, đang có nhiều việc xảy ra quá, và tôi là một người rất kín đáo."
+  }
+ ],
+ "could-use": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3592,
+   "en": "And I could use that.",
+   "vi": "Và tôi cần nó."
+  }
+ ],
+ "jump-the-gun": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3615,
+   "en": "that I jumped the gun and I made you feel...",
+   "vi": "quyết định vội vàng và khiến ông..."
+  }
+ ],
+ "put-someone-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3874,
+   "en": "and I'm gonna put you up for a few weeks. Obviously.",
+   "vi": "và tôi sẽ cho cậu ở nhờ vài tuần. Rõ ràng là thế."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6449,
+   "en": "Yeah, Ben's been putting me up until I can find a place.",
+   "vi": "Ừ, Ben cho tôi ở nhờ cho đến khi tôi tìm được nhà."
+  }
+ ],
+ "too-much-to-ask": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3932,
+   "en": "Will you wake me in the morning, or is that too much to ask?",
+   "vi": "Buổi sáng ông gọi tôi dậy được không, hay thế là quá đáng?"
+  }
+ ],
+ "flip-out": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3982,
+   "en": "Everyone's flipping out about it,",
+   "vi": "Vì nó ai cũng kích động,"
+  }
+ ],
+ "on-the-fence": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3983,
+   "en": "but you know I'm still on the fence at best.",
+   "vi": "nhưng anh biết là em thì vẫn do dự."
+  }
+ ],
+ "for-the-record": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4042,
+   "en": "And for the record, it's never been my turn.",
+   "vi": "Và nói lại, tôi chưa bao giờ đến lượt cả."
+  }
+ ],
+ "lay-it-on-me": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4116,
+   "en": "What? Okay. Lay it on me.",
+   "vi": "Cái gì? Được rồi. Nói tôi nghe."
+  }
+ ],
+ "shut-down": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4126,
+   "en": "We have to get them all back, shut down the warehouse...",
+   "vi": "Ta phải thu hồi tất cả lại, đóng cửa nhà kho,"
+  }
+ ],
+ "break-into": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4205,
+   "en": "Me and the boys take off, we break into your mom's house,",
+   "vi": "Tôi và đám con trai đi tới đó, đột nhập vào nhà mẹ cô,"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4211,
+   "en": "Break into her house and steal the computer?",
+   "vi": "Đột nhập vào nhà bà ấy lấy cái máy tính?"
+  }
+ ],
+ "good-deed": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4226,
+   "en": "The woman has a heart condition. Think of it as a good deed.",
+   "vi": "Bà ấy bị bệnh tim. Hãy cho đó là việc tốt đi."
+  }
+ ],
+ "bad-influence": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4228,
+   "en": "I never thought you'd be a bad influence on me, Whittaker.",
+   "vi": "Tôi chưa từng nghĩ là ông sẽ xúi giục tôi làm chuyện xẩu đấy."
+  }
+ ],
+ "win-win": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4243,
+   "en": "Jules said she'd buy her a new one, so it's a win-win.",
+   "vi": "Jules nói sẽ mua cho bà ấy cái mới, vậy là hai bên đều có lợi."
+  }
+ ],
+ "self-explanatory": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4263,
+   "en": "I think that's kind of self-explanatory.",
+   "vi": "Tôi tưởng điều đó đã rõ ràng."
+  }
+ ],
+ "behind-the-wheel": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4276,
+   "en": "You're behind the wheel.",
+   "vi": "Cậu sẽ đợi trong xe."
+  }
+ ],
+ "on-hold": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4316,
+   "en": "She put me on hold. What is wrong with that girl?",
+   "vi": "Bắt tôi chờ. Cô ta làm sao thế?"
+  }
+ ],
+ "go-off": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4335,
+   "en": "Yes, she does. I'm in her kitchen. It's about to go off.",
+   "vi": "Có đấy. Tôi đang ở trong bếp. Nó sắp báo động rồi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5617,
+   "en": "Are you okay? This alarm going off",
+   "vi": "- Cô ổn chứ? - Chuông báo cháy này"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5632,
+   "en": "a smoke alarm went off in one of the rooms,",
+   "vi": "một chuông báo khói bị kích hoạt trong phòng,"
+  }
+ ],
+ "scare-off": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4345,
+   "en": "It's not connected. It's just to scare off burglars.",
+   "vi": "Nó không kết nối. Chỉ để dọa trộm thôi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4347,
+   "en": "She says it's fake. It's just to scare off burglars.",
+   "vi": "Cô ấy nói nó là giả. Để dọa trộm thôi."
+  }
+ ],
+ "commit-a-crime": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4422,
+   "en": "I'm gonna be a felon and I have not committed a crime!",
+   "vi": "Tôi sẽ trở thành tội phạm mà chưa hề phạm tội lần nào!"
+  }
+ ],
+ "pull-it-together": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4425,
+   "en": "Davis, pull it together.",
+   "vi": "Davis, trấn tĩnh lại đi."
+  }
+ ],
+ "through-the-roof": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4488,
+   "en": "I'm sure my blood pressure was through the roof.",
+   "vi": "Nhưng huyết áp của tôi đã vọt lên mái nhà."
+  }
+ ],
+ "above-and-beyond": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4499,
+   "en": "So above and beyond and brave and loyal, I am indebted to you forever.",
+   "vi": "trên cả nghĩa vụ và công việc và dũng cảm và trung thành, tôi nợ mọi người mãi mãi."
+  }
+ ],
+ "big-picture": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4575,
+   "en": "This is a problem in the big picture.",
+   "vi": "Đây là vấn đề về xu hướng."
+  }
+ ],
+ "left-behind": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4593,
+   "en": "And I think guys got, maybe not left behind,",
+   "vi": "Và tôi nghĩ là đàn ông có lẽ không phải bị bỏ lại,"
+  }
+ ],
+ "icebreaker": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4861,
+   "en": "A real icebreaker, don't ya think?",
+   "vi": "Đề tài nói chuyện tuyệt vời, cô nghĩ vậy không?"
+  }
+ ],
+ "have-a-ball": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4887,
+   "en": "I'm currently working as an intern, having a ball.",
+   "vi": "Hiện giờ tôi đang làm thực tập sinh, rất vui."
+  }
+ ],
+ "on-fire": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4942,
+   "en": "- Did you see the Yankees last night? They were on fire.",
+   "vi": "- Tối qua ông có xem Yankees không? - Họ đúng là được lắp tên lửa."
+  }
+ ],
+ "tough-crowd": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5069,
+   "en": "Tough crowd, Paigey. You wanna hit the road?",
+   "vi": "Khó đây, Paigey. Cháu có muốn lên đường không?"
+  }
+ ],
+ "downtime": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5255,
+   "en": "Um, I guess I just needed a little downtime.",
+   "vi": "Có lẽ tôi chỉ cần nghỉ ngơi một chút."
+  }
+ ],
+ "your-take-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5264,
+   "en": "What's your whole take on the CEO thing?",
+   "vi": "Ông nghĩ thế nào về vụ CEO này?"
+  }
+ ],
+ "lot-on-shoulders": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5278,
+   "en": "She's got a lot on her shoulders.",
+   "vi": "Gánh nặng trên vai cô ấy rất lớn."
+  }
+ ],
+ "sensitive": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 478,
+   "en": "It, what? It says I'm a sensitive, warm kind of guy",
+   "vi": "Tôi...Nó... Sao chứ? Nó chứng minh tôi là người đàn ông ấm áp và nhạy cảm mà."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5471,
+   "en": "You know, I'm a sensitive man.",
+   "vi": "Cô biết không, tôi là một người nhạy cảm."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5490,
+   "en": "That you're a sensitive bowl of mush?",
+   "vi": "Vì ông là một bát bùn nhão."
+  }
+ ],
+ "carry-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5542,
+   "en": "and all carry-on luggage",
+   "vi": "ngồi thẳng, và tất cả hành lý mang theo"
+  }
+ ],
+ "pull-off": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 918,
+   "en": "It's just like pulling off a band-aid.",
+   "vi": "Này, cậu có thể làm được. Giống như bóc băng vết thương ra thôi."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5745,
+   "en": "That's a hard thing to pull off.",
+   "vi": "Cái đó rất khó."
+  }
+ ],
+ "envy": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5755,
+   "en": "God, I envy that.",
+   "vi": "Trời ạ, tôi thật ghen tị."
+  }
+ ],
+ "run-a-company": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1440,
+   "en": "Am I too inexperienced at running a business?",
+   "vi": "Tôi quá non nớt để điều hành một công ty?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2078,
+   "en": "I think he would run our business",
+   "vi": "tôi nghĩ ông ta sẽ điều hành công ty"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5775,
+   "en": "Benjamin, I run a very big Internet company.",
+   "vi": "Benjamin, tôi điều hành một công ty Internet rất lớn."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6745,
+   "en": "I wanna continue running my company, Matt.",
+   "vi": "Matt, em muốn tiếp tục điều hành công ty của em."
+  }
+ ],
+ "cheat-on": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5798,
+   "en": "Matt is cheating on me.",
+   "vi": "Matt đang lừa dối tôi."
+  }
+ ],
+ "faith-in": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5914,
+   "en": "I have faith in us",
+   "vi": "Tôi có niềm tin ở chúng tôi"
+  }
+ ],
+ "know-better": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5945,
+   "en": "I know him, and I know he knows better.",
+   "vi": "Tôi hiểu anh ấy, và tôi biết anh ấy đủ khôn ngoan."
+  }
+ ],
+ "rising-star": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5966,
+   "en": "Yeah, he was. He was a rising star.",
+   "vi": "Đúng vậy đấy. Anh ấy là ngôi sao đang lên."
+  }
+ ],
+ "back-on-track": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5981,
+   "en": "will help me get my life back on track.",
+   "vi": "sẽ giúp tôi trở lại đúng hướng."
+  }
+ ],
+ "such-is-life": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5995,
+   "en": "Me, too. But such is life, my friend.",
+   "vi": "Tôi cũng thế. Nhưng cuộc đời tôi là vậy đấy."
+  }
+ ],
+ "keep-me-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6031,
+   "en": "Forgive me, but this does keep me up in the middle of the night.",
+   "vi": "Thứ lỗi cho tôi, nhưng đúng là chuyện này làm tôi thức giấc giữa đêm."
+  }
+ ],
+ "call-the-shots": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6356,
+   "en": "I figure if someone else can call some of the shots at work, then maybe",
+   "vi": "Em nghĩ nếu có người có thể ra quyết định một số việc ở công ty, thì có lẽ..."
+  }
+ ],
+ "get-back-to": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3517,
+   "en": "Um, you know the best way to get back to headquarters?",
+   "vi": "Cô có biết đường ngắn nhất về trụ sở chính không?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6360,
+   "en": "we can get back to where we were 18 months ago.",
+   "vi": "ta có thể quay lại như 18 tháng trước."
+  }
+ ],
+ "field-trip": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6512,
+   "en": "And Matt and Paige left an hour ago for a field trip,",
+   "vi": "Và Matt và Paige đi tham quan từ một tiếng trước,"
+  }
+ ],
+ "add-up": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6589,
+   "en": "I don't see how that adds up.",
+   "vi": "Tôi thấy không hợp lý."
+  }
+ ],
+ "customer-service": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 434,
+   "en": "You see why I take customer service calls?",
+   "vi": "Cô hiểu vì sao tôi nhận điện thoại khách hàng chưa?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1476,
+   "en": "Customer service is slammed.",
+   "vi": "Dịch vụ khách hàng không kịp thở."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6679,
+   "en": "Do you remember taking a customer service call",
+   "vi": "Chị có nhớ nghe một cuộc gọi của khách hàng"
+  }
+ ],
+ "along-the-way": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 6779,
+   "en": "And then somewhere along the way...",
+   "vi": "Nhưng rồi đâu đó trong quá trình..."
   }
  ]
 }
