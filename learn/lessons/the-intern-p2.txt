@@ -13,7 +13,6 @@
 
 # not-gonna-happen | That's not going to happen. | Chuyện đó không thể xảy ra đâu. | A2 | 29:59
 L My parents gave me two weeks to find a place, and {that's just not gonna happen}. | Ba mẹ cho em hai tuần để tìm chỗ ở, mà chuyện đó thì không thể nào được đâu.
-H and {that's just not gonna happen}
 S Davis bị ba mẹ giục dọn ra riêng và đang rất lo vì chưa tìm được nhà.
 U Nói nhanh là "That's not gonna happen" hoặc "It's not gonna happen". Thêm "just" để nhấn mạnh.
 T Nếu ai xin bạn điều gì mà bạn đáp "That's not going to happen", câu này nghe khá cứng, giống như "Đừng có mơ". Với bạn thân thì được. Khi cần lịch sự, hãy nói "I'm sorry, I'm afraid I can't".
@@ -27,7 +26,6 @@ P \bnot (gonna|going to) happen\b
 
 # in-no-rush | be in no rush | không vội | B1 | 30:02
 L Hey, {I'm in no rush}, but apparently they are. | Cháu thì không vội, nhưng có vẻ ba mẹ cháu vội.
-H {I'm in no rush}
 S Davis bị ba mẹ cho hai tuần để tìm chỗ ở riêng.
 U I'm in no rush = I'm not in a rush. Nói với người khác: There's no rush. Take your time.
 T "I'm in a rush" là mình đang vội, còn "I'm in no rush" là mình không vội. Muốn bảo người khác cứ từ từ, hãy nói "There's no rush" hoặc "Take your time", nghe rất lịch sự.
@@ -54,7 +52,6 @@ P \b(i'm|i am|we're|we are) out of\b
 
 # not-so-hot | not feel so hot | thấy không được khỏe | B1 | 31:16
 L I'm sorry to do this, but I'm actually {not feeling so hot}. | Xin lỗi cô, nhưng thật ra tôi thấy không được khỏe lắm.
-H but I'm actually {not feeling so hot}
 S Ông Mike, tài xế của Jules, thấy trong người khó chịu nên nhờ Ben lái xe thay.
 U I'm not feeling so hot / I don't feel so hot. Cách nói thân mật của "I don't feel well".
 T Câu "I'm not feeling so hot" không nói về nóng hay lạnh, nó nghĩa là "mình thấy không khỏe". Khi nói với bác sĩ, câu rõ ràng hơn là "I don't feel well". Muốn nói trời nóng, hãy nói "It's hot".
@@ -68,7 +65,6 @@ P \bnot feeling (so|too|very) (hot|great|good)\b
 
 # day-off | take the day off | nghỉ làm một ngày | A2 | 31:21
 L No, you should {take the day off} and feel better, okay? | Không sao, anh nên nghỉ một ngày cho khỏe nhé.
-H you should {take the day off}
 S Anh tài xế Mike nói mình không khỏe, Jules cho anh nghỉ.
 U take the day off, take a week off. Ngày nghỉ của mình: my day off.
 T "Take a day off" là xin nghỉ làm một ngày. "Take off" đứng riêng lại nghĩa là máy bay cất cánh hoặc cởi đồ ra. Nếu nói về ngày lễ, hãy dùng "holiday": "Tomorrow is a holiday".
@@ -82,7 +78,6 @@ P \b(take|takes|took|taking) (the|a) day off\b
 
 # hope-you-dont-mind | I hope you don't mind | Mong bạn không phiền | A2 | 31:40
 L {I hope you don't mind} if I don't get in the front. | Mong bác không phiền nếu tôi không ngồi ghế trước.
-H {I hope you don't mind}
 S Lần đầu Ben lái xe chở Jules, cô ngồi phía sau.
 U I hope you don't mind + if + câu, hoặc nói sau khi đã lỡ làm: I ate your cake. I hope you don't mind.
 T "I hope you don't mind" là báo cho người ta biết một cách lịch sự, thường vì bạn đã làm hoặc sắp làm. Nếu bạn cần xin phép trước, hãy hỏi "Do you mind if...?".
@@ -160,7 +155,6 @@ P \bdon't worry\b
 
 # pick-up-buy | pick up (some food...) | ghé mua, mua giùm | A2 | 34:12
 L Oh, I {picked you up} some soup from a place I know. | À, tôi ghé một quán quen mua cho cô ít súp.
-H I {picked you up} some soup
 S Jules quên ăn cả ngày, nên Ben mua súp gà cho cô.
 U pick up + đồ: pick up some milk. Mua giùm ai: pick me up a coffee.
 T "Pick up" có nhiều nghĩa. "Pick up some soup" là ghé mua súp. "Pick you up at 7" là đón bạn lúc 7 giờ. "Pick up the phone" là bắt máy. Hãy nhìn từ đi sau để hiểu đúng.
@@ -226,7 +220,6 @@ P \bwon't bite\b
 
 # all-by-yourself | (all) by yourself | (hoàn toàn) một mình | A2 | 35:45
 L You started this business {all by yourself} a year and a half ago, and now you have a staff of 220 people. | Một năm rưỡi trước cô tự mình mở công ty này, và giờ cô có 220 nhân viên.
-H You started this business {all by yourself}
 S Ben đưa Jules về nhà và khen cô sau một ngày dài.
 U by myself / yourself / himself / herself... Thêm "all" để nhấn mạnh.
 T "By myself" là một mình, không ai giúp hoặc không ai đi cùng. "Myself" đứng riêng để nhấn mạnh chính mình làm: "I made it myself". Hãy nói "I live by myself", đừng nói "I live myself".
@@ -240,7 +233,6 @@ P \bby (yourself|myself|himself|herself|themselves|ourselves)\b
 
 # hate-to-say | I hate to say it, but... | Tôi không muốn nói ra, nhưng... | B1 | 35:57
 L And {I hate to say it}, but try to get some sleep. | Tôi không muốn nói ra đâu, nhưng cô cố ngủ một chút đi.
-H And {I hate to say it}
 S Cả ngày ai cũng nhắc Jules ngủ, và Ben cũng nhắc, nhưng rất nhẹ nhàng.
 U Đặt trước một điều người nghe có thể không vui. Gần nghĩa: I'm sorry to say this, but...
 T Cụm này làm câu góp ý nhẹ hơn. Nó khác với "I hate you", vì ở đây bạn chỉ thấy ngại phải nói ra. Đừng dùng trước tin vui, vì sẽ nghe rất lạ.
@@ -254,7 +246,6 @@ P \bhate to say (it|this)\b
 
 # get-some-sleep | get some sleep | đi ngủ, ngủ một chút | A2 | 35:57
 L And I hate to say it, but try to {get some sleep}. | Và tôi ngại nói ra, nhưng cô ráng ngủ một chút đi.
-H but try to {get some sleep}
 S Trời đã khuya mà Jules vẫn làm việc. Ben nhắc cô trước khi ra về.
 U get some sleep, get some rest (nghỉ ngơi), get some fresh air (hít thở không khí trong lành).
 T Câu "Get some sleep" là lời quan tâm khi ai đó đang mệt. "Sleep" ở đây không đếm được, nên đừng nói "get a sleep". Muốn nói ngủ trưa, hãy dùng "take a nap".
@@ -339,7 +330,6 @@ P \b(good|great|nice) job\b
 
 # hang-on | hang on | khoan đã, chờ chút | A2 | 37:14
 L Wait, {hang on}. I was waiting for your call. | Ủa khoan đã. Tôi chờ cô gọi nãy giờ đó.
-H Wait, {hang on}
 S Jules đang nói chuyện với Paige thì phải nghe điện thoại của Cameron về buổi gặp CEO.
 U Hang on! / Hang on a second / Hang on a minute. Dùng được khi nói chuyện trực tiếp và khi gọi điện.
 T "Hang on" là "chờ chút", nói với bạn bè, người nhà. Khi nói với khách, hãy lịch sự hơn: "One moment, please". Đừng nhầm với "hang in there", là câu động viên người đang mệt mỏi.
@@ -431,7 +421,6 @@ P \bpass(ed|es|ing)? out\b
 
 # me-time | me time | thời gian cho riêng mình | B1 | 39:48
 L But I'm starting to feel like I need a little {me time}. | Nhưng anh bắt đầu thấy mình cần chút thời gian cho riêng mình.
-H I need a little {me time}
 S Matt ở nhà chăm con cả ngày và thú thật với vợ là anh hơi đuối.
 U some / a little / a bit of me time. Luôn là "me time", dù chủ ngữ là ai: She needs some me time.
 T Đừng đổi "me" theo người nói: vẫn là "She needs some me time", không nói "her time". Cụm này thân mật, hợp khi nói với bạn bè, gia đình. Trong công việc, hãy nói "some time for myself".
@@ -529,7 +518,6 @@ P \byou got it\b
 
 # go-over | go over | xem lại, bàn qua từng điểm | B1 | 42:26
 L Hey, and, honey, uh, before you leave, just gotta {go over} a couple things. | Em ơi, ờ, trước khi em đi, mình xem lại vài việc nhé.
-H just gotta {go over} a couple things
 S Buổi sáng ở nhà Jules, Matt muốn chốt lịch trong tuần.
 U go over + kế hoạch, lịch, bài học: go over the plan, go over my notes.
 T "Go over the plan" là xem lại kế hoạch từng điểm. "Go over to her house" thì là qua nhà cô ấy. Nếu sau "go over" là một nơi chốn, nghĩa sẽ là "đi qua đó".
@@ -608,7 +596,6 @@ P \bprefer(s|red)? to\b
 
 # not-a-problem | It's not a problem. | Không thành vấn đề. | A1 | 44:56
 L No, I can make it. {It's not a problem}. | Không, tôi tự làm được. Không thành vấn đề.
-H {It's not a problem}
 S Mấy bà mẹ ở trường nghĩ Jules quá bận nên khuyên cô mua đồ ăn sẵn.
 U It's not a problem. / Not a problem. / No problem! Dùng khi nhận lời giúp hoặc khi ai xin lỗi mình.
 T Đừng nói "No problem" khi ai chê hoặc phàn nàn với bạn. Câu này chỉ hợp khi người ta nhờ, cảm ơn hoặc xin lỗi bạn.
@@ -664,7 +651,6 @@ P \bmake a (right|left)\b
 
 # let-me-know | Let me know if... | Cần gì thì nói mình biết nha. | A2 | 46:44
 L "Good meeting you." "{Let me know} if you need anything." | "Rất vui được gặp anh." "Cần gì thì cứ cho tôi biết nhé."
-H {Let me know} if you need anything
 S Ở nhà kho, lúc Ben chào ra về thì có người dặn là cần gì cứ nói.
 U Let me know if + câu: Let me know if you need help. / Let me know + từ để hỏi: Let me know what time.
 T "Let me know" lịch sự và nhẹ hơn "Tell me". Khi nhắn tin công việc, câu "Let me know what you think" rất hay được dùng để hỏi ý kiến.
@@ -691,7 +677,6 @@ P \bpick(ed|ing|s)? (me|you|him|her|us|them) up\?|\bpick her up\b
 
 # i-knew-it | I knew it! | Biết ngay mà! | A2 | 48:34
 L I knew you were gonna be a good guy. {I knew it}. | Em biết anh sẽ là người tốt mà. Biết ngay mà.
-H {I knew it}
 S Fiona mát-xa cho Ben và nói cô thấy anh là người tốt ngay từ đầu.
 U I knew it! nói khi điều mình đoán là đúng. Nói rõ hơn: I knew you would come. (Mình biết là bạn sẽ tới mà.)
 T Khi vừa đoán trúng, hãy nói "I knew it!", dùng quá khứ. Câu "I know" chỉ có nghĩa là "Mình biết rồi".
@@ -718,7 +703,6 @@ P \bif i (were|was) you\b
 
 # put-on-clothes | put on (clothes) | mặc vào, mang vào | A2 | 49:37
 L Well, maybe you should {put on} a proper shirt with a collar. | Vậy thì chắc cậu nên mặc một cái áo sơ mi đàng hoàng, có cổ.
-H you should {put on} a proper shirt
 S Lewis sắp giao hàng cho một người nổi tiếng, và Ben khuyên cậu ăn mặc cho chỉnh tề.
 U put on + quần áo, giày, nón, kính, son. Với "it / them" thì phải nói "put it on", "put them on".
 T "Put on" là hành động mặc vào. "Wear" là đang mặc trên người. Hãy nói "Put on your coat, it's cold", và "She's wearing a red coat". Đừng nói "She's putting on a red coat" nếu cô ấy đã mặc xong.
@@ -824,7 +808,6 @@ P \bno way\b
 
 # other-side-of | on the other side of | ở phía bên kia | A2 | 52:40
 L You know the sycamores {on the other side of} the building? | Cô biết mấy cây ngô đồng ở phía bên kia tòa nhà không?
-H {on the other side of} the building
 S Ben kể rằng ngày xưa bác từng làm việc ngay trong tòa nhà này.
 U on the other side of + nơi: the street, the river, the room, the world.
 T "On the other side of the street" là ở bên kia đường. Khi muốn nói "ở đối diện", bạn có thể dùng "across from": "The bank is across from the school".
@@ -864,7 +847,6 @@ P \bbetter late than never\b
 
 # better-things-to-do | have better things to do | có việc khác đáng làm hơn | B1 | 53:12
 L I'd love some, but, really, you've {got better things to do}. | Được vậy thì tôi thích lắm, nhưng thật ra cô còn nhiều việc quan trọng hơn mà.
-H you've {got better things to do}
 S Jules đề nghị giúp Ben lập trang Facebook. Bác ngại vì sợ làm mất thời gian của cô.
 U have (got) better things to do (than + động từ).
 T Nói về người khác như Ben là lịch sự: "bạn còn nhiều việc đáng làm hơn". Nhưng câu "I have better things to do" nói về mình lại nghe khó chịu, giống như "tôi không rảnh cho chuyện này". Khi từ chối, hãy nói "Sorry, I'm a bit busy".
@@ -878,7 +860,6 @@ P \bbetter things to do\b
 
 # look-up | look up | tra, tìm (thông tin) | B1 | 53:22
 L Uh, if you wanna {look up} all those hotties from high school, you do. | Nếu bác muốn tìm lại mấy cô xinh đẹp hồi trung học thì cần đó.
-H if you wanna {look up} all those hotties
 S Jules nói Ben cần một tấm hình cho trang Facebook.
 U look up + từ, địa chỉ, tên, hoặc look it up. Tra ở đâu: online, in a dictionary.
 T "Look up a word" là tra một từ, còn "look for" là đi tìm đồ vật. Hãy nói "I looked up the word online", nhưng "I'm looking for my keys". "Look up" cũng có nghĩa đen là nhìn lên.
@@ -905,7 +886,6 @@ P \bpretty sure\b
 
 # all-time-favorite | all-time favorite | yêu thích nhất từ trước tới giờ | B1 | 54:22
 L Uh, jeez. Sam Cooke, one of my {all-time favorites}. | Ôi trời. Sam Cooke, một trong những người tôi thích nhất từ trước tới giờ.
-H one of my {all-time favorites}
 S Jules giúp Ben điền sở thích âm nhạc trên Facebook.
 U my all-time favorite + danh từ: my all-time favorite movie. Hoặc: one of my all-time favorites.
 T "Favorite" đã có nghĩa "thích nhất", nên đừng nói "my most favorite". Muốn nhấn mạnh, hãy nói "my all-time favorite". Tiếng Anh-Anh viết là "favourite".
@@ -919,7 +899,6 @@ P \ball[- ]time favou?rites?\b
 
 # know-what-i-mean | (Do) you know what I mean? | Bạn hiểu ý mình không? | A2 | 55:51
 L It was nice to have an adult conversation with an adult man, {you know what I mean}? | Được nói chuyện người lớn với một người đàn ông trưởng thành thật dễ chịu, bác hiểu ý tôi không?
-H {you know what I mean}?
 S Jules và Ben ngồi ăn pizza buổi tối ở văn phòng.
 U Thường đứng cuối câu. Đáp lại: I know what you mean. (Mình hiểu ý bạn.)
 T Câu này là câu nói đệm thân mật, không phải hỏi kiểm tra. Đừng lặp lại sau mỗi câu. Với người lớn tuổi hoặc trong công việc, hãy hỏi "Does that make sense?" cho lịch sự hơn.

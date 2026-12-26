@@ -61,10 +61,6 @@ def parse(path):
             sessions[-1]["phrases"].append(phrase)
         elif tag == "L":
             phrase["line"] = cells(body, 2, where)
-        elif tag == "H":
-            phrase["head"] = body
-            if re.sub(r"[{}]", "", body) not in re.sub(r"[{}]", "", phrase["line"][0]) or "{" not in body:
-                errors.append(f"{where}: H must be a part of the line, with the {{phrase}} marked: {body}")
         elif tag in "SUTP":
             phrase[{"S": "scene", "U": "use", "T": "tip", "P": "re"}[tag]] = body
         elif tag == "X":

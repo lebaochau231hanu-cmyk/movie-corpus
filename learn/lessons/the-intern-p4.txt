@@ -13,7 +13,6 @@
 
 # feel-sick | feel sick | thấy không khỏe, bệnh | A2 | 1:22:38
 L I just told her that the sitter's gonna have to take her to Maddie's birthday party because {Matt's feeling sick}. | Tôi vừa nói với con bé là cô giữ trẻ sẽ phải đưa nó đi sinh nhật Maddie, vì Matt không khỏe.
-H {Matt's feeling sick}
 S Buổi sáng, Paige khóc vì không muốn đi dự tiệc với cô giữ trẻ.
 U feel sick / feel tired / feel great: feel + tính từ. Bệnh nói chung: be sick.
 T Ở Mỹ, "I'm sick" là mình bị bệnh. Còn "I feel sick" có khi là buồn nôn, tùy tình huống. Muốn nói rõ là buồn nôn, hãy nói "I feel sick to my stomach".
@@ -53,7 +52,6 @@ P \bthe ones? (in|with)\b
 
 # help-out | help (someone) out | phụ giúp ai một tay | A2 | 1:23:50
 L Hi, Emily. I'm {helping Matt and Jules out} today. | Chào Emily. Hôm nay tôi phụ Matt với Jules một tay.
-H I'm {helping Matt and Jules out} today
 S Matt bị bệnh, Jules bận, nên Ben đưa Paige đi sinh nhật và làm quen với mấy bà mẹ ở đó.
 U help out (at/with something), help + người + out.
 T "Help" và "help out" gần giống nhau. "Help out" nghe thân mật hơn, ý là phụ một tay khi ai đó đang bận hoặc gặp khó. Đừng nói "help out me", hãy nói "help me out".
@@ -156,7 +154,6 @@ P \bgiv(e|es|ing) (me|you|him|her|us|them) (any )?trouble\b
 
 # leave-early | leave early | về sớm, đi sớm | A2 | 1:27:18
 L She wasn't feeling so great at the party, so we {left early}, and she just fell asleep in the car, so I let her get a nap in. | Ở bữa tiệc con bé không khỏe lắm nên tụi tôi về sớm, rồi nó ngủ quên trong xe, nên tôi để cháu ngủ một giấc.
-H so we {left early}
 S Ben đưa Paige về nhà và nói chuyện với Matt.
 U leave early / leave late. Quá khứ: left. Rời đâu thì không có "from": leave the party early.
 T Hãy nói "I left the party early", đừng nói "I left from the party early". "Leave early" là về sớm hơn dự định, còn "go home soon" là lát nữa sẽ về nhà.
@@ -170,7 +167,6 @@ P \ble(ave|ft|aves|aving) early\b
 
 # take-a-nap | take a nap / get a nap in | chợp mắt, ngủ trưa một chút | A2 | 1:27:21
 L She wasn't feeling so great at the party, so we left early, and she just fell asleep in the car, so I let her {get a nap in}. | Ở bữa tiệc con bé không khỏe lắm nên tụi tôi về sớm, rồi nó ngủ quên trong xe, nên tôi để cháu ngủ một giấc.
-H so I let her {get a nap in}
 S Ben kể vì sao bác và Paige về hơi trễ.
 U take a nap, have a nap là cách nói thường gặp nhất. "Get a nap in" là tranh thủ chợp mắt.
 T "Nap" là giấc ngủ ngắn ban ngày. Buổi tối đi ngủ thì nói "go to bed". Đừng nói "sleep a nap", hãy nói "take a nap".
@@ -197,7 +193,6 @@ P \b(nice|sweet|kind) of you\b
 
 # i-guess | I guess... | chắc là, có lẽ | A2 | 1:27:35
 L Um, {I guess} I just needed a little downtime. | Ừm, chắc là tôi chỉ cần nghỉ ngơi một chút.
-H {I guess} I just needed a little downtime
 S Matt nói với Ben rằng anh đã khỏe hơn.
 U I guess + câu: đoán, hoặc đồng ý mà không hào hứng. Trả lời: I guess so. (Chắc vậy.)
 T "I guess" không mạnh bằng "I think". Khi ai mời "Do you want to go?", câu "I guess" nghe như bạn không muốn đi lắm. Nếu bạn muốn thật, hãy nói "Sure!" hoặc "I'd love to!".
@@ -211,7 +206,6 @@ P \bi guess\b
 
 # deserve | deserve | xứng đáng, đáng được | B1 | 1:28:33
 L I want her to be happy. Of course. She {deserves} that. | Tôi muốn cô ấy hạnh phúc. Tất nhiên rồi. Cô ấy xứng đáng được vậy.
-H She {deserves} that
 S Matt và Ben nói về Jules, và Ben nhấn mạnh từ này để nhắc khéo Matt.
 U deserve + danh từ, hoặc deserve to + động từ. Khen: You deserve it!
 T "You deserve it!" thường là lời khen: "Bạn xứng đáng mà!". Nhưng nếu ai đó làm sai rồi bị phạt, câu này lại nghĩa là "Đáng đời!". Giọng nói và tình huống sẽ cho biết nghĩa nào.
@@ -239,7 +233,6 @@ W Kể về một người đang làm việc quá sức. | My sister has two job
 
 # why-dont-you | Why don't you...? | Sao bạn không...? / Hay là bạn... đi. | A2 | 1:30:00
 L {Why don't you} go see Fiona, the masseuse, and just chill a little. | Hay là bác xuống gặp Fiona mát-xa rồi nghỉ ngơi một chút đi.
-H {Why don't you} go see Fiona
 S Jules thấy mặt Ben đỏ bừng nên lo cho anh.
 U Why don't you + động từ: gợi ý cho người khác. Why don't we + động từ: rủ cùng làm (Why don't we go out?).
 T Đây là lời gợi ý nhẹ nhàng, không phải câu hỏi lý do, nên bạn không cần trả lời "Because...". Hãy đáp "Good idea!" hoặc "Okay, I will".
@@ -253,7 +246,6 @@ P \bwhy don't (you|we)\b
 
 # lots-to-do | have a lot of work to do | có nhiều việc phải làm | A2 | 1:30:15
 L {Got a lot of work to do}. It's all good. | Còn nhiều việc phải làm lắm. Mọi thứ đều ổn.
-H {Got a lot of work to do}
 S Mọi người lo cho sức khỏe của Ben, còn bác cố đổi chủ đề.
 U have (got) a lot to do / a lot of work to do / nothing to do. Danh từ + to + động từ.
 T "To do" đứng sau "work": "I have a lot of work to do". Đừng nói "I have a lot of work must do". Nói gọn cũng được: "I have a lot to do".
@@ -293,7 +285,6 @@ P \bon the phone\b
 
 # big-girl | I'm a big girl / boy. | Tôi lớn rồi, tự lo được. | A2 | 1:30:55
 L I'm just saying I can go by myself. Okay? {I'm a big girl}. I'll be fine. | Tôi chỉ muốn nói là tôi đi một mình cũng được. Nha? Tôi lớn rồi, không sao đâu.
-H {I'm a big girl}
 S Ben trông rất lạ nên Jules tưởng bác bị bệnh, và nói bác không cần đi San Francisco với cô.
 U I'm a big girl / boy (now). Hay đi cùng "I can take care of myself" hoặc "I'll be fine".
 T Câu "I'm a big girl" ở đây không nói về ngoại hình, mà là "tôi lớn rồi, tự lo được". Nhưng đừng nói "You're a big girl" với phụ nữ, vì người ta có thể hiểu là bạn chê họ mập.
@@ -320,7 +311,6 @@ P \ba sign\b
 
 # take-care-of | take care of | lo liệu, chăm sóc | B1 | 1:33:54
 L Ladies and gentlemen, a smoke alarm went off in one of the rooms, but the problem {has been taken care of}. | Thưa quý khách, chuông báo khói ở một phòng vừa reo, nhưng sự cố đã được giải quyết xong.
-H but the problem {has been taken care of}
 S Chuông báo khói ở khách sạn reo giữa đêm, nhân viên trấn an khách.
 U take care of + người (chăm sóc) / việc (lo liệu). Để mình lo: I'll take care of it.
 T Với người, "take care of" là chăm sóc. Với việc, nó là lo cho xong. Câu "Take care!" đứng một mình là lời chào tạm biệt: "Giữ sức khỏe nha!".
@@ -334,7 +324,6 @@ P \bta(ke|kes|ken|king) care of\b|\btook care of\b
 
 # lie-down | lie down | nằm xuống, nằm nghỉ | A2 | 1:34:29
 L You can {lie down}. I know you're tired. I'll sit in the chair. | Bác nằm nghỉ đi. Tôi biết bác mệt rồi. Tôi sẽ ngồi ghế.
-H You can {lie down}
 S Chuông báo cháy ở khách sạn làm mọi người thức giấc, Ben ghé phòng Jules uống trà.
 U Quá khứ: lay down. Đang nằm: lying down. Nằm nghỉ một chút: lie down for a while.
 T "Lie" còn nghĩa là nói dối, với quá khứ là "lied". Còn "lie down" là nằm xuống, với quá khứ là "lay down". Hãy nói "I need to lie down", nghĩa là "Mình cần nằm nghỉ".
@@ -399,7 +388,6 @@ P \bwhat('s| is| was) (it|that|he|she) like\b
 
 # grow-old | grow old together | cùng nhau già đi | B1 | 1:35:31
 L You know when people say they wanna {grow old together}? Well, we did that. | Cô biết người ta hay nói muốn cùng nhau già đi không? Tụi tôi đã làm được điều đó.
-H they wanna {grow old together}
 S Ben kể cho Jules nghe về bà Molly, người vợ đã mất của bác.
 U grow + tính từ = dần trở nên: grow old, grow tired, grow dark. Quá khứ: grew.
 T "Grow up" là lớn lên, dùng cho trẻ con: "I grew up in Hue". "Grow old" là già đi. Đừng nói "I grew old in Hue" nếu bạn chỉ muốn nói mình lớn lên ở đó.
@@ -439,7 +427,6 @@ P \bthe whole thing\b
 
 # go-crazy | Let's go crazy. | Chơi lớn luôn đi. | B1 | 1:36:17
 L Benjamin, I run a very big Internet company. {Let's go crazy}. | Bác Benjamin, tôi điều hành một công ty mạng rất lớn đó. Chơi lớn luôn đi.
-H {Let's go crazy}
 S Ben nhắc đồ ăn vặt trong khách sạn giá 15 đô một món, Jules vẫn mang hết ra.
 U Let's go crazy! (chơi lớn, thoải mái đi). go crazy = phát điên lên: I'm going crazy!
 T "Let's go crazy!" là lời rủ vui. "I'm going crazy" là mình sắp phát điên vì bực hoặc lo. "The crowd went crazy" là đám đông reo hò ầm ĩ. Một cụm mà ba không khí khác nhau.
@@ -490,7 +477,6 @@ P \bhow long have (you|they|we)\b
 
 # ready-to | be ready to... | sẵn sàng để... | A2 | 1:37:31
 L 'Cause, honestly, {I'm not ready to} deal with it. | Vì thật lòng mà nói, tôi chưa sẵn sàng để đối mặt.
-H {I'm not ready to} deal with it
 S Ben hỏi Matt có biết là Jules đã biết chuyện không.
 U be ready to + động từ, be ready for + danh từ: ready for school.
 T Trước động từ dùng "to": "I'm ready to go". Trước danh từ dùng "for": "I'm ready for the test". Đừng nói "I'm ready go".
@@ -504,7 +490,6 @@ P \bready to\b
 
 # i-get-that | I get that. | Mình hiểu mà. | A2 | 1:38:01
 L He is the one doing something wrong. {I get that}. | Anh ấy mới là người làm sai. Tôi hiểu mà.
-H {I get that}
 S Jules kể về chuyện của Matt, còn Ben lo là cô tự trách mình.
 U I get it. / I get that. = Mình hiểu. Phủ định: I don't get it. (Mình không hiểu.)
 T "I get it" thân mật hơn "I understand". Khi không hiểu câu chuyện cười hay bài học, bạn có thể nói "I don't get it".
@@ -518,7 +503,6 @@ P \bi (don't )?get (it|that)\b
 
 # stay-together | stay together | vẫn ở bên nhau, không chia tay | A2 | 1:38:53
 L And a lot of couples, I mean, a lot {stay together}. | Và nhiều cặp, ý tôi là nhiều lắm, vẫn ở bên nhau.
-H a lot {stay together}
 S Jules lên mạng tìm hiểu và hy vọng cô với Matt sẽ vượt qua chuyện này.
 U Cặp đôi, gia đình, nhóm bạn + stay together. Trái nghĩa của "stay together" là "break up" hoặc "split up".
 T Khi đi chơi đông người, "Let's stay together" nghĩa là "đừng đi lạc nhau nha". Khi nói về tình cảm, nó nghĩa là không chia tay.
@@ -558,7 +542,6 @@ P \bg(et|ot|etting) (divorced|a divorce)\b
 
 # middle-of-night | in the middle of the night | giữa đêm, nửa đêm | A2 | 1:40:31
 L Forgive me, but this does keep me up {in the middle of the night}. | Xin lỗi vì nói chuyện này, nhưng nó làm tôi mất ngủ giữa đêm thật đó.
-H keep me up {in the middle of the night}
 S Jules lo nếu ly hôn thì sau này mình sẽ cô đơn một mình.
 U in the middle of the night. Tương tự: in the middle of the day / the week / the road.
 T "At midnight" là đúng mười hai giờ đêm. "In the middle of the night" là lúc nào đó giữa đêm khi mọi người đang ngủ. Nhớ dùng "in", đừng nói "at the middle of the night".
@@ -586,7 +569,6 @@ W Kể về một thời gian khó khăn mà ai đó đã vượt qua. | My uncl
 
 # sleep-on-it | sleep on it | để qua đêm suy nghĩ thêm | B1 | 1:44:09
 L He told me to {sleep on it} and that we'd talk tomorrow, but I said the job was his. | Ông ấy bảo tôi cứ để qua đêm suy nghĩ rồi mai nói chuyện, nhưng tôi nói luôn là nhận ông ấy.
-H He told me to {sleep on it}
 S Jules kể với Ben là cô đã nhận Townsend ngay tại chỗ.
 U sleep on it = khoan quyết định, mai tính. Quá khứ: slept on it.
 T Trong cụm này, "it" là quyết định, không phải cái giường. Nếu nói về chỗ ngủ, hãy nói rõ: "I slept on the sofa".
@@ -626,7 +608,6 @@ P \b(good|bad) for (us|you|me|him|her|your|the)\b
 
 # find-a-place | find a place (to live) | tìm chỗ ở | A2 | 1:47:29
 L Yeah, Ben's been putting me up until I can {find a place}. | Dạ, bác Ben cho em ở nhờ tới khi em tìm được chỗ ở.
-H until I can {find a place}
 S Sáng sớm Jules tới nhà Ben, và người mở cửa lại là Davis.
 U find a place (to live / to stay / to eat / to park). "Place" ở đây là nhà hoặc phòng để ở.
 T Trong tiếng Anh nói hằng ngày, "my place" nghĩa là nhà mình: "Come over to my place" là "Qua nhà mình chơi đi". Không cần nói "my house" nếu bạn ở căn hộ.
@@ -653,7 +634,6 @@ P \bwho knew\b
 
 # hope-thats-okay | I hope that's okay. | Hy vọng là không sao. | A2 | 1:48:35
 L Matt and Paige left an hour ago for a field trip, so I thought I'd come by. {I hope that's okay}. | Matt và Paige đi dã ngoại cách đây một tiếng, nên tôi nghĩ là ghé qua đây. Hy vọng là không sao.
-H {I hope that's okay}
 S Sáng sớm Jules tới nhà Ben mà không báo trước.
 U Nói sau khi làm gì đó chưa hỏi trước: I brought my dog. I hope that's okay. Cũng nói: Is that okay?
 T Khi bạn lỡ làm gì mà chưa xin phép, thêm câu này nghe rất lịch sự. Người kia thường đáp "Of course!" hoặc "That's fine".
@@ -667,7 +647,6 @@ P \bi hope (that's|it's) (okay|ok|all right)\b
 
 # right-thing-to-do | the right thing to do | điều nên làm, việc đúng đắn | B1 | 1:48:50
 L I haven't called Townsend yet, but I still feel like it's {the right thing to do}. | Tôi chưa gọi cho Townsend, nhưng tôi vẫn thấy đó là điều nên làm.
-H it's {the right thing to do}
 S Sáng hôm sau, Jules tới nhà Ben để nói về quyết định thuê CEO.
 U It's the right thing to do. do the right thing = làm điều đúng.
 T Có hai cách nói: "do the right thing" (làm điều đúng) và "the right thing to do" (điều đúng để làm). Đừng nói "do a right thing", luôn dùng "the".
@@ -748,7 +727,6 @@ P \b(have|got) something( \w+)? to (show|tell|ask) you\b
 
 # show-up | show up | tới, xuất hiện | B1 | 1:51:22
 L Do you remember taking a customer service call about a bride whose bridesmaids' dresses {showed up} in gray, and we had the vendor remake them overnight and put them on a plane? | Chị nhớ cuộc gọi của cô dâu có váy phù dâu giao tới lại thành màu xám không? Mình đã nhờ bên may làm lại ngay trong đêm rồi gửi máy bay tới đó.
-H dresses {showed up} in gray
 S Becky khoe hình đám cưới của cô khách Rachel, giờ ai cũng mặc váy màu hồng.
 U show up (at + nơi, for + sự kiện). Không tới: He didn't show up.
 T "Show up" là tới nơi, hay dùng khi ai đó tới trễ, tới bất ngờ hoặc không tới. Còn "show" một mình là cho xem: "Show me your phone". "Show off" là khoe khoang.
@@ -801,7 +779,6 @@ P \b(is|it's|it) (almost )?over\b(?! the)
 
 # get-lost | get lost | bị lạc, lạc lối | A2 | 1:53:12
 L I {got lost}. It's a confusing world out there, and who I am got messed up for a minute. | Anh đã lạc lối. Thế giới ngoài kia rối rắm quá, và có một lúc anh không còn biết mình là ai nữa.
-H I {got lost}
 S Matt xin lỗi Jules và thú nhận anh không còn biết mình là ai.
 U Quá khứ: got lost. Đang bị lạc: be lost: I think we're lost.
 T "I got lost" là mình bị lạc đường. Nhưng nói với ai đó "Get lost!" lại nghĩa là "Biến đi!", rất thô. Vì vậy, đừng dùng cụm này như một câu ra lệnh.
@@ -815,7 +792,6 @@ P \bg(et|ot|ets|etting) lost\b
 
 # mess-up | mess up | làm hỏng, làm rối tung | B1 | 1:53:16
 L It's a confusing world out there, and who I am {got messed up} for a minute. | Thế giới ngoài kia rối rắm quá, và có một lúc anh không còn biết mình là ai nữa.
-H who I am {got messed up}
 S Matt xin lỗi Jules và hứa sẽ làm lại tốt hơn.
 U I messed up = mình làm sai rồi. mess up + việc: mess up the test. be messed up = rối tung.
 T "I messed up" là cách nhận lỗi rất tự nhiên với bạn bè, đồng nghiệp. Trong email trang trọng, hãy viết "I made a mistake". Còn "a mess" là danh từ, nghĩa là đống bừa bộn.
@@ -842,7 +818,6 @@ P \bma(ke|de|king) (it|things|this) right\b
 
 # change-mind | change one's mind | đổi ý | A2 | 1:54:24
 L I was just about to call him and tell him I {changed my mind}. | Tôi vừa định gọi cho ông ấy báo là tôi đổi ý.
-H tell him I {changed my mind}
 S Jules quyết định tự mình điều hành công ty.
 U change + my/your/his + mind (about + chuyện). Quá khứ: changed my mind.
 T Hãy nói "I changed my mind", đừng nói "I changed my idea". Nếu hai người cùng đổi ý, dùng số nhiều: "We changed our minds".
