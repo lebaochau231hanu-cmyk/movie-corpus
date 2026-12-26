@@ -21,6 +21,7 @@ deal-with | Jules: impressed, hopeful | tired | admiring | curious | calm | over
 huge-help | Ben: kind, sincere | very grateful | pleased | proud parent | grateful | grateful | very grateful
 move-in-with | Davis: embarrassed, sad | excited | warm | storytelling | curious | resigned | warm
 i-can-handle-it | Davis: too confident, comic | confident | caring | teasing | calm | playful, confident | calm
+whats-the-deal-with | Davis: curious | teasing, curious | confused | confused, a bit annoyed | surprised | a bit annoyed | a bit annoyed
 wake-me | Davis: hopeful, sleepy | sleepy | whispering | annoyed | apologetic | polite | sleepy
 set-an-alarm | Davis: resigned | neutral | caring | instructive | happy | apologetic | neutral
 deep-sleeper | Davis: hopeful, whiny | easygoing | polite | amused | whispering | amazed | easygoing
@@ -54,6 +55,7 @@ could-i-get | Davis: worried, joking | polite, cheerful | polite | polite | aski
 terrible-with-names | Jules: apologetic, tipsy | embarrassed | admiring | laughing | helpful | embarrassed | embarrassed
 same-as | Davis: friendly, proud | friendly | excited | casual | polite | surprised, happy | excited
 under-pressure | Jules: impressed | professional | concerned | sympathetic | admiring | kind | professional
+have-you-noticed | Jules: tipsy, amused | light, gossipy | light, gossipy | curious | thoughtful | thoughtful, soft | thoughtful, soft
 sure-about | Ben: gently worried | cautious | honest | careful | sincere | concerned | concerned
 fit-in | Jules: thoughtful, tipsy | honest | reassuring | thoughtful | content | happy | reassuring
 its-all-good | Ben: kind, reassuring | embarrassed / easygoing | weak / caring | relieved | cheerful | reassuring | relieved
@@ -63,11 +65,11 @@ first-date | Ben: joking, warm | sweet memory | curious, excited | advising | am
 
 D |
 1 | polite | kind, understanding | sincere, sorry
-2 | polite | polite | cheerful | sympathetic | sincere, whispering | friendly, apologetic
+2 | polite | polite | cheerful | sympathetic | sincere, whispering | friendly, apologetic | curious, teasing
 3 | kind | excited | warm, excited
 4 | friendly | friendly, asking | panicked
 5 | polite | overjoyed, grateful | panicked | calm, reassuring | confident
-6 | surprised, gentle | gentle | embarrassed | confident | cheerful | polite, cheerful
+6 | surprised, gentle | gentle | embarrassed | confident | cheerful | polite, cheerful | curious, light
 
 W |
 1 | regretful, sincere

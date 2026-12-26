@@ -308,6 +308,19 @@ G You look tired. Do you {want me to} drive? | Bạn trông mệt rồi. Có mu�
 R Bạn có muốn mình giúp không? | Do you want me to help / Do you want me to help you / You want me to help / Would you like me to help
 P \bwant(s|ed)? (me|you|him|her|us|them) to\b
 
+# thats-cool | That's cool. | Hay đó. / Được đó. | A1 | 8:53
+L Yeah, {that's cool}. | Ừ, vậy được đó.
+S Jules sửa trang web, và nhân viên đưa ra ý mới cho Jules xem.
+U Khen một ý tưởng, một món đồ hay một tin vui: That's cool! / That's so cool! Cũng dùng để đồng ý: "Can we meet at six?" "Yeah, that's cool."
+T "Cool" ở đây không phải là "mát". Khen một người: "You're cool" (bạn hay ghê, chơi được đó). Còn "I'm cold" mới là "mình lạnh".
+X Bạn bè | You play the guitar? {That's cool}! | Bạn chơi đàn ghi-ta hả? Hay quá!
+X Hẹn gặp | "Can we meet at six?" "Yeah, {that's cool}." | "Sáu giờ gặp được không?" "Ừ, được đó."
+X Mua sắm | Is that your new bag? {That's cool}. | Túi mới của bạn đó hả? Đẹp đó.
+X Trường học | You made this video? {That's cool}! | Bạn làm video này hả? Hay ghê!
+G Your brother is a pilot? {That's cool}! | Anh của bạn là phi công hả? Hay quá!
+R Bạn làm video này hả? Hay ghê! | You made this video? That's cool / Did you make this video? That's cool / You made this video? That's so cool / Did you make this video? That's so cool
+P \bthat's (so |really |very )?cool\b
+
 # here-you-go | Here you go. | Của bạn đây. | A1 | 9:13
 L Okay, {here you go}. | Rồi, của chị đây.
 S Nhân viên của Jules sửa xong trang web và cho cô xem liền.
@@ -406,12 +419,14 @@ C The bathroom is ___ mess. Sorry! | a bit of a* ; you name it ; just in case | 
 C You won ten thousand dollars? ___? | How did that happen* ; How's it going ; Is now a good time | Bất ngờ và muốn nghe kể.
 C "Hey! ___?" "Pretty good, thanks. You?" | How's it going* ; How did that happen ; Want me to | Chào hỏi thân mật.
 C "Can I have the salt, please?" "Sure. ___." | Here you go* ; First of all ; It's your call | Vừa nói vừa đưa đồ.
+C "I learned to surf this summer." "Really? ___!" | That's cool* ; I'm stuck with it ; It depends on you | Khen một chuyện hay.
 D Bạn gọi cho một người bận rộn. Mở lời thật lịch sự. | Hi, it's Lan. Is now a good time to talk? I can call back later.
 D Em gái vừa thuyết trình rất hay. | Wow, you nailed it! I'm so proud of you!
 D Bạn đi vắng, nhờ bạn cùng phòng trông nhà. | You're in charge of the house now. Please make sure the door is locked at night.
 D Bạn của bạn khoe là vừa gặp một ca sĩ nổi tiếng. | No way! How did that happen?
 D Bạn gặp một người bạn ở quán cà phê. | Hey! How's it going?
 D Bạn của bạn muốn mượn cây dù. | Sure, here you go!
+D Bạn của bạn khoe vừa học được cách làm bánh. | You made this? That's cool!
 W Kể về một buổi phỏng vấn hoặc một buổi thuyết trình. | Last month, I had a job interview. I was a bit of a mess that morning! A woman said, "Take a seat. Is now a good time to start?" First of all, she asked about my old job. I was in charge of a small shop. I made sure I spoke slowly. At the end, she smiled and said, "You nailed it!"
 
 == Ngày đầu tiên của Ben | 12:46 | 17:35
@@ -714,6 +729,19 @@ G I'm so sorry about your shirt. I didn't do it {on purpose}! | Xin lỗi vì c�
 R Mình không cố ý. | I didn't do it on purpose / I didn't do that on purpose / It wasn't on purpose / I did not mean to
 P \bon purpose\b
 
+# how-would-i-know | How would I know? | Sao mình biết được? | A2 | 22:01
+L {How would I know} that? | Làm sao tôi biết được chuyện đó?
+S Jason phân trần vì đã lỡ đi chơi với bạn cùng phòng của Becky.
+U How would I know? Đứng một mình được, hoặc thêm that / câu hỏi: How would I know where he is?
+T Câu này hơi gắt, chỉ nên nói với người thân quen. Muốn nhẹ nhàng hơn, hãy nói "I'm not sure" hoặc "I have no idea".
+X Ở nhà | "Where are my keys?" "{How would I know}?" | "Chìa khóa của mình đâu rồi?" "Sao mình biết được?"
+X Bạn bè | {How would I know} what she wants? | Sao mình biết cô ấy muốn gì?
+X Công việc | {How would I know} that? Nobody told me. | Sao mình biết chuyện đó được? Có ai nói với mình đâu.
+X Trường học | {How would I know} the answer? I wasn't in class. | Sao mình biết câu trả lời được? Mình có đi học đâu.
+G {How would I know} where he is? I just got here. | Sao mình biết anh ấy ở đâu? Mình vừa mới tới mà.
+R Sao mình biết cô ấy muốn gì? | How would I know what she wants / How would I know what she'd like / How would I know what does she want
+P \bhow would i know\b
+
 C I broke your glass, but it wasn't ___. I'm so sorry! | on purpose* ; on my way ; you bet | Xin lỗi vì lỡ tay.
 C "What time do you go to bed?" "It ___ the day." | depends on* ; stays late ; is mad at | Mỗi ngày một khác.
 C It's noisy here, but you'll ___ it after a week. | get used to* ; run out of ; come up with | Trấn an người mới dọn tới.
@@ -726,6 +754,7 @@ C I saw your message. ___? | What's up* ; Not really ; Have a good night | Hỏi
 C It's late. I'm going to bed. ___! | See you in the morning* ; What's up ; Not really | Chào trước khi đi ngủ.
 C "Have a nice weekend!" "___!" | You, too* ; Not really ; What's up | Chúc lại người kia.
 C "Do you want to sit here or there?" "___." | It doesn't matter* ; I'm mad at it ; On purpose | Ngồi đâu cũng được.
+C "What time is Tom coming?" "___? He didn't call me." | How would I know* ; How's it going ; You name it | Mình đâu có biết.
 D Bạn làm đổ nước lên áo của em trai, em ấy giận. | Please don't be mad at me. I didn't do it on purpose!
 D Bạn thân phân vân giữa hai công việc và hỏi ý bạn. | If you ask me, you should take the first one. You get along with the people there.
 D Bạn mới chuyển tới thành phố của bạn và than nóng quá. | I know! It's hard at first, but you'll get used to it.
@@ -735,6 +764,7 @@ D Bạn thân gọi điện cho bạn. | Hey! What's up?
 D Tan làm, bạn chào đồng nghiệp. Mai hai người lại gặp nhau. | I'm going home. See you tomorrow!
 D Cô thu ngân nói với bạn "Have a nice day!". | Thanks. You, too!
 D Bạn được hỏi thích xem phim lúc sáu giờ hay tám giờ. Bạn rảnh cả tối. | It doesn't matter. I'm free all night.
+D Em trai hỏi bạn đồ chơi của nó đâu, mà bạn vừa mới về tới nhà. | How would I know? I just got home.
 W Kể về một người mà lúc đầu bạn không thích, sau lại thân. | At first, I didn't like my boss. "Do you like her?" my friend asked. "Not really," I said. One day, she was mad at me because I was late. I didn't do it on purpose! But then I got used to her, and now we get along well. Every day she says, "See you in the morning. Have a good night!" If you ask me, she's the best boss in the city.
 
 == Tin xấu từ Cameron và bàn làm việc gọn gàng | 23:01 | 29:37
@@ -895,6 +925,19 @@ G You worked so hard on this. It's {a job well done}. | Bạn đã làm việc n
 R Chúc mừng bạn đã làm rất tốt! | Congratulations on a job well done / Congrats on a job well done
 P \bjob well done\b
 
+# cool-of-you | That's (pretty) cool of you. | Bạn làm vậy hay thật đó. | A2 | 28:36
+L {That's pretty cool of you} to do this. | Chú làm việc này hay thật đó.
+S Fiona khen Ben vì đã lớn tuổi mà vẫn đi thực tập.
+U That's + cool / nice / kind + of you (+ to + động từ): That's nice of you to help. Dùng để khen hoặc cảm ơn một việc tốt.
+T Khen việc người ta làm thì dùng "of you": "That's nice of you". Đừng nói "That's nice for you", câu đó lại có nghĩa là "tốt cho bạn".
+X Bạn bè | You saved me a seat? {That's cool of you}. | Bạn giữ chỗ cho mình hả? Bạn dễ thương ghê.
+X Công việc | {That's really cool of you} to help the new guy. | Bạn giúp người mới như vậy hay thật đó.
+X Gia đình | You cooked dinner for Mom? {That's cool of you}. | Em nấu bữa tối cho mẹ hả? Giỏi ghê.
+X Du lịch | {That's so cool of you} to show us around. | Bạn dẫn tụi mình đi chơi vòng vòng, hay quá trời.
+G You walked my dog? {That's cool of you}. Thanks! | Bạn dắt chó đi dạo giùm mình hả? Bạn tốt ghê. Cảm ơn nha!
+R Bạn giúp người mới như vậy hay thật đó. | That's really cool of you to help the new guy / That's cool of you to help the new guy / That's pretty cool of you to help the new guy / That's so cool of you to help the new guy / That's really cool of you to help the new person
+P \bcool of you\b
+
 # nice-to-meet-you | It was nice to meet you. | Rất vui được gặp bạn. | A1 | 29:19
 L Well, {it was nice to meet you}, Ben. | Dạ, rất vui được gặp anh, Ben.
 S Ben vừa gặp Fiona, cô mát-xa của công ty.
@@ -917,10 +960,12 @@ C I was away for a week, so now I'm ___ with my emails. | playing catch-up* ; a 
 C Everyone loved your song. It was ___! | a big hit* ; on purpose ; playing catch-up | Rất được yêu thích.
 C Good morning! ___? | Is there something I can help you with* ; Did you see that coming ; Are you on your way | Người bán hàng hỏi khách.
 C Hi, I'm Minh. ___! | Nice to meet you* ; Job well done ; I'm on my way | Lần đầu gặp mặt.
+C You fixed my bike for free? ___! | That's cool of you* ; That's too bad ; That's on you | Khen một việc tốt.
 D Bạn đang ngồi taxi tới chỗ hẹn, bạn bè nhắn hỏi đang ở đâu. | I'm on my way! I'll be there in ten minutes.
 D Cả nhóm ngồi mãi không ra ý tưởng, mà sắp hết giờ. | We're running out of time. Let's come up with one simple idea.
 D Bạn nghe tin sếp nghỉ việc. | Really? Wow, I didn't see that coming!
 D Bạn của bạn buồn vì hôm nay chưa làm hết việc. | Don't be so hard on yourself. There are only so many hours in the day.
 D Bạn làm ở tiệm sách, có khách đang tìm đồ. | Hi! Is there something I can help you with?
 D Bữa tiệc kết thúc, bạn chào một người bạn mới quen. | It was really nice to meet you. Have a good night!
+D Bạn cùng lớp chép bài giùm bạn hôm bạn bệnh. | You took notes for me? That's cool of you!
 W Kể về một tuần làm việc rất bận. | Last week was crazy. We were running out of time, and I couldn't keep up with the work. I stayed late every night. On Thursday, I was on my way home when my boss called. "Is there something I can help you with?" she asked. I didn't see that coming! Then we came up with a simple plan. Baby steps!

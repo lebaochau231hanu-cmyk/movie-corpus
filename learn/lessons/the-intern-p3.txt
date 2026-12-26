@@ -297,6 +297,19 @@ G Three kids and two dogs? {I can handle it}! | Ba đứa nhỏ với hai con ch
 R Đừng lo cho mình. Mình lo được mà. | Don't worry about me. I can handle it / Don't worry about me, I can handle it / Don't worry about me. I can handle this
 P \b(i|you|we) can('t)? handle\b|\bcan you handle\b
 
+# whats-the-deal-with | What's the deal with...? | ... là sao vậy? | B1 | 1:05:03
+L Okay, {what's the deal with} the handkerchief? | Rồi, còn cái khăn tay này là sao vậy chú?
+S Davis xem tủ đồ của Ben và thấy có rất nhiều khăn tay.
+U What's the deal with + danh từ/người? Hỏi về một chuyện mình thấy lạ hoặc chưa hiểu.
+T Câu này chỉ dùng khi nói chuyện thân mật. "Deal" ở đây không phải là "thỏa thuận". Với người lạ, hãy hỏi: "Can you tell me about...?"
+X Bạn bè | {What's the deal with} your hair? | Tóc của bạn bị sao vậy?
+X Công việc | {What's the deal with} the new schedule? | Lịch làm mới là sao vậy?
+X Nhà hàng | {What's the deal with} this menu? There are no prices. | Thực đơn này là sao vậy? Không thấy ghi giá.
+X Ở nhà | {What's the deal with} all these boxes? | Mấy cái thùng này là sao đây?
+G {What's the deal with} this door? It won't open. | Cái cửa này bị sao vậy? Nó không chịu mở.
+R Mấy cái thùng này là sao đây? | What's the deal with all these boxes / What's the deal with these boxes / What is the deal with all these boxes / What's the deal with all the boxes
+P \bwhat('s| is) the deal with\b
+
 # wake-me | wake someone (up) | đánh thức ai | A2 | 1:05:32
 L Will you {wake me} in the morning, or is that too much to ask? | Sáng mai bác gọi cháu dậy nhé, hay vậy là đòi hỏi quá?
 S Davis tới ở nhờ nhà Ben và hỏi nhờ thêm một việc.
@@ -347,12 +360,14 @@ C I'll bring your book back on Friday, ___. | I promise* ; so far ; once in a wh
 C "Do you want to come to my birthday dinner?" "___!" | I'd love to* ; That was fast ; I can handle it | Vui vẻ nhận lời mời.
 C You cleaned the whole kitchen already? ___! | That was fast* ; I'd love to ; I promise | Ngạc nhiên vì xong quá nhanh.
 C "Do you need help with the kids?" "No, thanks. ___." | I can handle it* ; I'd love to ; That was fast | Tự tin là mình lo được.
+C ___ your phone? It rings every five minutes! | What's the deal with* ; I'm sorry for ; Let's get rid of | Thấy lạ nên hỏi.
 D Bạn ở khách sạn, sáng mai có chuyến bay rất sớm. | Hi, could you wake me up at five? And what's the best way to get to the airport?
 D Khách sạn hỏi bạn có yêu cầu gì đặc biệt không. | Yes, I'm a light sleeper. Do you have a quiet room?
 D Mẹ đang nấu ăn trong căn bếp nhỏ, bạn muốn lấy ly nước. | I just need a glass of water, Mom. Then I'll stay out of your way!
 D Bạn của bạn than là công việc quá mệt. | I hear you. I had a hard week too.
 D Bạn thân kể cho bạn một bí mật. | Don't worry. I won't tell anyone. I promise.
 D Đồng nghiệp rủ đi xem phim tối nay, nhưng bạn đã có hẹn. | I'd love to, but I can't tonight. Maybe next week?
+D Bạn đến nhà bạn thân và thấy mười đôi giày y hệt nhau. | What's the deal with all these shoes?
 W Kể về một lần có người tới ở nhà bạn. | My cousin asked, "Can I stay with you for a few days?" "I'd love to have you here!" I said. My apartment is small, but I had room for one more person. He's a deep sleeper. He sets four alarms, and I still have to wake him up! But he gives me a hand in the kitchen, and he stays out of my way when I work. "I'll clean my room, I promise!" he says. So far, so good!
 
 == Bữa sáng ở nhà Jules và chuyện ở công ty | 1:05:50 | 1:08:54
@@ -791,10 +806,23 @@ G Please be patient. She's {under a lot of pressure} this week. | Bạn kiên nh
 R Tôi làm việc tốt khi có áp lực. | I work well under pressure / I can work well under pressure / I work very well under pressure
 P \bunder( a lot of)? pressure\b
 
-# sure-about | be sure about... | chắc về... | A2 | 1:16:21
-L Another? {You sure about} that? | Ly nữa hả? Cô chắc chứ?
+# have-you-noticed | Have you noticed? | Bạn có để ý không? | A2 | 1:16:10
+L {Have you noticed}? | Mọi người có để ý không?
+S Ở quán, Jules nói rằng bây giờ không ai còn gọi đàn ông là "men" nữa.
+U Đứng một mình, hoặc thêm một câu: Have you noticed (that) he's always late? / Have you noticed the new sign?
+T "Notice" là tự nhiên để ý thấy, còn "look at" là chủ động nhìn vào. Nói "Have you noticed?" chứ đừng nói "Do you notice?".
+X Bạn bè | She's always late. {Have you noticed}? | Cô ấy lúc nào cũng trễ. Bạn có để ý không?
+X Công việc | {Have you noticed} that he never says thank you? | Bạn có để ý là anh ấy không bao giờ nói cảm ơn không?
+X Ở nhà | {Have you noticed} a strange smell in here? | Bạn có thấy mùi gì lạ ở đây không?
+X Mua sắm | Everything is more expensive now. {Have you noticed}? | Bây giờ cái gì cũng mắc hơn. Bạn có để ý không?
+G {Have you noticed}? It gets dark so early now. | Bạn có để ý không? Dạo này trời tối sớm ghê.
+R Cô ấy lúc nào cũng trễ. Bạn có để ý không? | She's always late. Have you noticed / She is always late. Have you noticed / She's always late. Have you noticed that / Have you noticed that she's always late / Have you noticed she's always late
+P \bhave you (ever )?noticed\b
+
+# sure-about | (Are) you sure about that? | Bạn chắc chứ? | A2 | 1:16:21
+L Another? {You sure about that}? | Ly nữa hả? Cô chắc chứ?
 S Jules đã uống khá nhiều mà vẫn muốn gọi thêm một ly.
-U Are you sure about + danh từ/that? Nói nhanh: You sure? Với câu: I'm sure (that)...
+U Nói đầy đủ: Are you sure about that? Nói nhanh: You sure about that? / You sure? Trả lời: Yes, I'm sure. / I'm not sure about that.
 T "Are you sure?" là hỏi thật để chắc chắn, giọng nhẹ nhàng. Nếu nhấn mạnh từ "sure", câu lại thành ý không tin. Đáp lại: "Yes, I'm sure" hoặc "I'm not sure about that".
 X Mua sắm | It's expensive. Are you {sure about} this? | Mắc lắm đó. Bạn chắc chưa?
 X Công việc | I'm not {sure about} the date. | Mình không chắc về ngày đó.
@@ -876,10 +904,12 @@ C My bag is ___ yours! Where did you buy it? | the same as* ; terrible with ; su
 C I'm going to have more pizza. ___? | Anybody else* ; Not at all ; The same as you | Mời thêm người khác.
 C Excuse me, ___ the menu, please? | could I get* ; anybody else ; not at all | Xin thực đơn thật lịch sự.
 C "I'm so sorry I forgot your book!" "___. Bring it tomorrow." | It's all good* ; Anybody else ; Same as me | Bảo người kia đừng lo.
+C He wears the same shirt every day. ___? | Have you noticed* ; Can you make it ; Do you mind | Hỏi người kia có để ý không.
 D Bạn thân muốn cắt tóc thật ngắn. | Are you sure about that? Your hair is so pretty now!
 D Hàng xóm vừa mất ông nội. | I'm so sorry for your loss. If you need anything, you can count on me.
 D Bạn gặp lại một người quen ở bữa tiệc mà quên mất tên. | Hi! I'm so sorry, I'm terrible with names. What's your name again?
 D Người phỏng vấn hỏi điểm mạnh của bạn. | I work well under pressure, and I always go above and beyond for my customers.
 D Bạn gọi trà cho cả bàn, muốn hỏi có ai uống nữa không. | I'm having tea. Anybody else?
 D Bạn ở quán, muốn gọi một ly trà đá. | Hi! Can I get an iced tea, please?
+D Quán cà phê quen của bạn vừa sơn lại màu mới. | They painted the walls. Have you noticed?
 W Kể về lần đầu bạn gặp một nhóm bạn mới. | On my first day in the English club, I was nervous. I wanted to fit in, but I'm terrible with names. "Are you sure about this club?" I asked myself. One girl had the same book as me. "Do you mind if I sit here?" I said. "Not at all!" she said. "I'm getting tea. Anybody else?" I said her name wrong three times. "It's all good!" she laughed. We are good friends now.

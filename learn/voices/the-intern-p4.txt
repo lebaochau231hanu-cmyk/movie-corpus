@@ -6,6 +6,7 @@ the-one-in | Paige: little girl, pointing | friendly | polite | curious | helpfu
 help-out | Ben: friendly, cheerful | casual | a little worried | admiring | informative | warm | a little worried
 make-proud | Ben: polite, sharp | loving parent | admiring | excited | sincere | encouraging | sincere
 good-for-you | Ben: pointed, cheerful | delighted | pleased | pleased | impressed | impressed | delighted
+dont-feel-good | child: sick, small voice | weak, polite | weak, shy | sick, uneasy | sorry, tired | weak, tired | weak, tired
 hit-the-road | Ben: gentle, conspiratorial | energetic | friendly | hurried | storytelling | cheerful | friendly
 bite-to-eat | Matt: friendly, hospitable | cheerful | tired | storytelling | welcoming | hungry | cheerful
 im-good-thanks | Ben: polite, warm | friendly waiter / polite | asking / polite | offering / casual | helpful / friendly | offering / polite | offering / casual
@@ -33,6 +34,7 @@ go-crazy | Jules: playful | thrilled | warning, amused | frustrated | excited | 
 what-does-that-mean | Jules: shocked, tense | curious student | casual / confused | curious | excited, confused | serious / confused | curious student
 how-long-have-you | Ben: quiet, careful | friendly | friendly | curious | professional | curious | friendly
 ready-to | Jules: honest, fragile | cheerful | polite | quiet | proud | hurried | cheerful
+hold-on | Ben: concerned, urgent | busy, friendly | sudden, light | polite, busy | alert | rushed, cheerful | rushed, cheerful
 i-get-that | Jules: sad, tired | caring | confused | calm | patient, a little annoyed | gentle | confused
 stay-together | Jules: hopeful, anxious | thoughtful | cautious | warm | nostalgic | caring | cautious
 give-up-on | Jules: crying, determined | encouraging | grateful | admiring | pleading | determined | encouraging
@@ -63,11 +65,11 @@ doing-it-right | Jules: playful, unsure | student: unsure | unsure | uncomfortab
 tell-me-when | Ben: calm, playful | friendly | helpful | child: casual | polite | playful | friendly
 
 D |
-1 | helpful | weak, polite | friendly
+1 | helpful | weak, polite | friendly | weak, sorry
 2 | thrilled | warm | polite, relaxed | touched, happy
 3 | polite | apologetic | caring
 4 | excited | curious | cheerful
-5 | polite | encouraging | polite, curious
+5 | polite | encouraging | polite, curious | busy, friendly
 6 | polite | friendly | calm, firm | polite, firm
 7 | caring | sorry | apologetic | excited | curious, sweet
 

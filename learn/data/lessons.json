@@ -20413,6 +20413,55 @@
       ]
      },
      {
+      "id": "thats-cool",
+      "en": "That's cool.",
+      "vi": "Hay đó. / Được đó.",
+      "lv": "A1",
+      "t": 533,
+      "x": [
+       [
+        "Bạn bè",
+        "You play the guitar? {That's cool}!",
+        "Bạn chơi đàn ghi-ta hả? Hay quá!"
+       ],
+       [
+        "Hẹn gặp",
+        "\"Can we meet at six?\" \"Yeah, {that's cool}.\"",
+        "\"Sáu giờ gặp được không?\" \"Ừ, được đó.\""
+       ],
+       [
+        "Mua sắm",
+        "Is that your new bag? {That's cool}.",
+        "Túi mới của bạn đó hả? Đẹp đó."
+       ],
+       [
+        "Trường học",
+        "You made this video? {That's cool}!",
+        "Bạn làm video này hả? Hay ghê!"
+       ]
+      ],
+      "line": [
+       "Yeah, {that's cool}.",
+       "Ừ, vậy được đó."
+      ],
+      "scene": "Jules sửa trang web, và nhân viên đưa ra ý mới cho Jules xem.",
+      "use": "Khen một ý tưởng, một món đồ hay một tin vui: That's cool! / That's so cool! Cũng dùng để đồng ý: \"Can we meet at six?\" \"Yeah, that's cool.\"",
+      "tip": "\"Cool\" ở đây không phải là \"mát\". Khen một người: \"You're cool\" (bạn hay ghê, chơi được đó). Còn \"I'm cold\" mới là \"mình lạnh\".",
+      "g": [
+       "Your brother is a pilot? {That's cool}!",
+       "Anh của bạn là phi công hả? Hay quá!"
+      ],
+      "r": [
+       "Bạn làm video này hả? Hay ghê!",
+       [
+        "You made this video? That's cool",
+        "Did you make this video? That's cool",
+        "You made this video? That's so cool",
+        "Did you make this video? That's so cool"
+       ]
+      ]
+     },
+     {
       "id": "here-you-go",
       "en": "Here you go.",
       "vi": "Của bạn đây.",
@@ -20828,6 +20877,17 @@
       ],
       "why": "Vừa nói vừa đưa đồ.",
       "id": "here-you-go"
+     },
+     {
+      "q": "\"I learned to surf this summer.\" \"Really? ___!\"",
+      "a": "That's cool",
+      "opts": [
+       "That's cool",
+       "I'm stuck with it",
+       "It depends on you"
+      ],
+      "why": "Khen một chuyện hay.",
+      "id": "thats-cool"
      }
     ],
     "talk": [
@@ -20854,6 +20914,10 @@
      [
       "Bạn của bạn muốn mượn cây dù.",
       "Sure, here you go!"
+     ],
+     [
+      "Bạn của bạn khoe vừa học được cách làm bánh.",
+      "You made this? That's cool!"
      ]
     ],
     "write": [
@@ -22004,6 +22068,54 @@
         "I did not mean to"
        ]
       ]
+     },
+     {
+      "id": "how-would-i-know",
+      "en": "How would I know?",
+      "vi": "Sao mình biết được?",
+      "lv": "A2",
+      "t": 1321,
+      "x": [
+       [
+        "Ở nhà",
+        "\"Where are my keys?\" \"{How would I know}?\"",
+        "\"Chìa khóa của mình đâu rồi?\" \"Sao mình biết được?\""
+       ],
+       [
+        "Bạn bè",
+        "{How would I know} what she wants?",
+        "Sao mình biết cô ấy muốn gì?"
+       ],
+       [
+        "Công việc",
+        "{How would I know} that? Nobody told me.",
+        "Sao mình biết chuyện đó được? Có ai nói với mình đâu."
+       ],
+       [
+        "Trường học",
+        "{How would I know} the answer? I wasn't in class.",
+        "Sao mình biết câu trả lời được? Mình có đi học đâu."
+       ]
+      ],
+      "line": [
+       "{How would I know} that?",
+       "Làm sao tôi biết được chuyện đó?"
+      ],
+      "scene": "Jason phân trần vì đã lỡ đi chơi với bạn cùng phòng của Becky.",
+      "use": "How would I know? Đứng một mình được, hoặc thêm that / câu hỏi: How would I know where he is?",
+      "tip": "Câu này hơi gắt, chỉ nên nói với người thân quen. Muốn nhẹ nhàng hơn, hãy nói \"I'm not sure\" hoặc \"I have no idea\".",
+      "g": [
+       "{How would I know} where he is? I just got here.",
+       "Sao mình biết anh ấy ở đâu? Mình vừa mới tới mà."
+      ],
+      "r": [
+       "Sao mình biết cô ấy muốn gì?",
+       [
+        "How would I know what she wants",
+        "How would I know what she'd like",
+        "How would I know what does she want"
+       ]
+      ]
      }
     ],
     "choose": [
@@ -22136,6 +22248,17 @@
       ],
       "why": "Ngồi đâu cũng được.",
       "id": "doesnt-matter"
+     },
+     {
+      "q": "\"What time is Tom coming?\" \"___? He didn't call me.\"",
+      "a": "How would I know",
+      "opts": [
+       "How would I know",
+       "How's it going",
+       "You name it"
+      ],
+      "why": "Mình đâu có biết.",
+      "id": "how-would-i-know"
      }
     ],
     "talk": [
@@ -22174,6 +22297,10 @@
      [
       "Bạn được hỏi thích xem phim lúc sáu giờ hay tám giờ. Bạn rảnh cả tối.",
       "It doesn't matter. I'm free all night."
+     ],
+     [
+      "Em trai hỏi bạn đồ chơi của nó đâu, mà bạn vừa mới về tới nhà.",
+      "How would I know? I just got home."
      ]
     ],
     "write": [
@@ -22762,6 +22889,56 @@
       ]
      },
      {
+      "id": "cool-of-you",
+      "en": "That's (pretty) cool of you.",
+      "vi": "Bạn làm vậy hay thật đó.",
+      "lv": "A2",
+      "t": 1716,
+      "x": [
+       [
+        "Bạn bè",
+        "You saved me a seat? {That's cool of you}.",
+        "Bạn giữ chỗ cho mình hả? Bạn dễ thương ghê."
+       ],
+       [
+        "Công việc",
+        "{That's really cool of you} to help the new guy.",
+        "Bạn giúp người mới như vậy hay thật đó."
+       ],
+       [
+        "Gia đình",
+        "You cooked dinner for Mom? {That's cool of you}.",
+        "Em nấu bữa tối cho mẹ hả? Giỏi ghê."
+       ],
+       [
+        "Du lịch",
+        "{That's so cool of you} to show us around.",
+        "Bạn dẫn tụi mình đi chơi vòng vòng, hay quá trời."
+       ]
+      ],
+      "line": [
+       "{That's pretty cool of you} to do this.",
+       "Chú làm việc này hay thật đó."
+      ],
+      "scene": "Fiona khen Ben vì đã lớn tuổi mà vẫn đi thực tập.",
+      "use": "That's + cool / nice / kind + of you (+ to + động từ): That's nice of you to help. Dùng để khen hoặc cảm ơn một việc tốt.",
+      "tip": "Khen việc người ta làm thì dùng \"of you\": \"That's nice of you\". Đừng nói \"That's nice for you\", câu đó lại có nghĩa là \"tốt cho bạn\".",
+      "g": [
+       "You walked my dog? {That's cool of you}. Thanks!",
+       "Bạn dắt chó đi dạo giùm mình hả? Bạn tốt ghê. Cảm ơn nha!"
+      ],
+      "r": [
+       "Bạn giúp người mới như vậy hay thật đó.",
+       [
+        "That's really cool of you to help the new guy",
+        "That's cool of you to help the new guy",
+        "That's pretty cool of you to help the new guy",
+        "That's so cool of you to help the new guy",
+        "That's really cool of you to help the new person"
+       ]
+      ]
+     },
+     {
       "id": "nice-to-meet-you",
       "en": "It was nice to meet you.",
       "vi": "Rất vui được gặp bạn.",
@@ -22909,6 +23086,17 @@
       ],
       "why": "Lần đầu gặp mặt.",
       "id": "nice-to-meet-you"
+     },
+     {
+      "q": "You fixed my bike for free? ___!",
+      "a": "That's cool of you",
+      "opts": [
+       "That's cool of you",
+       "That's too bad",
+       "That's on you"
+      ],
+      "why": "Khen một việc tốt.",
+      "id": "cool-of-you"
      }
     ],
     "talk": [
@@ -22935,6 +23123,10 @@
      [
       "Bữa tiệc kết thúc, bạn chào một người bạn mới quen.",
       "It was really nice to meet you. Have a good night!"
+     ],
+     [
+      "Bạn cùng lớp chép bài giùm bạn hôm bạn bệnh.",
+      "You took notes for me? That's cool of you!"
      ]
     ],
     "write": [
@@ -25341,6 +25533,54 @@
         "Sorry I'm late! It's not a problem. I just got here"
        ]
       ]
+     },
+     {
+      "id": "have-fun",
+      "en": "Have fun!",
+      "vi": "Chơi vui nha!",
+      "lv": "A1",
+      "t": 2706,
+      "x": [
+       [
+        "Bạn bè",
+        "{Have fun} at the beach!",
+        "Đi biển chơi vui nha!"
+       ],
+       [
+        "Gia đình",
+        "{Have fun} tonight, and call me when you get there.",
+        "Tối nay chơi vui nha, tới nơi thì gọi cho mẹ."
+       ],
+       [
+        "Du lịch",
+        "{Have fun} in Da Nang! Take lots of pictures.",
+        "Đi Đà Nẵng chơi vui nha! Chụp nhiều hình vô."
+       ],
+       [
+        "Công việc",
+        "It's Friday! {Have fun} this weekend.",
+        "Thứ Sáu rồi! Cuối tuần chơi vui nha."
+       ]
+      ],
+      "line": [
+       "{Have fun} at Ruby's party, okay?",
+       "Con đi tiệc của Ruby chơi vui nha!"
+      ],
+      "scene": "Một phụ huynh chào tạm biệt con trước cổng trường.",
+      "use": "Have fun! / Have fun at + chỗ, buổi tiệc: Have fun at the beach! / Have fun + V-ing: Have fun shopping!",
+      "tip": "Đừng nói \"Play happy!\". Chúc ai đi chơi vui thì nói \"Have fun!\". Kể lại chuyện đã qua thì nói \"I had fun\".",
+      "g": [
+       "{Have fun} at the concert tonight!",
+       "Tối nay đi nghe nhạc vui nha!"
+      ],
+      "r": [
+       "Đi biển chơi vui nha!",
+       [
+        "Have fun at the beach",
+        "Have fun on the beach",
+        "Have a fun time at the beach"
+       ]
+      ]
      }
     ],
     "choose": [
@@ -25419,6 +25659,17 @@
       ],
       "why": "Nhận lời giúp.",
       "id": "not-a-problem"
+     },
+     {
+      "q": "You're going to the zoo today? ___!",
+      "a": "Have fun",
+      "opts": [
+       "Have fun",
+       "Look who's here",
+       "Good point"
+      ],
+      "why": "Chúc ai đi chơi vui.",
+      "id": "have-fun"
      }
     ],
     "talk": [
@@ -25441,6 +25692,10 @@
      [
       "Khách hỏi có đổi sang ngày mai được không.",
       "Sure, it's not a problem."
+     ],
+     [
+      "Bạn cùng nhà sắp đi dự tiệc sinh nhật.",
+      "Have fun at the party!"
      ]
     ],
     "write": [
@@ -25746,6 +26001,55 @@
       ]
      },
      {
+      "id": "not-kidding",
+      "en": "I'm not kidding.",
+      "vi": "Mình không đùa đâu.",
+      "lv": "A2",
+      "t": 2964,
+      "x": [
+       [
+        "Bạn bè",
+        "He ate ten eggs. {I'm not kidding}!",
+        "Cậu ấy ăn hết mười quả trứng. Mình không đùa đâu!"
+       ],
+       [
+        "Du lịch",
+        "It's forty degrees here. {I'm not kidding}.",
+        "Ở đây bốn mươi độ đó. Mình không đùa đâu."
+       ],
+       [
+        "Công việc",
+        "The boss is here. {I'm not kidding}.",
+        "Sếp tới rồi kìa. Mình không đùa đâu."
+       ],
+       [
+        "Ở nhà",
+        "Go to bed now. {I'm not kidding}.",
+        "Đi ngủ ngay. Mẹ không đùa đâu."
+       ]
+      ],
+      "line": [
+       "{I'm not kidding}. Look, it says, \"S. Carter.\"",
+       "Cháu không đùa đâu. Chú nhìn nè, trên này ghi \"S. Carter\"."
+      ],
+      "scene": "Davis phải đi giao hàng và nghĩ đó là nhà của một ngôi sao nổi tiếng.",
+      "use": "I'm not kidding. / I'm not kidding about + danh từ. Hỏi lại người kia: Are you kidding? / You're kidding!",
+      "tip": "\"Kid\" ở đây là đùa, không phải là đứa trẻ. \"I'm kidding\" hoặc \"Just kidding\" là \"Mình đùa thôi\".",
+      "g": [
+       "I saw a snake in the garden. {I'm not kidding}!",
+       "Mình thấy con rắn trong vườn. Mình không đùa đâu!"
+      ],
+      "r": [
+       "Sếp tới rồi kìa. Mình không đùa đâu.",
+       [
+        "The boss is here. I'm not kidding",
+        "The boss is coming. I'm not kidding",
+        "Our boss is here. I'm not kidding",
+        "My boss is here. I'm not kidding"
+       ]
+      ]
+     },
+     {
       "id": "put-on-clothes",
       "en": "put on (clothes)",
       "vi": "mặc vào, mang vào",
@@ -25957,6 +26261,17 @@
       ],
       "why": "Đoán trúng rồi.",
       "id": "i-knew-it"
+     },
+     {
+      "q": "I just met a movie star at the coffee shop. ___!",
+      "a": "I'm not kidding",
+      "opts": [
+       "I'm not kidding",
+       "I'm in no hurry",
+       "I'm on your side"
+      ],
+      "why": "Chuyện thật, không phải đùa.",
+      "id": "not-kidding"
      }
     ],
     "talk": [
@@ -25975,6 +26290,10 @@
      [
       "Bạn đoán là bạn thân sẽ tới trễ, và đúng là vậy.",
       "I knew it! You're always late."
+     ],
+     [
+      "Bạn kể với bạn thân là mình vừa trúng một chiếc xe đạp.",
+      "I won a bike! I'm not kidding!"
      ]
     ],
     "write": [
@@ -26565,6 +26884,56 @@
       ]
      },
      {
+      "id": "i-know-what-you-mean",
+      "en": "I know what you mean.",
+      "vi": "Mình hiểu ý bạn.",
+      "lv": "A2",
+      "t": 3357,
+      "x": [
+       [
+        "Công việc",
+        "\"Mondays are so hard.\" \"{I know what you mean}.\"",
+        "\"Thứ Hai mệt thật.\" \"Mình hiểu mà.\""
+       ],
+       [
+        "Bạn bè",
+        "{I know what you mean}. I feel the same way.",
+        "Mình hiểu ý bạn. Mình cũng thấy vậy."
+       ],
+       [
+        "Gia đình",
+        "{I know what you mean}. My mom is just like that.",
+        "Mình hiểu ý bạn. Mẹ mình cũng y như vậy."
+       ],
+       [
+        "Trường học",
+        "{I know what you mean}. That test was so long.",
+        "Mình hiểu mà. Bài kiểm tra đó dài ghê."
+       ]
+      ],
+      "line": [
+       "{I know what you mean}.",
+       "Tôi hiểu ý cô mà."
+      ],
+      "scene": "Đêm muộn, Jules nói đã lâu rồi mới được trò chuyện như người lớn với ai đó.",
+      "use": "Dùng khi bạn hiểu và cũng thấy giống người kia. Chưa hiểu thì nói: Sorry, I don't know what you mean.",
+      "tip": "Đừng nói \"I know what do you mean\". Trong câu này, \"you\" đứng ngay sau \"what\", không có \"do\".",
+      "g": [
+       "{I know what you mean}. I miss home, too.",
+       "Mình hiểu mà. Mình cũng nhớ nhà."
+      ],
+      "r": [
+       "Mình hiểu ý bạn. Mình cũng thấy vậy.",
+       [
+        "I know what you mean. I feel the same way",
+        "I know what you mean. I feel the same",
+        "I know what you mean. Me too",
+        "I know what you mean. I feel that way too",
+        "I know what you mean. I think so too"
+       ]
+      ]
+     },
+     {
       "id": "get-to-know",
       "en": "get to know someone",
       "vi": "làm quen, tìm hiểu ai",
@@ -26700,6 +27069,17 @@
       ],
       "why": "Ngạc nhiên không tin nổi.",
       "id": "no-way"
+     },
+     {
+      "q": "\"I can't sleep when it's this hot.\" \"___. It's hot at my house, too.\"",
+      "a": "I know what you mean",
+      "opts": [
+       "I know what you mean",
+       "I'll be right back",
+       "It's not my thing"
+      ],
+      "why": "Tỏ ra hiểu và đồng cảm.",
+      "id": "i-know-what-you-mean"
      }
     ],
     "talk": [
@@ -26722,6 +27102,10 @@
      [
       "Bạn của bạn khoe sắp sang Mỹ học.",
       "No way! That's amazing!"
+     ],
+     [
+      "Bạn của bạn than là học tiếng Anh một mình hơi buồn.",
+      "I know what you mean. Let's study together."
      ]
     ],
     "write": [
@@ -27867,6 +28251,55 @@
       ]
      },
      {
+      "id": "whats-the-deal-with",
+      "en": "What's the deal with...?",
+      "vi": "... là sao vậy?",
+      "lv": "B1",
+      "t": 3903,
+      "x": [
+       [
+        "Bạn bè",
+        "{What's the deal with} your hair?",
+        "Tóc của bạn bị sao vậy?"
+       ],
+       [
+        "Công việc",
+        "{What's the deal with} the new schedule?",
+        "Lịch làm mới là sao vậy?"
+       ],
+       [
+        "Nhà hàng",
+        "{What's the deal with} this menu? There are no prices.",
+        "Thực đơn này là sao vậy? Không thấy ghi giá."
+       ],
+       [
+        "Ở nhà",
+        "{What's the deal with} all these boxes?",
+        "Mấy cái thùng này là sao đây?"
+       ]
+      ],
+      "line": [
+       "Okay, {what's the deal with} the handkerchief?",
+       "Rồi, còn cái khăn tay này là sao vậy chú?"
+      ],
+      "scene": "Davis xem tủ đồ của Ben và thấy có rất nhiều khăn tay.",
+      "use": "What's the deal with + danh từ/người? Hỏi về một chuyện mình thấy lạ hoặc chưa hiểu.",
+      "tip": "Câu này chỉ dùng khi nói chuyện thân mật. \"Deal\" ở đây không phải là \"thỏa thuận\". Với người lạ, hãy hỏi: \"Can you tell me about...?\"",
+      "g": [
+       "{What's the deal with} this door? It won't open.",
+       "Cái cửa này bị sao vậy? Nó không chịu mở."
+      ],
+      "r": [
+       "Mấy cái thùng này là sao đây?",
+       [
+        "What's the deal with all these boxes",
+        "What's the deal with these boxes",
+        "What is the deal with all these boxes",
+        "What's the deal with all the boxes"
+       ]
+      ]
+     },
+     {
       "id": "wake-me",
       "en": "wake someone (up)",
       "vi": "đánh thức ai",
@@ -28135,6 +28568,17 @@
       ],
       "why": "Tự tin là mình lo được.",
       "id": "i-can-handle-it"
+     },
+     {
+      "q": "___ your phone? It rings every five minutes!",
+      "a": "What's the deal with",
+      "opts": [
+       "What's the deal with",
+       "I'm sorry for",
+       "Let's get rid of"
+      ],
+      "why": "Thấy lạ nên hỏi.",
+      "id": "whats-the-deal-with"
      }
     ],
     "talk": [
@@ -28161,6 +28605,10 @@
      [
       "Đồng nghiệp rủ đi xem phim tối nay, nhưng bạn đã có hẹn.",
       "I'd love to, but I can't tonight. Maybe next week?"
+     ],
+     [
+      "Bạn đến nhà bạn thân và thấy mười đôi giày y hệt nhau.",
+      "What's the deal with all these shoes?"
      ]
     ],
     "write": [
@@ -29946,9 +30394,59 @@
       ]
      },
      {
+      "id": "have-you-noticed",
+      "en": "Have you noticed?",
+      "vi": "Bạn có để ý không?",
+      "lv": "A2",
+      "t": 4570,
+      "x": [
+       [
+        "Bạn bè",
+        "She's always late. {Have you noticed}?",
+        "Cô ấy lúc nào cũng trễ. Bạn có để ý không?"
+       ],
+       [
+        "Công việc",
+        "{Have you noticed} that he never says thank you?",
+        "Bạn có để ý là anh ấy không bao giờ nói cảm ơn không?"
+       ],
+       [
+        "Ở nhà",
+        "{Have you noticed} a strange smell in here?",
+        "Bạn có thấy mùi gì lạ ở đây không?"
+       ],
+       [
+        "Mua sắm",
+        "Everything is more expensive now. {Have you noticed}?",
+        "Bây giờ cái gì cũng mắc hơn. Bạn có để ý không?"
+       ]
+      ],
+      "line": [
+       "{Have you noticed}?",
+       "Mọi người có để ý không?"
+      ],
+      "scene": "Ở quán, Jules nói rằng bây giờ không ai còn gọi đàn ông là \"men\" nữa.",
+      "use": "Đứng một mình, hoặc thêm một câu: Have you noticed (that) he's always late? / Have you noticed the new sign?",
+      "tip": "\"Notice\" là tự nhiên để ý thấy, còn \"look at\" là chủ động nhìn vào. Nói \"Have you noticed?\" chứ đừng nói \"Do you notice?\".",
+      "g": [
+       "{Have you noticed}? It gets dark so early now.",
+       "Bạn có để ý không? Dạo này trời tối sớm ghê."
+      ],
+      "r": [
+       "Cô ấy lúc nào cũng trễ. Bạn có để ý không?",
+       [
+        "She's always late. Have you noticed",
+        "She is always late. Have you noticed",
+        "She's always late. Have you noticed that",
+        "Have you noticed that she's always late",
+        "Have you noticed she's always late"
+       ]
+      ]
+     },
+     {
       "id": "sure-about",
-      "en": "be sure about...",
-      "vi": "chắc về...",
+      "en": "(Are) you sure about that?",
+      "vi": "Bạn chắc chứ?",
       "lv": "A2",
       "t": 4581,
       "x": [
@@ -29974,11 +30472,11 @@
        ]
       ],
       "line": [
-       "Another? {You sure about} that?",
+       "Another? {You sure about that}?",
        "Ly nữa hả? Cô chắc chứ?"
       ],
       "scene": "Jules đã uống khá nhiều mà vẫn muốn gọi thêm một ly.",
-      "use": "Are you sure about + danh từ/that? Nói nhanh: You sure? Với câu: I'm sure (that)...",
+      "use": "Nói đầy đủ: Are you sure about that? Nói nhanh: You sure about that? / You sure? Trả lời: Yes, I'm sure. / I'm not sure about that.",
       "tip": "\"Are you sure?\" là hỏi thật để chắc chắn, giọng nhẹ nhàng. Nếu nhấn mạnh từ \"sure\", câu lại thành ý không tin. Đáp lại: \"Yes, I'm sure\" hoặc \"I'm not sure about that\".",
       "g": [
        "You want to quit your job? Are you {sure about} that?",
@@ -30313,6 +30811,17 @@
       ],
       "why": "Bảo người kia đừng lo.",
       "id": "its-all-good"
+     },
+     {
+      "q": "He wears the same shirt every day. ___?",
+      "a": "Have you noticed",
+      "opts": [
+       "Have you noticed",
+       "Can you make it",
+       "Do you mind"
+      ],
+      "why": "Hỏi người kia có để ý không.",
+      "id": "have-you-noticed"
      }
     ],
     "talk": [
@@ -30339,6 +30848,10 @@
      [
       "Bạn ở quán, muốn gọi một ly trà đá.",
       "Hi! Can I get an iced tea, please?"
+     ],
+     [
+      "Quán cà phê quen của bạn vừa sơn lại màu mới.",
+      "They painted the walls. Have you noticed?"
      ]
     ],
     "write": [
@@ -30666,6 +31179,55 @@
       ]
      },
      {
+      "id": "dont-feel-good",
+      "en": "I don't feel good.",
+      "vi": "Mình thấy không khỏe.",
+      "lv": "A1",
+      "t": 5061,
+      "x": [
+       [
+        "Công việc",
+        "{I don't feel good}. Can I go home early?",
+        "Mình thấy không khỏe. Mình về sớm được không?"
+       ],
+       [
+        "Trường học",
+        "Teacher, {I don't feel good}.",
+        "Cô ơi, em thấy không khỏe."
+       ],
+       [
+        "Du lịch",
+        "{I don't feel good}. Can we stop the car?",
+        "Mình thấy không khỏe. Mình dừng xe được không?"
+       ],
+       [
+        "Bạn bè",
+        "I can't come tonight. {I don't feel good}.",
+        "Tối nay mình không tới được. Mình không khỏe."
+       ]
+      ],
+      "line": [
+       "{I don't feel good}.",
+       "Cháu thấy không khỏe."
+      ],
+      "scene": "Trong bữa tiệc sinh nhật, một bạn nhỏ tới nói với Ben.",
+      "use": "I don't feel good. / I'm not feeling well. Nói rõ hơn: My head hurts. / I have a cold.",
+      "tip": "\"I don't feel good\" nói về sức khỏe. \"I feel bad\" thường lại có nghĩa là \"mình thấy áy náy, có lỗi\".",
+      "g": [
+       "{I don't feel good}. I need to lie down.",
+       "Mình thấy không khỏe. Mình cần nằm nghỉ."
+      ],
+      "r": [
+       "Mình thấy không khỏe. Mình về sớm được không?",
+       [
+        "I don't feel good. Can I go home early",
+        "I don't feel well. Can I go home early",
+        "I don't feel good. Can I leave early",
+        "I'm not feeling well. Can I go home early"
+       ]
+      ]
+     },
+     {
       "id": "hit-the-road",
       "en": "hit the road",
       "vi": "lên đường, đi thôi",
@@ -30759,6 +31321,17 @@
       ],
       "why": "Mừng cho bạn mình.",
       "id": "good-for-you"
+     },
+     {
+      "q": "___. I think I ate too much.",
+      "a": "I don't feel good",
+      "opts": [
+       "I don't feel good",
+       "I'm looking forward to it",
+       "You got it"
+      ],
+      "why": "Báo là mình không khỏe.",
+      "id": "dont-feel-good"
      }
     ],
     "talk": [
@@ -30773,6 +31346,10 @@
      [
       "Trời tối rồi, bạn muốn rủ cả nhóm về.",
       "It's getting dark. Let's hit the road."
+     ],
+     [
+      "Bạn đang ở nhà bạn bè thì thấy đau bụng.",
+      "Sorry, I don't feel good. I should go home."
      ]
     ],
     "write": [
@@ -32298,6 +32875,55 @@
       ]
      },
      {
+      "id": "hold-on",
+      "en": "Hold on.",
+      "vi": "Khoan đã, chờ chút.",
+      "lv": "A2",
+      "t": 5875,
+      "x": [
+       [
+        "Điện thoại",
+        "{Hold on} a second. I'll get a pen.",
+        "Chờ mình chút. Để mình lấy cây viết."
+       ],
+       [
+        "Bạn bè",
+        "{Hold on}, I forgot my phone.",
+        "Khoan đã, mình quên điện thoại rồi."
+       ],
+       [
+        "Công việc",
+        "{Hold on}. Let me check the date.",
+        "Chờ chút. Để mình xem lại ngày."
+       ],
+       [
+        "Ở nhà",
+        "{Hold on}! Somebody is at the door.",
+        "Khoan đã! Có ai ngoài cửa kìa."
+       ]
+      ],
+      "line": [
+       "{Hold on, hold on, hold on}. Wait, wait, wait.",
+       "Khoan, khoan, khoan đã. Chờ chút, chờ chút."
+      ],
+      "scene": "Ben ngắt lời khi nghe Jules tự nhận lỗi về chuyện của chồng.",
+      "use": "Hold on. / Hold on a second. / Hold on a minute. Dùng cả khi nói chuyện điện thoại.",
+      "tip": "\"Hold on\" là \"chờ chút\". Còn \"hold on to something\" là \"nắm chặt\": \"Hold on to my hand\".",
+      "g": [
+       "{Hold on} a minute. I'm almost ready.",
+       "Chờ mình chút. Mình sắp xong rồi."
+      ],
+      "r": [
+       "Khoan đã, mình quên điện thoại rồi.",
+       [
+        "Hold on, I forgot my phone",
+        "Hold on. I forgot my phone",
+        "Hold on a second, I forgot my phone",
+        "Hold on, I left my phone"
+       ]
+      ]
+     },
+     {
       "id": "i-get-that",
       "en": "I get that.",
       "vi": "Mình hiểu mà.",
@@ -32616,6 +33242,17 @@
       ],
       "why": "Tỏ ra hiểu cảm giác của người kia.",
       "id": "i-get-that"
+     },
+     {
+      "q": "___ a second. I can't hear you. It's too noisy here.",
+      "a": "Hold on",
+      "opts": [
+       "Hold on",
+       "Dress up",
+       "Find out"
+      ],
+      "why": "Nhờ người kia chờ chút.",
+      "id": "hold-on"
      }
     ],
     "talk": [
@@ -32630,6 +33267,10 @@
      [
       "Bạn nghe đồng nghiệp nói một từ lạ.",
       "Sorry, what does that mean?"
+     ],
+     [
+      "Bạn thân gọi điện đúng lúc nồi canh đang sôi.",
+      "Hold on a second. I'm cooking."
      ]
     ],
     "write": [

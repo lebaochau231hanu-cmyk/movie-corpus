@@ -607,6 +607,19 @@ G You can stay here tonight. {It's not a problem}. | Tối nay bạn ở lại �
 R "Xin lỗi mình tới trễ!" "Không sao. Mình cũng mới tới." | Sorry I'm late! No problem. I just got here / I'm sorry I'm late! No problem. I just got here / Sorry I'm late! Not a problem. I just got here / Sorry I'm late! It's not a problem. I just got here
 P \b(not a|no) problem\b
 
+# have-fun | Have fun! | Chơi vui nha! | A1 | 45:06
+L {Have fun} at Ruby's party, okay? | Con đi tiệc của Ruby chơi vui nha!
+S Một phụ huynh chào tạm biệt con trước cổng trường.
+U Have fun! / Have fun at + chỗ, buổi tiệc: Have fun at the beach! / Have fun + V-ing: Have fun shopping!
+T Đừng nói "Play happy!". Chúc ai đi chơi vui thì nói "Have fun!". Kể lại chuyện đã qua thì nói "I had fun".
+X Bạn bè | {Have fun} at the beach! | Đi biển chơi vui nha!
+X Gia đình | {Have fun} tonight, and call me when you get there. | Tối nay chơi vui nha, tới nơi thì gọi cho mẹ.
+X Du lịch | {Have fun} in Da Nang! Take lots of pictures. | Đi Đà Nẵng chơi vui nha! Chụp nhiều hình vô.
+X Công việc | It's Friday! {Have fun} this weekend. | Thứ Sáu rồi! Cuối tuần chơi vui nha.
+G {Have fun} at the concert tonight! | Tối nay đi nghe nhạc vui nha!
+R Đi biển chơi vui nha! | Have fun at the beach / Have fun on the beach / Have a fun time at the beach
+P \bhave fun\b
+
 C Be careful, there's water on the stairs. ___! | Watch your step* ; Let me play ; So do I | Nhắc người khác đi cẩn thận.
 C "Do you want tea or coffee?" "I ___ tea." | prefer* ; go over ; drop | Nói bạn thích cái nào hơn.
 C "Call me when you get there, okay?" "___." | Got it* ; Watch your step ; I prefer | Báo là mình đã nghe rõ lời dặn.
@@ -614,11 +627,13 @@ C "Can you turn on the light?" "___!" | You got it* ; Watch your step ; So do I 
 C I'm so sorry! ___ break your cup. | I didn't mean to* ; I prefer to ; Thanks for letting me | Lỡ tay làm vỡ đồ.
 C "This movie is too long." "___. Let's go home." | I agree* ; You got it ; Watch your step | Mình cũng nghĩ vậy.
 C "Can you carry this for me?" "Sure, ___." | not a problem* ; make coffee ; watch your step | Nhận lời giúp.
+C You're going to the zoo today? ___! | Have fun* ; Look who's here ; Good point | Chúc ai đi chơi vui.
 D Bạn mượn máy tính của bạn cùng lớp rồi trả lại. | Here's your laptop. Thanks for letting me use it.
 D Trước khi đi du lịch, cả nhóm cần xem lại lịch. | Okay, let's go over the plan. We stop by the hotel first, then we have lunch.
 D Khách nhờ bạn lấy thêm một cái ly. | You got it! Just a second.
 D Bạn mở cửa hơi mạnh làm đồng nghiệp giật mình. | Oh, sorry! I didn't mean to scare you.
 D Khách hỏi có đổi sang ngày mai được không. | Sure, it's not a problem.
+D Bạn cùng nhà sắp đi dự tiệc sinh nhật. | Have fun at the party!
 W Kể về buổi sáng của bạn. | My mornings are always busy. I make coffee and go over my notes. My dad drops me at the station. "Watch your step!" he always says. "Got it, Dad!" I prefer to walk, but it's too far. Yesterday I took a woman's seat on the bus. "Sorry, I didn't mean to take your seat," I said. "It's not a problem," she said. She was so nice!
 
 == Lời khuyên của Ben cho mấy bạn trẻ | 46:06 | 50:15
@@ -701,6 +716,19 @@ G {If I were you}, I'd go to bed early tonight. | Nếu mình là bạn, tối n
 R Nếu mình là bạn, mình sẽ đi khám. | If I were you, I'd see a doctor / If I were you, I would see a doctor / If I were you, I'd go to the doctor / If I were you, I'd go see a doctor
 P \bif i (were|was) you\b
 
+# not-kidding | I'm not kidding. | Mình không đùa đâu. | A2 | 49:24
+L {I'm not kidding}. Look, it says, "S. Carter." | Cháu không đùa đâu. Chú nhìn nè, trên này ghi "S. Carter".
+S Davis phải đi giao hàng và nghĩ đó là nhà của một ngôi sao nổi tiếng.
+U I'm not kidding. / I'm not kidding about + danh từ. Hỏi lại người kia: Are you kidding? / You're kidding!
+T "Kid" ở đây là đùa, không phải là đứa trẻ. "I'm kidding" hoặc "Just kidding" là "Mình đùa thôi".
+X Bạn bè | He ate ten eggs. {I'm not kidding}! | Cậu ấy ăn hết mười quả trứng. Mình không đùa đâu!
+X Du lịch | It's forty degrees here. {I'm not kidding}. | Ở đây bốn mươi độ đó. Mình không đùa đâu.
+X Công việc | The boss is here. {I'm not kidding}. | Sếp tới rồi kìa. Mình không đùa đâu.
+X Ở nhà | Go to bed now. {I'm not kidding}. | Đi ngủ ngay. Mẹ không đùa đâu.
+G I saw a snake in the garden. {I'm not kidding}! | Mình thấy con rắn trong vườn. Mình không đùa đâu!
+R Sếp tới rồi kìa. Mình không đùa đâu. | The boss is here. I'm not kidding / The boss is coming. I'm not kidding / Our boss is here. I'm not kidding / My boss is here. I'm not kidding
+P \b(i'm|i am) not kidding\b
+
 # put-on-clothes | put on (clothes) | mặc vào, mang vào | A2 | 49:37
 L Well, maybe you should {put on} a proper shirt with a collar. | Vậy thì chắc cậu nên mặc một cái áo sơ mi đàng hoàng, có cổ.
 S Lewis sắp giao hàng cho một người nổi tiếng, và Ben khuyên cậu ăn mặc cho chỉnh tề.
@@ -746,10 +774,12 @@ C I need to ___ the bank before we go home. | stop by* ; look up ; go over | Gh�
 C Go straight and ___ at the school. | make a left* ; make progress ; stop by | Chỉ đường.
 C We're having a party on Friday. ___ if you can come! | Let me know* ; Stop by ; Make a right | Nhờ báo lại cho mình.
 C It was you! You put the flowers on my desk! ___! | I knew it* ; Stop by ; I made progress | Đoán trúng rồi.
+C I just met a movie star at the coffee shop. ___! | I'm not kidding* ; I'm in no hurry ; I'm on your side | Chuyện thật, không phải đùa.
 D Tối qua bạn lỡ lớn tiếng với người nhà. | I'm sorry I yelled at you last night. I was tired, but that was wrong.
 D Bạn học tiếng Anh cùng bạn than mình học chậm. | No, you're making progress! Last month you couldn't say this.
 D Bạn thân đang bệnh, bạn muốn giúp. | Get some rest. Let me know if you need anything.
 D Bạn đoán là bạn thân sẽ tới trễ, và đúng là vậy. | I knew it! You're always late.
+D Bạn kể với bạn thân là mình vừa trúng một chiếc xe đạp. | I won a bike! I'm not kidding!
 W Cho một người bạn lời khuyên trước ngày quan trọng. | Your interview is tomorrow! If I were you, I'd go to bed early. Put on your blue shirt, and don't worry. I'll pick you up at eight. We can stop by the café first. Then we go straight and make a right at the bank. Your English is great now. You're making so much progress! Let me know if you need anything.
 
 == Pizza, Facebook và chuyện của Ben | 50:51 | 57:20
@@ -910,6 +940,19 @@ G This place feels like home, {you know what I mean}? | Chỗ này cho mình c�
 R Mình hiểu ý bạn. | I know what you mean / I get what you mean / I understand what you mean
 P \byou know what i mean\b|\bi know what you mean\b
 
+# i-know-what-you-mean | I know what you mean. | Mình hiểu ý bạn. | A2 | 55:57
+L {I know what you mean}. | Tôi hiểu ý cô mà.
+S Đêm muộn, Jules nói đã lâu rồi mới được trò chuyện như người lớn với ai đó.
+U Dùng khi bạn hiểu và cũng thấy giống người kia. Chưa hiểu thì nói: Sorry, I don't know what you mean.
+T Đừng nói "I know what do you mean". Trong câu này, "you" đứng ngay sau "what", không có "do".
+X Công việc | "Mondays are so hard." "{I know what you mean}." | "Thứ Hai mệt thật." "Mình hiểu mà."
+X Bạn bè | {I know what you mean}. I feel the same way. | Mình hiểu ý bạn. Mình cũng thấy vậy.
+X Gia đình | {I know what you mean}. My mom is just like that. | Mình hiểu ý bạn. Mẹ mình cũng y như vậy.
+X Trường học | {I know what you mean}. That test was so long. | Mình hiểu mà. Bài kiểm tra đó dài ghê.
+G {I know what you mean}. I miss home, too. | Mình hiểu mà. Mình cũng nhớ nhà.
+R Mình hiểu ý bạn. Mình cũng thấy vậy. | I know what you mean. I feel the same way / I know what you mean. I feel the same / I know what you mean. Me too / I know what you mean. I feel that way too / I know what you mean. I think so too
+P \bi know what you mean\b
+
 # get-to-know | get to know someone | làm quen, tìm hiểu ai | A2 | 56:41
 L Fun {getting to know me}, huh? | Làm quen với tôi vui ghê ha?
 S Jules ngủ gật và ngáy trong xe. Cô vừa ngại vừa tự đùa về mình.
@@ -931,9 +974,11 @@ C On the first day, we sat in a circle to ___ each other. | get to know* ; look 
 C Don't worry about what he said. You have ___. | better things to do* ; the other side ; better late than never | Còn việc đáng làm hơn.
 C "I met her parents last night." "Really? ___?" | How did it go* ; So do I ; Better late than never | Hỏi thăm kết quả buổi gặp.
 C "My grandma is eighty, and she still runs every day." "___!" | No way* ; Better late than never ; I look it up | Ngạc nhiên không tin nổi.
+C "I can't sleep when it's this hot." "___. It's hot at my house, too." | I know what you mean* ; I'll be right back ; It's not my thing | Tỏ ra hiểu và đồng cảm.
 D Người đi đường hỏi bạn trạm xe buýt ở đâu. | It's on the other side of the street, next to the bank.
 D Bạn thân tặng quà sinh nhật trễ một tuần và ngại. | Thank you so much! Better late than never!
 D Đồng nghiệp nói cuộc họp nên ngắn hơn. | I couldn't agree more. At the end of the day, we all have work to do.
 D Bạn của bạn vừa thi lái xe xong. | How'd it go? Did you pass?
 D Bạn của bạn khoe sắp sang Mỹ học. | No way! That's amazing!
+D Bạn của bạn than là học tiếng Anh một mình hơi buồn. | I know what you mean. Let's study together.
 W Kể về người bạn thân và những thứ hai bạn cùng thích. | My best friend lives on the other side of the city. She loves old movies, and so do I. Our all-time favorite is "The Intern." I'm pretty sure we have watched it ten times! When we don't know a word, we look it up. Yesterday she had an English test. "How'd it go?" I asked. "Great!" she said. I started learning late, but better late than never. You know what I mean?
