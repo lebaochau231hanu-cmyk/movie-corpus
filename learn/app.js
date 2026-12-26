@@ -414,12 +414,12 @@ function dayReview(l, d) {
     { onFirst: answered, onDone: (a, n) => { state.done[`${l.id}/d${d}/review`] = `${a}/${n}`; save(); }, ep: l });
 }
 
-/** Thẻ từ đi theo thứ tự: câu thoại trong phim, công thức in đỏ, rồi các ví dụ khác. */
+/** Thẻ từ đi theo thứ tự: tiêu đề là cụm, câu thoại trong phim, cụm in đỏ kèm nghĩa, rồi các ví dụ khác. */
 const formula = p => `<div class="formula"><p lang="en">${esc(p.en)}</p><p class="vi">${esc(p.vi)} <span class="tag">${esc(p.lv)}</span></p></div>`;
 function phraseCard(p, l) {
   const before = metBefore(p.id, l), other = metElsewhere(p.id, l);
-  return `<details class="phrase"><summary lang="en"><span>${marked(p.head || p.line[0])}</span></summary><div class="body">
-    <div class="film"><p>${sayBtn(plain(p.line[0]))} ${filmBtn(l, p.t)}</p>${p.head ? `<p class="full" lang="en">${marked(p.line[0])}</p>` : ''}<p><b>${esc(p.line[1])}</b></p><p class="small muted">Phút ${mmss(p.t)}. ${esc(p.scene)}</p></div>
+  return `<details class="phrase"><summary lang="en">${esc(p.en)}</summary><div class="body">
+    <div class="film"><p>${sayBtn(plain(p.line[0]))} ${filmBtn(l, p.t)}</p><p lang="en">${marked(p.line[0])}</p><p><b>${esc(p.line[1])}</b></p><p class="small muted">Phút ${mmss(p.t)}. ${esc(p.scene)}</p></div>
     ${formula(p)}
     <dl><dt>Cách dùng</dt><dd>${esc(p.use)}</dd><div class="warn"><dt>Dễ nhầm</dt><dd>${esc(p.tip)}</dd></div></dl>
     <h4>Ví dụ khác</h4>
@@ -438,7 +438,7 @@ function sessionPage(l, si) {
       <p class="small muted">Học ở ${esc(taughtAt(a, l))}.</p></div></details>`).join('')}
       <div class="bar"><a class="btn" href="${sessionUrl(l, si)}/again">Làm nhanh ${again.length} câu</a></div></section>` : ''}
     <div class="between"><h2>Cụm từ mới</h2><button class="say" id="openAll">Mở tất cả</button></div>
-    <p class="muted">Đọc câu thoại, thử đoán nghĩa phần tô vàng, rồi bấm vào câu để xem công thức và ví dụ.</p><div id="words">${s.phrases.map(p => phraseCard(p, l)).join('')}</div>
+    <p class="muted">Bấm vào cụm để xem câu thoại trong phim, nghĩa, cách dùng và ví dụ.</p><div id="words">${s.phrases.map(p => phraseCard(p, l)).join('')}</div>
     <h2 id="bai-tap">Bài tập</h2><ol class="list">${EX.map(([k, name, sub], i) => `<li><a class="item" href="${sessionUrl(l, si)}/${k}"><b>${i + 1}. ${name}</b><small>${sub}</small>
       <span class="st">${state.done[doneKey(l, si, k)] || ''}</span></a></li>`).join('')}</ol>
     <div class="bar">${si < last ? `<a class="btn ghost" href="${sessionUrl(l, si + 1)}">Sang nhóm tiếp theo</a>` : `<a class="btn ghost" href="${toDay(l, d)[1]}">Về ${toDay(l, d)[0]}</a>`}</div>`;

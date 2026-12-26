@@ -77,7 +77,6 @@ P \bwhat (does (she|he|your \w+)|do you) do\b(?=( for (work|a living))?\?)
 
 # clean-up | clean up | dọn dẹp | A2 | 12:12
 L All right, guys. I've kind of got to {clean up} now. | Được rồi mọi người ơi. Giờ tớ phải dọn dẹp rồi.
-H I've kind of got to {clean up} now
 S Rachel làm phục vụ ở quán cà phê và đã tới giờ đóng cửa.
 U clean up + nơi/đồ, hoặc clean it up. Rachel còn nói: I'm just cleaning up.
 T "Clean" là lau cho sạch, còn "clean up" là dọn một chỗ đang bừa hoặc bẩn. Với "it" thì đặt ở giữa: "Clean it up", đừng nói "Clean up it". Nói với khách, hãy dùng "Don't worry, I'll clean it up".
@@ -91,7 +90,6 @@ P \bclean(ing|ed|s)?( (it|this|that))? up\b
 
 # only-child | an only child | con một | A2 | 12:15
 L {You're an only child}, right? You don't have this. | Cậu là con một mà, đúng không? Cậu đâu bị mấy chuyện này.
-H {You're an only child}
 S Monica nói với Chandler sau khi than thở về chuyện bố mẹ thiên vị.
 U I'm an only child. Hỏi: Do you have any brothers or sisters?
 T Hãy nói "I'm an only child" (mình là con một), dùng "an". Đừng nói "I'm only child" hay "I'm only a child", vì câu sau nghĩa là "mình chỉ là một đứa trẻ thôi".
@@ -142,7 +140,6 @@ P \bnervous about\b
 
 # any-advice | (Have you) got any advice? | Bạn có lời khuyên nào không? | A2 | 13:03
 L So, {got any advice}? You know, as someone who's recently been dumped? | Vậy cậu có lời khuyên nào không? Kiểu như từ một người mới bị bỏ gần đây ấy?
-H {got any advice}?
 S Rachel hỏi Ross, vì anh vừa bị vợ bỏ nên hiểu cảm giác của Barry.
 U Nói đầy đủ: Have you got any advice? / Do you have any advice for me? Đổi được: got any plans? got any ideas?
 T "Got any...?" là câu nói tắt, chỉ dùng với bạn bè. Với thầy cô hoặc cấp trên, hãy nói đầy đủ: "Do you have any advice for me?". Nhớ là "advice" không thêm "s".
@@ -156,7 +153,6 @@ P \b(got|have) any (advice|plans|ideas)\b
 
 # chances-are | chances are... | nhiều khả năng là, có lẽ là | B1 | 13:14
 L {Chances are}, he's going to be this, this broken shell of a man, so you should try not to look too terrific. | Nhiều khả năng là anh ta sẽ suy sụp như người mất hồn, nên cậu ráng đừng có đẹp quá.
-H {Chances are}, he's going to be this
 S Ross đoán tâm trạng của Barry, nhưng thật ra đang nói về chính mình.
 U Chances are, + câu. Dùng khi bạn khá chắc một chuyện sẽ xảy ra.
 T "Chances are" luôn dùng dạng số nhiều và nghĩa là "khả năng cao là". Nếu bạn chỉ đoán chừng, không chắc lắm, hãy dùng "maybe": "Maybe he's busy".
@@ -196,7 +192,6 @@ P \bin high school\b
 
 # fall-in-love | fall in love (with) | yêu, phải lòng | A2 | 13:52
 L Didn't you think you would meet someone, {fall in love}, and that would be it? | Hồi đó cậu có nghĩ mình sẽ gặp một người, yêu nhau, rồi vậy là xong không?
-H you would meet someone, {fall in love}
 S Rachel nói về giấc mơ đơn giản của tuổi trẻ. Ross chỉ thở dài nhìn cô.
 U fall in love with + người/nơi/vật. Quá khứ: fell in love.
 T "Fall in love" là lúc bắt đầu yêu, còn "be in love" là đang yêu. Phải nói "in love with", đừng nói "in love to". Bạn cũng có thể "fall in love with" một thành phố hoặc một món ăn.
@@ -388,7 +383,6 @@ P \bhow('s| is) (this|that|it),? .*going to work\b|\bhow('s| is) (this|that|it) 
 
 # make-decision | make a decision | quyết định, đưa ra quyết định | B1 | 16:42
 L You know when, like, important {decisions have to be made}? | Kiểu như khi cần đưa ra những quyết định quan trọng ấy?
-H important {decisions have to be made}?
 S Ross muốn biết mình có được góp ý kiến về em bé không.
 U make a decision (about...). Đi với "make", không đi với "do". Cùng nghĩa: decide.
 T Hãy nói "make a decision", đừng nói "do a decision" hay "take a decision" khi nói tiếng Anh Mỹ. Nói chuyện hằng ngày thì "decide" ngắn hơn: "I can't decide". "Make a decision" hợp với chuyện quan trọng hơn.
@@ -530,7 +524,6 @@ P \bi don't think so\b
 
 # wait-a-minute | wait a minute | khoan đã, chờ chút | A1 | 19:47
 L Well, {wait a minute}. Why is she in the title? | Ơ khoan đã. Sao lại có họ của cô ta trong đó?
-H {wait a minute}
 S Ross vừa nghe thấy họ của Susan cũng nằm trong tên em bé.
 U Nói khi vừa nhận ra điều lạ, hoặc nhờ người khác chờ. Giống vậy: Wait a second. Hold on.
 T "Wait a minute" có hai cách dùng. Nói nhẹ nhàng thì nghĩa là "chờ chút nha". Nói với giọng ngạc nhiên thì nghĩa là "khoan, có gì đó sai sai". Với khách hàng, hãy nói lịch sự: "One moment, please".
@@ -594,7 +587,6 @@ P \b(get|gets|got|getting) (his|her|my|your|their|our) way\b
 
 # believe-me | believe me | tin mình đi | A2 | 20:25
 L {Believe me}, of all the ways I ever imagined this moment in my life being, this is not my way. | Tin tôi đi, trong tất cả những cách tôi từng tưởng tượng về giây phút này, đây không phải là cách tôi muốn.
-H {Believe me}, of all the ways I ever imagined
 S Ross nói thật lòng rằng anh cũng buồn vì mọi chuyện không như mơ.
 U Đứng đầu hoặc cuối câu để nhấn mạnh điều mình nói là thật. Giống vậy: Trust me.
 T "Believe me" nhấn mạnh rằng bạn nói thật. "Believe in" lại là chuyện khác: "I believe in you" nghĩa là "mình tin bạn làm được". Khi muốn động viên ai, hãy nói "I believe in you".
@@ -634,7 +626,6 @@ P \bisn't (that|it|this) (so )?(amazing|cute|romantic|funny|great|nice|cool)\b
 
 # about-to | be about to | sắp sửa, sắp | B1 | 21:28
 L I don't know, but I think {it's about to} attack the Enterprise. | Tớ không biết, nhưng tớ nghĩ nó sắp tấn công tàu Enterprise.
-H but I think {it's about to} attack the Enterprise
 S Chandler đùa rằng hình siêu âm giống quái vật trong phim viễn tưởng Star Trek.
 U be about to + động từ nguyên mẫu: chuyện sẽ xảy ra ngay, chỉ vài phút hoặc vài giây nữa.
 T "I'm about to leave" nghĩa là "mình sắp đi ngay bây giờ". Còn "I'm going to leave tomorrow" nói về kế hoạch. Đừng thêm giờ xa như "tomorrow" sau "about to". Khi ai đó gọi đúng lúc, hãy nói "I was about to call you!".
@@ -661,7 +652,6 @@ P \bwhat do you think\b
 
 # i-hope | I hope (that)... | mình mong là... | A2 | 22:15
 L {I hope} you two are very happy, I really do. | Tớ mong hai người thật hạnh phúc, thật lòng đó.
-H {I hope} you two are very happy
 S Rachel gọi điện cho Mindy, bạn thân cũ giờ đang quen Barry.
 U I hope + câu ở hiện tại: I hope you like it. Trả lời ngắn: I hope so. / I hope not.
 T Sau "I hope", nói về tương lai vẫn dùng thì hiện tại: "I hope you have a good trip". "Hope" là chuyện có thể xảy ra, còn "wish" thường nói chuyện không có thật: "I wish I were taller".
@@ -675,7 +665,6 @@ P \bi hope\b(?! not\b)
 
 # work-out | work out | diễn ra ổn thỏa, thành công | B1 | 22:21
 L If everything {works out}, and you guys end up getting married and having kids and everything... | Nếu mọi chuyện suôn sẻ, rồi hai người cưới nhau, có con các kiểu...
-H If everything {works out}
 S Rachel nói nghe rất tử tế, nhưng sắp chọc Mindy một câu.
 U Things will work out. (Rồi sẽ ổn thôi.) It didn't work out. (Chuyện không thành.)
 T "Work out" có hai nghĩa rất khác nhau. "I work out every day" nghĩa là "ngày nào mình cũng tập thể dục". Còn "It'll work out" nghĩa là "rồi sẽ ổn thôi". Hãy nhìn chủ ngữ: là người thì thường là tập thể dục, là chuyện thì là ổn thỏa.
@@ -689,7 +678,6 @@ P \bwork(s|ed|ing)? out\b
 
 # get-married | get married (to) | kết hôn, cưới | A2 | 22:23
 L If everything works out, and you guys end up {getting married} and having kids and everything... | Nếu mọi chuyện suôn sẻ, rồi hai người cuối cùng cưới nhau, có con các kiểu...
-H you guys end up {getting married}
 S Rachel vẫn đang nói chuyện điện thoại với Mindy.
 U get married to + người; be married: đã có gia đình. have kids: có con.
 T "Get married" là đám cưới, thời điểm kết hôn. "Be married" là tình trạng đã có gia đình. Hãy nói "She got married to a doctor" hoặc "She married a doctor", đừng nói "She married with a doctor".
@@ -703,7 +691,6 @@ P \b(get|gets|got|getting) married\b
 
 # feel-better | feel (so much) better | thấy khá hơn, đỡ hơn | A2 | 22:34
 L Okay, I know it was a cheap shot, but {I feel so much better} now. | Rồi, tớ biết chơi vậy là hơi xấu, nhưng giờ tớ thấy nhẹ người hẳn.
-H but {I feel so much better} now
 S Rachel vừa chúc con của Mindy "giống tóc cũ của Barry và mũi cũ của cô".
 U feel better về sức khỏe hoặc tâm trạng. make + người + feel better: làm ai thấy đỡ hơn.
 T "I feel better" nghĩa là đỡ hơn lúc trước, chưa chắc đã khỏe hẳn. Khi khỏe hẳn rồi, hãy nói "I'm all better now". Khi bạn mình bị bệnh, hãy nói "Feel better soon!" thay vì chỉ nói "Take medicine".
