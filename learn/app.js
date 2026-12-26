@@ -190,7 +190,9 @@ function metAgain(lesson, si) {
     const hit = SEEN[id].find(h => sameEp(h, lesson) && h.t >= s.from && h.t <= s.to);
     if (hit) out.push({ ...e, id, hit });
   }
-  return out.slice(isFilm(lesson) ? -15 : -6);
+  if (!isFilm(lesson)) return out.slice(-6);
+  const own = out.filter(e => e.lesson.show === lesson.show);   // phim lẻ dài: 5 cụm từ phim khác và 3 cụm từ các phân cảnh trước
+  return [...out.filter(e => !own.includes(e)).slice(-5), ...own.slice(-3)];
 }
 /** Các lần cụm này xuất hiện ở phim khác, mỗi phim tối đa hai câu. */
 function metElsewhere(id, lesson) {
@@ -411,16 +413,18 @@ function dayReview(l, d) {
     { onFirst: answered, onDone: (a, n) => { state.done[`${l.id}/d${d}/review`] = `${a}/${n}`; save(); }, ep: l });
 }
 
+/** Thẻ từ đi theo thứ tự: câu thoại trong phim, công thức in đỏ, rồi các ví dụ khác. */
+const formula = p => `<div class="formula"><p lang="en">${esc(p.en)}</p><p class="vi">${esc(p.vi)} <span class="tag">${esc(p.lv)}</span></p></div>`;
 function phraseCard(p, l) {
   const before = metBefore(p.id, l), other = metElsewhere(p.id, l);
-  return `<details class="phrase"><summary lang="en">${esc(p.en)}</summary><div class="body">
-    <p class="vi">${esc(p.vi)} <span class="tag">${esc(p.lv)}</span></p>
-    ${before ? `<p class="again small"><b>Từng xuất hiện ở ${esc(epName(before))}, ${mmss(before.t)}</b> (lúc đó chưa học)<br><span lang="en">${esc(before.en)}</span></p>` : ''}
-    ${other.length ? `<div class="again small"><b>Cũng gặp ở phim khác</b>${other.map(h => `<p>${esc(epName(h))}, phút ${mmss(h.t)}: <span lang="en">${esc(h.en)}</span></p>`).join('')}</div>` : ''}
-    <div class="film"><p class="small muted">Trong phim, ${mmss(p.t)}. ${esc(p.scene)}</p>
-      <p class="en" lang="en">${marked(p.line[0])} ${sayBtn(plain(p.line[0]))} ${filmBtn(l, p.t)}</p><p>${esc(p.line[1])}</p></div>
+  return `<details class="phrase"><summary lang="en"><span>${marked(p.line[0])}</span></summary><div class="body">
+    <div class="film"><p>${sayBtn(plain(p.line[0]))} ${filmBtn(l, p.t)}</p><p><b>${esc(p.line[1])}</b></p><p class="small muted">Phút ${mmss(p.t)}. ${esc(p.scene)}</p></div>
+    ${formula(p)}
     <dl><dt>Cách dùng</dt><dd>${esc(p.use)}</dd><div class="warn"><dt>Dễ nhầm</dt><dd>${esc(p.tip)}</dd></div></dl>
-    <ul class="ctx">${p.x.map(([c, en, vi]) => `<li><small>${esc(c)}</small><div class="en" lang="en">${marked(en)}</div><div>${esc(vi)}</div>${sayBtn(plain(en))}</li>`).join('')}</ul></div></details>`;
+    <h4>Ví dụ khác</h4>
+    <ul class="ctx">${p.x.map(([c, en, vi]) => `<li><small>${esc(c)}</small><div class="en" lang="en">${marked(en)}</div><div>${esc(vi)}</div>${sayBtn(plain(en))}</li>`).join('')}</ul>
+    ${before ? `<p class="again small"><b>Từng xuất hiện ở ${esc(epName(before))}, ${mmss(before.t)}</b> (lúc đó chưa học)<br><span lang="en">${esc(before.en)}</span></p>` : ''}
+    ${other.length ? `<div class="again small"><b>Cũng gặp ở phim khác</b>${other.map(h => `<p>${esc(epName(h))}, phút ${mmss(h.t)}: <span lang="en">${esc(h.en)}</span></p>`).join('')}</div>` : ''}</div></details>`;
 }
 
 function sessionPage(l, si) {
@@ -428,12 +432,12 @@ function sessionPage(l, si) {
   app.innerHTML = `${crumbs(toHome(), ...toEp(l), ...(l.special ? [] : [toPart(l)]), toDay(l, d))}
     <h1>${esc(s.title)}</h1><p class="muted">Đoạn phim ${mmss(s.from)}–${mmss(s.to)} · ${s.phrases.length} cụm mới</p>
     <div class="bar"><a class="btn" href="#bai-tap" id="toEx">Tới phần bài tập</a></div>
-    ${again.length ? `<section class="again"><h3>Gặp lại</h3><p>Các cụm bạn đã học lại xuất hiện trong đoạn phim này.</p>${again.map(a => `<details class="phrase"><summary lang="en">${esc(a.p.en)}</summary><div class="body">
-      <p class="vi">${esc(a.p.vi)}</p><p class="small muted">Học ở ${esc(taughtAt(a, l))}. Lần này ở phút ${mmss(a.hit.t)}:</p>
-      <p class="en" lang="en">${esc(a.hit.en)} ${sayBtn(a.hit.en)} ${filmBtn(l, a.hit.t)}</p></div></details>`).join('')}
+    ${again.length ? `<section class="again"><h3>Gặp lại</h3><p>Trong các câu thoại này có cụm bạn đã học. Bạn thử nhớ lại, rồi bấm vào câu để xem.</p>${again.map(a => `<details class="phrase"><summary lang="en"><span>${esc(a.hit.en)}</span></summary><div class="body">
+      <p>${sayBtn(a.hit.en)} ${filmBtn(l, a.hit.t)} <span class="small muted">Phút ${mmss(a.hit.t)}</span></p>${formula(a.p)}
+      <p class="small muted">Học ở ${esc(taughtAt(a, l))}.</p></div></details>`).join('')}
       <div class="bar"><a class="btn" href="${sessionUrl(l, si)}/again">Làm nhanh ${again.length} câu</a></div></section>` : ''}
     <div class="between"><h2>Cụm từ mới</h2><button class="say" id="openAll">Mở tất cả</button></div>
-    <p class="muted">Thử đoán nghĩa trước, rồi bấm vào cụm để xem.</p><div id="words">${s.phrases.map(p => phraseCard(p, l)).join('')}</div>
+    <p class="muted">Đọc câu thoại, thử đoán nghĩa phần tô vàng, rồi bấm vào câu để xem công thức và ví dụ.</p><div id="words">${s.phrases.map(p => phraseCard(p, l)).join('')}</div>
     <h2 id="bai-tap">Bài tập</h2><ol class="list">${EX.map(([k, name, sub], i) => `<li><a class="item" href="${sessionUrl(l, si)}/${k}"><b>${i + 1}. ${name}</b><small>${sub}</small>
       <span class="st">${state.done[doneKey(l, si, k)] || ''}</span></a></li>`).join('')}</ol>
     <div class="bar">${si < last ? `<a class="btn ghost" href="${sessionUrl(l, si + 1)}">Sang nhóm tiếp theo</a>` : `<a class="btn ghost" href="${toDay(l, d)[1]}">Về ${toDay(l, d)[0]}</a>`}</div>`;
@@ -640,8 +644,8 @@ const fileName = l => `${l.show}${isFilm(l) ? '' : ` S${l.season}E${l.episode}`}
 const gap = s => parts(s).map((x, i) => i % 2 ? '__________' : esc(x)).join('');
 function wordFile(l) {
   const body = l.sessions.map((s, i) => `<h2>${groupName(l, i)}. ${esc(s.title)}</h2>
-    <table border="1" cellspacing="0" cellpadding="5"><tr><th>Cụm từ</th><th>Nghĩa</th><th>Trong phim</th><th>Ví dụ khác</th></tr>
-    ${s.phrases.map(p => `<tr><td><b>${esc(p.en)}</b></td><td>${esc(p.vi)}</td><td>${esc(plain(p.line[0]))} (${mmss(p.t)})</td><td>${esc(plain(p.x[0][1]))}<br><i>${esc(p.x[0][2])}</i></td></tr>`).join('')}</table>
+    <table border="1" cellspacing="0" cellpadding="5"><tr><th>Trong phim</th><th>Công thức</th><th>Nghĩa</th><th>Ví dụ khác</th></tr>
+    ${s.phrases.map(p => `<tr><td>${esc(plain(p.line[0]))} (${mmss(p.t)})<br><i>${esc(p.line[1])}</i></td><td style="color:#b3202e"><b>${esc(p.en)}</b></td><td>${esc(p.vi)}</td><td>${esc(plain(p.x[0][1]))}<br><i>${esc(p.x[0][2])}</i></td></tr>`).join('')}</table>
     <h3>A. Điền cụm từ</h3><ol>${s.phrases.map(p => `<li>${gap(p.g[0])}<br><i>${esc(p.g[1])}</i></li>`).join('')}</ol>
     <h3>B. Chọn cụm hợp cảnh</h3><ol>${s.choose.map(c => `<li>${esc(c.q)} (${c.opts.map(esc).join(' / ')})</li>`).join('')}</ol>
     <h3>C. Dịch sang tiếng Anh</h3><ol>${s.phrases.map(p => `<li>${esc(p.r[0])}</li>`).join('')}</ol>
@@ -657,10 +661,10 @@ let xlsxLib;
 async function excelFile(l) {
   xlsxLib ||= new Promise((ok, no) => { document.head.append(Object.assign(document.createElement('script'), { src: '../xlsx.full.min.js', onload: ok, onerror: () => { xlsxLib = null; no(new Error('xlsx')); } })); });
   await xlsxLib;
-  const rows = l.sessions.flatMap((s, i) => s.phrases.map(p => ({ ...(l.special ? {} : l.scenes ? { 'Phân cảnh': dayOf(l, i) } : { 'Day': dayOf(l, i) }), 'Nhóm': i - dayRange(l, dayOf(l, i))[0] + 1, 'Cụm từ': p.en, 'Nghĩa': p.vi, 'Mức': p.lv, 'Phút': mmss(p.t), 'Câu trong phim': plain(p.line[0]), 'Dịch': p.line[1], 'Cách dùng': p.use, 'Dễ nhầm': p.tip,
+  const rows = l.sessions.flatMap((s, i) => s.phrases.map(p => ({ ...(l.special ? {} : l.scenes ? { 'Phân cảnh': dayOf(l, i) } : { 'Day': dayOf(l, i) }), 'Nhóm': i - dayRange(l, dayOf(l, i))[0] + 1, 'Phút': mmss(p.t), 'Câu trong phim': plain(p.line[0]), 'Dịch': p.line[1], 'Công thức': p.en, 'Nghĩa': p.vi, 'Mức': p.lv, 'Cách dùng': p.use, 'Dễ nhầm': p.tip,
     ...Object.fromEntries(p.x.map((x, k) => [`Ví dụ ${k + 1}`, plain(x[1])])) })));
   const ws = XLSX.utils.json_to_sheet(rows), wb = XLSX.utils.book_new();
-  ws['!cols'] = [...(l.special ? [] : [l.scenes ? 10 : 6]), 7, 28, 34, 6, 7, 44, 44, 50, 50, 44, 44, 44, 44].map(wch => ({ wch }));
+  ws['!cols'] = [...(l.special ? [] : [l.scenes ? 10 : 6]), 7, 7, 44, 44, 28, 34, 6, 50, 50, 44, 44, 44, 44].map(wch => ({ wch }));
   XLSX.utils.book_append_sheet(wb, ws, 'Từ vựng'); XLSX.writeFile(wb, fileName(l) + '.xlsx');
 }
 
