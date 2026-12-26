@@ -52,6 +52,8 @@ Các phần cách nhau bằng ` | `. Cụm cần học đặt trong `{ }`; nhi�
 | `C câu có ___ \| đúng* ; sai ; sai \| giải thích` | Bài "Chọn cụm hợp cảnh" |
 | `D tình huống \| câu mẫu`, `W đề viết \| bài mẫu` | Bài nói và viết |
 
+Thẻ từ hiện theo thứ tự: câu thoại trong phim (phần cần học tô vàng), công thức in đỏ đậm kèm nghĩa, cách dùng, dễ nhầm, rồi các ví dụ khác.
+
 Dòng `T` (dễ nhầm) viết thành câu trọn vẹn cho người học A1–A2: nêu rõ câu nào, nghe ra sao, chỉ dùng khi nào, còn tình huống khác thì nói câu gì.
 
 Cụm đã dạy ở bài trước thì không soạn lại: mục "Gặp lại" tự nhắc.
