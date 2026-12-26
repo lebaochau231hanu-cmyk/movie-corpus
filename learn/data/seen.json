@@ -2921,14 +2921,6 @@
    "t": 1099,
    "en": "Yet you're upbeat.",
    "vi": "Thế mà cậu vẫn vui vẻ đến lạ."
-  },
-  {
-   "show": "The Intern",
-   "season": 0,
-   "episode": 0,
-   "t": 4482,
-   "en": "(Upbeat music playing)",
-   "vi": ""
   }
  ],
  "percent-off": [
@@ -6603,6 +6595,16 @@
    "vi": "Vậy thì làm đi. Anh không muốn em mất hạnh phúc."
   }
  ],
+ "thats-cool": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 533,
+   "en": "Yeah, that's cool.",
+   "vi": "Ừ, tốt đấy."
+  }
+ ],
  "here-you-go": [
   {
    "show": "The Intern",
@@ -7149,6 +7151,16 @@
    "vi": "Ừ, trước tiên, việc đó không có chủ đích."
   }
  ],
+ "how-would-i-know": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1321,
+   "en": "How would I know that?",
+   "vi": "Làm sao tôi biết được?"
+  }
+ ],
  "big-hit": [
   {
    "show": "The Intern",
@@ -7299,6 +7311,16 @@
    "t": 1686,
    "en": "This is your gift for a job well done.",
    "vi": "Đây là món quà cho một việc tốt."
+  }
+ ],
+ "cool-of-you": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 1716,
+   "en": "That's pretty cool of you to do this.",
+   "vi": "Anh làm thế này khá hay đấy."
   }
  ],
  "nice-to-meet-you": [
@@ -8027,6 +8049,24 @@
    "vi": "Không. Tôi làm được. Không vấn đề gì."
   }
  ],
+ "have-fun": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2706,
+   "en": "Have fun at Ruby's party, okay?",
+   "vi": "Chơi vui ở bữa tiệc của Ruby nhé?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5017,
+   "en": "Have fun.",
+   "vi": "Chơi vui nhé."
+  }
+ ],
  "stop-by": [
   {
    "show": "The Intern",
@@ -8125,6 +8165,16 @@
    "t": 2955,
    "en": "Well, if I were you, I'd keep looking.",
    "vi": "Nếu là cậu tôi sẽ tìm tiếp."
+  }
+ ],
+ "not-kidding": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2964,
+   "en": "I'm not kidding. Look, it says, \"S. Carter.\"",
+   "vi": "Không đùa đâu. Nhìn đi, \"S. Carter.\"."
   }
  ],
  "put-on-clothes": [
@@ -8331,6 +8381,16 @@
    "t": 4577,
    "en": "Do you know what I mean? Yeah.",
    "vi": "- Hiểu tôi nói gì không - Ừ."
+  }
+ ],
+ "i-know-what-you-mean": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3357,
+   "en": "I know what you mean.",
+   "vi": "Tôi hiểu ý cô."
   }
  ],
  "get-to-know": [
@@ -8631,6 +8691,16 @@
    "t": 3866,
    "en": "by 11:00, leave at 5:00. It's cool. I can handle it.",
    "vi": "Tôi sẽ về đến nhà lúc 11h, đi làm lúc 5h. Không sao. Tôi sẽ làm được."
+  }
+ ],
+ "whats-the-deal-with": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 3903,
+   "en": "Okay, what's the deal with the handkerchief?",
+   "vi": "Được rồi, khăn tay dùng đế làm cái gì?"
   }
  ],
  "wake-me": [
@@ -9219,6 +9289,16 @@
    "vi": "Cậu đã rất bình tĩnh dưới áp lực."
   }
  ],
+ "have-you-noticed": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4570,
+   "en": "Have you noticed?",
+   "vi": "Mọi người có nhận thấy không?"
+  }
+ ],
  "sure-about": [
   {
    "show": "The Intern",
@@ -9385,6 +9465,16 @@
    "t": 5054,
    "en": "So, bravo, good for her. Right?",
    "vi": "Thật dũng cảm, mừng cho cô ấy. Đúng không?"
+  }
+ ],
+ "dont-feel-good": [
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5061,
+   "en": "I don't feel good.",
+   "vi": "Cháu không được khỏe."
   }
  ],
  "hit-the-road": [
@@ -9839,6 +9929,56 @@
    "t": 6800,
    "en": "And now I'm watching you ready to give all this up for me.",
    "vi": "Giờ anh nhìn thấy em sẵn sàng từ bỏ tất cả vì anh."
+  }
+ ],
+ "hold-on": [
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 431,
+   "en": "Well, hold on there, camper. You sure you've thought this through?",
+   "vi": "Khoan, anh bạn. Cậu đã nghĩ kỹ việc này chưa?"
+  },
+  {
+   "show": "Friends",
+   "season": 1,
+   "episode": 5,
+   "t": 684,
+   "en": "Hold on a second.",
+   "vi": "Dừng lại chút đã!"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 684,
+   "en": "Hold on. What?",
+   "vi": "Đợi đã. Cái gì?"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 2207,
+   "en": "We're not finishing until tomorrow, so please hold on all judging.",
+   "vi": "Đến sáng mai mới hết thời gian thi, nên đừng phán xét gì vội."
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 4474,
+   "en": "Hold on! I'm not in! I'm not in! I'm not in!",
+   "vi": "Đợi đã! Tôi chưa vào! Tôi chưa vào!"
+  },
+  {
+   "show": "The Intern",
+   "season": 0,
+   "episode": 0,
+   "t": 5875,
+   "en": "Hold on, hold on, hold on. Wait, wait, wait.",
+   "vi": "Đợi đã, đợi đã. Từ từ nào."
   }
  ],
  "i-get-that": [

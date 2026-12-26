@@ -89,6 +89,19 @@ G You learned to swim at sixty? {Good for you}! | Bác học bơi lúc sáu mư�
 R Bạn được nhận rồi hả? Giỏi quá! | You got the job? Good for you / Did you get the job? Good for you / You got the job! Good for you
 P \bgood for her\. Right|(?<!be )\bgood for (you|him|them)!
 
+# dont-feel-good | I don't feel good. | Mình thấy không khỏe. | A1 | 1:24:21
+L {I don't feel good}. | Cháu thấy không khỏe.
+S Trong bữa tiệc sinh nhật, một bạn nhỏ tới nói với Ben.
+U I don't feel good. / I'm not feeling well. Nói rõ hơn: My head hurts. / I have a cold.
+T "I don't feel good" nói về sức khỏe. "I feel bad" thường lại có nghĩa là "mình thấy áy náy, có lỗi".
+X Công việc | {I don't feel good}. Can I go home early? | Mình thấy không khỏe. Mình về sớm được không?
+X Trường học | Teacher, {I don't feel good}. | Cô ơi, em thấy không khỏe.
+X Du lịch | {I don't feel good}. Can we stop the car? | Mình thấy không khỏe. Mình dừng xe được không?
+X Bạn bè | I can't come tonight. {I don't feel good}. | Tối nay mình không tới được. Mình không khỏe.
+G {I don't feel good}. I need to lie down. | Mình thấy không khỏe. Mình cần nằm nghỉ.
+R Mình thấy không khỏe. Mình về sớm được không? | I don't feel good. Can I go home early / I don't feel well. Can I go home early / I don't feel good. Can I leave early / I'm not feeling well. Can I go home early
+P \b(don't|doesn't|didn't) feel good\b
+
 # hit-the-road | hit the road | lên đường, đi thôi | B1 | 1:24:29
 L Tough crowd, Paigey. You wanna {hit the road}? | Khách khó tính quá, Paige à. Mình đi thôi nhé?
 S Một bà mẹ nói Paige bệnh thì đừng ở lại bữa tiệc, nên Ben rủ cô bé về.
@@ -106,9 +119,11 @@ C I ate two pizzas, and now I ___. | feel sick* ; leave early ; get better | Ăn
 C ___ is your car, the red one or the blue one? | Which one* ; The one in ; What was it like | Hỏi chọn một trong hai.
 C It's six o'clock. If we ___ now, we'll be home by eight. | hit the road* ; grow old ; take care of | Lên đường về nhà.
 C You got the job? ___! | Good for you* ; Help out ; Feel sick | Mừng cho bạn mình.
+C ___. I think I ate too much. | I don't feel good* ; I'm looking forward to it ; You got it | Báo là mình không khỏe.
 D Bạn bè chỉ vào một nhóm người và hỏi ai là anh trai bạn. | He's the one in the blue shirt, next to the window.
 D Bạn đang họp thì thấy không khỏe. | I'm sorry, I'm feeling sick. Can I leave early and lie down for a while?
 D Trời tối rồi, bạn muốn rủ cả nhóm về. | It's getting dark. Let's hit the road.
+D Bạn đang ở nhà bạn bè thì thấy đau bụng. | Sorry, I don't feel good. I should go home.
 W Kể về một trận đấu hoặc một bữa tiệc vui. | Last Sunday, we went to my son's football game. "Which one is your son?" a woman asked. "The one in the red shirt," I said. He got three goals that day and made me so proud. "Good for you!" I told him. After the game, he ate two ice creams and felt sick. "Okay," I said, "let's hit the road!"
 
 == Ben nói chuyện với Matt | 1:26:47 | 1:28:38
@@ -488,6 +503,19 @@ G Wait! I'm not {ready to} leave yet. | Đợi chút! Mình chưa sẵn sàng đ
 R Bạn sẵn sàng đi chưa? | Are you ready to go / Ready to go / You ready to go
 P \bready to\b
 
+# hold-on | Hold on. | Khoan đã, chờ chút. | A2 | 1:37:55
+L {Hold on, hold on, hold on}. Wait, wait, wait. | Khoan, khoan, khoan đã. Chờ chút, chờ chút.
+S Ben ngắt lời khi nghe Jules tự nhận lỗi về chuyện của chồng.
+U Hold on. / Hold on a second. / Hold on a minute. Dùng cả khi nói chuyện điện thoại.
+T "Hold on" là "chờ chút". Còn "hold on to something" là "nắm chặt": "Hold on to my hand".
+X Điện thoại | {Hold on} a second. I'll get a pen. | Chờ mình chút. Để mình lấy cây viết.
+X Bạn bè | {Hold on}, I forgot my phone. | Khoan đã, mình quên điện thoại rồi.
+X Công việc | {Hold on}. Let me check the date. | Chờ chút. Để mình xem lại ngày.
+X Ở nhà | {Hold on}! Somebody is at the door. | Khoan đã! Có ai ngoài cửa kìa.
+G {Hold on} a minute. I'm almost ready. | Chờ mình chút. Mình sắp xong rồi.
+R Khoan đã, mình quên điện thoại rồi. | Hold on, I forgot my phone / Hold on. I forgot my phone / Hold on a second, I forgot my phone / Hold on, I left my phone
+P \bhold on\b
+
 # i-get-that | I get that. | Mình hiểu mà. | A2 | 1:38:01
 L He is the one doing something wrong. {I get that}. | Anh ấy mới là người làm sai. Tôi hiểu mà.
 S Jules kể về chuyện của Matt, còn Ben lo là cô tự trách mình.
@@ -560,9 +588,11 @@ C He's only twenty, but everybody knows his songs. He's ___. | a rising star* ; 
 C My grandparents ___ for sixty years. | stayed together* ; gave up on ; got divorced | Ở bên nhau, không chia tay.
 C I don't know this word. ___? | What does it mean* ; How long is it ; Are you ready | Hỏi nghĩa của một từ.
 C You're angry, and ___. I'm really sorry. | I get that* ; I'm ready to ; I stay together | Tỏ ra hiểu cảm giác của người kia.
+C ___ a second. I can't hear you. It's too noisy here. | Hold on* ; Dress up ; Find out | Nhờ người kia chờ chút.
 D Người phục vụ tới bàn, cả nhóm đã chọn món xong. | Yes, we're ready to order. Can I have the grilled fish, please?
 D Bạn thân muốn bỏ học tiếng Anh vì thấy khó. | Don't give up on it! You're getting better, and I have faith in you.
 D Bạn nghe đồng nghiệp nói một từ lạ. | Sorry, what does that mean?
+D Bạn thân gọi điện đúng lúc nồi canh đang sôi. | Hold on a second. I'm cooking.
 W Kể về một thời gian khó khăn mà ai đó đã vượt qua. | My uncle got divorced two years ago. It was hard, and he called me in the middle of the night. He wasn't ready to talk about it. "I get that," I said. We didn't give up on him. One day, he started running every morning. Now he looks great. "How long have you been this happy?" I asked. He just smiled.
 
 == Jules chọn CEO, Ben nói thật lòng | 1:43:25 | 1:51:07

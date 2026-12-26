@@ -179,7 +179,7 @@ def main():
                 for key, lines in subs.items():
                     show, season, ep = episode(key)
                     hits += [dict(show=show, season=season, episode=ep, t=t, en=natural(en), vi=vi)
-                             for t, en, vi in lines if rx.search(en)]
+                             for t, en, vi in lines if rx.search(re.sub(r"\([^)]*\)", " ", en))]   # not in (sound notes)
                 hits.sort(key=lambda h: (h["show"], h["season"], h["episode"], h["t"]))
                 own = [h for h in hits if (h["show"], h["season"], h["episode"]) == (les["show"], les["season"], les["episode"])]
                 if not any(abs(h["t"] - p["t"]) <= 3 for h in own):
