@@ -86,16 +86,19 @@ def parse(path):
             errors.append(f"{where}: unknown line type {tag!r}")
     for k in ("season", "episode", "part"):
         meta[k] = int(meta[k])
-    for k in ("special", "levels"):
-        if k in meta:
-            meta[k] = meta[k] == "yes"
+    if "special" in meta:
+        meta["special"] = meta["special"] == "yes"
+    if "scenes" in meta:
+        meta["scenes"] = [n.strip() for n in meta["scenes"].split(" ; ")]
     meta["id"] = path.stem
     meta["from"], meta["to"] = secs(meta["from"]), secs(meta["to"])
     meta["sessions"] = sessions
-    # @days 3 2 = Day 1 has the first 3 groups, Day 2 the next 2 (with @levels yes: Easy, Medium, Hard)
+    # @days 3 2 = Day 1 has the first 3 groups, Day 2 the next 2 (with @scenes: the same, for each scene)
     meta["days"] = [int(n) for n in meta.get("days", "").split()]
     if sum(meta["days"]) != len(sessions):
         errors.append(f"{path.name}: @days must add up to {len(sessions)} groups")
+    if len(meta.get("scenes", meta["days"])) != len(meta["days"]):
+        errors.append(f"{path.name}: @scenes needs one name for each number in @days")
     return meta
 
 
