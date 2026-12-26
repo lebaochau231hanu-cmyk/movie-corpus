@@ -215,7 +215,8 @@ const groupName = (l, si) => { const d = dayOf(l, si), n = `nhóm ${si - dayRang
 /** Phim lẻ (@scenes tên ; tên) chia theo phân cảnh nối tiếp nhau trong phim thay cho Day. */
 const dayName = (l, d) => `${l.scenes ? 'Phân cảnh' : 'Day'} ${d}`;
 const sceneTime = (l, d) => { const g = groups(l, d); return `Từ phút ${mmss(g[0].s.from)} đến ${mmss(g[g.length - 1].s.to)}`; };
-/** Special Part (@special yes): các cụm khó của cả tập, chỉ chia nhóm chứ không chia Day. */
+/** Special Part (@special yes): các cụm khó của cả tập hoặc cả phim, chỉ chia nhóm chứ không chia Day. */
+const otherParts = l => isFilm(l) ? `Part 1 tới Part ${LESSONS.filter(x => sameEp(x, l) && !x.special).length}` : 'Part 1 và Part 2';
 const partName = l => l.special ? 'Special Part' : `Part ${l.part}`;
 
 // ---------- Timer: thời gian học của từng Day ----------
@@ -339,10 +340,10 @@ function episodePage(name, sn, ep) {
   app.innerHTML = `${isFilm(l) ? crumbs(toHome()) : crumbs(toHome(), toShow(name))}<h1>${esc(epShort(l))}: ${esc(info.vi)}</h1>${isFilm(l) ? `<p>${esc(SHOWS[name].intro)}</p>` : `<p class="muted" lang="en">${esc(l.title)}</p>`}
     <h2>${isFilm(l) ? 'Bối cảnh phim' : 'Bối cảnh tập phim'}</h2><div class="about">${info.about.map(t => `<p>${esc(t)}</p>`).join('')}</div>
     <details class="phrase"><summary>Các nhân vật</summary><div class="body"><dl class="people">${info.people.map(([n, t]) => `<div><dt>${esc(n)}</dt><dd>${esc(t)}</dd></div>`).join('')}</dl></div></details>
-    <h2>Chọn phần để học</h2><ul class="boxes two">${(isFilm(l) ? parts.map(x => x.part) : [1, 2]).map(n => {
+    <h2>Chọn phần để học</h2><ul class="boxes two">${(isFilm(l) ? parts.filter(x => !x.special).map(x => x.part) : [1, 2]).map(n => {
       const x = parts.find(y => y.part === n), t = info.parts[n] || '';
       return x ? box(lessonUrl(x), `Part ${n}`, t, x.scenes ? `Từ phút ${mmss(x.from)} đến ${mmss(x.to)} · ${x.scenes.length} phân cảnh · ${countOf(x)} cụm` : `${countOf(x)} cụm · ${x.days.length} Day · phút ${mmss(x.from)}–${mmss(x.to)}`) : soonBox(`Part ${n}`, t, 'Coming soon');
-    }).join('')}${parts.filter(x => x.special).map(x => box(lessonUrl(x), partName(x), 'Cụm khó hơn và hay của cả tập: idiom, collocation, phrasal verb không có trong Part 1 và Part 2.',
+    }).join('')}${parts.filter(x => x.special).map(x => box(lessonUrl(x), partName(x), `Cụm khó hơn và hay của ${isFilm(x) ? 'cả phim' : 'cả tập'}, không có trong ${otherParts(x)}.`,
       `${countOf(x)} cụm`, 'special')).join('')}</ul>
     <h2>Cần ôn lại</h2>${againCard(l)}`;
 }
@@ -384,7 +385,7 @@ const groupList = (l, d) => `<ol class="list">${groups(l, d).map(g => `<li><a cl
 function lessonPage(l) {
   app.innerHTML = `${crumbs(toHome(), ...toEp(l))}
     <h1>${esc(epShort(l))} · ${partName(l)}</h1>
-    <p class="muted">${l.special ? `${countOf(l)} cụm khó hơn của cả tập, không có trong Part 1 và Part 2.` : `Phút ${mmss(l.from)}–${mmss(l.to)} trong phim.`} Bạn đã học phần này <b>${clockText(partTime(l))}</b>.</p>
+    <p class="muted">${l.special ? `${countOf(l)} cụm khó hơn của ${isFilm(l) ? 'cả phim' : 'cả tập'}, không có trong ${otherParts(l)}.` : `Phút ${mmss(l.from)}–${mmss(l.to)} trong phim.`} Bạn đã học phần này <b>${clockText(partTime(l))}</b>.</p>
     ${l.special ? groupList(l, 1) : `<ul class="boxes${l.days.length % 3 ? ' two' : ' three'}">${l.days.map((_, i) => {
       const d = i + 1, list = groups(l, d), t = spent(`${l.id}/d${d}`);
       return box(dayUrl(l, d), dayName(l, d), l.scenes ? l.scenes[i] : `${d > 1 ? `Ôn lại Day ${d - 1}, rồi học ` : ''}${dayPhrases(l, d).length} cụm mới`, [l.scenes ? `${sceneTime(l, d)} · ${dayPhrases(l, d).length} cụm` : '', groupsDone(l, list), t ? `⏱ ${clockText(t)}` : ''].filter(Boolean).join(' · '));
@@ -597,7 +598,12 @@ function reverse(q, box, finish) {
   };
 }
 /** Câu mẫu thường được soạn không có dấu cuối câu; thêm vào khi hiển thị. */
-function pretty(s) { if (/[.?!]$/.test(s)) return s; return s[0].toUpperCase() + s.slice(1) + (/^(do|does|did|can|could|would|may|what|how|want|is|are) /i.test(s) && !/^what a /i.test(s) ? '?' : '.'); }
+/** Viết hoa chữ đầu và thêm dấu cuối câu; câu cuối cùng là câu hỏi thì thêm dấu hỏi. */
+function pretty(s) {
+  if (/[.?!]$/.test(s)) return s;
+  const last = s.split(/(?<=[.?!]) /).pop(), ask = /^(do|does|did|can|could|would|will|should|may|what|what's|how|how's|how'd|which|where|where's|when|why|who|who's|want|need|is|are|am|anybody|anyone|anything) /i.test(last) && !/^(what an?|do not|when) /i.test(last);
+  return s[0].toUpperCase() + s.slice(1) + (ask ? '?' : '.');
+}
 
 // ---------- Nói và viết ----------
 function openTask(l, si, ex) {

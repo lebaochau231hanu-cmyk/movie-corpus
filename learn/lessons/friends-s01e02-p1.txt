@@ -37,7 +37,7 @@ R Mọi thứ bạn cần biết đều ở đây. | Everything you need to know
 P \beverything (that )?you need to\b
 
 # pretty-much | pretty much | gần như, đại khái là | B1 | 0:18
-L Kissing is {pretty much} like an opening act, you know? | Hôn thì đại khái giống như tiết mục mở màn thôi, hiểu không?
+L Yeah, I think for us, kissing is {pretty much} like an opening act, you know? | Ừ, tớ nghĩ với cánh đàn ông tụi tớ, hôn thì đại khái giống như tiết mục mở màn thôi, hiểu không?
 S Chandler nói đàn ông xem nụ hôn chỉ là phần mở màn của buổi diễn.
 U Đứng trước tính từ, động từ hoặc danh từ. Trả lời ngắn: "Are you done?" "Pretty much." (Gần xong rồi.)
 T "Pretty" ở đây không có nghĩa là "xinh". "Pretty much" nghĩa là "gần như", còn "pretty good" nghĩa là "khá tốt". Cả hai là lời nói thân mật, nên trong bài viết trang trọng hãy dùng "almost" hoặc "mostly".
@@ -50,7 +50,7 @@ R Hai cái này gần như giống nhau. | These two are pretty much the same / 
 P \bpretty much\b
 
 # its-not-that | It's not that... It's just that... | không phải là..., chỉ là... | B1 | 0:28
-L {It's not that} we don't like the comedian. | Không phải là tụi tớ không thích anh diễn viên hài.
+L Yeah, and {it's not that} we don't like the comedian. | Ừ, và không phải là tụi tớ không thích anh diễn viên hài.
 S Ross tiếp lời Chandler, vẫn ví nụ hôn với màn tấu hài trước buổi nhạc.
 U Dùng để giải thích cho người ta khỏi hiểu lầm: It's not that + câu. It's just that + lý do thật.
 T Khi từ chối, nếu chỉ nói "I don't want to go" thì nghe khá lạnh. Hãy nói "It's not that I don't want to go. It's just that I'm tired" để người nghe hiểu lý do và không buồn.
@@ -63,7 +63,7 @@ R Không phải là mình không thích nó. | It's not that I don't like it / I
 P \bit('s not| is not| isn't) that (i|you|we|they|he|she|it)
 
 # no-matter | no matter how / what / where | dù ... thế nào đi nữa | B1 | 0:41
-L {No matter how} great the show was, you girls are always looking for the comedian again. | Dù buổi diễn có hay cỡ nào thì các cậu vẫn cứ đi tìm lại anh diễn viên hài.
+L The problem is, though, after the concert's over, {no matter how} great the show was, you girls are always looking for the comedian again. | Vấn đề là sau khi buổi diễn kết thúc, dù nó có hay cỡ nào thì các cậu vẫn cứ đi tìm lại anh diễn viên hài.
 S Chandler than phiền rằng phụ nữ lúc nào cũng muốn được hôn thêm.
 U no matter how + tính từ + câu; no matter what / where / who + câu. Trong tập này, Ross còn nói "No matter what I do, I'm still going to be a father".
 T Sau "no matter how" phải là tính từ rồi mới tới chủ ngữ: "no matter how tired I am", đừng nói "no matter how I am tired". Khi chỉ muốn nói "dù gì đi nữa", hãy nói gọn "no matter what".
@@ -178,7 +178,7 @@ R Lát nữa mình gặp bạn sau nha. | I'll catch up with you later / I'll ca
 P \b(catch(es|ing)?|caught) up with\b
 
 # you-look-great | You look great. | Trông bạn tuyệt lắm. | A1 | 3:05
-L {You look great}. I hate that. | Trông em tuyệt lắm. Anh ghét vậy đó.
+L {You look great}. I, uh... I hate that. | Trông em tuyệt lắm. Anh... anh ghét vậy đó.
 S Ross ngượng ngùng khen vợ cũ, trong lòng vẫn còn buồn.
 U You look + tính từ: You look tired, You look happy. Đáp lại: "Thanks! You look good too."
 T "You look great" nói về hôm nay, đừng thêm "like" vì "like" chỉ đi trước danh từ: "You look like a movie star". Câu "You look tired" dễ làm người ta buồn, nên khi lo cho ai đó, hãy hỏi "Are you okay?".
@@ -523,7 +523,7 @@ R Cho mình thêm năm phút nữa. | Give me another five minutes / Give me fiv
 P \banother (two|three|five|ten|\d+) \w+
 
 # involved | be involved (in) | tham gia, có liên quan | B1 | 7:25
-L Carol says she and Susan want me to {be involved}. | Carol nói cô ấy và Susan muốn tớ cùng tham gia.
+L Well, Carol says she and Susan want me to {be involved}, but if I'm not comfortable with it, I don't have to be involved. | Thì Carol nói cô ấy và Susan muốn tớ cùng tham gia, nhưng nếu tớ thấy không thoải mái thì không cần tham gia.
 S Ross kể Carol muốn anh có phần trong việc nuôi em bé.
 U be involved in + việc; get involved: bắt đầu tham gia, dính vào.
 T "Get involved" có thể là chuyện tốt ("tham gia giúp đỡ") hoặc chuyện không hay ("dính vào"). Khi không muốn dính vào chuyện của người khác, hãy nói lịch sự: "I don't want to get involved".
@@ -536,7 +536,7 @@ R Mình không muốn dính vào. | I don't want to get involved / I don't want 
 P \b(be|is|are|get|being|getting) involved\b
 
 # comfortable-with | comfortable with... | thấy thoải mái với, không ngại | B1 | 7:27
-L But if I'm not {comfortable with} it, I don't have to be involved. | Nhưng nếu tớ thấy không thoải mái thì không cần tham gia.
+L Well, Carol says she and Susan want me to be involved, but if I'm not {comfortable with} it, I don't have to be involved. | Thì Carol nói cô ấy và Susan muốn tớ cùng tham gia, nhưng nếu tớ thấy không thoải mái thì không cần tham gia.
 S Ross được tự chọn có tham gia hay không.
 U be comfortable with + việc/người; be comfortable + V-ing: I'm comfortable speaking English.
 T Câu "I'm not comfortable with that" là cách từ chối lịch sự và rất mạnh khi ai đó đề nghị điều bạn không muốn. Bạn không cần giải thích thêm. Nó nhẹ nhàng hơn nhiều so với "I don't want to!".
@@ -549,7 +549,7 @@ R Mình không thoải mái với chuyện đó. | I'm not comfortable with that
 P \b(un)?comfortable with\b
 
 # dont-have-to | don't have to | không cần phải | A2 | 7:27
-L If I'm not comfortable with it, I {don't have to} be involved. | Nếu tớ thấy không thoải mái thì tớ không cần tham gia.
+L Well, Carol says she and Susan want me to be involved, but if I'm not comfortable with it, I {don't have to} be involved. | Thì Carol nói cô ấy và Susan muốn tớ cùng tham gia, nhưng nếu tớ thấy không thoải mái thì tớ không cần tham gia.
 S Ross nói thêm rằng mọi chuyện hoàn toàn tùy anh quyết định.
 U don't have to + động từ nguyên mẫu. Ngôi he/she: doesn't have to.
 T "You don't have to go" nghĩa là "Bạn không cần đi, đi cũng được". Còn "You must not go" hoặc "You can't go" nghĩa là "Bạn không được đi". Hai câu khác nhau rất xa, nên hãy cẩn thận khi khuyên người khác.
@@ -638,7 +638,7 @@ R Mình nghĩ cô ấy thích bạn đó. | I think she has a thing for you / I 
 P \b(have|has|had) a thing for\b
 
 # just-did | just + động từ quá khứ | vừa mới... | A2 | 8:45
-L {She just graduated}, and she wants to be something in cooking. | Con bé vừa tốt nghiệp, và nó muốn làm gì đó về nấu ăn.
+L {She just graduated}, and she wants to be something in cooking, or food, or... I don't know. | Con bé vừa tốt nghiệp, và nó muốn làm gì đó về nấu ăn, hay đồ ăn, hay... mẹ cũng không rõ.
 S Mẹ giải thích vì sao con gái bà Ludwin sẽ gọi cho Monica.
 U I just + quá khứ: I just got home. Người Anh hay nói: I've just got home.
 T "Just" có hai nghĩa. "I just ate" nghĩa là "mình vừa ăn xong". Còn "I just want some water" nghĩa là "mình chỉ muốn chút nước thôi". Khi động từ ở quá khứ thì "just" thường nghĩa là "vừa mới".
@@ -677,7 +677,7 @@ R Tối nay nhà mình ăn gì? | What are we having for dinner tonight / What a
 P \b(we're|i'm|are we|we) having (spaghetti|for dinner|noodles|the \w+|lunch|dinner|pizza)
 
 # going-to-sound | This is going to sound... | Nghe thì có vẻ ... nhưng | B1 | 9:12
-L I know {this is going to sound} unbelievably selfish on my part. | Em biết nghe thì cực kỳ ích kỷ.
+L I know {this is going to sound} unbelievably selfish on my part, but were you planning on bringing up the whole baby-lesbian thing? | Em biết nghe thì cực kỳ ích kỷ, nhưng anh có định nhắc tới chuyện em bé với chuyện Carol yêu phụ nữ không?
 S Monica rào trước khi nhờ Ross nói chuyện em bé với bố mẹ.
 U This is going to sound + tính từ (strange, crazy, stupid), but... Nói trước một câu khó nói.
 T Câu này giúp người nghe chuẩn bị tinh thần. Hãy nói tiếp bằng "but": "This is going to sound strange, but I like rainy days". Sau "sound" là tính từ, nên đừng nói "sound strangely".
@@ -690,7 +690,7 @@ R Nghe thì kỳ, nhưng mình thích trời mưa. | This is going to sound stra
 P \b(this is|it's) going to sound\b
 
 # planning-on | plan on + V-ing | định làm gì, có kế hoạch làm gì | B1 | 9:15
-L Were you {planning on} bringing up the whole baby thing? | Anh có định nhắc tới chuyện em bé không?
+L I know this is going to sound unbelievably selfish on my part, but were you {planning on} bringing up the whole baby-lesbian thing? | Em biết nghe thì cực kỳ ích kỷ, nhưng anh có định nhắc tới chuyện em bé với chuyện Carol yêu phụ nữ không?
 S Monica mong Ross nói ra để bố mẹ bớt để ý tới cô.
 U be planning on + V-ing = be planning to + động từ.
 T Sau "planning on" là động từ thêm "-ing": "I'm planning on going". Sau "planning to" là động từ nguyên mẫu: "I'm planning to go". Đừng trộn hai kiểu thành "planning on go".
@@ -703,7 +703,7 @@ R Mình định học tiếng Anh mỗi ngày. | I'm planning on studying Englis
 P \bplan(ning)? on \w+ing\b
 
 # bring-up | bring up... | nhắc tới, đề cập tới (một chuyện) | B1 | 9:15
-L Were you planning on {bringing up} the whole baby thing? | Anh có định nhắc tới chuyện em bé không?
+L I know this is going to sound unbelievably selfish on my part, but were you planning on {bringing up} the whole baby-lesbian thing? | Em biết nghe thì cực kỳ ích kỷ, nhưng anh có định nhắc tới chuyện em bé với chuyện Carol yêu phụ nữ không?
 S Hai anh em nói nhỏ trong bếp, sợ bố mẹ nghe thấy.
 U bring up + chuyện, hoặc bring it up. Quá khứ: brought up.
 T "Bring up" nói về chuyện thì là "nhắc tới", còn nói về con cái thì là "nuôi lớn": "She brought up three kids". Khi ngại nhắc tới chuyện khó nói, hãy mở đầu bằng "I don't want to bring this up, but...".
@@ -766,7 +766,7 @@ R Ít ra bạn đã cố gắng. | At least you tried / At least you did your be
 P \bat least\b
 
 # have-the-chance | have the chance to... | có cơ hội để | B1 | 9:38
-L At least she {had the chance to} leave a man at the altar. | Ít ra con bé cũng có cơ hội bỏ một người đàn ông ở lễ cưới.
+L Well, at least she {had the chance to} leave a man at the altar. | Thì ít ra con bé cũng có cơ hội bỏ một người đàn ông ở lễ cưới.
 S Câu nói của mẹ làm Monica rất tổn thương.
 U have/get the chance to + động từ nguyên mẫu; have a chance to cũng được.
 T "Chance" có hai nghĩa: "cơ hội" và "khả năng xảy ra". "I had the chance to go" là "mình có cơ hội đi". Còn "There's a chance of rain" là "có khả năng mưa". Trong tiếng Anh, "chance" hay dùng khi nói chuyện hơn "opportunity".

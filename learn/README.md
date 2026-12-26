@@ -11,7 +11,7 @@ Sau khi thêm transcript hoặc sửa bài: `pip install openpyxl`, rồi chạy
 
 Mỗi tập khoảng 100 cụm (ưu tiên cụm, chỉ lấy từ đơn khi thật quan trọng). Hai Part không cần bằng nhau: Part nhiều cụm thì nhiều Day hơn, mỗi Day khoảng 15 đến 30 cụm. Mọi câu thoại được dạy đều cần tiếng phim trong `film/`.
 
-Mỗi tập có thêm một Special Part (`lessons/<tập>-sp.txt`): 50 đến 100 cụm khó hơn (B1 trở lên: idiom, collocation, phrasal verb) không có trong Part 1 và Part 2. Phần này không chia Day, chỉ chia nhóm để làm bài tập, và không tính vào danh sách "Chưa làm" khi người học chưa đụng tới.
+Mỗi tập, và mỗi phim lẻ, có thêm một Special Part (`lessons/<tập>-sp.txt`): 50 đến 100 cụm khó hơn, không có trong các Part kia. Các Part kia chỉ có câu và cụm đời thường, dễ, hay gặp khi nói chuyện ("How'd it go?", "I'm good, thanks"). Phần này không chia Day, chỉ chia nhóm để làm bài tập, và không tính vào danh sách "Chưa làm" khi người học chưa đụng tới.
 
 Phim lẻ (ví dụ The Intern): `@season 0`, `@episode 0`, bối cảnh ghi ở khóa `"0-0"` trong `shows.json`. Phim chia thành 3 đến 4 Part theo mạch truyện, ghi rõ từ phút nào tới phút nào. Mỗi Part có 2 đến 3 phân cảnh nối tiếp nhau thay cho Day: `@scenes tên ; tên ; tên` và `@days 2 2 2` (số nhóm của từng phân cảnh). Các nhóm và các cụm xếp theo thứ tự trong phim, không chồng thời gian lên nhau. Không chọn từ hiếm.
 
