@@ -23,9 +23,9 @@ BASE = 'General American accent, natural everyday conversation, clear enough for
 CAST = {'Monica': 'Sulafat', 'Phoebe': 'Sulafat', 'Rachel': 'Leda', 'Chandler': 'Zubenelgenubi', 'Ross': 'Achird', 'Joey': 'Achird', 'Paul': 'Achird',
         'Carol': 'Leda', 'Marsha': 'Leda', 'Susan': 'Sulafat', 'Judy': 'Sulafat', 'Barry': 'Zubenelgenubi', 'Jack': 'Zubenelgenubi', 'Oberman': 'Sulafat',
         'Jules': 'Leda', 'Becky': 'Sulafat', 'Paige': 'Leda', 'Doris': 'Sulafat', 'Patty': 'Sulafat', 'Fiona': 'Sulafat', 'JulesMom': 'Sulafat', 'receptionist': 'Sulafat',
-        'Ben': 'Zubenelgenubi', 'Matt': 'Achird', 'Cameron': 'Achird', 'Davis': 'Achird', 'Jason': 'Achird', 'Lewis': 'Achird', 'interviewer': 'Achird', 'man': 'Achird', 'announcer': 'Achird'}   # mỗi lượt chỉ dùng được hai giọng
+        'Ben': 'Zubenelgenubi', 'Matt': 'Achird', 'Cameron': 'Achird', 'Davis': 'Achird', 'Jason': 'Achird', 'Lewis': 'Achird', 'interviewer': 'Achird', 'man': 'Achird', 'announcer': 'Achird', 'Alonzo': 'Achird', 'woman': 'Sulafat'}   # mỗi lượt chỉ dùng được hai giọng
 NUMBERS = {'3': 'three', '18': 'eighteen', '20': 'twenty', '30': 'thirty', '60': 'sixty'}   # số viết bằng chữ số trong bài; thêm vào đây khi có số mới
-WOMEN = {'Monica', 'Phoebe', 'Rachel', 'Carol', 'Marsha', 'Susan', 'Judy', 'Oberman', 'Jules', 'Becky', 'Paige', 'Doris', 'Patty', 'Fiona', 'JulesMom', 'receptionist'}
+WOMEN = {'Monica', 'Phoebe', 'Rachel', 'Carol', 'Marsha', 'Susan', 'Judy', 'Oberman', 'Jules', 'Becky', 'Paige', 'Doris', 'Patty', 'Fiona', 'JulesMom', 'receptionist', 'woman'}
 PAIRS = [('Aoede', 'Achird'), ('Kore', 'Puck'), ('Autonoe', 'Iapetus'), ('Laomedeia', 'Sadachbia'), ('Despina', 'Umbriel')]   # nữ, nam
 
 plain = lambda s: re.sub(r'\{([^{}]+)\}', lambda m: m[1].split('|')[0], s)
@@ -67,6 +67,7 @@ def plan(lesson_id):
             if mood[:2] in ('f:', 'm:'): first, mood = int(mood[0] == 'm'), mood[2:].strip()
             turn += 1
             moods, quotes = mood.split(' / '), re.match(r'"([^"]+)" "([^"]+)"$', text)
+            if len(moods) == 2 and not quotes: quotes = re.match(r'(.*?[.?!]) (.+)$', text)   # câu đáp án viết không có dấu ngoặc kép
             if len(moods) == 2:
                 assert quotes, text
                 job.append((text, [(pair[first], moods[0], quotes[1]), (pair[1 - first], moods[1], quotes[2])]))

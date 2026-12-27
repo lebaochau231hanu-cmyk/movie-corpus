@@ -21,7 +21,7 @@ good-time-to | Becky: hurried | polite | polite | curious | curious | polite | p
 hows-it-going | man: friendly, casual | cheerful | friendly | curious | casual / relaxed | cheerful | curious
 take-a-seat | receptionist: friendly | professional | welcoming | friendly | teacher, clear | warm | polite
 want-me-to | Jules: focused | kind | sincere | professional | helpful | caring | kind
-thats-cool | staff member: casual, approving | impressed, bright | relaxed, agreeing | casual, warm | impressed | impressed, bright | impressed
+thats-cool | man: casual, approving | impressed, bright | relaxed, agreeing | casual, warm | impressed | impressed, bright | impressed
 here-you-go | man: quick, helpful | cheerful waiter | friendly | loving | asking / driver / polite | friendly waiter | friendly
 make-sure | interviewer: friendly, professional | caring | professional | helpful | caring | caring | caring
 go-for-it | interviewer: cheerful, awkward | encouraging | encouraging | energetic | proud | encouraging | encouraging

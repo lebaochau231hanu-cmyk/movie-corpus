@@ -42,7 +42,7 @@ didnt-mean-to | Ben: polite, apologetic | sincere, sorry | soft, whispering | pa
 i-agree | Jules: soft, sincere | confident | annoyed, friendly | m: gentle, firm | polite | friendly | confident
 prefer-to | Jules: politely correcting | content | neutral | casual | curious | polite | casual
 not-a-problem | Jules: proud, a little tense | asking / friendly | asking / polite | out of breath / relaxed | warm | generous | out of breath / relaxed
-have-fun | parent: warm, sweet | cheerful | caring, warm | cheerful, excited | cheerful | cheerful | cheerful
+have-fun | man: warm, sweet | cheerful | caring, warm | cheerful, excited | cheerful | cheerful | cheerful
 stop-by | Jules: brisk | warm | practical | polite | cheerful | friendly | warm
 make-a-right | Jules: impatient | directing | helpful | warning | embarrassed | helpful | helpful
 let-me-know | man: warm, helpful | professional, friendly | caring | friendly | cheerful | polite | caring
