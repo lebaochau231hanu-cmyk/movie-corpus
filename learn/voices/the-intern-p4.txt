@@ -6,7 +6,7 @@ the-one-in | Paige: little girl, pointing | friendly | polite | curious | helpfu
 help-out | Ben: friendly, cheerful | casual | a little worried | admiring | informative | warm | a little worried
 make-proud | Ben: polite, sharp | loving parent | admiring | excited | sincere | encouraging | sincere
 good-for-you | Ben: pointed, cheerful | delighted | pleased | pleased | impressed | impressed | delighted
-dont-feel-good | child: sick, small voice | weak, polite | weak, shy | sick, uneasy | sorry, tired | weak, tired | weak, tired
+dont-feel-good | Paige: sick, small voice | weak, polite | weak, shy | sick, uneasy | sorry, tired | weak, tired | weak, tired
 hit-the-road | Ben: gentle, conspiratorial | energetic | friendly | hurried | storytelling | cheerful | friendly
 bite-to-eat | Matt: friendly, hospitable | cheerful | tired | storytelling | welcoming | hungry | cheerful
 im-good-thanks | Ben: polite, warm | friendly waiter / polite | asking / polite | offering / casual | helpful / friendly | offering / polite | offering / casual
