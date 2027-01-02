@@ -1,0 +1,62 @@
+# id | người nói trong phim: cảm xúc | cảm xúc của 4 câu ví dụ | câu "Đổi bối cảnh" | câu "Dịch ngược"
+# "f:" hoặc "m:" ở đầu buộc dùng giọng nữ hoặc nam; "a / b" là hai người trong một đoạn hỏi đáp
+keep-the-change | Lizzy: casual, generous | friendly | cheerful, polite | friendly | warm parent | friendly | warm parent
+sure-dont-want | Lizzy: kind, casual | warm, tempting | friendly, hopeful | caring | helpful | caring | friendly, hopeful
+there-it-was | Phoebe: telling a shocking story | surprised, happy | tender, storytelling | amazed | thrilled | laughing at self | tender, storytelling
+does-anyone-want | Phoebe: innocent, eager | friendly | helpful | cheerful | friendly teacher | friendly | cheerful
+dont-do-that | Ross: annoyed, pleading | firm | calm teacher | alarmed | concerned friend | alarmed | firm
+worse-than | Rachel: disgusted | hot, complaining | sick, tired | joking | frustrated | laughing | joking
+unfair | Chandler: defensive, whining | child: upset | sympathetic | outraged | upset | playfully upset | sympathetic
+annoying | Chandler: defensive, sarcastic | irritated | fond, amused | frustrated | annoyed | irritated | irritated
+why-cant-you | Chandler: hurt, pleading | disappointed | tired mother | curious student | annoyed | concerned | disappointed
+bother | Joey: worried, a little hurt | polite | polite, quiet | whispering | confident | polite | polite, quiet
+dont-listen-to | Ross: gentle, comforting | warm, supportive | warm parent | dismissive, casual | cheerful | calm | warm, supportive
+nothing-wrong-with | Ross: defensive, precise | encouraging teacher | reassuring | friendly repair person | gentle | kind | encouraging teacher
+get-back-to-work | Rachel: awkward, escaping | energetic | hurried, friendly | strict teacher | determined, playful | polite, grateful | hurried, friendly
+you-know-what | Monica: hesitant, confessing | cheerful | decided, cheerful | honest, conceding | sweet child | easygoing | honest, conceding
+if-thats-how-you-feel | Paula: blunt, practical | gentle | practical | caring parent | angry, hurt | kind | gentle
+get-over-it | Paula: blunt, unworried | wistful | sniffly, tired | gentle parent | sighing, calm | reassuring | sniffly, tired
+worried-about | Monica: anxious, rueful | caring | curious | concerned | calm | anxious | caring
+wants-to-speak-to | Joey: surprised, holding the phone | polite, on the phone | a little serious | polite parent | cheerful | curious child | polite, on the phone
+now-and-then | Chandler: sheepish, on the phone | casual, guilty | fond | pleased | easygoing | casual | fond
+thats-true | Chandler: thoughtful, convinced | sensible / agreeing, sleepy | considering | thoughtful | eager / agreeing | playful / laughing, apologetic | considering
+no-ones-ever | Chandler: impressed, moved | touched, shy | surprised, thoughtful | delighted, touched | proud, sincere | touched | touched, shy
+how-old | Chandler: curious, puzzled | friendly | suspicious, disgusted | admiring | friendly | teasing | friendly
+its-time-to | Ross: dry, gentle | cheerful mother | relieved | friendly teacher | practical | firm parent | relieved
+wheres | Monica: casual | polite | stressed | casual | polite tourist | looking around | polite
+there-you-go | Ross: gentle, satisfied | friendly cashier | encouraging teacher | helpful | warm mother | pleased | helpful
+the-rest-of | Ross: casual, hopeful | generous | tired | warm, polite | playful | generous | tired
+i-might | Ross: shy, hopeful | curious / undecided | apologetic | caring | thoughtful | unsure | apologetic
+its-nice-when | Monica: nervous, pretending to be casual | warm | content | dreamy, cozy | affectionate | fond | warm
+have-to-talk | Monica: nervous, serious | serious | professional | firm parent | half joking, tired | serious | professional
+something-you-should-know | Monica: serious, careful | sad, serious | honest, quiet | careful, honest | nervous, half joking | sheepish | sad, serious
+break-up-with | Monica: nervous, sad | gossiping | surprised | emotional | gossiping, casual | sympathetic | gossiping
+somebody-else | Chandler: hurt, worried | busy, polite | embarrassed | kind teacher | sad | casual | busy, polite
+people-change | Monica: gentle, sad | wistful | impressed | nostalgic | delighted | amused, amazed | wistful
+just-like-that | Chandler: shocked, hurt | amazed | surprised, pleased | soft, amazed | surprised, laughing | stunned | amazed
+care-about | Phoebe: sad, emotional | tender mother | admiring | wise, warm | sincere | admiring | admiring
+be-okay-going | Monica: gentle, worried | caring, leaving | reassuring nurse | caring parent | calm, reassuring | concerned | reassuring nurse
+need-time | Ross: sad, brave | quiet, honest | professional | shy, hopeful | gentle parent | sympathetic | quiet, honest
+i-understand | Monica: gentle, sympathetic | kind | firm, polite | confused student | upset teenager | kind | confused student
+gotta-tell-you | Alan: honest, relieved | enthusiastic | honest, relieved | warm, sincere | sheepish, laughing | enthusiastic | warm, sincere
+relieved | Alan: honest, lightly embarrassed | joyful, sighing | deeply relieved | warm | joyful, sighing | deeply relieved | joyful, sighing
+cant-stand | Alan: honest, apologetic | hot, tired | amused | irritated | fed up | irritated, playful | amused
+that-was-fun | Joey: nostalgic, sad | excited | breathless, happy | nostalgic | content | grateful, happy | excited
+rough-day | Ross: gentle, brotherly | caring | tired, satisfied | exhausted | tired, hopeful | quiet, kind | caring
+i-dont-care | Chandler: desperate | confident | playful, excited | happy | strict mother | practical | confident
+
+D |
+1 | cheerful, warm | friendly | firm but kind
+2 | polite, quiet | warm, supportive | disappointed, playful
+3 | polite, on the phone | gentle, caring | touched, delighted
+4 | friendly, generous | undecided, friendly | polite
+5 | serious, sad | half serious, friendly | gentle
+6 | caring, soft | happy, breathless | kind, reassuring
+
+W |
+1 | dramatic, then warm
+2 | fond, amused
+3 | gentle, then happy
+4 | cozy, amused
+5 | sad, gentle
+6 | tired, then relieved

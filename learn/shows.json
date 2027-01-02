@@ -2,7 +2,16 @@
   "Friends": {
     "slug": "friends",
     "intro": "Sáu người bạn khoảng hơn 20 tuổi sống ở New York, ngày nào cũng gặp nhau ở quán cà phê Central Perk. Phim kể chuyện đi làm, yêu đương và tình bạn, nên lời thoại rất gần với tiếng Anh nói hằng ngày.",
-    "soon": [[1, 3], [1, 4], [1, 5]],
+    "soon": [
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
     "episodes": {
       "1-1": {
         "vi": "Monica có bạn cùng phòng mới",
@@ -11,12 +20,30 @@
           "Rachel dọn về ở với Monica và lần đầu tiên trong đời phải tự lo cho mình, không dựa vào tiền của bố nữa. Cùng lúc đó, Ross, anh trai của Monica, đang rất buồn vì vợ là Carol vừa dọn đi. Còn Monica thì có buổi hẹn với Paul, một anh làm cùng chỗ."
         ],
         "people": [
-          ["Monica", "đầu bếp, gọn gàng, hay chăm sóc bạn bè"],
-          ["Rachel", "bạn cũ của Monica, vừa bỏ đám cưới"],
-          ["Ross", "anh trai của Monica, vừa chia tay vợ, thích Rachel từ hồi trung học"],
-          ["Chandler", "hay nói đùa, ở chung nhà với Joey"],
-          ["Joey", "diễn viên chưa nổi tiếng, thích tán tỉnh"],
-          ["Phoebe", "hồn nhiên, hơi kỳ lạ, tin vào những điều huyền bí"]
+          [
+            "Monica",
+            "đầu bếp, gọn gàng, hay chăm sóc bạn bè"
+          ],
+          [
+            "Rachel",
+            "bạn cũ của Monica, vừa bỏ đám cưới"
+          ],
+          [
+            "Ross",
+            "anh trai của Monica, vừa chia tay vợ, thích Rachel từ hồi trung học"
+          ],
+          [
+            "Chandler",
+            "hay nói đùa, ở chung nhà với Joey"
+          ],
+          [
+            "Joey",
+            "diễn viên chưa nổi tiếng, thích tán tỉnh"
+          ],
+          [
+            "Phoebe",
+            "hồn nhiên, hơi kỳ lạ, tin vào những điều huyền bí"
+          ]
         ],
         "parts": {
           "1": "Rachel bỏ đám cưới chạy tới tìm Monica. Ross buồn vì vợ dọn đi. Monica đi ăn tối với Paul, còn Joey và Chandler giúp Ross lắp đồ trong căn hộ mới.",
@@ -30,17 +57,87 @@
           "Cùng lúc đó, bố mẹ của Ross và Monica tới ăn tối, làm Monica căng thẳng vì họ lúc nào cũng khen Ross và chê cô. Còn Rachel thì làm mất chiếc nhẫn đính hôn, đúng một ngày trước khi phải đem trả lại cho chồng hụt Barry."
         ],
         "people": [
-          ["Ross", "anh trai của Monica, sắp làm bố, vẫn còn buồn vì vợ cũ"],
-          ["Carol", "vợ cũ của Ross, đang mang thai"],
-          ["Susan", "người đang sống với Carol, không ưa Ross"],
-          ["Monica", "mong được bố mẹ công nhận"],
-          ["Ông bà Geller", "bố mẹ của Ross và Monica, thiên vị Ross"],
-          ["Rachel", "đang đi làm phục vụ quán cà phê, phải trả nhẫn cho Barry"],
-          ["Barry", "nha sĩ, người bị Rachel bỏ lại ở đám cưới"]
+          [
+            "Ross",
+            "anh trai của Monica, sắp làm bố, vẫn còn buồn vì vợ cũ"
+          ],
+          [
+            "Carol",
+            "vợ cũ của Ross, đang mang thai"
+          ],
+          [
+            "Susan",
+            "người đang sống với Carol, không ưa Ross"
+          ],
+          [
+            "Monica",
+            "mong được bố mẹ công nhận"
+          ],
+          [
+            "Ông bà Geller",
+            "bố mẹ của Ross và Monica, thiên vị Ross"
+          ],
+          [
+            "Rachel",
+            "đang đi làm phục vụ quán cà phê, phải trả nhẫn cho Barry"
+          ],
+          [
+            "Barry",
+            "nha sĩ, người bị Rachel bỏ lại ở đám cưới"
+          ]
         ],
         "parts": {
           "1": "Carol báo cho Ross một tin lớn. Monica dọn nhà đón bố mẹ, Rachel cuống cuồng tìm nhẫn đính hôn, rồi bữa tối kết thúc bằng một cú sốc.",
           "2": "Ross và Rachel tâm sự ở quán cà phê. Rachel đi gặp Barry, còn Ross tới buổi siêu âm và nghe nhịp tim của con lần đầu tiên."
+        }
+      },
+      "1-3": {
+        "vi": "Sự kiện ngón tay cái",
+        "about": [
+          "Monica đang hẹn hò với Alan nhưng không muốn dẫn anh về gặp các bạn, vì họ luôn chê mọi người yêu của cô. Lần này thì ngược lại: cả nhóm mê Alan tít mắt. Chỉ có Monica là không thấy rung động.",
+          "Cùng lúc đó, Chandler hút thuốc trở lại sau ba năm bỏ thuốc và bị cả nhóm la. Còn Phoebe thì gặp toàn chuyện lạ: ngân hàng chuyển nhầm cho cô năm trăm đô, rồi cô thấy một ngón tay cái trong lon nước ngọt."
+        ],
+        "people": [
+          [
+            "Monica",
+            "đầu bếp, đang phân vân về người bạn trai mới"
+          ],
+          [
+            "Alan",
+            "bạn trai của Monica, hài hước, ai gặp cũng thích"
+          ],
+          [
+            "Chandler",
+            "hút thuốc lại sau ba năm, hay nói đùa để cãi"
+          ],
+          [
+            "Phoebe",
+            "không chịu giữ tiền không phải của mình"
+          ],
+          [
+            "Joey",
+            "diễn viên, đang tập một vai người tù"
+          ],
+          [
+            "Ross",
+            "anh trai của Monica, vừa biết sự thật về con chó hồi nhỏ"
+          ],
+          [
+            "Rachel",
+            "phục vụ quán cà phê, hay đưa nhầm món"
+          ],
+          [
+            "Paula",
+            "làm cùng bếp với Monica, nói chuyện rất thẳng"
+          ],
+          [
+            "Lizzy",
+            "người phụ nữ vô gia cư, bạn của Phoebe"
+          ]
+        ],
+        "parts": {
+          "1": "Joey tập diễn và Chandler hút thuốc trở lại. Monica dẫn Alan về ra mắt, và cả nhóm mê anh ngay. Phoebe tặng hết số tiền lạ cho Lizzy.",
+          "2": "Phoebe tìm thấy ngón tay cái trong lon nước. Mọi người cãi nhau về tật xấu của từng người. Monica quyết định chia tay Alan và phải báo tin cho cả nhóm."
         }
       }
     }
@@ -57,14 +154,38 @@
           "Bác được xếp làm việc cho Jules Ostin, người lập ra công ty. Jules rất giỏi nhưng lúc nào cũng bận, và lúc đầu cô không muốn có một thực tập sinh lớn tuổi. Trong khi đó, nhà đầu tư muốn cô thuê một CEO khác, còn chuyện gia đình cô cũng không ổn. Dần dần, sự điềm tĩnh và tử tế của Ben làm cô coi bác là người bạn thân nhất."
         ],
         "people": [
-          ["Ben", "70 tuổi, từng làm ở công ty in danh bạ điện thoại, lịch sự và điềm tĩnh"],
-          ["Jules", "người lập ra About The Fit, giỏi, bận rộn, nói nhanh"],
-          ["Matt", "chồng của Jules, nghỉ việc để ở nhà chăm con"],
-          ["Paige", "con gái nhỏ của Jules và Matt"],
-          ["Cameron", "cánh tay phải của Jules ở công ty"],
-          ["Becky", "trợ lý của Jules, làm việc quá sức"],
-          ["Jason, Davis và Lewis", "ba đồng nghiệp trẻ, thân với Ben"],
-          ["Fiona", "người mát-xa ở công ty, có tình cảm với Ben"]
+          [
+            "Ben",
+            "70 tuổi, từng làm ở công ty in danh bạ điện thoại, lịch sự và điềm tĩnh"
+          ],
+          [
+            "Jules",
+            "người lập ra About The Fit, giỏi, bận rộn, nói nhanh"
+          ],
+          [
+            "Matt",
+            "chồng của Jules, nghỉ việc để ở nhà chăm con"
+          ],
+          [
+            "Paige",
+            "con gái nhỏ của Jules và Matt"
+          ],
+          [
+            "Cameron",
+            "cánh tay phải của Jules ở công ty"
+          ],
+          [
+            "Becky",
+            "trợ lý của Jules, làm việc quá sức"
+          ],
+          [
+            "Jason, Davis và Lewis",
+            "ba đồng nghiệp trẻ, thân với Ben"
+          ],
+          [
+            "Fiona",
+            "người mát-xa ở công ty, có tình cảm với Ben"
+          ]
         ],
         "parts": {
           "1": "Ben đi làm lại. Bác quay video xin việc, đi phỏng vấn với toàn người trẻ, rồi bắt đầu những ngày đầu mà sếp chẳng giao việc gì.",
