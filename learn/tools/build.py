@@ -114,7 +114,7 @@ def transcript(path):
 
 NAMES = """Ross Rachel Monica Chandler Joey Phoebe Carol Carl Barry Paul Janice Angela Bob Rach Pheebs
 Aruba Florida Frannie Joan David Pinocchio Mon Mindy Susan Julia Minnie Helen Geller Willick Marsha Martha Ludwin Ludwins
-Oberman Robbie Enterprise Daddy English American Mr. Mrs. Monday Tuesday Wednesday Thursday Friday Saturday Sunday I God""".split()
+Oberman Alan Lizzy Paula Steve Robbie Enterprise Daddy English American Mr. Mrs. Monday Tuesday Wednesday Thursday Friday Saturday Sunday I God""".split()
 
 
 # Lines we do not show to students as reminders (the search site still has them)
@@ -124,13 +124,13 @@ SKIP = re.compile(r"\b(naked|sex|sexually|turned on|horny|virgin\w*|orgasms?|spi
 def natural(s):
     """Subtitles are often ALL CAPS; make them readable. Mixed-case lines are kept."""
     if s != s.upper():                           # "-Hi. -BECKY: (SIGHS) Hey." -> "Hi. Hey."
-        s = re.sub(r"\([A-Z][^)a-z]*\)", " ", s)
+        s = re.sub(r"\([A-Z][^)a-z]*\)|\[[A-Z][^]a-z]*\]", " ", s)
         s = re.sub(r"(^|\s)-(?=\S)", " ", s)
         s = re.sub(r"(^|(?<=\s))[A-Z][A-Z' ]+\d*: ?", "", s)
         s = re.sub(r"\s+", " ", s).strip()
     s = re.sub(r"^[A-Z][a-z]+: ", "", s)          # speaker's name
     if s != s.upper():
-        s = re.sub(r" [A-Z][a-z]+: .*", "", s)   # a second speaker's name, then their line
+        s = re.sub(r"(?<!M[rs]\.)(?<!Mrs\.) [A-Z][a-z]+: .*", "", s)   # a second speaker's name, then their line
     if s != s.upper():
         return s
     s = s.lower()
